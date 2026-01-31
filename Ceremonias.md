@@ -4,7 +4,7 @@
 
 | # | Fecha | Tema tratado | Participantes |
 |---|-------|--------------|---------------|
-| 1 |       | Presentación del proyecto y entendimiento del problema | - Isabela Acosta <br>- Sofia Acosta<br>- Alexandra Caro<br>- |
+| 1 |24-01-2026     | Presentación del proyecto y entendimiento del problema | - Isabela Acosta <br>- Sofia Acosta<br>- Alexandra Caro<br> |
 | 2 |       | Levantamiento de necesidades y alcance del MVP | - Participante 1<br>- Participante 2<br>- Participante 3<br>- Participante 4<br>- Participante 5 |
 | 3 |       | Validación de la solución propuesta y acuerdos | - Participante 1<br>- Participante 2<br>- Participante 3<br>- Participante 4<br>- Participante 5 |
 
