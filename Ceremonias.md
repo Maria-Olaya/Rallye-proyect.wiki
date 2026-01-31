@@ -2,25 +2,11 @@
 
 ---
 
-##  Reuniones con el Cliente
-
 | # | Fecha | Tema tratado | Participantes |
 |---|-------|--------------|---------------|
-| 1 |       |              |Isabela Acosta |
-|   |       |              |Sofía Acosta   |
-|   |       |              |Alexandra Caro |
-|   |       |              |               |
-|   |       |              |               |
-| 2 |       |              | Participante 1 |
-|   |       |              | Participante 2 |
-|   |       |              | Participante 3 |
-|   |       |              | Participante 4 |
-|   |       |              | Participante 5 |
-| 3 |       | Validación de la solución propuesta y acuerdos | Participante 1 |
-|   |       |              | Participante 2 |
-|   |       |              | Participante 3 |
-|   |       |              | Participante 4 |
-|   |       |              | Participante 5 |
+| 1 |       | Presentación del proyecto y entendimiento del problema | - Isabela Acosta <br>- Sofia Acosta<br>- Alexandra Caro<br>- |
+| 2 |       | Levantamiento de necesidades y alcance del MVP | - Participante 1<br>- Participante 2<br>- Participante 3<br>- Participante 4<br>- Participante 5 |
+| 3 |       | Validación de la solución propuesta y acuerdos | - Participante 1<br>- Participante 2<br>- Participante 3<br>- Participante 4<br>- Participante 5 |
 
 ---
 
