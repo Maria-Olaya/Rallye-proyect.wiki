@@ -46,9 +46,7 @@ La solución busca **mejorar la experiencia del cliente**, **agilizar la atenci�
 #### 1.3 Público objetivo y contexto
 - Descripción de los tipos de usuarios que interactuarán con el sistema.
 - Sistemas de software y hardware relacionados.
-##### Cliente objetivo principal
-
-###### Cliente objetivo primario
+##### 1.3.1 Cliente objetivo principal
 
 Personas adultas que residen en la región de **Urabá y la Costa Atlántica**, interesadas en la compra de motocicletas **Yamaha** o que ya son propietarias de una, y que presentan dificultades para acceder de forma **ágil, clara y centralizada** a información comercial y a la gestión de servicios técnicos.
 
@@ -69,15 +67,15 @@ Este problema es **operativo y recurrente**, no ocasional, y afecta directamente
 
 ---
 
-###### Segmentación del cliente objetivo
+###### 1.3.1.1 Segmentación del cliente objetivo
 
-####### Demográfica
+**Demográfica**
 
 - Adultos jóvenes y adultos.
 - Clientes económicamente activos.
 - Propietarios actuales o potenciales de motocicletas Yamaha.
 
-####### Geográfica
+**Geográfica**
 
 Municipios de operación de **Rally Motos**:
 
@@ -90,14 +88,14 @@ Municipios de operación de **Rally Motos**:
 - Montería  
 - Sincelejo  
 
-####### Psicográfica
+**Psicográfica**
 
 - Valoran la practicidad y el ahorro de tiempo.
 - Prefieren resolver dudas rápidamente.
 - Confían en marcas reconocidas y en atención directa.
 - Buscan seguridad en la inversión de su motocicleta.
 
-####### Conductual
+**Conductual**
 
 - Investigan antes de comprar.
 - Se comunican principalmente por **WhatsApp**.
