@@ -46,7 +46,9 @@ La solución busca **mejorar la experiencia del cliente**, **agilizar la atenci�
 #### 1.3 Público objetivo y contexto
 - Descripción de los tipos de usuarios que interactuarán con el sistema.
 - Sistemas de software y hardware relacionados.
-##### 1.3.1 Cliente objetivo principal
+
+##### 1.3.1 Cliente objetivo 
+###### 1.3.1.1 Cliente objetivo principal
 
 Personas adultas que residen en la región de **Urabá y la Costa Atlántica**, interesadas en la compra de motocicletas **Yamaha** o que ya son propietarias de una, y que presentan dificultades para acceder de forma **ágil, clara y centralizada** a información comercial y a la gestión de servicios técnicos.
 
@@ -59,7 +61,7 @@ En particular, se trata de clientes que:
 
 ---
 
-###### Problema central del cliente
+####### 1.3.1.1.1 Problema central del cliente
 
 Personas que necesitan comprar o dar mantenimiento a su motocicleta **Yamaha** y que, debido a procesos de atención **manuales y poco estructurados**, sufren demoras, desinformación y fricción al intentar acceder a productos o servicios.
 
@@ -67,7 +69,7 @@ Este problema es **operativo y recurrente**, no ocasional, y afecta directamente
 
 ---
 
-###### 1.3.1.1 Segmentación del cliente objetivo
+####### 1.3.1.1.2 Segmentación del cliente objetivo
 
 **Demográfica**
 
@@ -105,9 +107,9 @@ Municipios de operación de **Rally Motos**:
 
 ---
 
-##### Cliente objetivo secundario (usuario interno)
+###### 1.3.1.2 Cliente objetivo secundario (usuario interno)
 
-###### Personal operativo de Rally Motos – locales rojos
+Personal operativo de Rally Motos – locales rojos
 
 Incluye:
 
@@ -125,14 +127,14 @@ Este grupo requiere:
 
 ---
 
-##### Contexto tecnológico
+##### 1.3.2 Contexto tecnológico
 
-###### Hardware
+###### 1.3.2.1 Hardware
 
 - dispositivos utilizados por clientes y asesores.(responsive? por aclarar)
 - Computadores de escritorio o portátiles en los puntos de venta.
 
-###### Software y sistemas relacionados
+######2 1.3.2. Software y sistemas relacionados
 
 - Navegadores web modernos.
 - **WhatsApp** como canal de atención principal.
