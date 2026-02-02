@@ -384,9 +384,10 @@ Identificar al menos **3 aplicaciones similares**.
 
 | Aplicación | URL | Diferenciador |
 |-----------|-----|---------------|
-|           |     |               |
-|           |     |               |
-|           |     |               |
+| Incolmotos Yamaha Colombia | https://www.incolmotos-yamaha.com.co/home/ | Plataforma corporativa de marca con catálogo, agendamiento y servicios informativos, pero sin cotización aproximada ni asignación de mecánicos que apoye la operación local del concesionario. |
+| Mundo Yamaha | https://yamaha-mundoyamaha.com/ | Vitrina digital de un concesionario local enfocada en catálogo y contacto, sin flujos digitales estructurados para revisión, diagnóstico ni continuidad del servicio técnico. |
+| Auteco Mobility | https://www.auteco.com.co/ | Portal comercial y corporativo multimarca orientado a difusión y red de distribuidores, sin gestión operativa de citas, selección de mecánicos ni trazabilidad del proceso de servicio. |
+
 
 
 ---
@@ -455,7 +456,6 @@ El sitio web de **Incolmotos Yamaha** funciona como la plataforma corporativa of
 Mundo Yamaha ofrece **presencia digital, catálogo y contacto**, mientras que **Rallye Motos** propone una **plataforma operativa** que organiza citas, diagnósticos, servicios técnicos e intereses comerciales bajo un **flujo controlado y trazable**.
 
 ###### Capturas sugeridas
-<img width="1919" height="1034" alt="image" src="https://github.com/user-attachments/assets/483844ea-3b6e-400d-9322-3c32417d929e" />
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a7b866d1-bcd0-4bb2-9036-9d8f4bb8b1de" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/1a026db4-e13b-4f96-8d0a-3ea31653508f" />
@@ -465,6 +465,42 @@ Mundo Yamaha ofrece **presencia digital, catálogo y contacto**, mientras que **
 
 
 
+---
+
+##### Antecedente 3: Auteco Mobility
+
+**Aplicación:** Auteco Mobility – Sitio web oficial  
+**URL:** https://www.auteco.com.co/
+
+###### Descripción general
+
+El sitio web de **Auteco Mobility** funciona como una plataforma **corporativa y comercial** para la promoción de motocicletas, soluciones de movilidad eléctrica y servicios asociados a múltiples marcas. Su enfoque principal es **informativo, comercial y de posicionamiento de marca**, orientado a presentar productos y facilitar el contacto con la red de distribuidores.
+
+###### Funcionalidades observables
+
+- Catálogo de motocicletas organizado por marca y categoría.
+- Información general de modelos, características y precios de referencia.
+- Visualización de concesionarios y puntos de atención.
+- Información sobre servicios, posventa y mantenimiento.
+- Canales de contacto (formularios web, WhatsApp y líneas telefónicas).
+- Contenido institucional, campañas y noticias.
+- Opciones de financiamiento e información comercial.
+- Tienda de repuestos.
+
+###### Limitaciones frente a la solución propuesta
+
+- No se realiza una **cotización aproximada del costo total** de la motocicleta, incluyendo posibles costos asociados, lo que limita la preparación previa del proceso comercial.
+- No se permite la **selección de mecánico** ni la gestión estructurada de **citas de servicio técnico**, reduciendo el control operativo desde el sistema.
+
+###### Diferenciador frente a la solución Rallye Motos
+
+**Auteco Mobility** se enfoca en la **difusión de productos, marca y red comercial**, mientras que **Rallye Motos** plantea una **plataforma operativa y transaccional**, orientada a organizar revisiones, servicios técnicos, cotizaciones y seguimiento mediante **flujos controlados y radicados**.
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7943d187-c954-4d74-a47b-6ed8ef700174" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b9579e33-072f-419d-bcf1-46caa3fa44b1" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2b53cf63-2395-4a91-bda0-f3939c24beac" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/54e0e1ea-3b88-4ac8-8e8b-9009f58c355e" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6e87ff71-86cf-4196-803d-547781af4215" />
 
 ---
 
