@@ -3,7 +3,34 @@
 ### Sección 1. Generalidades del Proyecto
 
 #### 1.1 Descripción del problema y solución software
-Breve descripción del problema identificado y del software propuesto como solución, alineado con los retos definidos en clase.
+**Breve descripción del problema identificado y del software propuesto como solución, alineado con los retos definidos en clase.**
+
+## Contexto del problema
+
+**Rally Motos**, empresa del **Grupo Liscano** dedicada a la venta de motocicletas **Yamaha** y a la prestación de servicio técnico, opera actualmente con procesos de atención al cliente mayoritariamente **manuales y fragmentados**, apoyados en canales informales como **WhatsApp** y la **atención presencial directa**.
+
+Esta situación genera:
+
+- Dificultad para centralizar la información de productos y servicios.
+- Procesos de atención poco estandarizados entre sedes.
+- Baja eficiencia en la gestión de citas para servicio técnico.
+- Pérdida de oportunidades comerciales por falta de un canal digital estructurado.
+
+Adicionalmente, el cliente manifestó que un sistema limitado únicamente a un **catálogo informativo** no aporta suficiente valor **operativo ni comercial** para el negocio.
+
+---
+
+## Solución software propuesta
+
+Se propone el desarrollo de una **solución web** orientada a la digitalización de la atención comercial y operativa de **Rally Motos**, enfocada inicialmente en los **locales rojos (Yamaha)**, que permita:
+
+- Visualizar un **catálogo digital de motocicletas Yamaha** con información clara y centralizada.
+- Facilitar el **agendamiento de citas** para el servicio técnico.
+- Integrar el sistema con el canal de atención por **WhatsApp**.
+- Servir como base para la **optimización de procesos internos** y la incorporación de **futuros módulos de gestión**.
+
+La solución busca **mejorar la experiencia del cliente**, **agilizar la atención** y **aportar valor real al negocio** desde el primer **MVP**.
+
 
 #### 1.2 Personas y roles del proyecto
 
@@ -15,6 +42,42 @@ Breve descripción del problema identificado y del software propuesto como soluc
 #### 1.3 Público objetivo y contexto
 - Descripción de los tipos de usuarios que interactuarán con el sistema.
 - Sistemas de software y hardware relacionados.
+
+##### Tipos de usuarios
+
+###### Clientes de Rally Motos
+
+- Personas interesadas en la compra de motocicletas **Yamaha**.
+- Clientes que requieren **agendar citas** para el servicio técnico.
+- Usuarios con acceso a **dispositivos móviles o computadores** y uso frecuente de **WhatsApp**.
+
+###### Personal de Rally Motos
+
+- Asesores comerciales.
+- Personal de servicio técnico.
+- Administradores de sede.
+
+---
+
+##### Contexto tecnológico
+
+###### Hardware
+
+- **Computadores** (clientes y asesores).
+
+
+###### Software y sistemas relacionados
+
+- Navegadores web.
+- **WhatsApp** como canal de atención.
+- Sistemas internos actuales *(no integrados inicialmente)*.
+
+---
+incluir un **diagrama de contexto** que represente la relación entre:
+
+
+
+
 
 > 🔎 **Recomendación:** incluir un **diagrama de contexto**.
 
