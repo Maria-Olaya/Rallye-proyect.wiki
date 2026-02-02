@@ -388,7 +388,6 @@ Identificar al menos **3 aplicaciones similares**.
 |           |     |               |
 |           |     |               |
 
-#### 2.2 Exploración de antecedentes
 
 ---
 
@@ -414,18 +413,15 @@ El sitio web de **Incolmotos Yamaha** funciona como la plataforma corporativa of
 
 ###### Limitaciones frente a la solución propuesta
 
-- No se evidencia gestión de procesos operativos de un concesionario específico.
-- No existe trazabilidad visible de los servicios (revisión, diagnóstico y continuidad).
-- No se observa generación ni uso de **radicados** como identificador del proceso.
-- No hay un panel administrativo orientado a la operación local.
+- No se realiza una cotización aproximada del costo de la motocicleta y sus accesorios, lo que impide agilizar el proceso comercial y obliga al asesor a volver a solicitar información al cliente.
 - El agendamiento de citas no muestra asignación explícita de mecánicos ni control de tiempos estándar.
 
 ###### Capturas sugeridas
 
-- Página principal.
-- Sección **“Agenda tu cita de servicio técnico”**.
-- Sección **“Puntos de atención”**.
-- Catálogo de motocicletas.
+- <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/36d1e6d2-8fca-4001-9903-ac0edfee5149" />
+- <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/49c7fb97-c0e2-46b9-95f6-0ee731e629f0" />
+- <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d48db2e1-3105-4c9b-8259-9ea485ac0a85" />
+- <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3f4fb8cd-4464-4dcd-a5ec-213c2caae60e" />
 
 ---
 
@@ -453,21 +449,22 @@ El sitio web de **Incolmotos Yamaha** funciona como la plataforma corporativa of
 - No se observa asignación de mecánicos ni control de horarios desde el sistema.
 - No existe trazabilidad mediante **radicados**.
 - No se visualiza continuidad entre consulta, diagnóstico y servicio.
-- No se evidencia un panel administrativo con indicadores operativos.
 
 ###### Diferenciador frente a la solución Rallye Motos
 
 Mundo Yamaha ofrece **presencia digital, catálogo y contacto**, mientras que **Rallye Motos** propone una **plataforma operativa** que organiza citas, diagnósticos, servicios técnicos e intereses comerciales bajo un **flujo controlado y trazable**.
 
 ###### Capturas sugeridas
+<img width="1919" height="1034" alt="image" src="https://github.com/user-attachments/assets/483844ea-3b6e-400d-9322-3c32417d929e" />
 
-- Página principal del sitio.
-- Catálogo de motocicletas.
-- Sección de sucursales o puntos de atención.
-- Información de servicio técnico o contacto por WhatsApp.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a7b866d1-bcd0-4bb2-9036-9d8f4bb8b1de" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/1a026db4-e13b-4f96-8d0a-3ea31653508f" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/16a10f1a-b0b7-4d9f-af33-7a698ac6f7af" />
+<img width="1919" height="1034" alt="image" src="https://github.com/user-attachments/assets/957f4d14-6fa6-41a3-8048-ef5c5fda99ca" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a233b59f-13b5-4eb6-8715-7efd51982f14" />
 
 
-Incluir capturas de pantalla y breve análisis comparativo.
+
 
 ---
 
