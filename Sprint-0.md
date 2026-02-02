@@ -36,12 +36,12 @@ La solución busca **mejorar la experiencia del cliente**, **agilizar la atenci�
 
 | Nombre | Correo institucional | Rol |
 |------|----------------------|-----|
-| Isabela Acosta Pareja |                      |     |
-| Sofia Acosta Pareja  |                      |     |
-| William Andrés Henao López |                      |     |
-|María Mercedes Olaya López|                      |     |
-|David Alejandro Ramírez |                      |     |
-|DAlexandra Caro|                      |     |
+| Isabela Acosta Pareja | iacostap@eafit.edu.co |     |
+| Sofia Acosta Pareja  |sofia23pareja@gmail.com|     |
+| William Andrés Henao López |wahenaol@eafit.edu.co|     |
+|María Mercedes Olaya López|mmolayal@eafit.edu.co|     |
+|David Alejandro Ramírez |daramirez9@eafit.edu.co|     |
+|DAlexandra Caro| sistemas@rallyemotors.com.co|Product Owner|
 
 #### 1.3 Público objetivo y contexto
 - Descripción de los tipos de usuarios que interactuarán con el sistema.
