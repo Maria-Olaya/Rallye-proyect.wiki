@@ -149,6 +149,193 @@ incluir un **diagrama de contexto** que represente las relaciones
 #### 1.4 Descripción del proceso de interacción
 Descripción textual o diagrama de flujo que explique cómo **cada tipo de usuario** interactúa con el sistema.
 
+
+
+El sistema web de **Rallye Motos** organiza la interacción de los usuarios a través de **módulos independientes pero coherentes**, que permiten informar, registrar intereses comerciales y apoyar procesos presenciales sin sustituirlos.
+
+A continuación, se describe el flujo paso a paso, diferenciando los tipos de usuario.
+
+---
+
+##### Flujo general del cliente (usuario externo)
+
+###### Paso 1 · Acceso al sistema
+
+El cliente accede a la aplicación web desde su navegador (dispositivo móvil o computador), sin necesidad de autenticación previa para las funciones informativas y comerciales.
+
+---
+
+##### MÓDULO 1 · Mapa de sedes y contexto operativo (informativo)
+
+El cliente visualiza un **mapa interactivo** con todas las sedes de Rallye Motos y selecciona una sede para consultar:
+
+- Ubicación geográfica.
+- Tipo de locales disponibles.
+- Identificación de **locales rojos**, asociados a repuestos originales Yamaha.
+- Información general de los servicios ofrecidos en cada sede.
+
+-- Este módulo cumple una función **exclusivamente informativa** y no condiciona la ejecución de otros procesos dentro del sistema.
+
+---
+
+##### MÓDULO 2 · Gestión de revisión y servicio técnico
+
+###### Fase 1 · Agendamiento de revisión
+
+El cliente selecciona la opción de **agendar revisión técnica** e ingresa:
+
+- Datos personales.
+- Información básica de la motocicleta.
+- Descripción libre del problema.
+
+Selecciona:
+
+- Sede de atención.
+- Fecha y hora.
+- Mecánico asignado.
+
+El sistema:
+
+- Muestra los horarios disponibles según sede y mecánico.
+- Informa la duración estándar de la revisión.
+- Registra la revisión.
+
+El cliente recibe un **correo electrónico de confirmación** con los detalles de la cita y puede cancelar la revisión hasta un día antes de la fecha programada.
+
+---
+
+###### Fase 2 · Atención presencial
+
+- El cliente asiste a la sede seleccionada.
+- La motocicleta es revisada físicamente por el mecánico asignado.
+- Las decisiones técnicas se toman **fuera del sistema**, durante la atención real.
+
+---
+
+###### Fase 3 · Registro del diagnóstico (Administrador)
+
+El administrador registra en el sistema:
+
+- El diagnóstico de la revisión.
+- La información asociada al cliente, la motocicleta y el mecánico.
+
+El sistema:
+
+- Genera un **radicado único**.
+- Envía un correo electrónico al cliente con el diagnóstico y el radicado.
+
+---
+
+###### Fase 4 · Servicio técnico (opcional)
+
+El cliente, con el radicado recibido, decide:
+
+- Continuar con el servicio técnico, o
+- Finalizar el proceso.
+
+Para continuar:
+
+- Ingresa el radicado.
+- El sistema valida su autenticidad.
+- Muestra únicamente los horarios disponibles del **mismo mecánico** que realizó la revisión.
+- El cliente agenda el servicio técnico.
+
+El cliente puede cancelar el servicio hasta un día antes de la fecha programada.
+
+-- Este es el **único flujo donde la sede es obligatoria**, debido a la naturaleza presencial del servicio.
+
+---
+
+##### MÓDULO 3 · Consulta de productos y cotizaciones
+
+###### Paso inicial
+
+El sistema pregunta al cliente:  
+**“¿En qué estás interesado?”**
+
+- Repuestos.
+- Cotización de motocicleta.
+
+---
+
+###### Flujo A · Consulta de repuestos
+
+El cliente sigue un flujo guiado:
+
+- Marca.
+- Modelo.
+- Tipo de repuesto.
+
+El sistema:
+
+- Consulta la base de datos.
+- Muestra la disponibilidad por sede *(informativo)*.
+- Genera un **radicado de consulta**.
+
+El cliente es redirigido a **WhatsApp**, donde debe indicar el radicado al asesor.
+
+-- El chat se abre sin información precargada; el **radicado es la referencia del proceso**.
+
+---
+
+###### Flujo B · Cotización de motocicleta
+
+El cliente:
+
+- Selecciona una motocicleta desde el catálogo.
+- Elige la opción **“Cotizar esta moto”**.
+
+El sistema:
+
+- Calcula automáticamente la cotización.
+- Muestra el desglose de costos.
+- Indica disponibilidad por sede *(informativo)*.
+- Genera un **radicado de cotización**.
+
+El cliente es redirigido a **WhatsApp** para continuar el proceso comercial.
+
+-- Este flujo es **comercial e informativo** y no depende de una sede específica.
+
+---
+
+##### MÓDULO 4 · Catálogo de motocicletas (dinámico)
+
+###### Cliente
+
+- Visualiza los modelos disponibles.
+- Consulta información general, imágenes y precio base.
+- Accede a la opción de cotización.
+
+###### Administrador
+
+- Crea, edita o desactiva motocicletas.
+- Actualiza precios base y descripciones.
+- Gestiona la visibilidad del catálogo.
+
+-- El catálogo se alimenta de una **base de datos** y se actualiza dinámicamente.
+
+---
+
+##### MÓDULO 5 · Panel administrativo (tablero operativo)
+
+El administrador accede al panel y visualiza:
+
+- Intereses comerciales registrados.
+- Cotizaciones.
+- Actividad por sede.
+- Carga del taller por día.
+
+El sistema permite consultar **indicadores y gráficas** de apoyo a la toma de decisiones.
+
+-- Este módulo **no ejecuta procesos operativos**; su función es **informativa y analítica**.
+
+
+
+
+
+
+
+
 #### 1.5 Glosario de términos
 
 | Término | Definición |
