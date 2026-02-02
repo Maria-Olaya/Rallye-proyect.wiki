@@ -42,20 +42,84 @@ La solución busca **mejorar la experiencia del cliente**, **agilizar la atenci�
 #### 1.3 Público objetivo y contexto
 - Descripción de los tipos de usuarios que interactuarán con el sistema.
 - Sistemas de software y hardware relacionados.
+##### Cliente objetivo principal
 
-##### Tipos de usuarios
+###### Cliente objetivo primario
 
-###### Clientes de Rally Motos
+Personas adultas que residen en la región de **Urabá y la Costa Atlántica**, interesadas en la compra de motocicletas **Yamaha** o que ya son propietarias de una, y que presentan dificultades para acceder de forma **ágil, clara y centralizada** a información comercial y a la gestión de servicios técnicos.
 
-- Personas interesadas en la compra de motocicletas **Yamaha**.
-- Clientes que requieren **agendar citas** para el servicio técnico.
-- Usuarios con acceso a **dispositivos móviles o computadores** y uso frecuente de **WhatsApp**.
+En particular, se trata de clientes que:
 
-###### Personal de Rally Motos
+- Necesitan comparar referencias de motocicletas antes de una decisión de compra.
+- Requieren agendar servicios técnicos sin depender exclusivamente de atención presencial.
+- Utilizan **WhatsApp** como canal principal de comunicación con la empresa.
+- Valoran la rapidez, la claridad en la información y la atención directa.
+
+---
+
+###### Problema central del cliente
+
+Personas que necesitan comprar o dar mantenimiento a su motocicleta **Yamaha** y que, debido a procesos de atención **manuales y poco estructurados**, sufren demoras, desinformación y fricción al intentar acceder a productos o servicios.
+
+Este problema es **operativo y recurrente**, no ocasional, y afecta directamente la **experiencia del cliente** y la **conversión comercial**.
+
+---
+
+###### Segmentación del cliente objetivo
+
+####### Demográfica
+
+- Adultos jóvenes y adultos.
+- Clientes económicamente activos.
+- Propietarios actuales o potenciales de motocicletas Yamaha.
+
+####### Geográfica
+
+Municipios de operación de **Rally Motos**:
+
+- Chigorodó  
+- Carepa  
+- Turbo  
+- Apartadó  
+- Necoclí  
+- Arboletes  
+- Montería  
+- Sincelejo  
+
+####### Psicográfica
+
+- Valoran la practicidad y el ahorro de tiempo.
+- Prefieren resolver dudas rápidamente.
+- Confían en marcas reconocidas y en atención directa.
+- Buscan seguridad en la inversión de su motocicleta.
+
+####### Conductual
+
+- Investigan antes de comprar.
+- Se comunican principalmente por **WhatsApp**.
+- Toman decisiones influenciadas por la claridad de la información y la rapidez en la respuesta.
+- Abandonan procesos cuando perciben lentitud o falta de seguimiento.
+
+
+---
+
+##### Cliente objetivo secundario (usuario interno)
+
+###### Personal operativo de Rally Motos – locales rojos
+
+Incluye:
 
 - Asesores comerciales.
 - Personal de servicio técnico.
 - Administradores de sede.
+
+Este grupo requiere:
+
+- Centralizar información de productos y servicios.
+- Reducir reprocesos en la atención al cliente.
+- Contar con un canal digital que complemente y ordene el uso de **WhatsApp**.
+- Mejorar la trazabilidad de solicitudes y citas.
+
 
 ---
 
@@ -63,23 +127,20 @@ La solución busca **mejorar la experiencia del cliente**, **agilizar la atenci�
 
 ###### Hardware
 
-- **Computadores** (clientes y asesores).
-
+- dispositivos utilizados por clientes y asesores.(responsive? por aclarar)
+- Computadores de escritorio o portátiles en los puntos de venta.
 
 ###### Software y sistemas relacionados
 
-- Navegadores web.
-- **WhatsApp** como canal de atención.
-- Sistemas internos actuales *(no integrados inicialmente)*.
-
----
-incluir un **diagrama de contexto** que represente la relación entre:
+- Navegadores web modernos.
+- **WhatsApp** como canal de atención principal.
+- Sistemas internos existentes **no integrados** en la fase inicial del MVP.
 
 
 
+incluir un **diagrama de contexto** que represente las relaciones
 
 
-> 🔎 **Recomendación:** incluir un **diagrama de contexto**.
 
 #### 1.4 Descripción del proceso de interacción
 Descripción textual o diagrama de flujo que explique cómo **cada tipo de usuario** interactúa con el sistema.
