@@ -134,7 +134,7 @@ Este grupo requiere:
 - dispositivos utilizados por clientes y asesores.(responsive? por aclarar)
 - Computadores de escritorio o portátiles en los puntos de venta.
 
-######2 1.3.2. Software y sistemas relacionados
+###### 1.3.2.2 Software y sistemas relacionados
 
 - Navegadores web modernos.
 - **WhatsApp** como canal de atención principal.
