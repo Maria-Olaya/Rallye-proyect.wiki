@@ -388,6 +388,85 @@ Identificar al menos **3 aplicaciones similares**.
 |           |     |               |
 |           |     |               |
 
+#### 2.2 Exploración de antecedentes
+
+---
+
+##### Antecedente 1: Incolmotos Yamaha Colombia
+
+**Aplicación:** Incolmotos Yamaha – Sitio web oficial Colombia  
+**URL:** https://www.incolmotos-yamaha.com.co/home/
+
+###### Descripción general
+
+El sitio web de **Incolmotos Yamaha** funciona como la plataforma corporativa oficial de la marca en Colombia. Su enfoque principal es **informativo y comercial**, orientado a la promoción de motocicletas, servicios de marca y la red nacional de distribuidores autorizados.
+
+###### Funcionalidades observables
+
+- Catálogo de motocicletas Yamaha.
+- Información sobre tecnologías y servicios de la marca.
+- Visualización de puntos de atención y distribuidores autorizados.
+- Agendamiento de citas de servicio técnico.
+- Tienda en línea de repuestos, accesorios y productos oficiales.
+- Canales de contacto (WhatsApp, correo electrónico y línea telefónica).
+- Información financiera y simulación de crédito.
+- Noticias y contenido institucional.
+
+###### Limitaciones frente a la solución propuesta
+
+- No se evidencia gestión de procesos operativos de un concesionario específico.
+- No existe trazabilidad visible de los servicios (revisión, diagnóstico y continuidad).
+- No se observa generación ni uso de **radicados** como identificador del proceso.
+- No hay un panel administrativo orientado a la operación local.
+- El agendamiento de citas no muestra asignación explícita de mecánicos ni control de tiempos estándar.
+
+###### Capturas sugeridas
+
+- Página principal.
+- Sección **“Agenda tu cita de servicio técnico”**.
+- Sección **“Puntos de atención”**.
+- Catálogo de motocicletas.
+
+---
+
+##### Antecedente 2: Mundo Yamaha
+
+**Aplicación:** Mundo Yamaha  
+**URL:** https://yamaha-mundoyamaha.com/
+
+###### Descripción general
+
+**Mundo Yamaha** es la plataforma web de un concesionario local Yamaha. El sitio funciona como una **vitrina digital** para la presentación de motocicletas, productos y servicios, además de servir como canal de contacto con los clientes.
+
+###### Funcionalidades observables
+
+- Catálogo de motocicletas organizado por categorías.
+- Información de productos, accesorios y tienda.
+- Información general sobre servicio técnico.
+- Listado de sucursales y puntos de atención.
+- Canales de contacto directos (WhatsApp, teléfono y correo).
+- Contenido informativo y noticias relacionadas con la marca.
+
+###### Limitaciones frente a la solución propuesta
+
+- No se evidencia un flujo digital estructurado para la gestión de revisiones y servicios técnicos.
+- No se observa asignación de mecánicos ni control de horarios desde el sistema.
+- No existe trazabilidad mediante **radicados**.
+- No se visualiza continuidad entre consulta, diagnóstico y servicio.
+- No se evidencia un panel administrativo con indicadores operativos.
+
+###### Diferenciador frente a la solución Rallye Motos
+
+Mundo Yamaha ofrece **presencia digital, catálogo y contacto**, mientras que **Rallye Motos** propone una **plataforma operativa** que organiza citas, diagnósticos, servicios técnicos e intereses comerciales bajo un **flujo controlado y trazable**.
+
+###### Capturas sugeridas
+
+- Página principal del sitio.
+- Catálogo de motocicletas.
+- Sección de sucursales o puntos de atención.
+- Información de servicio técnico o contacto por WhatsApp.
+
+
 Incluir capturas de pantalla y breve análisis comparativo.
 
 ---
