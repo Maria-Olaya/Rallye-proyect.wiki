@@ -270,11 +270,10 @@ El sistema:
 
 - Consulta la base de datos.
 - Muestra la disponibilidad por sede *(informativo)*.
-- Genera un **radicado de consulta**.
 
-El cliente es redirigido a **WhatsApp**, donde debe indicar el radicado al asesor.
 
--- El chat se abre sin información precargada; el **radicado es la referencia del proceso**.
+Si el cliente desea es redirigido a **WhatsApp**, donde puede hacer más preguntas al asesor.
+
 
 ---
 
@@ -284,6 +283,7 @@ El cliente:
 
 - Selecciona una motocicleta desde el catálogo.
 - Elige la opción **“Cotizar esta moto”**.
+- Rellena campos necesarios.
 
 El sistema:
 
@@ -293,6 +293,7 @@ El sistema:
 - Genera un **radicado de cotización**.
 
 El cliente es redirigido a **WhatsApp** para continuar el proceso comercial.
+-- El chat se abre sin información precargada; el **radicado es la referencia del proceso**.
 
 -- Este flujo es **comercial e informativo** y no depende de una sede específica.
 
