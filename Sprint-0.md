@@ -173,8 +173,6 @@ El cliente visualiza un **mapa interactivo** con todas las sedes de Rallye Motos
 - Identificación de **locales rojos**, asociados a repuestos originales Yamaha.
 - Información general de los servicios ofrecidos en cada sede.
 
--- Este módulo cumple una función **exclusivamente informativa** y no condiciona la ejecución de otros procesos dentro del sistema.
-
 ---
 
 ##### MÓDULO 2 · Gestión de revisión y servicio técnico
