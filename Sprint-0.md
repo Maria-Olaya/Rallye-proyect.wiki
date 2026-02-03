@@ -132,7 +132,6 @@ Este grupo requiere:
 ###### 1.3.2.1 Hardware
 
 - Dispositivos utilizados por clientes y asesores.
-- Computadores de escritorio o portátiles en los puntos de venta.
 
 ###### 1.3.2.2 Software y sistemas relacionados
 
