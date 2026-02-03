@@ -50,7 +50,7 @@ La solución busca **mejorar la experiencia del cliente**, **agilizar la atenci�
 ##### 1.3.1 Cliente objetivo 
 ###### 1.3.1.1 Cliente objetivo principal
 
-Personas adultas que residen en la región de **Urabá y la Costa Atlántica**, interesadas en la compra de motocicletas **Yamaha** o que ya son propietarias de una, y que presentan dificultades para acceder de forma **ágil, clara y centralizada** a información comercial y a la gestión de servicios técnicos.
+Personas adulta interesadas en la compra de motocicletas **Yamaha** o que ya son propietarias de una, en especial que residen en la región de **Urabá y la Costa Atlántica**, y que presentan dificultades para acceder de forma **ágil, clara y centralizada** a información comercial y a la gestión de servicios técnicos.
 
 En particular, se trata de clientes que:
 
