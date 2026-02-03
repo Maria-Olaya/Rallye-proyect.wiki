@@ -14,6 +14,7 @@
 #### 1
 ##### video/capturas:
 https://github.com/user-attachments/assets/fb7837f8-342f-4771-81c8-7bf96085d83c
+![WhatsApp Image 2026-02-03 at 12 36 46 PM](https://github.com/user-attachments/assets/3d7acf74-594a-4ebd-8c49-3447359f032a)
 
 
 #####  [acta](https://github.com/Maria-Olaya/Rallye-proyect/wiki/Actas#reuni%C3%B3n-con-cliente-1---acta-de-reuni%C3%B3n)
