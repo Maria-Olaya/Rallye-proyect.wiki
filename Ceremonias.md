@@ -28,16 +28,3 @@ https://github.com/user-attachments/assets/fb7837f8-342f-4771-81c8-7bf96085d83c
 
 
 
-##  Reuniones de Equipo
-
-| # | Fecha | Participantes | Tema tratado |
-|---|-------|--------------|--------------|
-| 1 |       |              | Organización del equipo y definición de roles |
-| 2 |       |              | Definición del producto y construcción del backlog |
-| 3 |       |              | Revisión de arquitectura y preparación de la sustentación |
-
----
-### evidencias
-#### 1
-#### 2
-#### 3
