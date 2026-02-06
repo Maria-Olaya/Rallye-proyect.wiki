@@ -331,11 +331,19 @@ El sistema permite consultar **indicadores y gráficas** de apoyo a la toma de d
 
 #### Diagrama de flujo
 <img width="6448" height="4155" alt="Untitled diagram-2026-02-02-153802" src="https://github.com/user-attachments/assets/6368c23e-3136-4c7f-baab-47baee3f50a1" />
+<img src="https://github.com/user-attachments/assets/6368c23e-3136-4c7f-baab-47baee3f50a1" width="900" alt="Untitled diagram">
+
+
 <img width="3933" height="8192" alt="Moto WhatsApp Cotización-2026-02-02-153445" src="https://github.com/user-attachments/assets/d56ae7e0-5674-4d7e-a8c7-18826af22b91" />
+<img src="https://github.com/user-attachments/assets/d56ae7e0-5674-4d7e-a8c7-18826af22b91" width="600" alt="Moto WhatsApp Cotización">
+
+
 #### Diagrama de contexto general
 <img width="5136" height="2611" alt="Untitled diagram-2026-02-02-154959" src="https://github.com/user-attachments/assets/93978919-ed72-40a1-9e17-549887ece6b9" />
 
 
+#### Diagrama de contexto general
+<img src="https://github.com/user-attachments/assets/93978919-ed72-40a1-9e17-549887ece6b9" width="900" alt="Diagrama de contexto general">
 
 
 
