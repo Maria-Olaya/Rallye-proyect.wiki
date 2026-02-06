@@ -330,16 +330,11 @@ El sistema permite consultar **indicadores y gráficas** de apoyo a la toma de d
 
 
 #### Diagrama de flujo
-<img width="6448" height="4155" alt="Untitled diagram-2026-02-02-153802" src="https://github.com/user-attachments/assets/6368c23e-3136-4c7f-baab-47baee3f50a1" />
+
 <img src="https://github.com/user-attachments/assets/6368c23e-3136-4c7f-baab-47baee3f50a1" width="900" alt="Untitled diagram">
 
 
-<img width="3933" height="8192" alt="Moto WhatsApp Cotización-2026-02-02-153445" src="https://github.com/user-attachments/assets/d56ae7e0-5674-4d7e-a8c7-18826af22b91" />
 <img src="https://github.com/user-attachments/assets/d56ae7e0-5674-4d7e-a8c7-18826af22b91" width="600" alt="Moto WhatsApp Cotización">
-
-
-#### Diagrama de contexto general
-<img width="5136" height="2611" alt="Untitled diagram-2026-02-02-154959" src="https://github.com/user-attachments/assets/93978919-ed72-40a1-9e17-549887ece6b9" />
 
 
 #### Diagrama de contexto general
@@ -428,12 +423,14 @@ El sitio web de **Incolmotos Yamaha** funciona como la plataforma corporativa of
 - No se realiza una cotización aproximada del costo de la motocicleta y sus accesorios, lo que impide agilizar el proceso comercial y obliga al asesor a volver a solicitar información al cliente.
 - El agendamiento de citas no muestra asignación explícita de mecánicos ni control de tiempos estándar.
 
-###### Capturas sugeridas
+###### Capturas
+<img src="https://github.com/user-attachments/assets/36d1e6d2-8fca-4001-9903-ac0edfee5149" width="900" alt="Imagen 1">
 
-- <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/36d1e6d2-8fca-4001-9903-ac0edfee5149" />
-- <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/49c7fb97-c0e2-46b9-95f6-0ee731e629f0" />
-- <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d48db2e1-3105-4c9b-8259-9ea485ac0a85" />
-- <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3f4fb8cd-4464-4dcd-a5ec-213c2caae60e" />
+<img src="https://github.com/user-attachments/assets/49c7fb97-c0e2-46b9-95f6-0ee731e629f0" width="900" alt="Imagen 2">
+
+<img src="https://github.com/user-attachments/assets/d48db2e1-3105-4c9b-8259-9ea485ac0a85" width="900" alt="Imagen 3">
+
+<img src="https://github.com/user-attachments/assets/3f4fb8cd-4464-4dcd-a5ec-213c2caae60e" width="900" alt="Imagen 4">
 
 ---
 
@@ -468,12 +465,15 @@ Mundo Yamaha ofrece **presencia digital, catálogo y contacto**, mientras que **
 
 ###### Capturas sugeridas
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a7b866d1-bcd0-4bb2-9036-9d8f4bb8b1de" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/1a026db4-e13b-4f96-8d0a-3ea31653508f" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/16a10f1a-b0b7-4d9f-af33-7a698ac6f7af" />
-<img width="1919" height="1034" alt="image" src="https://github.com/user-attachments/assets/957f4d14-6fa6-41a3-8048-ef5c5fda99ca" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a233b59f-13b5-4eb6-8715-7efd51982f14" />
+<img src="https://github.com/user-attachments/assets/a7b866d1-bcd0-4bb2-9036-9d8f4bb8b1de" width="900" alt="Imagen 1">
 
+<img src="https://github.com/user-attachments/assets/1a026db4-e13b-4f96-8d0a-3ea31653508f" width="900" alt="Imagen 2">
+
+<img src="https://github.com/user-attachments/assets/16a10f1a-b0b7-4d9f-af33-7a698ac6f7af" width="900" alt="Imagen 3">
+
+<img src="https://github.com/user-attachments/assets/957f4d14-6fa6-41a3-8048-ef5c5fda99ca" width="900" alt="Imagen 4">
+
+<img src="https://github.com/user-attachments/assets/a233b59f-13b5-4eb6-8715-7efd51982f14" width="900" alt="Imagen 5">
 
 
 ---
@@ -507,11 +507,16 @@ El sitio web de **Auteco Mobility** funciona como una plataforma **corporativa y
 
 **Auteco Mobility** se enfoca en la **difusión de productos, marca y red comercial**, mientras que **Rallye Motos** plantea una **plataforma operativa y transaccional**, orientada a organizar revisiones, servicios técnicos, cotizaciones y seguimiento mediante **flujos controlados y radicados**.
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7943d187-c954-4d74-a47b-6ed8ef700174" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b9579e33-072f-419d-bcf1-46caa3fa44b1" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2b53cf63-2395-4a91-bda0-f3939c24beac" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/54e0e1ea-3b88-4ac8-8e8b-9009f58c355e" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6e87ff71-86cf-4196-803d-547781af4215" />
+<img src="https://github.com/user-attachments/assets/7943d187-c954-4d74-a47b-6ed8ef700174" width="900" alt="Imagen 1">
+
+<img src="https://github.com/user-attachments/assets/b9579e33-072f-419d-bcf1-46caa3fa44b1" width="900" alt="Imagen 2">
+
+<img src="https://github.com/user-attachments/assets/2b53cf63-2395-4a91-bda0-f3939c24beac" width="900" alt="Imagen 3">
+
+<img src="https://github.com/user-attachments/assets/54e0e1ea-3b88-4ac8-8e8b-9009f58c355e" width="900" alt="Imagen 4">
+
+<img src="https://github.com/user-attachments/assets/6e87ff71-86cf-4196-803d-547781af4215" width="900" alt="Imagen 5">
+
 
 ---
 
