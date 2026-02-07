@@ -5,8 +5,8 @@
 | # | Fecha | Tema tratado | Participantes |
 |---|-------|--------------|---------------|
 | 1 |24-01-2026     | Presentación del proyecto y entendimiento del problema | - Isabela Acosta <br>- Sofia Acosta<br>- Alexandra Caro<br> |
-| 2 |       | Levantamiento de necesidades y alcance del MVP | - Participante 1<br>- Participante 2<br>- Participante 3<br>- Participante 4<br>- Participante 5 |
-| 3 |       | Validación de la solución propuesta | - Participante 1<br>- Participante 2<br>- Participante 3<br>- Participante 4<br>- Participante 5 |
+| 2 |       | Levantamiento de necesidades y alcance del MVP |- Isabela Acosta <br>- Sofia Acosta<br>- Alexandra Caro<br> - Maria Mercedes Olaya|
+| 3 |       | Validación de la solución propuesta | - Isabela Acosta <br>- Sofia Acosta<br>- Alexandra Caro<br> - Maria Mercedes Olaya |
 
 ---
 
@@ -20,9 +20,14 @@ https://github.com/user-attachments/assets/fb7837f8-342f-4771-81c8-7bf96085d83c
 #####  [acta](https://github.com/Maria-Olaya/Rallye-proyect/wiki/Actas#reuni%C3%B3n-con-cliente-1---acta-de-reuni%C3%B3n)
 
 #### 2
+##### captura:
+![WhatsApp Image 2026-02-06 at 9 40 37 PM (1)](https://github.com/user-attachments/assets/b5b9d191-24ee-4ce3-b136-5e6afacea329)
+
+
 #### 3
+##### captura:
 
-
+![WhatsApp Image 2026-02-06 at 9 45 53 PM (1)](https://github.com/user-attachments/assets/caa22374-214c-4bfb-b4d3-1feac2cfb2c0)
 
 
 
