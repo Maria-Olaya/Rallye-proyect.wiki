@@ -571,20 +571,6 @@ El sitio web de **Auteco Mobility** funciona como una plataforma **corporativa y
 |        |        |                        |            |             |
 
 
-#### 3.3 Sprint 1 Planning
-
-| Historia | Tareas | Criterios de aceptación | Estimación | Responsable |
-|--------|--------|------------------------|------------|-------------|
-| Agendar servicio de revisión | Diseñar formulario de agendamiento<br>Registrar datos del cliente y motocicleta<br>Seleccionar sede, fecha, hora y mecánico<br>Validar disponibilidad de horarios<br>Generar radicado de revisión |  | 5 |  |
-| Cancelar cita de servicio | Habilitar opción de cancelación de cita<br>Validar restricción de tiempo para cancelar<br>Actualizar estado de la cita<br>Registrar cancelación en el sistema |  | 2 |  |
-| Gestionar disponibilidad de atención | Crear interfaz para gestión de horarios<br>Registrar rangos de fechas y horas disponibles<br>Almacenar disponibilidad en base de datos<br>Bloquear horarios no disponibles |  | 3 |  |
-| Recibir confirmación de revisión | Configurar envío automático de correo<br>Construir contenido del correo de confirmación<br>Incluir datos de la revisión agendada<br>Validar envío exitoso |  | 2 |  |
-| Registrar diagnóstico | Crear formulario de registro de diagnóstico<br>Asociar diagnóstico a revisión y cliente<br>Generar radicado del diagnóstico<br>Guardar información en base de datos |  | 5 |  |
-| Enviar diagnóstico | Configurar envío de correo al cliente<br>Adjuntar diagnóstico y radicado<br>Validar envío automático del correo |  | 3 |  |
-| Agendar servicio técnico | Validar radicado ingresado<br>Seleccionar horarios del mismo mecánico<br>Registrar servicio técnico agendado<br>Asociar servicio técnico a revisión previa |  | 3 |  |
-| Iniciar sesión | Diseñar formulario de inicio de sesión<br>Validar credenciales del administrador<br>Controlar acceso al panel administrativo |  | 2 |  |
-
-
 ---
 
 ## 4  Diseño de la Arquitectura
