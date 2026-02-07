@@ -387,10 +387,10 @@ El sistema permite consultar **indicadores y gráficas** de apoyo a la toma de d
 
 
 ID | Requisito | Descripción
--- | -- | --
-RF-01   | Visualizar locales en el mapa | Como usuario, quiero visualizar la ubicación geográfica de los locales de Rallye Motors en un mapa interactivo, para conocer su distribución y ubicación dentro de las zonas donde opera la empresa.
-RF-02   | Recibir notificación de cancelación | Como administrador, quiero recibir una notificación por correo cuando un usuario cancele una cita de revisión o de servicio técnico, para reorganizar mi agenda de atención.
-RF-03   | Consultar información de una sede | Como usuario, quiero consultar la información de una sede, para conocer su ubicación y los servicios disponibles.
+---| ----| ----
+RF-01 | Visualizar locales en el mapa | **Como**  usuario, quiero visualizar la ubicación geográfica de los locales de Rallye Motors en un mapa interactivo, para conocer su distribución y ubicación dentro de las zonas donde opera la empresa.
+RF-02 | Recibir notificación de cancelación | Como administrador, quiero recibir una notificación por correo cuando un usuario cancele una cita de revisión o de servicio técnico, para reorganizar mi agenda de atención.
+RF-03 | Consultar información de una sede | Como usuario, quiero consultar la información de una sede, para conocer su ubicación y los servicios disponibles.
 RF-04 | Agendar servicio de revisión | Como usuario, quiero agendar un servicio de revisión, para que evalúen mi motocicleta de forma presencial.
 RF-05 | Cancelar cita de servicio | Como usuario, quiero cancelar una cita agendada de revisión o servicio técnico, para desistir del proceso antes de la atención presencial.
 RF-06 | Gestionar disponibilidad de atención | Como administrador, quiero registrar y administrar mis horarios disponibles de atención, para permitir que los clientes agenden revisiones correctamente.
