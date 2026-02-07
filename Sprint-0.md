@@ -7,7 +7,7 @@
 
 ## Contexto del problema
 
-**Rally Motos**, empresa del **Grupo Liscano** dedicada a la venta de motocicletas **Yamaha** y a la prestación de servicio técnico, opera actualmente con procesos de atención al cliente mayoritariamente **manuales y fragmentados**, apoyados en canales informales como **WhatsApp** y la **atención presencial directa**.
+**Rallye Motor**, empresa del **Grupo Liscano** dedicada a la venta de motocicletas **Yamaha** y a la prestación de servicio técnico, opera actualmente con procesos de atención al cliente mayoritariamente **manuales y fragmentados**, apoyados en canales informales como **WhatsApp** y la **atención presencial directa**.
 
 Esta situación genera:
 
@@ -22,7 +22,7 @@ Adicionalmente, el cliente manifestó que un sistema limitado únicamente a un *
 
 ## Solución software propuesta
 
-Se propone el desarrollo de una **solución web** orientada a la digitalización de la atención comercial y operativa de **Rally Motos**, enfocada inicialmente en los **locales rojos (Yamaha)**, que permita:
+Se propone el desarrollo de una **solución web** orientada a la digitalización de la atención comercial y operativa de **Rallye Motor**, enfocada inicialmente en los **locales rojos (Yamaha)**, que permita:
 
 - Visualizar un **catálogo digital de motocicletas Yamaha** con información clara y centralizada.
 - Facilitar el **agendamiento de citas** para el servicio técnico.
@@ -79,7 +79,7 @@ Este problema es **operativo y recurrente**, no ocasional, y afecta directamente
 
 **Geográfica**
 
-Municipios de operación de **Rally Motos**:
+Municipios de operación de **Rallye Motor**:
 
 - Chigorodó  
 - Carepa  
@@ -109,7 +109,7 @@ Municipios de operación de **Rally Motos**:
 
 ###### 1.3.1.2 Cliente objetivo secundario (usuario interno)
 
-Personal operativo de Rally Motos – locales rojos
+Personal operativo de Rallye Motor – locales rojos
 
 Incluye:
 
