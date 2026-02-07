@@ -131,7 +131,7 @@ La información levantada en esta reunión servirá como base para la definició
 **Proyecto:** Digitalización Rallye Motor  
 **Sprint:** 0  
 **Fecha:** 30/01/2026  
-**Modalidad:** Presencial  
+**Modalidad:** Virtual
 
 ---
 
@@ -206,7 +206,7 @@ Cualquier funcionalidad adicional quedará sujeta a evaluación posterior.
 **Proyecto:** Digitalización Rallye Motor  
 **Sprint:** 1  
 **Fecha:** 06/02/2026  
-**Modalidad:** Presencial  
+**Modalidad:** Virtual
 
 ---
 
