@@ -112,10 +112,10 @@ Esta necesidad será considerada en la definición del producto y la priorizaci�
 
 ### 6. Compromisos
 
-| Compromiso | Responsable | Estado |
-|-----------|-------------|--------|
-| Definir procesos adicionales a digitalizar | Equipo del proyecto | Pendiente |
-| Ajustar alcance del MVP | Equipo del proyecto | Pendiente |
+| Compromiso | Responsable | 
+|-----------|-------------|
+| Definir procesos adicionales a digitalizar | Equipo del proyecto | 
+| Ajustar alcance del MVP | Equipo del proyecto |
 
 ---
 
