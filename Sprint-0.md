@@ -614,5 +614,107 @@ Justificación del diseño según los requisitos no funcionales prioritarios.
 
 #### 5.2 Prueba del prototipo
 - Casos de prueba iniciales
-- Resultados
-- Validación del usuario
+- Resultados## 5 Diseño de Interfaces
+
+#### 5.1 Prototipo
+- Mockup interactivo
+- Enlace al prototipo
+
+#### 5.2 Prueba del prototipo
+
+##### Objetivo de la prueba
+Validar que el prototipo del sistema web represente de forma clara los flujos definidos para el MVP de Rallye Motor y que estos sean comprensibles para los usuarios objetivo, antes de iniciar la implementación.
+
+La prueba se centra en:
+- Claridad de navegación.
+- Comprensión de los flujos principales.
+- Coherencia con los procesos reales del negocio.
+- Identificación temprana de ajustes funcionales.
+
+---
+
+##### Casos de prueba iniciales
+
+**Caso de prueba 1 · Consulta de sedes en el mapa**  
+**Usuario:** Cliente externo  
+
+**Flujo:**
+- Acceso al sistema web.
+- Visualización del mapa de sedes.
+- Selección de una sede.
+- Consulta de información básica de la sede.
+
+**Resultado esperado:**  
+El usuario identifica fácilmente la sede y comprende los servicios disponibles.
+
+---
+
+**Caso de prueba 2 · Agendamiento de revisión técnica**  
+**Usuario:** Cliente externo  
+
+**Flujo:**
+- Selección de la opción de agendamiento.
+- Ingreso de datos personales y de la motocicleta.
+- Selección de sede, fecha, hora y mecánico.
+- Confirmación de la cita.
+
+**Resultado esperado:**  
+El usuario comprende el proceso y percibe control sobre la selección de horarios y la atención.
+
+---
+
+**Caso de prueba 3 · Cotización de motocicleta**  
+**Usuario:** Cliente externo  
+
+**Flujo:**
+- Acceso al catálogo de motocicletas.
+- Selección de una motocicleta.
+- Ingreso de la información requerida.
+- Visualización de la cotización estimada y del radicado.
+
+**Resultado esperado:**  
+El usuario entiende el valor estimado, el desglose de costos y el uso del radicado para continuar el proceso comercial.
+
+---
+
+**Caso de prueba 4 · Registro de diagnóstico**  
+**Usuario:** Administrador  
+
+**Flujo:**
+- Acceso al panel administrativo.
+- Registro del diagnóstico de la revisión.
+- Generación del radicado.
+- Envío de la información al cliente.
+
+**Resultado esperado:**  
+El administrador identifica claramente la información a registrar y el propósito del diagnóstico dentro del proceso.
+
+---
+
+**Caso de prueba 5 · Visualización del panel administrativo**  
+**Usuario:** Administrador  
+
+**Flujo:**
+- Ingreso al panel administrativo.
+- Consulta de intereses comerciales, cotizaciones y actividad por sede.
+- Visualización de indicadores básicos.
+
+**Resultado esperado:**  
+La información se presenta de forma clara y útil para apoyar la toma de decisiones.
+
+---
+
+##### Resultados
+- Los flujos del prototipo son comprensibles sin necesidad de capacitación previa.
+- La navegación es intuitiva para clientes externos y administradores.
+- El uso de radicados es entendido como mecanismo de trazabilidad.
+- Se identifican ajustes menores en textos y mensajes, a refinar en etapas posteriores.
+
+---
+
+##### Validación del usuario
+El prototipo fue revisado por el Product Owner, quien confirmó que:
+- El sistema representa adecuadamente la operación real de Rallye Motor.
+- La solución aporta valor más allá de un catálogo informativo.
+- Los flujos propuestos son coherentes con la atención actual del negocio.
+- El prototipo es una base válida para avanzar a la implementación del MVP.
