@@ -150,7 +150,7 @@ Descripción textual o diagrama de flujo que explique cómo **cada tipo de usuar
 
 
 
-El sistema web de **Rallye Motos** organiza la interacción de los usuarios a través de **módulos independientes pero coherentes**, que permiten informar, registrar intereses comerciales y apoyar procesos presenciales sin sustituirlos.
+El sistema web de **Rallye Motor** organiza la interacción de los usuarios a través de **módulos independientes pero coherentes**, que permiten informar, registrar intereses comerciales y apoyar procesos presenciales sin sustituirlos.
 
 A continuación, se describe el flujo paso a paso, diferenciando los tipos de usuario.
 
@@ -166,7 +166,7 @@ El cliente accede a la aplicación web desde su navegador (dispositivo móvil o 
 
 ##### MÓDULO 1 · Mapa de sedes y contexto operativo (informativo)
 
-El cliente visualiza un **mapa interactivo** con todas las sedes de Rallye Motos y selecciona una sede para consultar:
+El cliente visualiza un **mapa interactivo** con todas las sedes de Rallye Motor y selecciona una sede para consultar:
 
 - Ubicación geográfica.
 - Tipo de locales disponibles.
@@ -365,7 +365,7 @@ El sistema permite consultar **indicadores y gráficas** de apoyo a la toma de d
 | **Revisión técnica** | Evaluación presencial inicial de una motocicleta para identificar su estado y posibles necesidades de servicio. |
 | **Servicio técnico** | Proceso posterior a la revisión que implica la ejecución de trabajos mecánicos sobre la motocicleta. |
 | **Sede** | Punto físico del negocio donde se prestan servicios, se atienden clientes y se ejecutan procesos presenciales. |
-| **Sistema** | Conjunto de módulos, procesos y datos que soportan digitalmente la operación de Rallye Motos. |
+| **Sistema** | Conjunto de módulos, procesos y datos que soportan digitalmente la operación de Rallye Motor. |
 | **Usuario externo** | Persona que interactúa con el sistema sin pertenecer a la organización y sin requerir autenticación. |
 | **WhatsApp** | Canal externo de comunicación utilizado para continuar procesos comerciales iniciados en el sistema mediante un radicado. |
 
@@ -459,9 +459,9 @@ El sitio web de **Incolmotos Yamaha** funciona como la plataforma corporativa of
 - No existe trazabilidad mediante **radicados**.
 - No se visualiza continuidad entre consulta, diagnóstico y servicio.
 
-###### Diferenciador frente a la solución Rallye Motos
+###### Diferenciador frente a la solución Rallye Motor
 
-Mundo Yamaha ofrece **presencia digital, catálogo y contacto**, mientras que **Rallye Motos** propone una **plataforma operativa** que organiza citas, diagnósticos, servicios técnicos e intereses comerciales bajo un **flujo controlado y trazable**.
+Mundo Yamaha ofrece **presencia digital, catálogo y contacto**, mientras que **Rallye Motor** propone una **plataforma operativa** que organiza citas, diagnósticos, servicios técnicos e intereses comerciales bajo un **flujo controlado y trazable**.
 
 ###### Capturas sugeridas
 
@@ -503,9 +503,9 @@ El sitio web de **Auteco Mobility** funciona como una plataforma **corporativa y
 - No se realiza una **cotización aproximada del costo total** de la motocicleta, incluyendo posibles costos asociados, lo que limita la preparación previa del proceso comercial.
 - No se permite la **selección de mecánico** ni la gestión estructurada de **citas de servicio técnico**, reduciendo el control operativo desde el sistema.
 
-###### Diferenciador frente a la solución Rallye Motos
+###### Diferenciador frente a la solución Rallye Motor
 
-**Auteco Mobility** se enfoca en la **difusión de productos, marca y red comercial**, mientras que **Rallye Motos** plantea una **plataforma operativa y transaccional**, orientada a organizar revisiones, servicios técnicos, cotizaciones y seguimiento mediante **flujos controlados y radicados**.
+**Auteco Mobility** se enfoca en la **difusión de productos, marca y red comercial**, mientras que **Rallye Motor** plantea una **plataforma operativa y transaccional**, orientada a organizar revisiones, servicios técnicos, cotizaciones y seguimiento mediante **flujos controlados y radicados**.
 
 <img src="https://github.com/user-attachments/assets/7943d187-c954-4d74-a47b-6ed8ef700174" width="900" alt="Imagen 1">
 
