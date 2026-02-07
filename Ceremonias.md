@@ -23,13 +23,14 @@ https://github.com/user-attachments/assets/fb7837f8-342f-4771-81c8-7bf96085d83c
 ##### captura:
 ![WhatsApp Image 2026-02-06 at 9 40 37 PM (1)](https://github.com/user-attachments/assets/b5b9d191-24ee-4ce3-b136-5e6afacea329)
 
+[acta](https://github.com/Maria-Olaya/Rallye-proyect/wiki/Actas#reuni%C3%B3n-con-cliente-2---acta-de-reuni%C3%B3n)
 
 #### 3
 ##### captura:
 
 ![WhatsApp Image 2026-02-06 at 9 45 53 PM (1)](https://github.com/user-attachments/assets/caa22374-214c-4bfb-b4d3-1feac2cfb2c0)
 
-
+[acta](https://github.com/Maria-Olaya/Rallye-proyect/wiki/Actas#reuni%C3%B3n-con-cliente-3---acta-de-reuni%C3%B3n)
 
 
 
