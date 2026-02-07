@@ -5,8 +5,8 @@
 | # | Fecha | Tema tratado | Participantes |
 |---|-------|--------------|---------------|
 | 1 |24-01-2026     | Presentación del proyecto y entendimiento del problema | - Isabela Acosta <br>- Sofia Acosta<br>- Alexandra Caro<br> |
-| 2 |       | Levantamiento de necesidades y alcance del MVP |- Isabela Acosta <br>- Sofia Acosta<br>- Alexandra Caro<br> - Maria Mercedes Olaya|
-| 3 |       | Validación de la solución propuesta | - Isabela Acosta <br>- Sofia Acosta<br>- Alexandra Caro<br> - Maria Mercedes Olaya |
+| 2 |30-01-2026       | Levantamiento de necesidades y alcance del MVP |- Isabela Acosta <br>- Sofia Acosta<br>- Alexandra Caro<br> - Maria Mercedes Olaya|
+| 3 | 06-02-2026      | Validación de la solución propuesta | - Isabela Acosta <br>- Sofia Acosta<br>- Alexandra Caro<br> - Maria Mercedes Olaya |
 
 ---
 
