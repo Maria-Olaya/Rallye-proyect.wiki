@@ -553,7 +553,8 @@ El sitio web de **Auteco Mobility** funciona como una plataforma **corporativa y
 #### 3.1 Story Mapping
 - Representación del Story Map (Canva, Miro, etc.)
 - Enlace incluido en la Wiki
-**URL:** https://miro.com/app/board/uXjVGGRO-nI=/
+
+ **URL:** https://miro.com/app/board/uXjVGGRO-nI=/
 
 #### 3.2 Backlog del Producto
 - Mínimo **20 historias de usuario**
