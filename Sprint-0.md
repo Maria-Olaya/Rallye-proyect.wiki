@@ -594,11 +594,15 @@ Listado y descripción de las entidades principales.
 - Entidad-Relación
 - Contextos acotados
 
-#### 4.4 Descripción de los componentes
+#### 4.4 Descripción de los Componentes
 
-| Componente | Descripción | Tecnología |
-|-----------|------------|------------|
-|           |            |            |
+| Componente           | Descripción                                                                 | Tecnologías |
+|---------------------|------------------------------------------------------------------------------|-------------|
+| Frontend Web        | Interfaz visual del sistema. Permite al usuario navegar, consultar el catálogo de motos y repuestos, visualizar el mapa de sedes y acceder a la información de contacto. | HTML, CSS, JavaScript, Bootstrap o Tailwind |
+| Backend del Sistema | Encargado de la lógica de negocio. Gestiona productos, sedes y usuarios administrativos, procesa la información y se comunica con la base de datos. | Django (Python), API REST |
+| Base de Datos       | Almacena la información del sistema como motos, repuestos, sedes, usuarios y configuraciones generales. | PostgreSQL o MySQL |
+| Servicio de Mapas   | Permite la visualización interactiva de las sedes del sistema mediante mapas y marcadores. | Google Maps API o Leaflet |
+
 
 #### 4.5 Diagrama de componentes
 
