@@ -612,13 +612,6 @@ Justificación del diseño según los requisitos no funcionales prioritarios.
 - Mockup interactivo
 - Enlace al prototipo
 
-#### 5.2 Prueba del prototipo
-- Casos de prueba iniciales
-- Resultados## 5 Diseño de Interfaces
-
-#### 5.1 Prototipo
-- Mockup interactivo
-- Enlace al prototipo
 
 #### 5.2 Prueba del prototipo
 
