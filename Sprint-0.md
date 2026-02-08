@@ -601,8 +601,10 @@ Listado y descripción de las entidades principales.
 |           |            |            |
 
 #### 4.5 Diagrama de componentes
-Diagrama que represente la arquitectura del sistema.  
-Justificación del diseño según los requisitos no funcionales prioritarios.
+
+<img width="719" height="320" alt="Diagrama _de_Componentes" src="https://github.com/user-attachments/assets/50206373-e6d8-460a-9d84-765390c947c7" />
+
+- Link: https://drive.google.com/file/d/1s1JTC6na8QIaXAheWbEbf_Brt3RWQ4em/view?usp=sharing
 
 ---
 
