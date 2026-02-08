@@ -575,24 +575,55 @@ El sitio web de **Auteco Mobility** funciona como una plataforma **corporativa y
 
 ## 4  Diseño de la Arquitectura
 
-#### 4.1 Alcance del MVP
-Descripción clara del alcance del MVP frente a la solución completa.
+### 4.1 Alcance del MVP
 
-#### 4.2 Dimensiones del sistema y requisitos no funcionales
-- Usuarios esperados
-- Tiempo de respuesta
-- Peticiones por segundo
-- Seguridad
-- Accesibilidad
-- Usabilidad
+El Producto Mínimo Viable (MVP) del sistema tiene como objetivo proporcionar una solución funcional que permita a los usuarios interactuar con la plataforma de manera segura y eficiente, cubriendo las necesidades básicas del proyecto.
 
-#### 4.3 Modelado del dominio
-Listado y descripción de las entidades principales.
+El alcance del MVP incluye:
+- Registro, autenticación e inicio de sesión de usuarios.
+- Gestión básica de la información principal del sistema.
+- Interfaz web funcional y adaptable a diferentes dispositivos.
+- Persistencia de datos mediante una base de datos relacional.
+- Comunicación entre el frontend y el backend a través de peticiones HTTP.
 
-> Incluir al menos un diagrama:
-- Clases
-- Entidad-Relación
-- Contextos acotados
+Quedan fuera del alcance del MVP:
+- Funcionalidades avanzadas de análisis y automatización.
+- Integraciones complejas con servicios externos.
+- Escalabilidad avanzada y balanceo de carga.
+- Optimización de rendimiento a gran escala.
+
+---
+
+### 4.2 Dimensiones del sistema y requisitos no funcionales
+
+- **Usuarios esperados**  
+  El sistema está diseñado para un número bajo a moderado de usuarios concurrentes, adecuado para un entorno académico o de pruebas iniciales.
+
+- **Tiempo de respuesta**  
+  Las operaciones principales del sistema deben presentar un tiempo de respuesta inferior a 2 segundos en condiciones normales de uso.
+
+- **Peticiones por segundo**  
+  El sistema debe ser capaz de manejar múltiples solicitudes simultáneas sin afectar de forma significativa la experiencia del usuario.
+
+- **Seguridad**  
+  El sistema implementa medidas básicas de seguridad como:
+  - Encriptación de contraseñas.
+  - Validación de entradas del usuario.
+  - Control de acceso mediante autenticación.
+  - Protección contra accesos no autorizados.
+
+- **Accesibilidad**  
+  La aplicación es accesible desde navegadores web modernos y cuenta con un diseño responsivo que permite su uso en dispositivos de escritorio y móviles.
+
+- **Usabilidad**  
+  Se prioriza una interfaz clara, intuitiva y fácil de usar, minimizando la curva de aprendizaje para el usuario.
+
+---
+
+### 4.3 Modelado del dominio
+
+
+
 
 #### 4.4 Descripción de los Componentes
 
