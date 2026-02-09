@@ -295,6 +295,7 @@ Este módulo tiene un enfoque **administrativo, informativo y de control**, y no
 
 #### Diagrama de flujo
 
+🔗 [Ver documentación completa del flujo](https://github.com/SoFia1023/experimentado-flujos/blob/main/README%20(2).md)
 
 
 <img src="https://github.com/user-attachments/assets/b556e953-50be-40c8-b444-4de36a444e55" width="600" alt="Moto WhatsApp Cotización">
