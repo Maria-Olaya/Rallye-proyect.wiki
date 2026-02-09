@@ -156,13 +156,11 @@ El sistema web de **Rallye Motor’s** define claramente **dos tipos de usuario*
 ### Usuario cliente (sin autenticación)
 
 El **cliente** accede al sistema web sin necesidad de crear una cuenta o iniciar sesión.
-Este usuario puede consultar información, agendar servicios técnicos y realizar cotizaciones de manera directa, utilizando el sistema como un canal informativo y de apoyo comercial.
-
 ---
 
 ### Administrador de local (con autenticación)
 
-El **administrador de local** accede al sistema mediante **inicio de sesión**, y es responsable de la gestión operativa y administrativa del taller y del catálogo de motocicletas de su sede.
+El **administrador de local** accede al sistema mediante **inicio de sesión**, y es responsable de la gestión operativa y administrativa del taller.
 
 ---
 
