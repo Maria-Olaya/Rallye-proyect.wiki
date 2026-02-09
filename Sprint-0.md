@@ -620,108 +620,173 @@ Quedan fuera del alcance del MVP:
 
 ---
 
-## 5 Diseño de Interfaces
+Perfecto 👍
+Te dejo **la SECCIÓN 5 completa**, **actualizada**, **coherente con las historias de usuario finales**, **alineada con las interfaces reales** (incluida la de diagnóstico que mostraste) y **lista para pegar directamente en el repositorio de GitHub** (README o Wiki).
 
-#### 5.1 Prototipo
-- Mockup interactivo
-- Enlace al prototipo
+---
 
+# 5. Diseño de Interfaces
 
-#### 5.2 Prueba del prototipo
+## 5.1 Prototipo
 
-##### Objetivo de la prueba
-Validar que el prototipo del sistema web represente de forma clara los flujos definidos para el MVP de Rallye Motor's y que estos sean comprensibles para los usuarios objetivo, antes de iniciar la implementación.
+El sistema web de **Rallye Motor’s** cuenta con un **prototipo visual interactivo** que representa los principales flujos definidos para el MVP, diferenciando claramente los dos tipos de usuario del sistema:
+
+* **Cliente externo** (sin autenticación).
+* **Administrador del local** (con autenticación).
+
+El prototipo permite validar de forma anticipada la navegación, la distribución de la información y la coherencia de los procesos antes de iniciar la implementación.
+
+📌 **Enlace al prototipo (Figma):**
+[https://www.figma.com/design/FFCZJXlHMtApdjmN9t6X2U/Pagina-Web-motocicletas--Community-?node-id=0-1](https://www.figma.com/design/FFCZJXlHMtApdjmN9t6X2U/Pagina-Web-motocicletas--Community-?node-id=0-1)
+
+---
+
+## 5.2 Prueba del prototipo
+
+### Objetivo de la prueba
+
+Validar que el prototipo del sistema web:
+
+* Represente de forma clara los flujos definidos para el MVP de Rallye Motor’s.
+* Sea comprensible para los usuarios objetivo sin necesidad de capacitación previa.
+* Mantenga coherencia con los procesos reales del negocio.
+* Permita identificar ajustes funcionales antes de la fase de implementación.
 
 La prueba se centra en:
-- Claridad de navegación.
-- Comprensión de los flujos principales.
-- Coherencia con los procesos reales del negocio.
-- Identificación temprana de ajustes funcionales.
+
+* Claridad de navegación.
+* Comprensión de los flujos principales.
+* Uso correcto del concepto de **radicado**.
+* Separación clara entre procesos informativos, comerciales y operativos.
 
 ---
 
-##### Casos de prueba iniciales
+### Casos de prueba iniciales
 
-**Caso de prueba 1 · Consulta de sedes en el mapa**  
-**Usuario:** Cliente externo  
+---
+
+### Caso de prueba 1 · Consulta de sedes en el mapa
+
+**Usuario:** Cliente externo
 
 **Flujo:**
-- Acceso al sistema web.
-- Visualización del mapa de sedes.
-- Selección de una sede.
-- Consulta de información básica de la sede.
 
-**Resultado esperado:**  
-El usuario identifica fácilmente la sede y comprende los servicios disponibles.
+1. El cliente accede al sistema web desde su navegador.
+2. Visualiza el **mapa interactivo de sedes**, representadas como áreas delimitadas.
+3. Dentro de cada sede, identifica los **locales** mediante marcadores geográficos.
+4. Selecciona un marcador correspondiente a un local.
+5. Consulta la información del local.
+
+**Resultado esperado:**
+El cliente identifica fácilmente la sede y el local, y comprende la dirección y los servicios disponibles (comercio y taller).
 
 ---
 
-**Caso de prueba 2 · Agendamiento de revisión técnica**  
-**Usuario:** Cliente externo  
+### Caso de prueba 2 · Agendamiento de servicio técnico
+
+**Usuario:** Cliente externo
 
 **Flujo:**
-- Selección de la opción de agendamiento.
-- Ingreso de datos personales y de la motocicleta.
-- Selección de sede, fecha, hora y mecánico.
-- Confirmación de la cita.
 
-**Resultado esperado:**  
-El usuario comprende el proceso y percibe control sobre la selección de horarios y la atención.
+1. El cliente accede a la sección de **Agendamientos**.
+2. Ingresa sus datos personales.
+3. Ingresa los datos de la motocicleta.
+4. Selecciona una **categoría de servicio técnico**:
+
+   * Mantenimiento general
+   * Revisión general
+   * Alistamiento
+   * Revisión por garantía
+5. Selecciona la sede donde desea ser atendido.
+6. El sistema muestra únicamente los **horarios disponibles del taller**.
+7. El cliente selecciona fecha y hora.
+8. Confirma el agendamiento.
+
+**Resultado esperado:**
+El cliente comprende el proceso de agendamiento y solo puede seleccionar horarios válidos según la disponibilidad del taller.
 
 ---
 
-**Caso de prueba 3 · Cotización de motocicleta**  
-**Usuario:** Cliente externo  
+### Caso de prueba 3 · Cotización de motocicleta
+
+**Usuario:** Cliente externo
 
 **Flujo:**
-- Acceso al catálogo de motocicletas.
-- Selección de una motocicleta.
-- Ingreso de la información requerida.
-- Visualización de la cotización estimada y del radicado.
 
-**Resultado esperado:**  
-El usuario entiende el valor estimado, el desglose de costos y el uso del radicado para continuar el proceso comercial.
+1. El cliente accede al **catálogo de motocicletas**.
+2. Selecciona una motocicleta.
+3. Visualiza la información detallada del modelo.
+4. Selecciona la opción **“Cotizar motocicleta”**.
+5. El sistema calcula y muestra la cotización estimada.
+6. Se genera un **radicado de cotización**.
+7. El cliente es redirigido a **WhatsApp del local** para continuar el proceso comercial.
+
+**Resultado esperado:**
+El cliente entiende el valor estimado, el desglose de costos y el uso del radicado como referencia del proceso comercial.
 
 ---
 
-**Caso de prueba 4 · Registro de diagnóstico**  
-**Usuario:** Administrador  
+### Caso de prueba 4 · Registro de diagnóstico del servicio técnico
+
+**Usuario:** Administrador del local
 
 **Flujo:**
-- Acceso al panel administrativo.
-- Registro del diagnóstico de la revisión.
-- Generación del radicado.
-- Envío de la información al cliente.
 
-**Resultado esperado:**  
-El administrador identifica claramente la información a registrar y el propósito del diagnóstico dentro del proceso.
+1. El administrador inicia sesión en el sistema.
+2. Accede al **panel administrativo**.
+3. Ingresa al módulo **Diagnóstico**.
+4. Selecciona la **placa de la motocicleta**.
+5. El sistema recupera automáticamente los datos del cliente y del servicio técnico.
+6. El administrador ingresa el **diagnóstico del servicio técnico realizado**.
+7. Guarda la información.
+
+**Resultado esperado:**
+
+* El diagnóstico queda registrado correctamente.
+* El sistema genera un **radicado único**.
+* El radicado queda asociado al servicio técnico.
+* La información queda almacenada en la base de datos.
 
 ---
 
-**Caso de prueba 5 · Visualización del panel administrativo**  
-**Usuario:** Administrador  
+### Caso de prueba 5 · Visualización del panel administrativo
+
+**Usuario:** Administrador del local
 
 **Flujo:**
-- Ingreso al panel administrativo.
-- Consulta de intereses comerciales, cotizaciones y actividad por sede.
-- Visualización de indicadores básicos.
 
-**Resultado esperado:**  
-La información se presenta de forma clara y útil para apoyar la toma de decisiones.
+1. El administrador inicia sesión.
+2. Accede al **panel administrativo**.
+3. Visualiza las diferentes opciones disponibles:
+
+   * Gestión de disponibilidad del taller por jornadas.
+   * Visualización de la agenda diaria.
+   * Registro de diagnósticos.
+   * Consulta de gráficos e indicadores.
+   * Gestión del catálogo de motocicletas.
+
+**Resultado esperado:**
+El administrador accede de forma clara a la información operativa y comercial necesaria para apoyar la toma de decisiones del local.
 
 ---
 
-##### Resultados
-- Los flujos del prototipo son comprensibles sin necesidad de capacitación previa.
-- La navegación es intuitiva para clientes externos y administradores.
-- El uso de radicados es entendido como mecanismo de trazabilidad.
-- Se identifican ajustes menores en textos y mensajes, a refinar en etapas posteriores.
+### Resultados de la prueba
+
+* Los flujos del prototipo son comprensibles sin necesidad de capacitación previa.
+* La navegación es intuitiva tanto para clientes externos como para administradores.
+* El uso del **radicado** es entendido como mecanismo de trazabilidad.
+* La separación entre procesos informativos, comerciales y operativos es clara.
+* Se identifican ajustes menores en textos y etiquetas, a refinar en etapas posteriores.
 
 ---
 
-##### Validación del usuario
-El prototipo fue revisado por el Product Owner, quien confirmó que:
-- El sistema representa adecuadamente la operación real de Rallye Motor's.
-- La solución aporta valor más allá de un catálogo informativo.
-- Los flujos propuestos son coherentes con la atención actual del negocio.
-- El prototipo es una base válida para avanzar a la implementación del MVP.
+### Validación del usuario
+
+El prototipo fue revisado por el **Product Owner**, quien confirmó que:
+
+* El sistema representa adecuadamente la operación real de Rallye Motor’s.
+* La solución va más allá de un sitio informativo.
+* Los flujos son coherentes con la atención actual del negocio.
+* El prototipo constituye una base sólida para la implementación del MVP.
+
+---
