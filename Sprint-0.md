@@ -115,7 +115,7 @@ Incluye:
 
 - Asesores comerciales.
 - Personal de servicio técnico.
-- Administradores de sede.
+- Administradores de local.
 
 Este grupo requiere:
 
