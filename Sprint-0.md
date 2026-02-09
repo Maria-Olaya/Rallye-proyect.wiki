@@ -156,6 +156,7 @@ El sistema web de **Rallye Motor’s** define claramente **dos tipos de usuario*
 ### Usuario cliente (sin autenticación)
 
 El **cliente** accede al sistema web sin necesidad de crear una cuenta o iniciar sesión.
+
 ---
 
 ### Administrador de local (con autenticación)
