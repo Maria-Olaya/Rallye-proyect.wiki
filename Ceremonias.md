@@ -7,7 +7,7 @@
 | 1 |24-01-2026     | Presentación del proyecto y entendimiento del problema | - Isabela Acosta <br>- Sofia Acosta<br>- Alexandra Caro<br> |
 | 2 |30-01-2026       | Levantamiento de necesidades y alcance del MVP |- Isabela Acosta <br>- Sofia Acosta<br>- Alexandra Caro<br> - Maria Mercedes Olaya|
 | 3 | 05-02-2026      | Validación de la solución propuesta | - Isabela Acosta <br>- Sofia Acosta<br>- Alexandra Caro<br> - Maria Mercedes Olaya |
-| 3 | 06-02-2026      | Últimas aclaraciones app web | - Isabela Acosta <br>- Sofia Acosta<br>- Alexandra Caro<br> - Maria Mercedes Olaya |
+| 4 | 06-02-2026      | Últimas aclaraciones app web | - Isabela Acosta <br>- Sofia Acosta<br>- Alexandra Caro<br> - Maria Mercedes Olaya |
 
 ---
 
@@ -34,6 +34,7 @@ https://github.com/user-attachments/assets/fb7837f8-342f-4771-81c8-7bf96085d83c
 ##### [acta](https://github.com/Maria-Olaya/Rallye-proyect/wiki/Actas#reuni%C3%B3n-con-cliente-3---acta-de-reuni%C3%B3n)
 
 
-#### 3
-##### captura: [Imagen] (https://github.com/SoFia1023/experimentado-flujos/blob/main/WhatsApp%20Image%202026-02-09%20at%204.26.55%20PM.jpeg)
+#### 4
+##### captura: ![Imagen](https://raw.githubusercontent.com/SoFia1023/experimentado-flujos/main/WhatsApp%20Image%202026-02-09%20at%204.26.55%20PM.jpeg)
+
 
