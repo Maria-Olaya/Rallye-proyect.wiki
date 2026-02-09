@@ -627,7 +627,7 @@ El sistema web de **Rallye Motor’s** cuenta con un **prototipo visual interact
 
 El prototipo permite validar de forma anticipada la navegación, la distribución de la información y la coherencia de los procesos antes de iniciar la implementación.
 
-📌 **Enlace al prototipo (Figma):**
+**Enlace al prototipo (Figma):**
 [https://www.figma.com/design/FFCZJXlHMtApdjmN9t6X2U/Pagina-Web-motocicletas--Community-?node-id=0-1](https://www.figma.com/design/FFCZJXlHMtApdjmN9t6X2U/Pagina-Web-motocicletas--Community-?node-id=0-1)
 
 ---
