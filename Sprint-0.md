@@ -295,7 +295,7 @@ Este módulo tiene un enfoque **administrativo, informativo y de control**, y no
 
 #### Diagrama de flujo
 
-<img src="https://github.com/user-attachments/assets/6368c23e-3136-4c7f-baab-47baee3f50a1" width="900" alt="Untitled diagram">
+<img src="https://github.com/user-attachments/assets/b556e953-50be-40c8-b444-4de36a444e55" width="600" alt="Moto WhatsApp Cotización">
 
 
 <img src="https://github.com/user-attachments/assets/b556e953-50be-40c8-b444-4de36a444e55" width="600" alt="Moto WhatsApp Cotización">
