@@ -351,27 +351,27 @@ Este módulo tiene un enfoque **administrativo, informativo y de control**, y no
 
 
 | ID | Requisito | Descripción |
-|----|-----------|-------------|
-| RF-01 | Visualizar locales en el mapa | **Como** usuario, **quiero** visualizar la ubicación geográfica de los locales de Rallye Motor's en un mapa interactivo, **para** conocer su distribución y ubicación dentro de las zonas donde opera la empresa. |
-| RF-02 | Recibir notificación de cancelación | **Como** administrador, **quiero** recibir una notificación por correo cuando un usuario cancele una cita de revisión o de servicio técnico, **para** reorganizar mi agenda de atención. |
-| RF-03 | Consultar información de una sede | **Como** usuario, **quiero** consultar la información de una sede, **para** conocer su ubicación y los servicios disponibles. |
-| RF-04 | Agendar servicio de revisión | **Como** usuario, **quiero** agendar un servicio de revisión, **para** que evalúen mi motocicleta de forma presencial. |
-| RF-05 | Cancelar cita de servicio | **Como** usuario, **quiero** cancelar una cita agendada de revisión o servicio técnico, **para** desistir del proceso antes de la atención presencial. |
-| RF-06 | Gestionar disponibilidad de atención | **Como** administrador, **quiero** registrar y administrar mis horarios disponibles de atención, **para** permitir que los clientes agenden revisiones correctamente. |
-| RF-07 | Recibir confirmación de revisión | **Como** usuario, **quiero** recibir un correo de confirmación de la revisión, **para** tener constancia de mi cita agendada. |
-| RF-08 | Registrar diagnóstico de revisión | **Como** administrador, **quiero** registrar el diagnóstico de la revisión, **para** generar un radicado del proceso. |
-| RF-09 | Enviar diagnóstico al cliente | **Como** administrador, **quiero** enviar el diagnóstico por correo al cliente, **para** que decida si continúa con el proceso. |
-| RF-10 | Agendar servicio técnico | **Como** usuario, **quiero** agendar un servicio técnico usando un radicado, **para** autorizar la reparación de mi motocicleta. |
-| RF-11 | Visualizar agenda personal de atención | **Como** administrador, **quiero** visualizar mi agenda de revisiones y servicios técnicos, **para** organizar mi jornada de trabajo de manera eficiente. |
-| RF-12 | Consultar repuestos | **Como** usuario, **quiero** consultar repuestos mediante preguntas guiadas, **para** encontrar el repuesto adecuado. |
-| RF-13 | Visualizar resumen de consultas y cotizaciones | **Como** administrador, **quiero** visualizar un resumen generado automáticamente de las consultas de repuestos y cotizaciones, **para** apoyar la toma de decisiones comerciales de la empresa. |
-| RF-14 | Iniciar sesión | **Como** administrador, **quiero** iniciar sesión en el sistema, **para** acceder a las funcionalidades administrativas disponibles. |
-| RF-15 | Cotizar motocicleta | **Como** usuario, **quiero** cotizar una motocicleta, **para** conocer su valor total estimado. |
-| RF-16 | Visualizar catálogo de motocicletas | **Como** usuario, **quiero** visualizar el catálogo de motocicletas, **para** conocer los modelos disponibles. |
-| RF-17 | Filtrar catálogo de motocicletas | **Como** usuario, **quiero** filtrar el catálogo de motocicletas, **para** encontrar modelos según mis intereses. |
-| RF-18 | Agregar motocicleta al catálogo | **Como** administrador, **quiero** agregar una motocicleta al catálogo, **para** ampliar la oferta disponible. |
-| RF-19 | Editar motocicleta del catálogo | **Como** administrador, **quiero** editar una motocicleta del catálogo, **para** actualizar su información. |
-| RF-20 | Desactivar motocicleta del catálogo | **Como** administrador, **quiero** desactivar una motocicleta del catálogo, **para** controlar su visibilidad. |
+|----|----------|-------------|
+| RF-01 | Visualizar sedes en el mapa | **Como usuario**, **quiero** visualizar las sedes (ciudades) donde se encuentra Rallye Motor’s, **para** conocer las zonas donde opera la empresa. |
+| RF-02 | Consultar información de un local | **Como usuario**, **quiero** consultar la información de un local desde el mapa, **para** conocer su dirección y los servicios que ofrece. |
+| RF-03 | Agendar servicio técnico | **Como usuario**, **quiero** agendar un servicio técnico seleccionando una categoría, **para** que mi motocicleta sea atendida según su necesidad. |
+| RF-04 | Cancelar cita de servicio técnico | **Como usuario**, **quiero** cancelar una cita de servicio técnico, **para** desistir del proceso antes de la atención presencial. |
+| RF-05 | Recibir confirmación del servicio técnico | **Como usuario**, **quiero** recibir un correo de confirmación del servicio técnico, **para** tener constancia de mi cita agendada. |
+| RF-06 | Gestionar disponibilidad de atención | **Como administrador del local**, **quiero** gestionar la disponibilidad del taller por jornadas, **para** garantizar una agenda organizada y realista. |
+| RF-07 | Visualizar agenda de atención | **Como administrador del local**, **quiero** visualizar la agenda de servicios técnicos, **para** organizar la operación del taller. |
+| RF-08 | Registrar diagnóstico del servicio | **Como administrador del local**, **quiero** registrar el diagnóstico del servicio técnico realizado, **para** dejar evidencia del trabajo efectuado y generar un radicado. |
+| RF-09 | Enviar radicado por correo | **Como administrador del local**, **quiero** enviar el radicado al correo electrónico, **para** que el usuario tenga soporte del servicio realizado. |
+| RF-10 | Recibir notificación de cancelación | **Como administrador del local**, **quiero** recibir una notificación por correo cuando se cancele una cita, **para** reorganizar la agenda de atención. |
+| RF-11 | Consultar repuestos | **Como usuario**, **quiero** consultar repuestos mediante preguntas guiadas, **para** encontrar el repuesto adecuado para mi motocicleta. |
+| RF-12 | Registrar interés en repuestos | **Como sistema**, **quiero** registrar las consultas de repuestos realizadas, **para** generar información comercial y estadística. |
+| RF-13 | Visualizar resumen comercial | **Como administrador del local**, **quiero** visualizar un resumen de consultas y cotizaciones, **para** apoyar la toma de decisiones comerciales. |
+| RF-14 | Cotizar motocicleta | **Como usuario**, **quiero** cotizar una motocicleta, **para** conocer su valor total estimado. |
+| RF-15 | Visualizar catálogo de motocicletas | **Como usuario**, **quiero** visualizar el catálogo de motocicletas, **para** conocer las motocicletas que maneja Rallye Motor’s. |
+| RF-16 | Filtrar catálogo de motocicletas | **Como usuario**, **quiero** filtrar el catálogo de motocicletas, **para** encontrar modelos según mis intereses. |
+| RF-17 | Agregar motocicleta al catálogo | **Como administrador del local**, **quiero** agregar una motocicleta al catálogo, **para** ampliar las ofertas. |
+| RF-18 | Editar motocicleta del catálogo | **Como administrador del local**, **quiero** editar una motocicleta del catálogo, **para** actualizar su información. |
+| RF-19 | Desactivar motocicleta del catálogo | **Como administrador del local**, **quiero** desactivar una motocicleta del catálogo, **para** controlar su visibilidad. |
+| RF-20 | Iniciar sesión | **Como administrador del local**, **quiero** iniciar sesión en el sistema, **para** acceder al panel administrativo. |
 
 
 
