@@ -298,7 +298,8 @@ Este módulo tiene un enfoque **administrativo, informativo y de control**, y no
 <img src="https://github.com/user-attachments/assets/6368c23e-3136-4c7f-baab-47baee3f50a1" width="900" alt="Untitled diagram">
 
 
-<img src="https://github.com/user-attachments/assets/d56ae7e0-5674-4d7e-a8c7-18826af22b91" width="600" alt="Moto WhatsApp Cotización">
+<img src="https://github.com/user-attachments/assets/b556e953-50be-40c8-b444-4de36a444e55" width="600" alt="Moto WhatsApp Cotización">
+
 
 
 #### Diagrama de contexto general
