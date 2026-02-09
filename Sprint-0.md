@@ -310,34 +310,32 @@ Este módulo tiene un enfoque **administrativo, informativo y de control**, y no
 <img src="https://github.com/user-attachments/assets/93978919-ed72-40a1-9e17-549887ece6b9" width="900" alt="Diagrama de contexto general">
 
 
-
 #### 1.5 Glosario de términos
 
-| Término                      | Definición |
-|-----------------------------|------------|
-| **Administrador** | Usuario interno del sistema con permisos para registrar diagnósticos, gestionar catálogos, visualizar indicadores y administrar la información operativa del negocio. |
-| **Agendamiento** | Proceso mediante el cual un cliente selecciona una fecha, hora, sede y mecánico para una revisión o servicio técnico. |
-| **Aplicación web** | Plataforma digital accesible desde un navegador que centraliza la información, registros y flujos del sistema sin requerir instalación. |
-| **Base de datos** | Repositorio estructurado donde se almacena la información del sistema, incluyendo clientes, motocicletas, sedes, mecánicos, revisiones y cotizaciones. |
-| **Catálogo de motocicletas** | Módulo del sistema que muestra los modelos disponibles, sus características, precios base y opciones de cotización. |
-| **Cliente** | Usuario externo que interactúa con el sistema para consultar información, agendar servicios, cotizar productos o contactar a la empresa. |
-| **Cotización** | Cálculo estimado del valor de una motocicleta o producto, generado automáticamente por el sistema a partir de datos registrados. |
-| **Diagnóstico** | Resultado técnico de la revisión presencial de una motocicleta, registrado por el administrador en el sistema. |
-| **Disponibilidad** | Estado que indica si un recurso (mecánico, horario, producto o sede) puede ser utilizado o consultado en un momento determinado. |
-| **Horario disponible** | Franja de tiempo habilitada para agendar una revisión o servicio técnico según la sede y el mecánico seleccionado. |
-| **Mapa interactivo** | Representación visual de las sedes del negocio que permite al cliente consultar ubicación e información asociada. |
-| **Mecánico** | Recurso humano especializado asignado a la revisión o servicio técnico de una motocicleta. |
-| **Módulo** | Componente funcional independiente del sistema que agrupa una serie de funcionalidades relacionadas. |
-| **Panel administrativo** | Interfaz exclusiva para administradores que presenta indicadores, registros y estadísticas del sistema. |
-| **Proceso presencial** | Actividad que se ejecuta físicamente en una sede y cuya operación no es automatizada por el sistema. |
-| **Radicado** | Código único generado por el sistema para identificar y dar seguimiento a revisiones, diagnósticos o cotizaciones. |
-| **Revisión técnica** | Evaluación presencial inicial de una motocicleta para identificar su estado y posibles necesidades de servicio. |
-| **Servicio técnico** | Proceso posterior a la revisión que implica la ejecución de trabajos mecánicos sobre la motocicleta. |
-| **Sede** | Punto físico del negocio donde se prestan servicios, se atienden clientes y se ejecutan procesos presenciales. |
-| **Sistema** | Conjunto de módulos, procesos y datos que soportan digitalmente la operación de Rallye Motor's. |
+| Término | Definición |
+|-------|-----------|
+| **Administrador de local** | Usuario interno del sistema responsable de gestionar la operación del taller en un local específico, incluyendo disponibilidad, agenda, diagnósticos, catálogo e indicadores. |
+| **Agendamiento** | Proceso mediante el cual un cliente selecciona una categoría de servicio técnico, una fecha, una hora y una sede para la atención presencial de su motocicleta. |
+| **Aplicación web** | Plataforma digital accesible desde un navegador que centraliza información, registros y flujos del sistema sin requerir instalación. |
+| **Base de datos** | Repositorio estructurado donde se almacena la información del sistema, incluyendo clientes, motocicletas, sedes, locales, mecánicos, servicios técnicos, diagnósticos y cotizaciones. |
+| **Catálogo de motocicletas** | Módulo del sistema que presenta los modelos de motocicletas disponibles, sus características técnicas y opciones de cotización. |
+| **Cliente** | Usuario externo que interactúa con el sistema para consultar información, agendar servicios técnicos, cotizar motocicletas o contactar a la empresa. |
+| **Cotización** | Cálculo estimado del valor de una motocicleta o producto, generado automáticamente por el sistema a partir de la información registrada. |
+| **Diagnóstico** | Resultado técnico del servicio técnico realizado a una motocicleta, registrado por el administrador del local y asociado a un radicado. |
+| **Disponibilidad** | Estado que indica si un recurso del taller (mecánicos y jornadas de atención) se encuentra habilitado para la programación de servicios técnicos. |
+| **Jornada de atención** | Bloque de tiempo predefinido en el que el taller presta servicios (mañana o tarde-noche). |
+| **Local** | Punto físico específico dentro de una sede donde se prestan servicios de comercio y/o taller. |
+| **Mapa interactivo** | Representación visual de las sedes y locales del negocio que permite al cliente consultar su ubicación e información asociada. |
+| **Mecánico** | Recurso humano especializado encargado de ejecutar los servicios técnicos sobre las motocicletas. |
+| **Módulo** | Componente funcional independiente del sistema que agrupa funcionalidades relacionadas. |
+| **Panel administrativo** | Interfaz exclusiva para el administrador del local que permite gestionar la operación del taller, el catálogo y consultar indicadores. |
+| **Proceso presencial** | Actividad que se ejecuta físicamente en un local y cuya operación no es automatizada completamente por el sistema. |
+| **Radicado** | Código único generado por el sistema para identificar y dar seguimiento a un servicio técnico o cotización. |
+| **Servicio técnico** | Proceso presencial mediante el cual se realizan trabajos mecánicos, eléctricos o de mantenimiento sobre una motocicleta, clasificado por categorías. |
+| **Sede** | Ciudad o zona geográfica donde Rallye Motor’s tiene presencia operativa. |
+| **Sistema** | Conjunto de módulos, procesos y datos que soportan digitalmente la operación de Rallye Motor’s. |
 | **Usuario externo** | Persona que interactúa con el sistema sin pertenecer a la organización y sin requerir autenticación. |
-| **WhatsApp** | Canal externo de comunicación utilizado para continuar procesos comerciales iniciados en el sistema mediante un radicado. |
-
+| **WhatsApp** | Canal externo de comunicación utilizado para continuar procesos comerciales o de atención iniciados en el sistema. |
 
 ---
 
