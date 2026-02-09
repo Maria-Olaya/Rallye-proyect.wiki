@@ -250,7 +250,7 @@ Para completar el agendamiento:
 * Ingresa datos personales.
 * Registra información de la motocicleta.
 * Selecciona la sede de atención.
-* Elige una **categoría de servicio técnico**, la cual define la duración del servicio.
+* Elige una **categoría de servicio técnico**, la cual define la duración del servicio (ej. mantenimiento general, revisión general, alistamiento, revisión por garantía).
 * Selecciona fecha y hora disponibles.
 
 El sistema:
@@ -286,7 +286,7 @@ Una vez autenticado, el administrador accede al **panel administrativo**, desde 
 * Gestionar la **disponibilidad del taller por jornadas**.
 * Visualizar la **agenda diaria de servicios técnicos**.
 * Registrar diagnósticos de servicios realizados.
-* Visualizar **gráficos y resúmenes operativos** (consultas, cotizaciones e intereses).
+* Visualizar **gráficos y resúmenes operativos** (consultas, cotizaciones).
 * **Agregar, editar o desactivar motocicletas** del catálogo.
 
 Este módulo tiene un enfoque **administrativo, informativo y de control**, y no reemplaza la atención presencial del taller.
