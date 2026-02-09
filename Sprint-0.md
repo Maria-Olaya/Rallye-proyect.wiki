@@ -315,7 +315,7 @@ Este módulo tiene un enfoque **administrativo, informativo y de control**, y no
 | Término | Definición |
 |--------|-----------|
 | **Administrador de local** | Usuario interno del sistema responsable de gestionar la operación del taller en un local específico, incluyendo la disponibilidad del taller por jornadas, la agenda de servicios técnicos, el registro de diagnósticos, la gestión del catálogo y la visualización de indicadores. |
-| **Agendamiento** | Proceso mediante el cual un cliente selecciona una categoría de servicio técnico, una fecha y una jornada disponible del taller para la atención presencial de su motocicleta. |
+| **Agendamiento** | Proceso mediante el cual un cliente selecciona una sede, categoría de servicio técnico, una fecha y hora del taller para la atención presencial de su motocicleta. |
 | **Aplicación web** | Plataforma digital accesible desde un navegador que centraliza la información, registros y flujos del sistema sin requerir instalación. |
 | **Base de datos** | Repositorio estructurado donde se almacena la información del sistema, incluyendo clientes, motocicletas, sedes, locales, servicios técnicos, diagnósticos, cotizaciones y registros operativos. |
 | **Catálogo de motocicletas** | Módulo del sistema que presenta las motocicletas disponibles, sus especificaciones técnicas y opciones de cotización. |
@@ -324,6 +324,7 @@ Este módulo tiene un enfoque **administrativo, informativo y de control**, y no
 | **Diagnóstico** | Resultado técnico del servicio técnico realizado a una motocicleta, registrado por el administrador del local y asociado a un radicado. |
 | **Disponibilidad** | Estado que indica la capacidad operativa del taller para prestar servicios técnicos, establecida por el administrador del local mediante la definición de jornadas de atención (intervalos de tiempo), las cuales determinan el período completo en el que el taller se encuentra habilitado para recibir y ejecutar servicios técnicos. |
 | **Jornada de atención** | Intervalo de tiempo predefinido en el que el taller presta servicios técnicos (por ejemplo, jornada de mañana o jornada de tarde-noche). |
+| **Sede** | Ciudad o zona geográfica donde Rallye Motor’s tiene presencia operativa. |
 | **Local** | Punto físico específico ubicado dentro de una sede, donde se prestan servicios de comercio y/o servicio técnico, y desde el cual se gestiona la atención presencial a los clientes. |
 | **Mapa interactivo** | Representación visual de las sedes y locales del negocio que permite al cliente consultar su ubicación e información asociada. |
 | **Mecánico** | Recurso humano especializado encargado de ejecutar los servicios técnicos sobre las motocicletas dentro del taller. |
@@ -336,7 +337,6 @@ Este módulo tiene un enfoque **administrativo, informativo y de control**, y no
 | **Revisión General** | Categoría de servicio técnico enfocada en la inspección integral del estado mecánico y eléctrico de la motocicleta, con el fin de identificar fallas actuales o potenciales y recomendar acciones de mantenimiento o reparación preventiva. |
 | **Alistamientos** | Categoría de servicio técnico destinada a preparar la motocicleta para su entrega, uso específico o una situación puntual, garantizando que se encuentre en condiciones seguras y óptimas para su operación. |
 | **Revisión por Garantía** | Categoría de servicio técnico orientada a evaluar fallas cubiertas por la garantía del fabricante o distribuidor, determinando si corresponden a defectos de fabricación y gestionando el trámite correspondiente sin costo para el cliente. |
-| **Sede** | Ciudad o zona geográfica donde Rallye Motor’s tiene presencia operativa. |
 | **Sistema** | Conjunto de módulos, procesos y datos que soportan digitalmente la operación de Rallye Motor’s. |
 | **Usuario externo** | Persona que interactúa con el sistema sin pertenecer a la organización y sin requerir autenticación. |
 | **WhatsApp** | Canal externo de comunicación utilizado para continuar procesos comerciales o de atención iniciados en el sistema. |
