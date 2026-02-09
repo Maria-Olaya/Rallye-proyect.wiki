@@ -533,10 +533,6 @@ El sitio web de **Auteco Mobility** funciona como una plataforma **corporativa y
 
 | Historia | Tareas | Criterios de aceptación | Estimación | Responsable |
 |--------|--------|------------------------|------------|-------------|
-|        |        |                        |            |             |
-
-| Historia | Tareas | Criterios de aceptación | Estimación | Responsable |
-|--------|--------|------------------------|------------|-------------|
 | Agendar servicio técnico | • Diseñar formulario de agendamiento<br>• Configurar selección de categoría de servicio<br> • Configurar selección de sede, fecha y hora<br> • Validar disponibilidad de horarios | • El usuario antes de agendar ingresa datos personales (tipo de documento, número de identificación, teléfono y correo electrónico)<br>• El usuario ingresa datos de la motocicleta (referencia, modelo/año) y la sede donde se encuentra<br>• El sistema permite seleccionar una categoría de servicio técnico y programar el servicio con sede, fecha y hora<br>• El sistema muestra únicamente horarios disponibles | 5 | Isabela Acosta Pareja |
 | Cancelar cita de servicio técnico | • Implementar búsqueda de cita por placa<br>• Mostrar información de la cita encontrada<br>• Habilitar opción de cancelación<br>• Validar restricción de tiempo para cancelar<br> | • La cancelación solo es posible hasta un día antes de la cita<br>• El usuario cancela la cita usando la placa de la motocicleta<br>• Se muestran los datos de la cita (categoría, fecha, hora y sede) | 2 | David Alejandro Ramírez |
 | Recibir confirmación del servicio técnico | • Configurar servicio de envío de correos<br>• Diseñar plantilla del correo de confirmación<br>• Incluir información del servicio técnico<br>• Enviar correo automáticamente tras el agendamiento | • El correo se envía automáticamente<br>• Incluye fecha, hora, sede, categoría y duración estimada<br>• El envío del correo es exitoso | 2 | Sofia Acosta Pareja |
