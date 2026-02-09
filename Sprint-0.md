@@ -7,7 +7,7 @@
 
 ## Contexto del problema
 
-**Rallye Motor**, empresa del **Grupo Liscano** dedicada a la venta de motocicletas **Yamaha** y a la prestación de servicio técnico, opera actualmente con procesos de atención al cliente mayoritariamente **manuales y fragmentados**, apoyados en canales informales como **WhatsApp** y la **atención presencial directa**.
+**Rallye Motor's**, empresa del **Grupo Liscano** dedicada a la venta de motocicletas **Yamaha** y a la prestación de servicio técnico, opera actualmente con procesos de atención al cliente mayoritariamente **manuales y fragmentados**, apoyados en canales informales como **WhatsApp** y la **atención presencial directa**.
 
 Esta situación genera:
 
@@ -22,7 +22,7 @@ Adicionalmente, el cliente manifestó que un sistema limitado únicamente a un *
 
 ## Solución software propuesta
 
-Se propone el desarrollo de una **solución web** orientada a la digitalización de la atención comercial y operativa de **Rallye Motor**, enfocada inicialmente en los **locales rojos (Yamaha)**, que permita:
+Se propone el desarrollo de una **solución web** orientada a la digitalización de la atención comercial y operativa de **Rallye Motor's**, enfocada inicialmente en los **locales rojos (Yamaha)**, que permita:
 
 - Visualizar un **catálogo digital de motocicletas Yamaha** con información clara y centralizada.
 - Facilitar el **agendamiento de citas** para el servicio técnico.
@@ -79,7 +79,7 @@ Este problema es **operativo y recurrente**, no ocasional, y afecta directamente
 
 **Geográfica**
 
-Municipios de operación de **Rallye Motor**:
+Municipios de operación de **Rallye Motor's**:
 
 - Chigorodó  
 - Carepa  
@@ -109,7 +109,7 @@ Municipios de operación de **Rallye Motor**:
 
 ###### 1.3.1.2 Cliente objetivo secundario (usuario interno)
 
-Personal operativo de Rallye Motor – locales rojos
+Personal operativo de Rallye Motor's – locales rojos
 
 Incluye:
 
@@ -150,7 +150,7 @@ Descripción textual o diagrama de flujo que explique cómo **cada tipo de usuar
 
 
 
-El sistema web de **Rallye Motor** organiza la interacción de los usuarios a través de **módulos independientes pero coherentes**, que permiten informar, registrar intereses comerciales y apoyar procesos presenciales sin sustituirlos.
+El sistema web de **Rallye Motor's** organiza la interacción de los usuarios a través de **módulos independientes pero coherentes**, que permiten informar, registrar intereses comerciales y apoyar procesos presenciales sin sustituirlos.
 
 A continuación, se describe el flujo paso a paso, diferenciando los tipos de usuario.
 
@@ -166,7 +166,7 @@ El cliente accede a la aplicación web desde su navegador (dispositivo móvil o 
 
 ##### MÓDULO 1 · Mapa de sedes y contexto operativo (informativo)
 
-El cliente visualiza un **mapa interactivo** con todas las sedes de Rallye Motor y selecciona una sede para consultar:
+El cliente visualiza un **mapa interactivo** con todas las sedes de Rallye Motor's y selecciona una sede para consultar:
 
 - Ubicación geográfica.
 - Tipo de locales disponibles.
@@ -365,7 +365,7 @@ El sistema permite consultar **indicadores y gráficas** de apoyo a la toma de d
 | **Revisión técnica** | Evaluación presencial inicial de una motocicleta para identificar su estado y posibles necesidades de servicio. |
 | **Servicio técnico** | Proceso posterior a la revisión que implica la ejecución de trabajos mecánicos sobre la motocicleta. |
 | **Sede** | Punto físico del negocio donde se prestan servicios, se atienden clientes y se ejecutan procesos presenciales. |
-| **Sistema** | Conjunto de módulos, procesos y datos que soportan digitalmente la operación de Rallye Motor. |
+| **Sistema** | Conjunto de módulos, procesos y datos que soportan digitalmente la operación de Rallye Motor's. |
 | **Usuario externo** | Persona que interactúa con el sistema sin pertenecer a la organización y sin requerir autenticación. |
 | **WhatsApp** | Canal externo de comunicación utilizado para continuar procesos comerciales iniciados en el sistema mediante un radicado. |
 
@@ -388,7 +388,7 @@ El sistema permite consultar **indicadores y gráficas** de apoyo a la toma de d
 
 | ID | Requisito | Descripción |
 |----|-----------|-------------|
-| RF-01 | Visualizar locales en el mapa | **Como** usuario, **quiero** visualizar la ubicación geográfica de los locales de Rallye Motors en un mapa interactivo, **para** conocer su distribución y ubicación dentro de las zonas donde opera la empresa. |
+| RF-01 | Visualizar locales en el mapa | **Como** usuario, **quiero** visualizar la ubicación geográfica de los locales de Rallye Motor's en un mapa interactivo, **para** conocer su distribución y ubicación dentro de las zonas donde opera la empresa. |
 | RF-02 | Recibir notificación de cancelación | **Como** administrador, **quiero** recibir una notificación por correo cuando un usuario cancele una cita de revisión o de servicio técnico, **para** reorganizar mi agenda de atención. |
 | RF-03 | Consultar información de una sede | **Como** usuario, **quiero** consultar la información de una sede, **para** conocer su ubicación y los servicios disponibles. |
 | RF-04 | Agendar servicio de revisión | **Como** usuario, **quiero** agendar un servicio de revisión, **para** que evalúen mi motocicleta de forma presencial. |
@@ -487,9 +487,9 @@ El sitio web de **Incolmotos Yamaha** funciona como la plataforma corporativa of
 - No existe trazabilidad mediante **radicados**.
 - No se visualiza continuidad entre consulta, diagnóstico y servicio.
 
-###### Diferenciador frente a la solución Rallye Motor
+###### Diferenciador frente a la solución Rallye Motor's
 
-Mundo Yamaha ofrece **presencia digital, catálogo y contacto**, mientras que **Rallye Motor** propone una **plataforma operativa** que organiza citas, diagnósticos, servicios técnicos e intereses comerciales bajo un **flujo controlado y trazable**.
+Mundo Yamaha ofrece **presencia digital, catálogo y contacto**, mientras que **Rallye Motor's** propone una **plataforma operativa** que organiza citas, diagnósticos, servicios técnicos e intereses comerciales bajo un **flujo controlado y trazable**.
 
 ###### Capturas sugeridas
 
@@ -531,9 +531,9 @@ El sitio web de **Auteco Mobility** funciona como una plataforma **corporativa y
 - No se realiza una **cotización aproximada del costo total** de la motocicleta, incluyendo posibles costos asociados, lo que limita la preparación previa del proceso comercial.
 - No se permite la **selección de mecánico** ni la gestión estructurada de **citas de servicio técnico**, reduciendo el control operativo desde el sistema.
 
-###### Diferenciador frente a la solución Rallye Motor
+###### Diferenciador frente a la solución Rallye Motor's
 
-**Auteco Mobility** se enfoca en la **difusión de productos, marca y red comercial**, mientras que **Rallye Motor** plantea una **plataforma operativa y transaccional**, orientada a organizar revisiones, servicios técnicos, cotizaciones y seguimiento mediante **flujos controlados y radicados**.
+**Auteco Mobility** se enfoca en la **difusión de productos, marca y red comercial**, mientras que **Rallye Motor's** plantea una **plataforma operativa y transaccional**, orientada a organizar revisiones, servicios técnicos, cotizaciones y seguimiento mediante **flujos controlados y radicados**.
 
 <img src="https://github.com/user-attachments/assets/7943d187-c954-4d74-a47b-6ed8ef700174" width="900" alt="Imagen 1">
 
@@ -653,7 +653,7 @@ Quedan fuera del alcance del MVP:
 #### 5.2 Prueba del prototipo
 
 ##### Objetivo de la prueba
-Validar que el prototipo del sistema web represente de forma clara los flujos definidos para el MVP de Rallye Motor y que estos sean comprensibles para los usuarios objetivo, antes de iniciar la implementación.
+Validar que el prototipo del sistema web represente de forma clara los flujos definidos para el MVP de Rallye Motor's y que estos sean comprensibles para los usuarios objetivo, antes de iniciar la implementación.
 
 La prueba se centra en:
 - Claridad de navegación.
@@ -744,7 +744,7 @@ La información se presenta de forma clara y útil para apoyar la toma de decisi
 
 ##### Validación del usuario
 El prototipo fue revisado por el Product Owner, quien confirmó que:
-- El sistema representa adecuadamente la operación real de Rallye Motor.
+- El sistema representa adecuadamente la operación real de Rallye Motor's.
 - La solución aporta valor más allá de un catálogo informativo.
 - Los flujos propuestos son coherentes con la atención actual del negocio.
 - El prototipo es una base válida para avanzar a la implementación del MVP.
