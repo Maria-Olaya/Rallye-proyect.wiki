@@ -322,7 +322,7 @@ Este módulo tiene un enfoque **administrativo, informativo y de control**, y no
 | **Cliente** | Usuario externo que interactúa con el sistema para consultar información, agendar servicios técnicos, cotizar motocicletas o contactar a la empresa. |
 | **Cotización** | Cálculo estimado del valor de una motocicleta, generado automáticamente por el sistema a partir de la información registrada y los costos asociados. |
 | **Diagnóstico** | Resultado técnico del servicio técnico realizado a una motocicleta, registrado por el administrador del local y asociado a un radicado. |
-| **Disponibilidad** | Estado que indica la capacidad operativa del taller para prestar servicios técnicos, establecida por el administrador del local mediante la definición de jornadas de atención (intervalos de tiempo), las cuales determinan el período completo en el que el taller se encuentra habilitado para recibir y ejecutar servicios técnicos. |
+| **Disponibilidad** | Indica en qué jornadas y horarios el taller se encuentra abierto y habilitado para prestar servicios técnicos. |
 | **Jornada de atención** | Intervalo de tiempo predefinido en el que el taller presta servicios técnicos (por ejemplo, jornada de mañana o jornada de tarde-noche). |
 | **Sede** | Ciudad o zona geográfica donde Rallye Motor’s tiene presencia operativa. |
 | **Local** | Punto físico específico ubicado dentro de una sede, donde se prestan servicios de comercio y/o servicio técnico, y desde el cual se gestiona la atención presencial a los clientes. |
