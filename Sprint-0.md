@@ -339,16 +339,6 @@ Este módulo tiene un enfoque **administrativo, informativo y de control**, y no
 ### Sección 2. Determinación de necesidades
 
 #### 2.1 Requisitos Funcionales
-- Técnicas de elicitación usadas
-- Participantes
-- Fecha de realización
-- Evidencias del proceso
-
-| ID | Requisito | Descripción |
-|----|----------|-------------|
-| RF-01 |          |             |
-| RF-02 |          |             |
-
 
 | ID | Requisito | Descripción |
 |----|----------|-------------|
