@@ -313,25 +313,29 @@ Este módulo tiene un enfoque **administrativo, informativo y de control**, y no
 #### 1.5 Glosario de términos
 
 | Término | Definición |
-|-------|-----------|
-| **Administrador de local** | Usuario interno del sistema responsable de gestionar la operación del taller en un local específico, incluyendo disponibilidad, agenda, diagnósticos, catálogo e indicadores. |
-| **Agendamiento** | Proceso mediante el cual un cliente selecciona una categoría de servicio técnico, una fecha, una hora y una sede para la atención presencial de su motocicleta. |
-| **Aplicación web** | Plataforma digital accesible desde un navegador que centraliza información, registros y flujos del sistema sin requerir instalación. |
-| **Base de datos** | Repositorio estructurado donde se almacena la información del sistema, incluyendo clientes, motocicletas, sedes, locales, mecánicos, servicios técnicos, diagnósticos y cotizaciones. |
-| **Catálogo de motocicletas** | Módulo del sistema que presenta los modelos de motocicletas disponibles, sus características técnicas y opciones de cotización. |
+|--------|-----------|
+| **Administrador de local** | Usuario interno del sistema responsable de gestionar la operación del taller en un local específico, incluyendo la disponibilidad del taller por jornadas, la agenda de servicios técnicos, el registro de diagnósticos, la gestión del catálogo y la visualización de indicadores. |
+| **Agendamiento** | Proceso mediante el cual un cliente selecciona una categoría de servicio técnico, una fecha y una jornada disponible del taller para la atención presencial de su motocicleta. |
+| **Aplicación web** | Plataforma digital accesible desde un navegador que centraliza la información, registros y flujos del sistema sin requerir instalación. |
+| **Base de datos** | Repositorio estructurado donde se almacena la información del sistema, incluyendo clientes, motocicletas, sedes, locales, servicios técnicos, diagnósticos, cotizaciones y registros operativos. |
+| **Catálogo de motocicletas** | Módulo del sistema que presenta las motocicletas disponibles, sus especificaciones técnicas y opciones de cotización. |
 | **Cliente** | Usuario externo que interactúa con el sistema para consultar información, agendar servicios técnicos, cotizar motocicletas o contactar a la empresa. |
-| **Cotización** | Cálculo estimado del valor de una motocicleta o producto, generado automáticamente por el sistema a partir de la información registrada. |
+| **Cotización** | Cálculo estimado del valor de una motocicleta, generado automáticamente por el sistema a partir de la información registrada y los costos asociados. |
 | **Diagnóstico** | Resultado técnico del servicio técnico realizado a una motocicleta, registrado por el administrador del local y asociado a un radicado. |
-| **Disponibilidad** | Estado que indica si un recurso del taller (mecánicos y jornadas de atención) se encuentra habilitado para la programación de servicios técnicos. |
-| **Jornada de atención** | Bloque de tiempo predefinido en el que el taller presta servicios (mañana o tarde-noche). |
-| **Local** | Punto físico específico dentro de una sede donde se prestan servicios de comercio y/o taller. |
+| **Disponibilidad** | Estado que indica la capacidad operativa del taller para prestar servicios técnicos, establecida por el administrador del local mediante la definición de jornadas de atención (intervalos de tiempo), las cuales determinan el período completo en el que el taller se encuentra habilitado para recibir y ejecutar servicios técnicos. |
+| **Jornada de atención** | Intervalo de tiempo predefinido en el que el taller presta servicios técnicos (por ejemplo, jornada de mañana o jornada de tarde-noche). |
+| **Local** | Punto físico específico ubicado dentro de una sede, donde se prestan servicios de comercio y/o servicio técnico, y desde el cual se gestiona la atención presencial a los clientes. |
 | **Mapa interactivo** | Representación visual de las sedes y locales del negocio que permite al cliente consultar su ubicación e información asociada. |
-| **Mecánico** | Recurso humano especializado encargado de ejecutar los servicios técnicos sobre las motocicletas. |
+| **Mecánico** | Recurso humano especializado encargado de ejecutar los servicios técnicos sobre las motocicletas dentro del taller. |
 | **Módulo** | Componente funcional independiente del sistema que agrupa funcionalidades relacionadas. |
-| **Panel administrativo** | Interfaz exclusiva para el administrador del local que permite gestionar la operación del taller, el catálogo y consultar indicadores. |
+| **Panel administrativo** | Interfaz exclusiva para el administrador del local que permite gestionar la operación del taller, el catálogo de motocicletas y consultar indicadores del sistema. |
 | **Proceso presencial** | Actividad que se ejecuta físicamente en un local y cuya operación no es automatizada completamente por el sistema. |
-| **Radicado** | Código único generado por el sistema para identificar y dar seguimiento a un servicio técnico o cotización. |
-| **Servicio técnico** | Proceso presencial mediante el cual se realizan trabajos mecánicos, eléctricos o de mantenimiento sobre una motocicleta, clasificado por categorías. |
+| **Radicado** | Código único generado por el sistema para identificar y dar seguimiento a un servicio técnico o a una cotización. |
+| **Servicio técnico** | Proceso presencial mediante el cual se realizan trabajos mecánicos, eléctricos o de mantenimiento sobre una motocicleta, clasificado por categorías según la necesidad del cliente. |
+| **Mantenimiento General** | Categoría de servicio técnico orientada a conservar la motocicleta en buen estado y prevenir fallas, con el objetivo de prolongar su vida útil y mantener un rendimiento óptimo durante su uso diario. |
+| **Revisión General** | Categoría de servicio técnico enfocada en la inspección integral del estado mecánico y eléctrico de la motocicleta, con el fin de identificar fallas actuales o potenciales y recomendar acciones de mantenimiento o reparación preventiva. |
+| **Alistamientos** | Categoría de servicio técnico destinada a preparar la motocicleta para su entrega, uso específico o una situación puntual, garantizando que se encuentre en condiciones seguras y óptimas para su operación. |
+| **Revisión por Garantía** | Categoría de servicio técnico orientada a evaluar fallas cubiertas por la garantía del fabricante o distribuidor, determinando si corresponden a defectos de fabricación y gestionando el trámite correspondiente sin costo para el cliente. |
 | **Sede** | Ciudad o zona geográfica donde Rallye Motor’s tiene presencia operativa. |
 | **Sistema** | Conjunto de módulos, procesos y datos que soportan digitalmente la operación de Rallye Motor’s. |
 | **Usuario externo** | Persona que interactúa con el sistema sin pertenecer a la organización y sin requerir autenticación. |
