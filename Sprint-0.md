@@ -352,32 +352,42 @@ Este módulo tiene un enfoque **administrativo, informativo y de control**, y no
 
 | ID | Requisito | Descripción |
 |----|----------|-------------|
-| RF-01 | Visualizar sedes en el mapa | **Como usuario**, **quiero** visualizar las sedes (ciudades) donde se encuentra Rallye Motor’s, **para** conocer las zonas donde opera la empresa. |
-| RF-02 | Consultar información de un local | **Como usuario**, **quiero** consultar la información de un local desde el mapa, **para** conocer su dirección y los servicios que ofrece. |
-| RF-03 | Agendar servicio técnico | **Como usuario**, **quiero** agendar un servicio técnico seleccionando una categoría, **para** que mi motocicleta sea atendida según su necesidad. |
-| RF-04 | Cancelar cita de servicio técnico | **Como usuario**, **quiero** cancelar una cita de servicio técnico, **para** desistir del proceso antes de la atención presencial. |
-| RF-05 | Recibir confirmación del servicio técnico | **Como usuario**, **quiero** recibir un correo de confirmación del servicio técnico, **para** tener constancia de mi cita agendada. |
-| RF-06 | Gestionar disponibilidad de atención | **Como administrador del local**, **quiero** gestionar la disponibilidad del taller por jornadas, **para** garantizar una agenda organizada y realista. |
-| RF-07 | Visualizar agenda de atención | **Como administrador del local**, **quiero** visualizar la agenda de servicios técnicos, **para** organizar la operación del taller. |
-| RF-08 | Registrar diagnóstico del servicio | **Como administrador del local**, **quiero** registrar el diagnóstico del servicio técnico realizado, **para** dejar evidencia del trabajo efectuado y generar un radicado. |
-| RF-09 | Enviar radicado por correo | **Como administrador del local**, **quiero** enviar el radicado al correo electrónico, **para** que el usuario tenga soporte del servicio realizado. |
-| RF-10 | Recibir notificación de cancelación | **Como administrador del local**, **quiero** recibir una notificación por correo cuando se cancele una cita, **para** reorganizar la agenda de atención. |
-| RF-11 | Consultar repuestos | **Como usuario**, **quiero** consultar repuestos mediante preguntas guiadas, **para** encontrar el repuesto adecuado para mi motocicleta. |
-| RF-12 | Registrar interés en repuestos | **Como sistema**, **quiero** registrar las consultas de repuestos realizadas, **para** generar información comercial y estadística. |
-| RF-13 | Visualizar resumen comercial | **Como administrador del local**, **quiero** visualizar un resumen de consultas y cotizaciones, **para** apoyar la toma de decisiones comerciales. |
-| RF-14 | Cotizar motocicleta | **Como usuario**, **quiero** cotizar una motocicleta, **para** conocer su valor total estimado. |
-| RF-15 | Visualizar catálogo de motocicletas | **Como usuario**, **quiero** visualizar el catálogo de motocicletas, **para** conocer las motocicletas que maneja Rallye Motor’s. |
-| RF-16 | Filtrar catálogo de motocicletas | **Como usuario**, **quiero** filtrar el catálogo de motocicletas, **para** encontrar modelos según mis intereses. |
-| RF-17 | Agregar motocicleta al catálogo | **Como administrador del local**, **quiero** agregar una motocicleta al catálogo, **para** ampliar las ofertas. |
-| RF-18 | Editar motocicleta del catálogo | **Como administrador del local**, **quiero** editar una motocicleta del catálogo, **para** actualizar su información. |
-| RF-19 | Desactivar motocicleta del catálogo | **Como administrador del local**, **quiero** desactivar una motocicleta del catálogo, **para** controlar su visibilidad. |
-| RF-20 | Iniciar sesión | **Como administrador del local**, **quiero** iniciar sesión en el sistema, **para** acceder al panel administrativo. |
+| RF-01 | Visualizar sedes en el mapa | **Como** usuario, **quiero** visualizar las sedes (ciudades) donde se encuentra Rallye Motor’s, **para** conocer las zonas donde opera la empresa. |
+| RF-02 | Consultar información de un local | **Como** usuario, **quiero** consultar la información de un local desde el mapa, **para** conocer su dirección y los servicios que ofrece. |
+| RF-03 | Agendar servicio técnico | **Como** usuario, **quiero** agendar un servicio técnico seleccionando una categoría, **para** que mi motocicleta sea atendida según su necesidad. |
+| RF-04 | Cancelar cita de servicio técnico | **Como** usuario, **quiero** cancelar una cita de servicio técnico, **para** desistir del proceso antes de la atención presencial. |
+| RF-05 | Recibir confirmación del servicio técnico | **Como** usuario, **quiero** recibir un correo de confirmación del servicio técnico, **para** tener constancia de mi cita agendada. |
+| RF-06 | Gestionar disponibilidad de atención | **Como** administrador del local, **quiero** gestionar la disponibilidad del taller por jornadas, **para** garantizar una agenda organizada y realista. |
+| RF-07 | Visualizar agenda de atención | **Como** administrador del local, **quiero** visualizar la agenda de servicios técnicos, **para** organizar la operación del taller. |
+| RF-08 | Registrar diagnóstico del servicio | **Como** administrador del local, **quiero** registrar el diagnóstico del servicio técnico realizado, **para** dejar evidencia del trabajo efectuado y generar un radicado. |
+| RF-09 | Enviar radicado por correo | **Como** administrador del local, **quiero** enviar el radicado al correo electrónico, **para** que el usuario tenga soporte del servicio realizado. |
+| RF-10 | Recibir notificación de cancelación | **Como** administrador del local, **quiero** recibir una notificación por correo cuando se cancele una cita, **para** reorganizar la agenda de atención. |
+| RF-11 | Consultar repuestos | **Como** usuario, **quiero** consultar repuestos mediante preguntas guiadas, **para** encontrar el repuesto adecuado para mi motocicleta. |
+| RF-12 | Registrar interés en repuestos | **Como** sistema, **quiero** registrar las consultas de repuestos realizadas, **para** generar información comercial y estadística. |
+| RF-13 | Visualizar resumen comercial | **Como** administrador del local, **quiero** visualizar un resumen de consultas y cotizaciones, **para** apoyar la toma de decisiones comerciales. |
+| RF-14 | Cotizar motocicleta | **Como** usuario, **quiero** cotizar una motocicleta, **para** conocer su valor total estimado. |
+| RF-15 | Visualizar catálogo de motocicletas | **Como** usuario, **quiero** visualizar el catálogo de motocicletas, **para** conocer las motocicletas que maneja Rallye Motor’s. |
+| RF-16 | Filtrar catálogo de motocicletas | **Como** usuario, **quiero** filtrar el catálogo de motocicletas, **para** encontrar modelos según mis intereses. |
+| RF-17 | Agregar motocicleta al catálogo | **Como** administrador del local, **quiero** agregar una motocicleta al catálogo, **para** ampliar las ofertas. |
+| RF-18 | Editar motocicleta del catálogo | **Como** administrador del local, **quiero** editar una motocicleta del catálogo, **para** actualizar su información. |
+| RF-19 | Desactivar motocicleta del catálogo | **Como** administrador del local, **quiero** desactivar una motocicleta del catálogo, **para** controlar su visibilidad. |
+| RF-20 | Iniciar sesión | **Como** administrador del local, **quiero** iniciar sesión en el sistema, **para** acceder al panel administrativo. |
+
+#### 2.2 Requisitos No Funcionales
+
+| ID | Requisito | Descripción |
+|----|----------|-------------|
+| RNF-01 | Usabilidad | **El sistema debe** ofrecer una interfaz clara, intuitiva y coherente para los diferentes tipos de usuario, permitiendo completar los procesos principales sin necesidad de capacitación previa. |
+| RNF-02 | Rendimiento | **El sistema debe** responder a las acciones del usuario en tiempos adecuados, garantizando una experiencia fluida durante la navegación y el uso de las funcionalidades principales. |
+| RNF-03 | Disponibilidad | **El sistema debe** estar disponible de forma continua para la interacción de los usuarios, permitiendo el acceso a la información y funcionalidades en cualquier momento. |
+| RNF-04 | Seguridad | **El sistema debe** garantizar el acceso seguro a las funcionalidades según el rol del usuario y proteger la información registrada. |
+| RNF-05 | Escalabilidad | **El sistema debe** permitir el crecimiento progresivo de la información gestionada sin requerir cambios estructurales significativos en su diseño. |
+| RNF-06 | Mantenibilidad | **El sistema debe** ser fácil de mantener y evolucionar, permitiendo la corrección de errores y la incorporación de mejoras sin afectar la operación general. |
+| RNF-07 | Compatibilidad | **El sistema debe** ser accesible desde los principales navegadores web modernos y dispositivos comunes, sin requerir la instalación de software adicional. |
 
 
 
-
-
-#### 2.2 Exploración de antecedentes
+#### 2.3 Exploración de antecedentes
 Identificar al menos **3 aplicaciones similares**.
 
 | Aplicación | URL | Diferenciador |
