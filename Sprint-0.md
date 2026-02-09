@@ -143,191 +143,156 @@ Este grupo requiere:
 
 incluir un **diagrama de contexto** que represente las relaciones
 
+---
 
+# 1.4 Descripción del proceso de interacción 
 
-#### 1.4 Descripción del proceso de interacción
-Descripción textual o diagrama de flujo que explique cómo **cada tipo de usuario** interactúa con el sistema.
-
-
-
-El sistema web de **Rallye Motor's** organiza la interacción de los usuarios a través de **módulos independientes pero coherentes**, que permiten informar, registrar intereses comerciales y apoyar procesos presenciales sin sustituirlos.
-
-A continuación, se describe el flujo paso a paso, diferenciando los tipos de usuario.
+El sistema web de **Rallye Motor’s** define claramente **dos tipos de usuario**, cada uno con un nivel de acceso y responsabilidades diferentes, permitiendo una interacción ordenada y coherente con los procesos reales del negocio.
 
 ---
 
-##### Flujo general del cliente (usuario externo)
+## 1.4.1 Tipos de usuario
 
-###### Paso 1 · Acceso al sistema
+### Usuario cliente (sin autenticación)
 
-El cliente accede a la aplicación web desde su navegador (dispositivo móvil o computador), sin necesidad de autenticación previa para las funciones informativas y comerciales.
-
----
-
-##### MÓDULO 1 · Mapa de sedes y contexto operativo (informativo)
-
-El cliente visualiza un **mapa interactivo** con todas las sedes de Rallye Motor's y selecciona una sede para consultar:
-
-- Ubicación geográfica.
-- Tipo de locales disponibles.
-- Identificación de **locales rojos**, asociados a repuestos originales Yamaha.
-- Información general de los servicios ofrecidos en cada sede.
+El **cliente** accede al sistema web sin necesidad de crear una cuenta o iniciar sesión.
+Este usuario puede consultar información, agendar servicios técnicos y realizar cotizaciones de manera directa, utilizando el sistema como un canal informativo y de apoyo comercial.
 
 ---
 
-##### MÓDULO 2 · Gestión de revisión y servicio técnico
+### Administrador de local (con autenticación)
 
-###### Fase 1 · Agendamiento de revisión
+El **administrador de local** accede al sistema mediante **inicio de sesión**, y es responsable de la gestión operativa y administrativa del taller y del catálogo de motocicletas de su sede.
 
-El cliente selecciona la opción de **agendar revisión técnica** e ingresa:
+---
 
-- Datos personales.
-- Información básica de la motocicleta.
-- Descripción libre del problema.
+## 1.4.2 Flujo general del cliente (usuario externo)
 
-Selecciona:
+### Paso 1 · Acceso al sistema
 
-- Sede de atención.
-- Fecha y hora.
-- Mecánico asignado.
+El cliente accede a la aplicación web desde un navegador (dispositivo móvil o computador).
+Desde la página principal puede navegar libremente entre las secciones disponibles sin autenticarse.
+
+---
+
+## MÓDULO 1 · Mapa de sedes y contexto operativo
+
+El cliente visualiza un **mapa interactivo** con las sedes donde opera Rallye Motor’s.
+
+Desde este módulo, el cliente puede:
+
+* Identificar las sedes mediante delimitaciones visuales en color rojo.
+* Seleccionar un local específico para consultar:
+
+  * Dirección.
+  * Información de contacto.
+  * Servicios disponibles (comercio y/o taller).
+
+Este módulo cumple una función **informativa y de orientación**.
+
+---
+
+## MÓDULO 2 · Repuestos
+
+El cliente accede directamente a la sección **Repuestos** desde el menú principal.
+
+En esta sección:
+
+* El sistema guía al usuario mediante preguntas relacionadas con:
+
+  * Referencia (línea).
+  * Modelo/año.
+* Se muestran únicamente repuestos originales Yamaha.
+* Se indica el precio y la disponibilidad por sede (informativo).
+
+Si el cliente desea continuar la atención, es redirigido al **WhatsApp del local**, y la consulta queda registrada como interés comercial.
+
+---
+
+## MÓDULO 3 · Catálogo de motocicletas y cotización
+
+### Visualización del catálogo
+
+El cliente accede a la sección **Motos**, donde:
+
+* Visualiza el catálogo de motocicletas disponibles.
+* Consulta información general, imágenes y especificaciones.
+
+---
+
+### Detalle de motocicleta
+
+Desde el catálogo, el cliente selecciona una motocicleta y accede a la opción **Ver detalles**, donde puede consultar información ampliada del modelo.
+
+---
+
+### Cotización de motocicleta
+
+Desde la vista de detalles, el cliente selecciona la opción **Cotizar motocicleta**.
 
 El sistema:
 
-- Muestra los horarios disponibles según sede y mecánico.
-- Informa la duración estándar de la revisión.
-- Registra la revisión.
+* Calcula automáticamente el valor total estimado.
+* Muestra el desglose de costos.
+* Genera un **radicado de cotización**.
 
-El cliente recibe un **correo electrónico de confirmación** con los detalles de la cita y puede cancelar la revisión hasta un día antes de la fecha programada.
-
----
-
-###### Fase 2 · Atención presencial
-
-- El cliente asiste a la sede seleccionada.
-- La motocicleta es revisada físicamente por el mecánico asignado.
-- Las decisiones técnicas se toman **fuera del sistema**, durante la atención real.
+Finalmente, el cliente es redirigido al **WhatsApp del local** para continuar el proceso comercial, utilizando el radicado como referencia.
 
 ---
 
-###### Fase 3 · Registro del diagnóstico (Administrador)
+## MÓDULO 4 · Servicio técnico
 
-El administrador registra en el sistema:
+### Agendamiento del servicio técnico
 
-- El diagnóstico de la revisión.
-- La información asociada al cliente, la motocicleta y el mecánico.
+El cliente accede a la sección **Agendamientos** y selecciona la opción **Agendar servicio técnico**.
+
+Para completar el agendamiento:
+
+* Ingresa datos personales.
+* Registra información de la motocicleta.
+* Selecciona la sede de atención.
+* Elige una **categoría de servicio técnico**, la cual define la duración del servicio.
+* Selecciona fecha y hora disponibles.
 
 El sistema:
 
-- Genera un **radicado único**.
-- Envía un correo electrónico al cliente con el diagnóstico y el radicado.
+* Muestra únicamente horarios disponibles según la disponibilidad del taller.
+* Registra la cita.
+* Envía un **correo electrónico de confirmación**.
+
+El cliente puede cancelar la cita hasta un día antes de la fecha programada.
 
 ---
 
-###### Fase 4 · Servicio técnico (opcional)
+### Atención presencial y cierre del servicio
 
-El cliente, con el radicado recibido, decide:
-
-- Continuar con el servicio técnico, o
-- Finalizar el proceso.
-
-Para continuar:
-
-- Ingresa el radicado.
-- El sistema valida su autenticidad.
-- Muestra únicamente los horarios disponibles del **mismo mecánico** que realizó la revisión.
-- El cliente agenda el servicio técnico.
-
-El cliente puede cancelar el servicio hasta un día antes de la fecha programada.
-
--- Este es el **único flujo donde la sede es obligatoria**, debido a la naturaleza presencial del servicio.
+* El servicio técnico se realiza de forma presencial.
+* Posteriormente, el administrador registra el diagnóstico del servicio.
+* El sistema genera un **radicado** y lo envía al cliente por correo electrónico.
 
 ---
 
-##### MÓDULO 3 · Consulta de productos y cotizaciones
+## 1.4.3 Flujo del administrador de local
 
-###### Paso inicial
+### Acceso al sistema
 
-El sistema pregunta al cliente:  
-**“¿En qué estás interesado?”**
-
-- Repuestos.
-- Cotización de motocicleta.
+El administrador de local accede al sistema mediante **inicio de sesión**, ingresando sus credenciales.
 
 ---
 
-###### Flujo A · Consulta de repuestos
+## MÓDULO 5 · Panel administrativo
 
-El cliente sigue un flujo guiado:
+Una vez autenticado, el administrador accede al **panel administrativo**, desde el cual puede:
 
-- Marca.
-- Modelo.
-- Tipo de repuesto.
+* Gestionar la **disponibilidad del taller por jornadas**.
+* Visualizar la **agenda diaria de servicios técnicos**.
+* Registrar diagnósticos de servicios realizados.
+* Visualizar **gráficos y resúmenes operativos** (consultas, cotizaciones e intereses).
+* **Agregar, editar o desactivar motocicletas** del catálogo.
 
-El sistema:
-
-- Consulta la base de datos.
-- Muestra la disponibilidad por sede *(informativo)*.
-
-
-Si el cliente desea es redirigido a **WhatsApp**, donde puede hacer más preguntas al asesor.
-
+Este módulo tiene un enfoque **administrativo, informativo y de control**, y no reemplaza la atención presencial del taller.
 
 ---
-
-###### Flujo B · Cotización de motocicleta
-
-El cliente:
-
-- Selecciona una motocicleta desde el catálogo.
-- Elige la opción **“Cotizar esta moto”**.
-- Rellena campos necesarios.
-
-El sistema:
-
-- Calcula automáticamente la cotización.
-- Muestra el desglose de costos.
-- Indica disponibilidad por sede *(informativo)*.
-- Genera un **radicado de cotización**.
-
-El cliente es redirigido a **WhatsApp** para continuar el proceso comercial.
--- El chat se abre sin información precargada; el **radicado es la referencia del proceso**.
-
--- Este flujo es **comercial e informativo** y no depende de una sede específica.
-
----
-
-##### MÓDULO 4 · Catálogo de motocicletas (dinámico)
-
-###### Cliente
-
-- Visualiza los modelos disponibles.
-- Consulta información general, imágenes y precio base.
-- Accede a la opción de cotización.
-
-###### Administrador
-
-- Crea, edita o desactiva motocicletas.
-- Actualiza precios base y descripciones.
-- Gestiona la visibilidad del catálogo.
-
--- El catálogo se alimenta de una **base de datos** y se actualiza dinámicamente.
-
----
-
-##### MÓDULO 5 · Panel administrativo (tablero operativo)
-
-El administrador accede al panel y visualiza:
-
-- Intereses comerciales registrados.
-- Cotizaciones.
-- Actividad por sede.
-- Carga del taller por día.
-
-El sistema permite consultar **indicadores y gráficas** de apoyo a la toma de decisiones.
-
--- Este módulo **no ejecuta procesos operativos**; su función es **informativa y analítica**.
-
-
 
 #### Diagrama de flujo
 
