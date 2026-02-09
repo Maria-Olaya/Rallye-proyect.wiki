@@ -205,7 +205,7 @@ Cualquier funcionalidad adicional quedará sujeta a evaluación posterior.
 
 **Proyecto:** Digitalización Rallye Motor  
 **Sprint:** 1  
-**Fecha:** 06/02/2026  
+**Fecha:** 05/02/2026  
 **Modalidad:** Virtual
 
 ---
@@ -278,3 +278,89 @@ Se considera que la solución propuesta cumple con las expectativas para esta fa
 | Reorganizar catálogo de motocicletas | Equipo del proyecto |
 
 ---
+
+## Reunión con cliente 4 - Acta de Reunión  
+**Aclaraciones funcionales del sistema web**
+
+**Proyecto:** Digitalización Rallye Motor  
+**Sprint:** 1  
+**Fecha:** 06/02/2026  
+**Modalidad:** Virtual  
+
+---
+
+### Participantes
+- Isabela Acosta  
+- Sofia Acosta  
+- Alexandra Caro  
+- Maria Mercedes Olaya  
+
+---
+
+### 1. Objetivo de la reunión
+
+Aclarar y unificar criterios sobre el funcionamiento del sistema web, especialmente en los procesos de **agendamiento del servicio técnico**, **disponibilidad del taller**, **registro de diagnósticos** y **flujo de cotización desde el catálogo**, sin modificar el alcance general del MVP.
+
+---
+
+### 2. Aclaraciones sobre el servicio técnico
+
+Se aclara que el sistema **no contará con un servicio de revisión independiente**.  
+El flujo operativo se centra exclusivamente en el **servicio técnico**, el cual se clasifica en las siguientes categorías:
+
+- Mantenimiento general  
+- Revisión general  
+- Alistamientos  
+- Revisión por garantía  
+
+Cada categoría define la duración estimada del servicio y se utiliza como base para la programación de citas.
+
+---
+
+### 3. Aclaración sobre la disponibilidad del taller
+
+Se aclara que la **disponibilidad del taller** se gestiona por **jornadas de atención**, definidas por el administrador del local.
+
+El objetivo de este módulo es:
+- Determinar en qué horarios el taller se encuentra **operativo**
+- Permitir que los clientes solo puedan agendar citas dentro de esos intervalos de tiempo
+- Ejemplo hipotético colocado por el cliente para entender la idea, si la jornada de la mañana es de 6:00 a.m - 1:00 -p.m y la tarde-noche es 1:00 p.m - 8:00 p.m, entonces se considera el taller disponible entre 6:00 a.m. y 8:00 p.m..
+---
+
+### 4. Registro del diagnóstico y radicado
+
+Se confirma que:
+- Una vez realizado el servicio técnico presencial
+- El administrador registra el diagnóstico en el sistema
+- El sistema genera un **radicado único**
+- El radicado queda asociado al servicio técnico realizado
+- El cliente recibe el diagnóstico y el radicado por correo electrónico
+
+---
+
+### 5. Flujo de cotización desde el catálogo
+
+Se aclara que:
+- El cliente navega el catálogo de motocicletas
+- Consulta los detalles de una motocicleta
+- Al seleccionar la opción **“Cotizar motocicleta”**, el sistema redirige al cliente a **WhatsApp**
+- El enlace de WhatsApp corresponde al **local asociado a la sede seleccionada**
+
+---
+
+### 6. Acuerdos y conclusiones
+
+- El sistema se enfoca exclusivamente en el servicio técnico por categorías  
+- La disponibilidad del taller se maneja por jornadas de atención  
+- El diagnóstico y el radicado se generan después del servicio técnico  
+- El flujo de cotización se integra con WhatsApp por sede  
+
+---
+
+### 7. Compromisos
+
+| Compromiso | Responsable |
+|-----------|-------------|
+| Ajustar documentación de flujos funcionales | Equipo del proyecto |
+| Actualizar prototipo según aclaraciones | Equipo del proyecto |
+
