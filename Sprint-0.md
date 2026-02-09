@@ -616,11 +616,6 @@ Quedan fuera del alcance del MVP:
 
 ---
 
-Perfecto 👍
-Te dejo **la SECCIÓN 5 completa**, **actualizada**, **coherente con las historias de usuario finales**, **alineada con las interfaces reales** (incluida la de diagnóstico que mostraste) y **lista para pegar directamente en el repositorio de GitHub** (README o Wiki).
-
----
-
 # 5. Diseño de Interfaces
 
 ## 5.1 Prototipo
