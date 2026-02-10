@@ -595,7 +595,7 @@ Quedan fuera del alcance del MVP:
 
 ### 4.3 Modelado del dominio
 
-<img width="963" height="751" alt="image" src="https://github.com/user-attachments/assets/749e38a6-8201-4e7d-bfac-a068e20ccef0" />
+<img width="966" height="745" alt="image" src="https://github.com/user-attachments/assets/97948b19-759e-414b-a257-68703b211bf3" />
 
 
 
