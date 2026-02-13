@@ -349,7 +349,7 @@ Este módulo tiene un enfoque **administrativo, informativo y de control**, y no
 
 | ID | Requisito | Descripción |
 |----|----------|-------------|
-| RF-01 | Visualizar sedes en el mapa | **Como** usuario, **quiero** visualizar las sedes (ciudades) donde se encuentra Rallye Motor’s, **para** conocer las zonas donde opera la empresa. |
+| RF-01 | Visualizar sedes en el mapa | **Como** usuario, **quiero** visualizar las sedes (municipios) donde se encuentra Rallye Motor’s, **para** conocer las zonas donde opera la empresa. |
 | RF-02 | Consultar información de un local | **Como** usuario, **quiero** consultar la información de un local desde el mapa, **para** conocer su dirección y los servicios que ofrece. |
 | RF-03 | Agendar servicio técnico | **Como** usuario, **quiero** agendar un servicio técnico seleccionando una categoría, **para** que mi motocicleta sea atendida según su necesidad. |
 | RF-04 | Cancelar cita de servicio técnico | **Como** usuario, **quiero** cancelar una cita de servicio técnico, **para** desistir del proceso antes de la atención presencial. |
