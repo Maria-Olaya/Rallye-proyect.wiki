@@ -1,5 +1,6 @@
 # Ceremonias – Sprint 0
-
+acuerdo con el cliente
+https://eafit-my.sharepoint.com/:w:/g/personal/iacostap_eafit_edu_co/IQBr7Lw-SMDbSb0u33qdS8IcAU9s5UOaw4Zfc3cwQGhEayU?e=zaeyrT
 ---
 
 | # | Fecha | Tema tratado | Participantes |
