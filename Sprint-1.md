@@ -1,11 +1,9 @@
 
-# **SECCIÓN 1. DESCRIPCIÓN DEL NEGOCIO**
+# SECCIÓN 1. DESCRIPCIÓN DEL NEGOCIO
 
----
+## 1.1 Caracterización general de Rallye Motors
 
-## **1.1 Caracterización general de Rallye Motors**
-
-### **1.1.1 Naturaleza del negocio y constitución formal**
+### 1.1.1 Naturaleza del negocio y constitución formal
 
 Rallye Motors es una empresa del sector automotriz constituida formalmente en el año 2024 bajo la figura jurídica de Sociedad por Acciones Simplificada (S.A.S.). Esta constitución no representa únicamente un trámite jurídico, sino un proceso de consolidación organizacional que marca el tránsito hacia una estructura empresarial más formal, con delimitación clara de funciones, responsabilidades y procesos internos.
 
@@ -15,7 +13,7 @@ La constitución formal en 2024 implica, además, un compromiso institucional co
 
 ---
 
-### **1.1.2 Presencia territorial y dinámica operativa multi-sede**
+### 1.1.2 Presencia territorial y dinámica operativa multi-sede
 
 Rallye Motors cuenta con múltiples puntos de atención distribuidos en distintos municipios de la región, lo que configura una operación descentralizada en términos físicos, pero coordinada bajo una misma dirección estratégica.
 
@@ -31,9 +29,9 @@ La descentralización física implica complejidad operativa, especialmente en lo
 
 ---
 
-## **1.2 Estructura organizacional**
+## 1.2 Estructura organizacional
 
-### **1.2.1 Distribución funcional formal**
+### 1.2.1 Distribución funcional formal
 
 La organización presenta una estructura funcional encabezada por la Gerencia General, desde la cual se articulan dos áreas estratégicas claramente diferenciadas:
 
@@ -44,7 +42,7 @@ Esta diferenciación funcional evidencia un modelo organizacional estructurado, 
 
 ---
 
-### **1.2.2 Organigrama institucional**
+### 1.2.2 Organigrama institucional
 
 La estructura organizacional formal de Rallye Motors se representa de la siguiente manera:
 
@@ -67,7 +65,7 @@ HUMANAS      ADQUISICIÓN         │          │           │
 
 ---
 
-### **1.2.3 Análisis organizacional**
+### 1.2.3 Análisis organizacional
 
 El Área Administrativa integra funciones relacionadas con gestión del talento humano, adquisiciones, control contable, tesorería, soporte tecnológico y evaluación técnica o comercial. Esto evidencia que la empresa no opera bajo una lógica improvisada, sino que presenta diferenciación funcional en sus procesos internos.
 
@@ -77,9 +75,9 @@ La interdependencia entre estas áreas resulta fundamental, especialmente consid
 
 ---
 
-## **1.3 Modelo de negocio**
+## 1.3 Modelo de negocio
 
-### **1.3.1 Integración comercial y operativa**
+### 1.3.1 Integración comercial y operativa
 
 El modelo de negocio de Rallye Motors se fundamenta en la integración de procesos comerciales y técnicos que permiten establecer relaciones continuas con el cliente.
 
@@ -89,7 +87,7 @@ En este sentido, el modelo empresarial no se basa exclusivamente en la transacci
 
 ---
 
-### **1.3.2 Centralidad estratégica del servicio técnico**
+### 1.3.2 Centralidad estratégica del servicio técnico
 
 El servicio técnico constituye el eje estructural del modelo empresarial. La motocicleta, por su naturaleza mecánica y uso cotidiano, requiere intervenciones periódicas que garanticen seguridad, rendimiento y prolongación de la vida útil del vehículo.
 
@@ -105,15 +103,15 @@ Dado que la empresa opera en múltiples sedes y cuenta con áreas diferenciadas,
 
 ---
 
-## **1.4 Misión institucional**
+## 1.4 Misión institucional
 
-### **1.4.1 Declaración oficial**
+### 1.4.1 Declaración oficial
 
 > Ofrecemos soluciones integrales en mantenimiento, reparación y comercialización de repuestos para motocicletas, garantizando calidad, seguridad y confianza en cada servicio. Trabajamos con un equipo comprometido con el bienestar físico, mental y social de nuestros colaboradores, promoviendo ambientes laborales seguros que nos permitan brindar una atención eficiente, responsable y orientada a la satisfacción de nuestros clientes.
 
 ---
 
-### **1.4.2 Análisis estructural de la misión**
+### 1.4.2 Análisis estructural de la misión
 
 La misión institucional articula tres dimensiones esenciales:
 
@@ -127,15 +125,15 @@ El cumplimiento de esta misión requiere coherencia entre discurso institucional
 
 ---
 
-## **1.5 Visión institucional**
+## 1.5 Visión institucional
 
-### **1.5.1 Declaración oficial**
+### 1.5.1 Declaración oficial
 
 > Para futuros años será reconocida como una empresa líder en el sector de motocicletas a nivel regional, destacándose por la excelencia en el servicio, la innovación constante y la implementación efectiva de sistemas de gestión que garanticen la seguridad, la calidad y la sostenibilidad.
 
 ---
 
-### **1.5.2 Análisis estructural de la visión**
+### 1.5.2 Análisis estructural de la visión
 
 La visión proyecta liderazgo regional, excelencia operativa e innovación constante. Estos elementos implican:
 
@@ -148,7 +146,7 @@ El liderazgo regional no puede sustentarse únicamente en volumen de ventas, sin
 
 ---
 
-## **1.6 Dirección estratégica a largo plazo**
+## 1.6 Dirección estratégica a largo plazo
 
 La constitución formal en 2024, junto con la expansión territorial y la estructura organizacional definida, sitúan a Rallye Motors en una etapa de crecimiento estructurado.
 
@@ -164,7 +162,7 @@ Esta dirección estratégica no implica automatización total de la operación, 
 
 ---
 
-## **1.7 Valores corporativos y cultura organizacional**
+## 1.7 Valores corporativos y cultura organizacional
 
 La empresa declara valores asociados a responsabilidad, compromiso, transparencia, calidad, trabajo en equipo y seguridad laboral.
 
@@ -180,7 +178,7 @@ La cultura organizacional se fundamenta, por tanto, en prácticas que respalden 
 
 ---
 
-## **1.8 Coherencia con la solución propuesta**
+## 1.8 Coherencia con la solución propuesta
 
 La implementación de una plataforma web operativa se enmarca dentro del proceso de fortalecimiento organizacional descrito previamente.
 
@@ -190,7 +188,7 @@ En este sentido, la solución se alinea con la misión institucional, respalda l
 
 ---
 
-## **1.9 Claridad en la propuesta de valor**
+## 1.9 Claridad en la propuesta de valor
 
 La propuesta de valor del proyecto puede sintetizarse como el desarrollo de una herramienta digital que estructura y respalda la gestión operativa y comercial de Rallye Motors, facilitando coordinación, trazabilidad y control organizacional en un entorno multi-sede.
 
@@ -203,4 +201,5 @@ Esta propuesta aporta:
 * Alineación con la proyección estratégica empresarial.
 
 ---
+
 
