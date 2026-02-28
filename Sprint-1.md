@@ -20,7 +20,6 @@ Rallye Motors cuenta con múltiples puntos de atención distribuidos en distinto
 Esta presencia territorial genera condiciones organizacionales particulares:
 
 * Gestión independiente de agendas en cada sede.
-* Distribución de talento humano técnico por punto de atención.
 * Coordinación entre áreas administrativas y comerciales.
 * Necesidad de uniformidad en estándares de servicio.
 * Control de capacidad operativa en función de la demanda local.
@@ -33,12 +32,12 @@ La descentralización física implica complejidad operativa, especialmente en lo
 
 ### 1.2.1 Distribución funcional formal
 
-La organización presenta una estructura funcional encabezada por la Gerencia General, desde la cual se articulan dos áreas estratégicas claramente diferenciadas:
+De acuerdo con el organigrama suministrado por la organización, Rallye Motors presenta una estructura jerárquica funcional encabezada por la Gerencia General, desde donde se desprenden dos grandes áreas estratégicas:
 
 * Área Administrativa.
 * Área Comercial.
 
-Esta diferenciación funcional evidencia un modelo organizacional estructurado, donde la gestión interna y la gestión externa (relación con el cliente) operan bajo responsabilidades delimitadas pero interdependientes.
+Cada una de estas áreas integra subunidades específicas con responsabilidades diferenciadas
 
 ---
 
@@ -67,11 +66,29 @@ HUMANAS      ADQUISICIÓN         │          │           │
 
 ### 1.2.3 Análisis organizacional
 
-El Área Administrativa integra funciones relacionadas con gestión del talento humano, adquisiciones, control contable, tesorería, soporte tecnológico y evaluación técnica o comercial. Esto evidencia que la empresa no opera bajo una lógica improvisada, sino que presenta diferenciación funcional en sus procesos internos.
+La estructura evidencia una organización funcional clásica, donde:
 
-El Área Comercial, por su parte, concentra la relación directa con el cliente a través del Departamento de Ventas, vendedores y relaciones públicas, lo que demuestra una orientación estructurada hacia la captación y mantenimiento de clientes.
+* La Gerencia General centraliza la dirección estratégica.
+* El Área Administrativa gestiona procesos internos, financieros y de soporte.
+* El Área Comercial concentra la gestión de ventas y relaciones externas.
 
-La interdependencia entre estas áreas resulta fundamental, especialmente considerando la centralidad del servicio técnico dentro del modelo de negocio. La coordinación entre programación comercial, soporte administrativo y ejecución técnica es determinante para garantizar coherencia entre la promesa de servicio y la capacidad operativa real.
+La subdivisión administrativa incluye:
+
+* Relaciones Humanas → Gestión del talento humano.
+* Departamento de Adquisición → Control de compras e inventarios.
+* Contador y Tesorería → Gestión financiera.
+* Sistemas → Soporte tecnológico.
+* Valuador → Evaluación técnica o comercial.
+
+En el área comercial se identifica:
+
+* Departamento de Ventas.
+* Vendedores.
+* Relaciones Públicas.
+
+lo que demuestra una orientación estructurada hacia la captación y mantenimiento de clientes.
+
+Esta distribución confirma que la empresa opera bajo una lógica organizacional estructurada y con división clara de funciones, lo cual es coherente con su proyección de crecimiento regional.
 
 ---
 
@@ -164,7 +181,14 @@ Esta dirección estratégica no implica automatización total de la operación, 
 
 ## 1.7 Valores corporativos y cultura organizacional
 
-La empresa declara valores asociados a responsabilidad, compromiso, transparencia, calidad, trabajo en equipo y seguridad laboral.
+Los valores institucionales declarados son:
+
+* Responsabilidad.
+* Compromiso.
+* Transparencia.
+* Calidad.
+* Trabajo en equipo.
+* Seguridad y bienestar laboral.
 
 Estos valores no constituyen únicamente principios declarativos, sino que implican exigencias organizacionales concretas:
 
