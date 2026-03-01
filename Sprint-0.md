@@ -37,7 +37,7 @@ La solución busca **mejorar la experiencia del cliente**, **agilizar la atenci�
 | Nombre | Correo institucional | Rol |
 |------|----------------------|-----|
 | Isabela Acosta Pareja | iacostap@eafit.edu.co |  Desarrolladora   |
-| Sofia Acosta Pareja  |sofia23pareja@gmail.com|  Desarrolladora   |
+| Sofia Acosta Pareja  |sacostap@eafit.edu.co|  Desarrolladora   |
 | William Andrés Henao López |wahenaol@eafit.edu.co|  Desarrollador   |
 |María Mercedes Olaya López|mmolayal@eafit.edu.co|   Desarrolladora  |
 |David Alejandro Ramírez |daramirez9@eafit.edu.co|  Desarrollador   |
