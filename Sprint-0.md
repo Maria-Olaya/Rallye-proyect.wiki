@@ -354,7 +354,7 @@ Este módulo tiene un enfoque **administrativo, informativo y de control**, y no
 | RF-03 | Agendar servicio técnico | **Como** usuario, **quiero** agendar un servicio técnico seleccionando una categoría, **para** que mi motocicleta sea atendida según su necesidad. |
 | RF-04 | Cancelar cita de servicio técnico | **Como** usuario, **quiero** cancelar una cita de servicio técnico, **para** desistir del proceso antes de la atención presencial. |
 | RF-05 | Recibir confirmación del servicio técnico | **Como** usuario, **quiero** recibir un correo de confirmación del servicio técnico, **para** tener constancia de mi cita agendada. |
-| RF-06 | Gestionar disponibilidad de atención | **Como** administrador del local, **quiero** gestionar la disponibilidad del taller por jornadas, **para** garantizar una agenda organizada y realista. |
+| RF-06 | Gestionar información del local | **Como** administrador del local, **quiero** actualizar la información general y los servicios ofrecidos por mi local, **para** mantener la información correcta y actualizada para los usuarios. |
 | RF-07 | Visualizar agenda de atención | **Como** administrador del local, **quiero** visualizar la agenda de servicios técnicos, **para** organizar la operación del taller. |
 | RF-08 | Registrar diagnóstico del servicio | **Como** administrador del local, **quiero** registrar el diagnóstico del servicio técnico realizado, **para** dejar evidencia del trabajo efectuado y generar un radicado. |
 | RF-09 | Enviar radicado por correo | **Como** administrador del local, **quiero** enviar el radicado al correo electrónico, **para** que el usuario tenga soporte del servicio realizado. |
