@@ -673,6 +673,186 @@ Sí, porque cada funcionalidad responde directamente a una fricción identificad
 | Falta de respaldo técnico | Diagnóstico + radicado + PDF | Confianza |
 | Desorganización de agenda | Horarios disponibles reales | Eficiencia |
 | Pérdida de seguimiento | Registro en base de datos | Trazabilidad |
+
+## 3.2 Propuesta de Valor
+
+### 3.2.1 Fundamentación estratégica de la comparación
+
+La construcción de la propuesta de valor no puede realizarse de manera abstracta ni únicamente conceptual. Debe construirse en contraste con el entorno competitivo real en el que opera Rallye motor’s.
+
+En este sentido, la comparación estratégica no se realiza frente a ensambladoras nacionales como Yamaha, Auteco o Hero, debido a que estas operan bajo un modelo corporativo de producción, posicionamiento de marca y red nacional de distribución. Su estructura responde a dinámicas industriales de fabricación, comercialización mayorista y branding internacional.
+
+Rallye motor’s, en cambio, opera como concesionario local y gestor integral de servicios asociados a motocicletas: venta, repuestos y servicio técnico. Su competencia directa no son los fabricantes, sino empresas que comparten el mismo modelo operativo local.
+
+Por tanto, la comparación estratégica se realiza frente a:
+
+1. Multimotos Bike  
+   https://www.amarillasdeuraba.com/multimotos-bike/
+
+2. Súper Motocicletas del Golfo S.A.S.  
+   https://www.amarillasdeuraba.com/super-motocicletas-del-golfo-s-a-s-apartado/
+
+3. Motodiversa  
+   https://inicio.motodiversa.com/hero
+
+Estas empresas comparten el mismo esquema funcional:
+
+- Venta de motocicletas.
+- Comercialización de repuestos.
+- Servicio técnico.
+- Atención presencial.
+- Presencia digital básica.
+
+Es decir, comparten el mismo modelo de negocio operativo local, lo que las convierte en competencia estructural directa.
+
+### 3.2.2 Análisis individual detallado de cada empresa
+
+#### A. Multimotos Bike
+
+Enlace:  
+https://www.amarillasdeuraba.com/multimotos-bike/
+
+Multimotos Bike presenta una presencia digital alojada dentro de un directorio empresarial. Su contenido se limita a:
+
+- Información general del establecimiento.
+- Servicios ofrecidos en texto descriptivo.
+- Imágenes representativas.
+- Datos de contacto.
+
+No se observa:
+
+- Plataforma de agendamiento estructurada.
+- Gestión digital de servicio técnico.
+- Registro de diagnóstico.
+- Generación de radicados.
+- Catálogo dinámico con filtros técnicos.
+- Sistema de cotización formal.
+- Panel administrativo con análisis estadístico.
+
+El flujo digital se reduce a la visualización informativa y contacto manual posterior, generalmente vía llamada o WhatsApp.
+
+**Limitación estructural identificada:**  
+La operación depende completamente de interacción humana posterior sin trazabilidad digital.
+
+**Comparación estratégica con Rallye motor’s:**
+
+Rallye motor’s incorpora:
+
+- Agendamiento con horarios disponibles reales.
+- Confirmación automática por correo.
+- Registro posterior del diagnóstico técnico.
+- Generación de radicado único.
+- Envío de diagnóstico en PDF.
+- Registro estadístico de consultas.
+- Gestión multi-sede estructurada.
+
+La diferencia no radica en vender motocicletas, sino en estructurar el proceso completo.
+
+#### B. Súper Motocicletas del Golfo S.A.S.
+
+Enlace:  
+https://www.amarillasdeuraba.com/super-motocicletas-del-golfo-s-a-s-apartado/
+
+Esta empresa también presenta una presencia digital alojada en directorios empresariales con:
+
+- Información general.
+- Fotografías.
+- Datos de contacto.
+- Formulario general de mensaje.
+
+El formulario no segmenta el tipo de solicitud:
+
+- No distingue entre servicio técnico.
+- No distingue cotización.
+- No clasifica repuestos.
+- No integra agenda visible.
+
+El contacto es generalista y depende de respuesta manual posterior.
+
+**Limitación estructural identificada:**  
+Ausencia de especialización digital por proceso.  
+El canal digital no estructura la operación interna.
+
+**Comparación estratégica con Rallye motor’s:**
+
+Rallye motor’s no utiliza un formulario genérico.  
+Segmenta procesos por módulos específicos:
+
+- Agendamiento estructurado.
+- Consulta guiada de repuestos.
+- Cotización con desglose.
+- Registro formal del diagnóstico.
+- Generación automática de radicados.
+
+La diferenciación está en la estructuración del flujo operativo.
+
+#### C. Motodiversa
+
+Enlace:  
+https://inicio.motodiversa.com/hero
+
+Motodiversa presenta un portal con mayor desarrollo visual orientado a:
+
+- Exhibición de motocicletas.
+- Información comercial.
+- Cotización.
+- Posicionamiento de marca.
+
+Sin embargo:
+
+- No se observa mapa interactivo de sedes.
+- No hay gestión estructurada de agenda.
+- No hay visualización de disponibilidad real.
+- No existe registro formal de diagnóstico.
+- No se envía PDF como respaldo técnico.
+- No existe panel administrativo visible con análisis estadístico.
+
+Su enfoque es predominantemente comercial, centrado en promoción de producto.
+
+**Limitación estructural identificada:**  
+La plataforma está orientada a la venta, no a la formalización operativa del servicio técnico.
+
+**Comparación estratégica con Rallye motor’s:**
+
+Rallye motor’s integra:
+
+- Servicio técnico estructurado.
+- Registro documental.
+- Trazabilidad histórica.
+- Formalización del diagnóstico.
+- Coordinación multi-sede.
+- Resumen comercial interno.
+
+No es solo un portal de ventas; es una herramienta organizacional.
+
+### 3.2.3 Construcción de la propuesta de valor única
+
+A partir del análisis anterior, la propuesta de valor de Rallye motor’s puede definirse como:
+
+Una plataforma que no solo exhibe productos, sino que organiza, formaliza y respalda digitalmente el ciclo completo de atención comercial y técnica en un entorno multi-sede.
+
+La diferenciación estratégica se basa en:
+
+- Formalización del servicio técnico mediante radicado.
+- Generación de respaldo documental en PDF.
+- Trazabilidad histórica por motocicleta.
+- Registro estructurado de interés comercial.
+- Coordinación administrativa.
+- Profesionalización del flujo operativo.
+
+### 3.2.4 Cuadro comparativo resumen
+
+| Criterio | Multimotos Bike | Súper Motocicletas del Golfo | Motodiversa | Rallye motor’s |
+|----------|----------------|-----------------------------|-------------|----------------|
+| Mapa interactivo multi-sede | No | No | No | Sí |
+| Agendamiento con horarios reales | No | No | No | Sí |
+| Confirmación automática por correo | No | No | No | Sí |
+| Registro formal de diagnóstico | No | No | No | Sí |
+| Generación de radicado de servicio | No | No | No | Sí |
+| Envío de diagnóstico en PDF | No | No | No | Sí |
+| Cotización con radicado | No estructurado | No | Parcial | Sí |
+| Registro estadístico de consultas | No | No | No | Sí |
+| Panel administrativo interno | No | No | No | Sí |
 ---
 
 # Calidad del Software
