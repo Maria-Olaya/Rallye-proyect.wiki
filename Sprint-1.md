@@ -1004,330 +1004,371 @@ En este proyecto, el ciclo de vida del producto debe entenderse como un proceso 
 De esta manera, se demuestra comprensión completa del ciclo de vida del producto, adaptado a la naturaleza específica de una herramienta digital organizacional.
 
 ---
----
 
 # Calidad del Software
 
----
-
-## 1. Estándares de Nombramiento
+## 1. Estándares de nombramiento
 
 ---
 
-### 1.1 Fundamentación conceptual
+### 1.1 Estándar seleccionado: PEP 8 (Python Enhancement Proposal 8)
 
-En ingeniería de software, los estándares de nombramiento forman parte de las prácticas de calidad orientadas a mejorar la legibilidad, mantenibilidad y consistencia del código. Según la guía oficial de Python PEP 8 (Python Enhancement Proposal 8), el propósito de un estándar de estilo es “mejorar la legibilidad del código y hacerlo consistente a través de la base de código” (PEP 8, 2001).
+Para el desarrollo de **Rallye Motor's**, adoptamos el estándar oficial de estilo para Python: **PEP 8**. PEP 8 constituye la guía de referencia más aceptada para estructurar el código Python de forma consistente, y su aporte principal es convertir el estilo en una práctica verificable: un código con convenciones compartidas se lee más rápido, se revisa mejor, y reduce el margen de interpretaciones diferentes entre integrantes del equipo.
 
-Un estándar de nombramiento no es un aspecto estético superficial. En proyectos colaborativos, la ausencia de reglas claras genera:
+Esta decisión es especialmente relevante porque Rallye Motor's es un proyecto **colaborativo** que continuará creciendo en próximos sprints. En equipos, los problemas de calidad rara vez se originan únicamente por “errores de lógica”; con mucha frecuencia aparecen por fricción en la comunicación técnica del código: cuando cada persona nombra distinto, el repositorio pierde coherencia y se incrementa el costo de entender, modificar y validar el sistema. Esa fricción suele manifestarse como:
 
-- inconsistencia semántica,
-- dificultad de revisión de código,
-- mayor probabilidad de errores por ambigüedad,
-- incremento de deuda técnica.
+* Inconsistencias en estilo (cada persona escribe distinto),
+* Dificultad para entender rápidamente una parte del código,
+* Mayor fricción en revisiones de Pull Request,
+* Más riesgo de defectos por confusión entre conceptos del dominio.
 
-Por esta razón, Rallye Motors adopta formalmente el estándar **PEP 8**, que constituye la guía oficial de estilo del lenguaje Python, mantenida por la comunidad y documentada públicamente por Python.org.
-
----
-
-### 1.2 Definición del estándar PEP 8
-
-PEP 8 (Python Enhancement Proposal 8) es el documento oficial que define convenciones de estilo para el lenguaje Python. De acuerdo con su documentación oficial:
-
-> “This document gives coding conventions for the Python code comprising the standard library in the main Python distribution.”  
-> (PEP 8 – Style Guide for Python Code)
-
-Aunque originalmente fue diseñado para la librería estándar de Python, se convirtió en el estándar universalmente aceptado por la comunidad.
-
-Su objetivo principal es:
-
-- asegurar uniformidad,
-- facilitar lectura por terceros,
-- permitir mantenimiento a largo plazo,
-- y estandarizar estructuras de nombramiento.
-
-En el contexto de Rallye Motors, donde se desarrollarán múltiples módulos (citas, clientes, vehículos, órdenes de servicio), la coherencia semántica es crítica para evitar confusión entre conceptos del dominio.
+Por eso se decidió adoptar un estándar **reconocido por la comunidad**, **estable**, **compatible con herramientas automáticas** y con aplicación directa a un stack Python. En términos de calidad, PEP 8 permite que el equipo comparta un “lenguaje común” para escribir software, lo cual fortalece mantenibilidad y disminuye deuda técnica desde etapas tempranas.
 
 ---
 
-### 1.3 Reglas adoptadas y aplicación al proyecto
+### 1.2 ¿En qué consiste el estándar PEP 8?
+
+A continuación, se detallan las reglas de nombramiento que implementaremos en Rallye Motor's, integrando el sentido práctico de cada convención con ejemplos alineados al dominio del negocio (citas, clientes, vehículos y servicios). La intención no es solo “cumplir una norma”, sino asegurar que los nombres reflejen con claridad qué representa cada elemento, evitando ambigüedades que en proyectos de postventa (servicio técnico y repuestos) se convierten fácilmente en fallos de implementación o en documentación confusa.
 
 ---
 
-#### 1️⃣ Variables y funciones → `snake_case`
+#### Variables y funciones → `snake_case`
 
-**Definición formal:**  
-PEP 8 establece que los nombres de funciones y variables deben escribirse en minúsculas con palabras separadas por guion bajo.
+En Rallye Motor's, las **variables** y **funciones** seguirán `snake_case`, donde los nombres deben escribirse en minúscula y las palabras separadas por guion bajo (_). Este estilo es el que Python utiliza de forma predominante para representar datos y acciones. Esto crea un patrón de lectura inmediato: cuando se ve `create_appointment()` se entiende que es una acción del sistema; cuando se ve `available_slots`, se reconoce que es un dato del estado o del cálculo.
 
-**Fundamento:**  
-Esta convención mejora legibilidad y distingue claramente acciones (funciones) de estructuras (clases).
+**Ejemplos aplicados a Rallye Motors:**
 
-**Aplicación en Rallye Motors:**
-
-~~~python
+```python
 customer_name = "Juan Pérez"
 vehicle_plate = "ABC123"
+available_slots = []
 
 def create_appointment():
     pass
 
 def calculate_service_duration():
     pass
-~~~
+```
 
-**Argumento de adopción:**  
-En un sistema que maneja múltiples entidades del dominio (appointment, service_order, vehicle, customer), la claridad semántica evita errores conceptuales y facilita revisiones en Pull Request.
+En un sistema como Rallye Motor's, donde la operación depende de conceptos que deben ser inequívocos (cita, orden de servicio, disponibilidad, duración, cliente), la consistencia en nombres evita que el equipo cree variantes como `CreateAppointment`, `createAppointment` o `create_appointment`, que terminan fragmentando la base de código y aumentando la fricción en revisiones y mantenimiento.
 
 ---
 
-#### 2️⃣ Clases → `PascalCase` (CapWords)
+#### Clases → `PascalCase` (CapWords)
 
-**Definición formal:**  
-PEP 8 indica que los nombres de clases deben usar la convención CapWords.
+Las **clases** se expresarán en `PascalCase`, es decir, cada palabra inicia con mayúscula y no se utilizan guiones bajos. Esta convención permite diferenciar claramente las entidades estructurales del sistema (modelos, servicios, repositorios y controladores). Además, facilita la comprensión de la arquitectura con solo leer el nombre del archivo: al encontrar `AppointmentService` o `CustomerRepository`, el equipo puede identificar de inmediato que se trata de componentes del sistema y no de funciones aisladas o variables temporales.
 
-**Propósito:**  
-Diferenciar objetos estructurales del sistema (modelos, servicios, repositorios).
+**Ejemplos:**
 
-**Ejemplo aplicado:**
-
-~~~python
+```python
 class AppointmentService:
     pass
 
 class CustomerRepository:
     pass
-~~~
 
-**Justificación:**  
-Permite distinguir rápidamente capas arquitectónicas y reduce ambigüedad al revisar el código.
+class Vehicle:
+    pass
+```
+
+Este criterio es particularmente útil en proyectos que evolucionan por módulos, porque ayuda a mantener separación conceptual entre capas (por ejemplo: lógica de negocio vs acceso a datos) y reduce confusión durante code reviews.
 
 ---
 
-#### 3️⃣ Constantes → `UPPER_SNAKE_CASE`
+#### Constantes → `UPPER_SNAKE_CASE`
 
-**Definición formal:**  
-PEP 8 recomienda que las constantes se escriban en mayúsculas, con palabras separadas por `_`.
+Las **constantes** se nombrarán utilizando `UPPER_SNAKE_CASE`, es decir, se escribirán completamente en mayúscula y las palabras se separarán con guion bajo. Esta convención permite expresar claramente su intención: representan valores fijos o de referencia que el sistema no debería manejar como “valores mágicos” dispersos en el código. En un proyecto de operación real (como un sistema de taller y postventa), centralizar las constantes facilita la modificación de políticas del negocio o parámetros globales sin necesidad de intervenir múltiples archivos.
+
+**Ejemplos:**
+
+```python
+MAX_APPOINTMENTS_PER_DAY = 20
+DEFAULT_SERVICE_DURATION = 60
+COMPANY_NAME = "Rallye Motors"
+```
+
+Además de mejorar claridad, esto fortalece mantenibilidad y reduce errores: un parámetro definido una sola vez evita inconsistencias por duplicación accidental en distintos módulos.
+
+---
+
+#### Archivos (módulos Python) → `snake_case.py`
+
+Los módulos del proyecto mantendrán coherencia con el estilo general, usando `snake_case.py`. Esto facilita la navegación y hace que la estructura del repositorio sea predecible: si existe un servicio de citas, su módulo naturalmente se identifica con un nombre como `appointment_service.py`.
+
+**Ejemplos:**
+
+* `appointment_service.py`
+* `customer_routes.py`
+* `vehicle_repository.py`
+* `service_orders.py`
+
+En proyectos colaborativos, esta consistencia no solo mejora estética: reduce fricción al buscar archivos, al documentar rutas internas, y al estandarizar patrones de organización.
+
+---
+
+####  Paquetes / carpetas → `snake_case/`
+
+Las carpetas y paquetes seguirán `snake_case/` para mantener orden modular y alinear la estructura del repositorio con el dominio. Este enfoque permite que cada módulo crezca con independencia sin que el repositorio se vuelva difícil de mantener.
+
+**Ejemplos:**
+
+* `appointments/`
+* `customers/`
+* `vehicles/`
+* `services/`
+
+Al estar alineado con el dominio, este orden mejora trazabilidad: facilita ubicar dónde vive la lógica de cada componente (citas, clientes, vehículos) y apoya el escalamiento sprint a sprint.
+
+---
+
+####  Elementos internos o de uso privado → prefijo `_`
+
+En la práctica del equipo, se marcarán elementos internos con `_` cuando correspondan a funciones o atributos que no deberían consumirse fuera del módulo o clase. Este criterio apoya encapsulación y reduce acoplamiento: otros módulos no deberían depender de detalles internos que podrían cambiar.
 
 **Ejemplo:**
 
-~~~python
-MAX_APPOINTMENTS_PER_DAY = 20
-DEFAULT_SERVICE_DURATION = 60
-~~~
+```python
+def _validate_plate_format():
+    pass
+```
 
-**Argumento técnico:**  
-Hace explícita la inmutabilidad esperada y reduce errores derivados de “valores mágicos” distribuidos en el código.
-
----
-
-#### 4️⃣ Estructura modular coherente
-
-Archivos y paquetes en `snake_case` garantizan coherencia estructural.
-
-Ejemplo:
-
-- `appointment_service.py`
-- `customer_repository.py`
-- `vehicles/`
-- `services/`
-
-Esto contribuye a una arquitectura modular limpia y escalable.
+En términos de calidad, este patrón ayuda a proteger la arquitectura: define fronteras internas y comunica intención al equipo sobre qué es parte de la interfaz pública y qué no.
 
 ---
 
-### 1.4 Justificación estratégica
+####  Uso de nombres descriptivos (regla de claridad)
 
-La adopción de PEP 8 se fundamenta en:
+Una de las fuentes más comunes de defectos en proyectos reales no es el error técnico “duro”, sino la ambigüedad: nombres como `data`, `temp`, `value` terminan ocultando intención, incrementan el tiempo de lectura y elevan el riesgo de errores al modificar.
 
-- Reconocimiento oficial por la comunidad Python.
-- Compatibilidad con herramientas automáticas de validación.
-- Reducción de deuda técnica.
-- Escalabilidad del proyecto en futuros sprints.
-- Mejora en procesos de revisión de código.
+**Incorrecto:**
 
-Referencia oficial:  
-https://peps.python.org/pep-0008/
+```python
+data = []
+temp = 0
+```
 
----
+**Correcto:**
 
-## 2. Análisis Estático de Código
+```python
+available_appointments = []
+total_service_duration = 0
+```
 
----
+**Aplicación en Rallye Motor's (importante por el dominio):**
+En el contexto del negocio, debemos evitar ambigüedades entre conceptos como:
 
-### 2.1 Definición conceptual
+* `appointment` (cita),
+* `service_order` (orden de servicio),
+* `vehicle` (vehículo),
+* `customer` (cliente),
+* `service_duration` (duración del servicio).
 
-El análisis estático de código es una técnica de aseguramiento de calidad que examina el código fuente sin ejecutarlo, con el fin de identificar errores potenciales, incumplimientos de estándares o problemas estructurales.
+Esto es crítico porque las confusiones de dominio terminan convirtiéndose en:
 
-Según la documentación de GitHub Code Scanning:
-
-> “Static analysis analyzes code for security vulnerabilities and coding errors without executing the program.”  
-> (GitHub Code Security Documentation)
-
-El análisis estático permite detectar problemas tempranamente y prevenir defectos en etapas posteriores del ciclo de desarrollo.
-
----
-
-### 2.2 Herramienta adoptada: Ruff
-
-Rallye Motors adopta **Ruff** como herramienta de análisis estático para Python.
-
-Según la documentación oficial de Ruff:
-
-> “Ruff is an extremely fast Python linter and code formatter.”  
-> (docs.astral.sh/ruff)
-
-Ruff permite:
-
-- Validar cumplimiento de PEP 8.
-- Detectar imports innecesarios.
-- Identificar variables no utilizadas.
-- Aplicar correcciones automáticas.
-- Mantener consistencia estructural.
+* Errores de implementación,
+* Endpoints mal nombrados,
+* Datos mal interpretados en base de datos,
+* Y baja calidad en documentación técnica.
 
 ---
 
-### 2.3 Argumentación técnica
+### 1.3 Justificación de la decisión
 
-El uso de Ruff aporta:
+Adoptar PEP 8 aporta valor a nivel de calidad porque estandariza el lenguaje con el que el equipo “conversa” en el repositorio. En la medida en que el sistema crece por sprints, la consistencia reduce el costo de mantenimiento: el código se vuelve más predecible, más fácil de revisar y menos propenso a interpretaciones divergentes.
 
-- Automatización de validación.
-- Reducción de errores humanos.
-- Mejora en revisiones de Pull Request.
-- Estándar verificable (no solo acordado verbalmente).
-- Integración con CI/CD.
+Además, PEP 8 no se queda como un acuerdo informal: se vuelve verificable y automatizable mediante linters/formatters, lo cual convierte el estándar en una política de calidad aplicable de forma objetiva. Para Rallye Motor's, donde se desarrollarán múltiples módulos relacionados con gestión de citas, clientes y vehículos, la claridad en el nombramiento es clave para evitar confusión y mantener orden a medida que el sistema crezca.
 
-Instalación:
+---
 
-~~~bash
+## 2. Análisis estático de código
+
+---
+
+### 2.1 Herramienta adoptada: Ruff
+
+Para el proyecto Rallye Motor's se seleccionó **Ruff** como herramienta principal de análisis estático en Python. Su adopción se fundamenta en que el análisis estático permite detectar riesgos antes de ejecutar la aplicación, y convierte convenciones y buenas prácticas en reglas automáticas de calidad.
+
+Ruff permite detectar, entre otros:
+
+* Incumplimientos del estándar PEP 8,
+* Variables no utilizadas,
+* Imports innecesarios,
+* Errores comunes de programación,
+* Problemas estructurales,
+* Código redundante o mal organizado.
+
+Además, permite **corrección automática** de muchos errores (modo `--fix`), lo cual mejora productividad sin sacrificar consistencia: la calidad deja de depender únicamente de disciplina manual y se apoya en validación automatizada.
+
+---
+
+### 2.2 ¿Por qué análisis estático mejora la calidad ?
+
+El análisis estático se ejecuta **antes de correr la aplicación** y su valor se concentra en prevención. En proyectos colaborativos, muchos problemas no se detectan solo probando manualmente: aparecen como deuda acumulada (imports innecesarios, nombres inconsistentes, variables sin uso, duplicación de lógica). Estas señales son pequeñas individualmente, pero afectan mantenibilidad y elevan el riesgo de defectos en el tiempo.
+
+Por eso, incorporar análisis estático profesionaliza el flujo del equipo: la calidad se valida con reglas automáticas, consistentes y repetibles. Esto también alinea el desarrollo con prácticas modernas de ingeniería de software, donde la verificación automática reduce el margen de error humano y asegura que lo que se integra al repositorio mantiene estándares mínimos.
+
+---
+
+### 2.3 Instalación y ejecución
+
+**Instalación:**
+
+```bash
 pip install ruff
-~~~
+```
 
-Ejecución:
+**Ejecución básica (validación):**
 
-~~~bash
+```bash
 ruff check .
-~~~
+```
 
-Corrección automática:
+**Corrección automática (cuando aplique):**
 
-~~~bash
+```bash
 ruff check . --fix
-~~~
-
-Referencia oficial:  
-https://docs.astral.sh/ruff/
+```
 
 ---
 
-## 3. Estrategia de Branching
+### 2.4 Ejemplo aplicado al proyecto
+
+Código con problemas de estilo/nombre:
+
+```python
+def CreateAppointment(customerId):
+    vehiclePlate = "ABC123"
+    return customerId
+```
+
+Al ejecutar:
+
+```bash
+ruff check .
+```
+
+Ruff detectará nombre de función incorrecto (`CreateAppointment`) y problemas de estilo.
+
+Corrección manual o con `--fix`, quedando:
+
+```python
+def create_appointment(customer_id):
+    return customer_id
+```
 
 ---
 
-### 3.1 Definición formal: GitHub Flow
+### 2.5 Configuración
 
-GitHub Flow es un modelo simplificado de control de versiones basado en una rama principal estable y ramas de trabajo por funcionalidad.
+Para asegurar consistencia entre integrantes, se adopta Ruff en `pyproject.toml`. Esto evita que cada persona ejecute reglas diferentes y convierte la configuración en un acuerdo técnico explícito dentro del repositorio.
 
-Según la documentación oficial de GitHub:
+```toml
+[tool.ruff]
+line-length = 88
+target-version = "py312"
 
-> “GitHub Flow is a lightweight, branch-based workflow that supports teams and projects where deployments are made regularly.”  
-> (docs.github.com)
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = []
+fixable = ["ALL"]
 
-Principios:
+[tool.ruff.format]
+quote-style = "double"
+```
 
-- main siempre estable.
-- ramas por funcionalidad.
-- Pull Request obligatorio.
-- revisión antes de merge.
-
----
-
-### 3.2 Justificación en Rallye Motors
-
-Adoptamos GitHub Flow porque:
-
-- Mantiene estabilidad del MVP.
-- Facilita trazabilidad con historias de usuario.
-- Permite integración con CI.
-- Reduce riesgo de integrar código defectuoso.
-
-Referencia:  
-https://docs.github.com/en/get-started/using-github/github-flow
+Cuando esta configuración se documenta y se deja en el repositorio, la revisión de PR se enfoca en lo realmente crítico (arquitectura, lógica, integridad de datos), mientras el estilo se valida automáticamente y de forma consistente.
 
 ---
 
-## 4. Integración Continua (CI)
+### 2.6 ¿Cómo se utilizará Ruff en Rallye Motors?
+
+* Antes de realizar commits importantes (validación local).
+* Antes de hacer merge a la rama principal.
+* Durante el desarrollo local como herramienta preventiva.
+* Integrado en CI para bloquear merges con errores.
 
 ---
 
-### 4.1 Definición conceptual
+## 3. Estrategia de branching
 
-La integración continua (CI) es una práctica de DevOps que consiste en integrar cambios frecuentemente en un repositorio compartido, ejecutando validaciones automáticas en cada integración.
+### 3.1.1 Estrategia seleccionada: GitHub Flow
 
-Según la documentación oficial de GitHub Actions:
+**GitHub Flow** es una estrategia de control de versiones basada en una rama principal estable (`main`) y la creación de ramas temporales para cada funcionalidad o mejora. En términos de calidad, este enfoque disminuye riesgo: los cambios no se integran directamente a la rama estable sin pasar por revisión y validación, lo cual reduce la probabilidad de introducir fallos que afecten la entrega del sprint.
 
-> “GitHub Actions enables you to automate, customize, and execute your software development workflows.”  
-> (docs.github.com/actions)
+Principio clave:
 
----
+* Todo el código en `main` debe estar estable y listo para demostración/entrega.
 
-### 4.2 Implementación en el proyecto
+Flujo de trabajo:
 
-Se adopta GitHub Actions para:
-
-- Ejecutar Ruff automáticamente.
-- Bloquear merges si el pipeline falla.
-- Garantizar cumplimiento del estándar antes de integrar.
-
-Ejemplo básico de workflow:
-
-~~~yaml
-name: CI
-
-on:
-  pull_request:
-    branches: [ "main" ]
-
-jobs:
-  lint:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-      - run: pip install ruff
-      - run: ruff check .
-~~~
+1. Crear una nueva rama a partir de `main`.
+2. Desarrollar una funcionalidad específica en esa rama.
+3. Abrir un Pull Request (PR).
+4. Revisar y validar el código.
+5. Fusionar (merge) a `main` cuando esté aprobado.
 
 ---
 
-### 4.3 Valor agregado a la calidad
+### 3.1.2 Estructura adoptada en Rallye Motor's
 
-La integración continua:
+* Rama principal: `main` (versión estable del MVP). No se realizan cambios directos sobre ella.
 
-- Reduce defectos en producción.
-- Automatiza el control de calidad.
-- Formaliza el proceso de revisión.
-- Profesionaliza el flujo del equipo.
+Ramas por funcionalidad:
 
-Referencia:  
-https://docs.github.com/en/actions
+* `feature/hu-01-create-appointment`
+* `feature/hu-02-register-customer`
+* `feature/hu-03-check-availability`
+
+Estructura del nombre:
+
+* `feature/hu-[numero]-descripcion-corta`
+
+---
+
+### 3.1.3 Justificación 
+
+* Mantiene orden y trazabilidad entre backlog (HU) y código.
+* Reduce riesgo: cambios se integran sólo cuando pasan revisión.
+* Favorece colaboración: PR = punto formal de discusión técnica.
+* Compatible con CI: el pipeline valida automáticamente antes del merge.
+
+---
+
+## 3.2 Pipeline de integración continua (CI)
+
+---
+
+### 3.2.1 Herramienta adoptada: GitHub Actions
+
+Se adopta **GitHub Actions** como herramienta de integración continua por su integración directa con el repositorio, su facilidad de configuración y su compatibilidad con proyectos en Python. La CI aporta calidad porque automatiza controles mínimos y evita que la estabilidad del sistema dependa únicamente de ejecución manual.
+
+---
+
+### 3.2.2 Funcionamiento del pipeline en el proyecto
+
+* Se activa automáticamente al abrir un Pull Request hacia `main`.
+* Instala dependencias (incluyendo Ruff).
+* Ejecuta análisis estático con Ruff.
+* Si hay errores, el pipeline falla.
+* Si falla, el merge queda bloqueado hasta corregir.
 
 ---
 
 # Referencias
 
-- PEP 8 — Style Guide for Python Code  
-  https://peps.python.org/pep-0008/
+* PEP 8 — Style Guide for Python Code:
+  [https://peps.python.org/pep-0008/](https://peps.python.org/pep-0008/)
 
-- Ruff Documentation  
-  https://docs.astral.sh/ruff/
+* Ruff — Documentation:
+  [https://docs.astral.sh/ruff/](https://docs.astral.sh/ruff/)
 
-- GitHub Flow  
-  https://docs.github.com/en/get-started/using-github/github-flow
+* Ruff — Configuration (pyproject.toml):
+  [https://docs.astral.sh/ruff/configuration/](https://docs.astral.sh/ruff/configuration/)
 
-- GitHub Actions  
-  https://docs.github.com/en/actions
+* GitHub Flow (concepto / guía):
+  [https://docs.github.com/en/get-started/using-github/github-flow](https://docs.github.com/en/get-started/using-github/github-flow)
 
-- GitHub Code Scanning (Static Analysis Concept)  
-  https://docs.github.com/en/code-security/code-scanning
+* GitHub Actions — Documentation:
+  [https://docs.github.com/en/actions](https://docs.github.com/en/actions)
 
 ---
-
