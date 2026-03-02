@@ -1032,7 +1032,7 @@ A continuación, se detallan las reglas de nombramiento que implementaremos en R
 
 ---
 
-#### * Variables y funciones → `snake_case`
+#### Variables y funciones → `snake_case`
 
 En Rallye Motor's, las **variables** y **funciones** seguirán `snake_case`, donde los nombres deben escribirse en minúscula y las palabras separadas por guion bajo (_). Este estilo es el que Python utiliza de forma predominante para representar datos y acciones. Esto crea un patrón de lectura inmediato: cuando se ve `create_appointment()` se entiende que es una acción del sistema; cuando se ve `available_slots`, se reconoce que es un dato del estado o del cálculo.
 
@@ -1054,7 +1054,7 @@ En un sistema como Rallye Motor's, donde la operación depende de conceptos que 
 
 ---
 
-#### * Clases → `PascalCase` (CapWords)
+#### Clases → `PascalCase` (CapWords)
 
 Las **clases** se expresarán en `PascalCase`, es decir, cada palabra inicia con mayúscula y no se utilizan guiones bajos. Esta convención permite diferenciar claramente las entidades estructurales del sistema (modelos, servicios, repositorios y controladores). Además, facilita la comprensión de la arquitectura con solo leer el nombre del archivo: al encontrar `AppointmentService` o `CustomerRepository`, el equipo puede identificar de inmediato que se trata de componentes del sistema y no de funciones aisladas o variables temporales.
 
@@ -1075,7 +1075,7 @@ Este criterio es particularmente útil en proyectos que evolucionan por módulos
 
 ---
 
-#### * Constantes → `UPPER_SNAKE_CASE`
+#### Constantes → `UPPER_SNAKE_CASE`
 
 Las **constantes** se nombrarán utilizando `UPPER_SNAKE_CASE`, es decir, se escribirán completamente en mayúscula y las palabras se separarán con guion bajo. Esta convención permite expresar claramente su intención: representan valores fijos o de referencia que el sistema no debería manejar como “valores mágicos” dispersos en el código. En un proyecto de operación real (como un sistema de taller y postventa), centralizar las constantes facilita la modificación de políticas del negocio o parámetros globales sin necesidad de intervenir múltiples archivos.
 
@@ -1091,7 +1091,7 @@ Además de mejorar claridad, esto fortalece mantenibilidad y reduce errores: un 
 
 ---
 
-#### * Archivos (módulos Python) → `snake_case.py`
+#### Archivos (módulos Python) → `snake_case.py`
 
 Los módulos del proyecto mantendrán coherencia con el estilo general, usando `snake_case.py`. Esto facilita la navegación y hace que la estructura del repositorio sea predecible: si existe un servicio de citas, su módulo naturalmente se identifica con un nombre como `appointment_service.py`.
 
@@ -1136,7 +1136,7 @@ En términos de calidad, este patrón ayuda a proteger la arquitectura: define f
 
 ---
 
-####  * Uso de nombres descriptivos (regla de claridad)
+#### Uso de nombres descriptivos (regla de claridad)
 
 Una de las fuentes más comunes de defectos en proyectos reales no es el error técnico “duro”, sino la ambigüedad: nombres como `data`, `temp`, `value` terminan ocultando intención, incrementan el tiempo de lectura y elevan el riesgo de errores al modificar.
 
@@ -1158,10 +1158,8 @@ total_service_duration = 0
 En el contexto del negocio, debemos evitar ambigüedades entre conceptos como:
 
 * `appointment` (cita),
-* `service_order` (orden de servicio),
 * `vehicle` (vehículo),
-* `customer` (cliente),
-* `service_duration` (duración del servicio).
+* `customer` (cliente).
 
 Esto es crítico porque las confusiones de dominio terminan convirtiéndose en:
 
