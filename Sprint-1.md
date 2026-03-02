@@ -5,7 +5,7 @@
 
 ### 1.1.1 Naturaleza del negocio y constitución formal
 
-Rallye Motors es una empresa del sector automotriz constituida formalmente en el año 2024 bajo la figura jurídica de Sociedad por Acciones Simplificada (S.A.S.). Esta constitución no representa únicamente un trámite jurídico, sino un proceso de consolidación organizacional que marca el tránsito hacia una estructura empresarial más formal, con delimitación clara de funciones, responsabilidades y procesos internos.
+Rallye Motor's es una empresa del sector automotriz constituida formalmente en el año 2024 bajo la figura jurídica de Sociedad por Acciones Simplificada (S.A.S.). Esta constitución no representa únicamente un trámite jurídico, sino un proceso de consolidación organizacional que marca el tránsito hacia una estructura empresarial más formal, con delimitación clara de funciones, responsabilidades y procesos internos.
 
 Desde su formalización, la empresa orienta su actividad económica hacia la integración de procesos comerciales y técnicos vinculados al sector motocicletas. Esta integración implica no solo la comercialización de vehículos, sino el acompañamiento continuo del cliente a través del mantenimiento, reparación y suministro de repuestos.
 
@@ -15,7 +15,7 @@ La constitución formal en 2024 implica, además, un compromiso institucional co
 
 ### 1.1.2 Presencia territorial y dinámica operativa multi-sede
 
-Rallye Motors cuenta con múltiples puntos de atención distribuidos en distintos municipios de la región, lo que configura una operación descentralizada en términos físicos, pero coordinada bajo una misma dirección estratégica.
+Rallye Motor's cuenta con múltiples puntos de atención distribuidos en distintos municipios de la región, lo que configura una operación descentralizada en términos físicos, pero coordinada bajo una misma dirección estratégica.
 
 Esta presencia territorial genera condiciones organizacionales particulares:
 
@@ -32,7 +32,7 @@ La descentralización física implica complejidad operativa, especialmente en lo
 
 ### 1.2.1 Distribución funcional formal
 
-De acuerdo con el organigrama suministrado por la organización, Rallye Motors presenta una estructura jerárquica funcional encabezada por la Gerencia General, desde donde se desprenden dos grandes áreas estratégicas:
+De acuerdo con el organigrama suministrado por la organización, Rallye Motor's presenta una estructura jerárquica funcional encabezada por la Gerencia General, desde donde se desprenden dos grandes áreas estratégicas:
 
 * Área Administrativa.
 * Área Comercial.
@@ -43,7 +43,7 @@ Cada una de estas áreas integra subunidades específicas con responsabilidades 
 
 ### 1.2.2 Organigrama institucional
 
-La estructura organizacional formal de Rallye Motors se representa de la siguiente manera:
+La estructura organizacional formal de Rallye Motor's se representa de la siguiente manera:
 
 ```
                          GERENCIA GENERAL
@@ -96,7 +96,7 @@ Esta distribución confirma que la empresa opera bajo una lógica organizacional
 
 ### 1.3.1 Integración comercial y operativa
 
-El modelo de negocio de Rallye Motors se fundamenta en la integración de procesos comerciales y técnicos que permiten establecer relaciones continuas con el cliente.
+El modelo de negocio de Rallye Motor's se fundamenta en la integración de procesos comerciales y técnicos que permiten establecer relaciones continuas con el cliente.
 
 La venta inicial del vehículo representa el punto de entrada a la relación comercial. Sin embargo, la sostenibilidad del negocio depende del mantenimiento periódico, la reparación especializada y el suministro constante de repuestos.
 
@@ -214,7 +214,7 @@ En este sentido, la solución se alinea con la misión institucional, respalda l
 
 ## 1.9 Claridad en la propuesta de valor
 
-La propuesta de valor del proyecto puede sintetizarse como el desarrollo de una herramienta digital que estructura y respalda la gestión operativa y comercial de Rallye Motors, facilitando coordinación, trazabilidad y control organizacional en un entorno multi-sede.
+La propuesta de valor del proyecto puede sintetizarse como el desarrollo de una herramienta digital que estructura y respalda la gestión operativa y comercial de Rallye Motor's, facilitando coordinación, trazabilidad y control organizacional en un entorno multi-sede.
 
 Esta propuesta aporta:
 
@@ -223,16 +223,6 @@ Esta propuesta aporta:
 * Soporte a la toma de decisiones.
 * Fortalecimiento institucional.
 * Alineación con la proyección estratégica empresarial.
-
----
-
-Perfecto. Gracias por aclararlo.
-Tienes toda la razón: **no se elimina absolutamente nada**.
-Solo se mejora estética, jerarquía visual, negrillas y separadores, manteniendo TODO el contenido original.
-
-Aquí va tu texto completo, intacto, únicamente organizado en el formato Markdown que estás usando (#, ##, ### y `---` como separadores).
-
-Puedes copiar y pegar directamente en tu Wiki.
 
 ---
 
@@ -275,7 +265,7 @@ De esta manera, la motocicleta puede conceptualizarse como un bien con **alto im
 
 ### 2.1.3 Enfoque regional: dinámica del mercado en la subregión de Urabá
 
-El mercado de Rallye Motors se delimita a la subregión de Urabá, donde la dinámica territorial incrementa la relevancia de la motocicleta como medio de movilidad. En contextos regionales con conectividad intermunicipal frecuente y desplazamientos cotidianos, el uso de motocicleta tiende a intensificarse, lo cual incrementa:
+El mercado de Rallye Motor's se delimita a la subregión de Urabá, donde la dinámica territorial incrementa la relevancia de la motocicleta como medio de movilidad. En contextos regionales con conectividad intermunicipal frecuente y desplazamientos cotidianos, el uso de motocicleta tiende a intensificarse, lo cual incrementa:
 
 * Frecuencia de mantenimiento,
 * Desgaste de componentes,
