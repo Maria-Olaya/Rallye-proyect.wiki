@@ -226,4 +226,211 @@ Esta propuesta aporta:
 
 ---
 
+= SECCIÓN 2. ANÁLISIS DEL MERCADO =
+
+== 2.1 Investigación de mercado ==
+
+=== 2.1.1 Contexto estructural del sector motocicletas en Colombia ===
+
+El mercado de motocicletas en Colombia presenta una relevancia estructural dentro del sistema nacional de movilidad y del parque automotor. De acuerdo con el Registro Único Nacional de Tránsito (RUNT), el parque automotor registrado asciende a 19.972.482 unidades, y las motocicletas representan el 62%, es decir, 12.417.740 motocicletas registradas (RUNT, Balance del Sector Tránsito y Transporte, corte 31-dic-2024). 
+
+Este dato no es únicamente descriptivo: evidencia una base instalada masiva que sostiene, por definición, un mercado postventa continuo. En la lógica sectorial, la venta de motocicletas no constituye el final del ciclo económico, sino el inicio de un ciclo prolongado de consumo asociado a:
+
+* mantenimiento preventivo (revisiones periódicas),
+* mantenimiento correctivo (reparaciones por desgaste/uso),
+* repuestos y accesorios (rotación sostenida por uso intensivo).
+
+En el mismo reporte del RUNT se registra que en 2024 hubo 1.037.067 matrículas iniciales (todas las clases) y que frente a 2023 estas matrículas aumentaron 17,2% (RUNT, 2024). 
+
+Adicionalmente, al desagregar por clase, se evidencia que las motocicletas concentraron 816.513 matrículas iniciales en 2024, ubicándose como la clase con mayor volumen dentro del sistema (RUNT, 2024). 
+
+Desde una perspectiva analítica, estos indicadores permiten sustentar que:
+
+* La motocicleta es el eje dominante del parque automotor colombiano en términos de volumen (RUNT, 2024). 
+Balance del Sector Tránsito y T…
+* El mercado no depende solamente del “momento de compra”, sino de una demanda posterior inevitable y recurrente, porque la base instalada necesita servicio técnico y repuestos a lo largo del tiempo.
+* Una operación orientada a servicio técnico y repuestos (como Rallye Motors) se inserta en un mercado donde la postventa no es “opcional”, sino estructural.
+
+=== 2.1.2 Relevancia socioeconómica del uso de motocicleta ===
+
+Para comprender el mercado, no basta con cuantificar unidades: debe incorporarse la función social y económica del vehículo. El Boletín ANDI–Fenalco (octubre 2023), elaborado con datos del RUNT, indica que una parte significativa de los compradores de motocicletas nuevas se concentra en los estratos 1, 2 y 3, al señalar explícitamente que el comportamiento del sector depende de señales positivas para dichos consumidores, donde “se concentra la mayor parte de los compradores de motos nuevas” (ANDI–Fenalco, Boletín Octubre 2023). 
+
+Este hallazgo tiene un valor interpretativo para el análisis de mercado por dos razones:
+
+* La motocicleta se asocia, con alta frecuencia, a movilidad esencial y a condiciones de costo/eficiencia (no solo a consumo aspiracional).
+* En estos segmentos, el costo del mantenimiento y el acceso a repuestos no son elementos secundarios, sino parte del cálculo cotidiano de sostenibilidad del vehículo.
+
+En coherencia con lo anterior, el Boletín ANDI–Fenalco reporta que entre enero y octubre de 2023 se registraron 564.205 motocicletas nuevas en Colombia (ANDI–Fenalco, 2023). 
+
+Aunque el documento corresponde a 2023, su aporte analítico no depende de “la cifra aislada”, sino de la evidencia de que el mercado se mantiene activo y que el sector realiza seguimiento estadístico periódico, lo cual permite estructurar un análisis con rigor documental.
+
+De esta manera, la motocicleta puede conceptualizarse como un bien con alto impacto económico individual: su indisponibilidad afecta la movilidad diaria y, en muchos casos, la capacidad de trabajo. En consecuencia, la demanda de servicio técnico se vincula no solo al “buen estado del vehículo”, sino a la continuidad funcional del usuario.
+
+=== 2.1.3 Enfoque regional: dinámica del mercado en la subregión de Urabá ===
+
+El mercado de Rallye Motors se delimita a la subregión de Urabá, donde la dinámica territorial incrementa la relevancia de la motocicleta como medio de movilidad. En contextos regionales con conectividad intermunicipal frecuente y desplazamientos cotidianos, el uso de motocicleta tiende a intensificarse, lo cual incrementa:
+
+* frecuencia de mantenimiento,
+* desgaste de componentes,
+* rotación de repuestos,
+* sensibilidad a tiempos de inmovilización.
+
+Este análisis regional no se plantea como una generalización sin evidencia operativa: se articula con un elemento verificable del entorno competitivo. En Urabá existe oferta formal de actores que integran venta, repuestos y servicio técnico.
+
+Por ejemplo, Masmotos publica una red de puntos de venta y talleres que incluye explícitamente servicios de “Repuestos” y “Técnico” en distintas sedes, y muestra presencia territorial en municipios de Urabá como Apartadó, Carepa, Chigorodó y Necoclí, entre otros (Masmotos, “Tiendas Masmotos / puntos de venta y talleres”).
+
+En términos de mercado, este hecho soporta dos argumentos relevantes:
+
+* La región no es un entorno “sin oferta”, sino un entorno con actores que ya combinan comercialización y postventa, lo cual evidencia demanda real.
+* Si existen talleres y puntos de servicio distribuidos, el cliente regional probablemente valora atributos como cercanía, rapidez, claridad y certeza sobre disponibilidad.
+
+== 2.2 Nivel de digitalización del sector y comportamiento competitivo ==
+
+=== 2.2.1 Digitalización del mercado motocicletas en Colombia ===
+
+El análisis del mercado debe incorporar el nivel de digitalización, porque la competencia no se expresa únicamente en precios o cobertura física, sino también en la forma en que el cliente logra informarse, contactar, comparar y coordinar servicios.
+
+En términos de conectividad, el Ministerio TIC (MinTIC) reporta que Colombia superó los 48 millones de accesos a Internet móvil en el tercer trimestre de 2024 (MinTIC, noticia institucional).  
+Este indicador sustenta que los canales digitales (especialmente móviles) constituyen un componente realista del comportamiento del consumidor, incluso en regiones donde el contacto presencial sigue siendo importante.
+
+Ahora bien, en el sector motocicletas, la digitalización suele evidenciarse en tres niveles de madurez:
+
+* Presencia digital informativa: catálogo, fichas técnicas, ubicación, contacto.
+* Interacción digital básica: formularios, WhatsApp, solicitudes de información.
+* Estructuración digital operativa: coordinación formal del servicio, estandarización y trazabilidad (este nivel no es homogéneo en el sector).
+
+Este marco permite analizar que muchas empresas han avanzado en “estar en internet”, pero no necesariamente en organizar procesos internos mediante herramientas digitales. Por ello, la diferenciación competitiva puede depender menos de “tener una web” y más de qué tan coherente es la relación entre:
+
+* lo que el usuario solicita,
+* lo que la empresa confirma,
+* y lo que realmente puede ejecutar en cada sede.
+
+=== 2.2.2 Competencia regional directa ===
+
+En el entorno regional, Masmotos representa un actor con digitalización visible orientada a acompañar la operación comercial y postventa: evidencia red territorial, identifica sedes y ofrece información asociada a taller/servicio técnico y repuestos (Masmotos, “Tiendas Masmotos / puntos de venta y talleres”).
+
+La existencia de este tipo de oferta implica que el cliente regional ya interactúa con organizaciones que:
+
+* comunican su cobertura,
+* canalizan solicitudes mediante medios digitales,
+* integran al menos parcialmente la oferta postventa dentro del entorno web.
+
+En términos analíticos, esto significa que la competencia ya estableció un piso mínimo de expectativa: el cliente espera poder ubicar sedes, encontrar información y realizar contacto con rapidez.
+
+=== 2.2.3 Referentes sectoriales nacionales ===
+
+A nivel nacional, empresas como Monterrey Motos funcionan como referente de vitrina digital e información de servicios (aunque no sean competencia directa en Urabá). Su sitio presenta una estructura de navegación con componentes asociados a servicios, lo cual evidencia la tendencia sectorial hacia entornos web que integran comercialización y postventa (Monterrey Motos, sección de servicios).
+
+El valor de usar referentes nacionales no es “copiar” funcionalidades, sino sustentar que el sector se mueve hacia modelos híbridos donde el cliente espera:
+
+* información clara,
+* canales de contacto directos,
+* y un puente entre catálogo y servicio.
+
+== 2.3 Segmentación del mercado ==
+
+=== 2.3.1 Criterios de segmentación utilizados ===
+
+El mercado se segmenta con base en criterios complementarios:
+
+* Geográfico: subregión de Urabá (delimitación territorial del mercado objetivo).
+* Demográfico: población económicamente activa y usuarios frecuentes del vehículo.
+* Conductual: frecuencia de mantenimiento y sensibilidad a tiempos de inmovilización.
+* Psicográfico: valoración de confianza, rapidez, claridad y seguridad en repuestos/servicio.
+* Uso del vehículo: motocicleta como herramienta de trabajo vs. uso personal mixto.
+
+Este enfoque multi-criterio es coherente con un mercado donde el mismo producto (motocicleta) cumple funciones distintas y, por tanto, produce expectativas distintas frente a la postventa.
+
+=== 2.3.2 Segmentos identificados ===
+
+'''Segmento 1. Motociclista de trabajo (alta urgencia operativa)'''  
+Usuario que depende del vehículo para generar ingresos o sostener su actividad cotidiana. Presenta alta sensibilidad a la inmovilización y prioriza la rapidez, la confirmación y la certeza del servicio.
+
+'''Segmento 2. Usuario particular (uso personal o mixto)'''  
+Usuario que valora confianza y claridad; tolera mayor flexibilidad temporal que el motociclista de trabajo, pero exige transparencia sobre repuestos, costos estimados y seriedad del taller.
+
+'''Segmento 3. Cliente potencial de compra (fase de decisión)'''  
+Usuario que compara modelos, busca información centralizada y espera acompañamiento comercial. Aunque aún no es “cliente postventa”, puede transformarse en cliente recurrente si la experiencia inicial es consistente.
+
+'''Segmento 4. Cliente recurrente fidelizado (postventa frecuente)'''  
+Usuario que ya confía en la empresa y espera consistencia: mismo estándar entre sedes, cumplimiento, claridad y comunicación oportuna.
+
+=== 2.3.3 Necesidades diferenciadas por segmento ===
+
+* Rapidez y continuidad: predominante en el motociclista de trabajo.
+* Confianza y transparencia: dominante en usuario particular y cliente recurrente.
+* Claridad informativa: central en cliente potencial de compra.
+* Estandarización: crítica en cliente recurrente, especialmente en operación multi-sede.
+
+Estas necesidades se fundamentan en el contexto: en un país donde las motocicletas dominan el parque automotor y existe base instalada masiva (RUNT, 2024), la postventa se convierte en el elemento que sostiene la relación con el cliente. 
+
+=== 2.3.4 Segmento priorizado para el MVP ===
+
+Desde una perspectiva de priorización estratégica, el segmento con mayor criticidad operativa es el cliente recurrente de servicio técnico, debido a:
+
+* mayor frecuencia de interacción postventa,
+* mayor sensibilidad al tiempo,
+* mayor probabilidad de retorno (recurrencia),
+* mayor impacto de una experiencia organizada en la percepción de profesionalismo.
+
+Esta priorización se sustenta en que el mercado colombiano de motocicletas no es marginal: es mayoritario dentro del parque automotor (RUNT, 2024), y su sostenibilidad depende de la postventa. 
+
+== 2.4 Clientes objetivo e insights ==
+
+=== 2.4.1 Cliente objetivo principal: perfil y motivaciones ===
+
+El cliente objetivo principal se caracteriza por ser una persona económicamente activa (trabajo formal o informal), con uso frecuente del vehículo.
+
+* Usuario con alta dependencia de movilidad y necesidad de continuidad operativa.
+* Cliente que valora confianza (taller formal y repuestos confiables) y rapidez (mínima inmovilización).
+* Usuario que utiliza canales móviles como primer punto de contacto (coherente con la magnitud de accesos a internet móvil reportada por MinTIC).
+
+Su motivación central no es únicamente “reparar”, sino reducir incertidumbre: saber cuándo, dónde y bajo qué condiciones puede recibir el servicio.
+
+=== 2.4.2 Comportamientos y preferencias (canales, decisión, fricción) ===
+
+En el sector, la conducta observable suele combinar:
+
+* inicio digital (consulta por web/canales móviles),
+* confirmación humana (necesidad de validación directa),
+* alta sensibilidad a tiempos de respuesta (abandono cuando no hay claridad).
+
+La fricción del mercado aparece cuando el usuario no logra alinear expectativa con realidad operativa (por ejemplo, falta de claridad de disponibilidad entre sedes o ausencia de confirmación).
+
+=== 2.4.3 Insights clave (5–8 insights) ===
+
+* La recurrencia postventa es estructural: la base instalada de motocicletas (RUNT, 2024) hace inevitable la demanda sostenida de mantenimiento y repuestos. 
+* El mercado se sostiene por continuidad: la motocicleta como activo funcional exige minimizar inmovilización, especialmente en usuarios de estratos donde se concentra la compra (ANDI–Fenalco, 2023). 
+* La competencia regional ya ofrece postventa visible: Masmotos exhibe red territorial de puntos de venta y talleres, lo cual eleva el estándar mínimo de expectativa del cliente regional (Masmotos).
+* La digitalización real es móvil: el volumen de accesos a internet móvil (MinTIC, 2024) sustenta que el primer contacto ocurren en el teléfono.
+* La diferenciación no es “tener web”, sino la coherencia entre la comunicación digital y la capacidad operativa multi-sede.
+* La confianza se construye por claridad, no por promesas: el cliente espera evidencia de organización (sedes claras, canales definidos, información estructurada).
+* El cliente valora estandarización, porque en entornos multi-sede la experiencia inconsistente se percibe como desorden.
+* El servicio técnico es núcleo del valor, porque sostiene la relación y la recurrencia del cliente más allá de la venta.
+
+=== 2.4.4 Implicaciones estratégicas para el proyecto (sin describir funcionalidades) ===
+
+De la evidencia sectorial y competitiva se concluye que:
+
+* El mercado colombiano de motocicletas presenta volumen dominante dentro del parque automotor (RUNT, 2024). 
+* La postventa constituye un componente permanente del ciclo económico, por la base instalada y el desgaste asociado al uso.
+* En Urabá existe competencia con oferta integrada de repuestos y servicio técnico (Masmotos), por lo cual el proyecto debe sostenerse en argumentos de organización, consistencia y estandarización, más que en la simple existencia del servicio.
+* La conectividad móvil masiva (MinTIC, 2024) legitima la necesidad de interacción digital real.
+
+En síntesis, el análisis de mercado soporta que Rallye Motors opera en un entorno donde la demanda postventa es estructural, la competencia regional ya eleva expectativas mínimas y la digitalización móvil es un componente objetivo del comportamiento del usuario.
+
+= Referencias =
+
+== Documentos adjuntos (fuente primaria del análisis estadístico) ==
+
+* RUNT. (Balance del Sector Tránsito y Transporte 2024, corte: 31 de diciembre de 2024). Documento PDF adjunto. 
+Balance del Sector Tránsito y T…
+* ANDI–Fenalco. (Boletín Octubre 2023 – Registro de motocicletas nuevas en Colombia). Documento PDF adjunto. 
+10. Informe MOTOCICLETAS_ANDI-F…
+
+== Fuentes web (enlace directo a la información) ==
+
+* MinTIC (2024). “Colombia superó los 48 millones de accesos a Internet móvil en el tercer trimestre del 2024”.
+* Masmotos. “Tiendas Masmotos / puntos de venta y talleres (incluye repuestos y técnico; sedes en Urabá)”.
+* Monterrey Motos. Sección de servicios (referente sectorial nacional).
 
