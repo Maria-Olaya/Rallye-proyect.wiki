@@ -385,7 +385,6 @@ Usuario que ya confía en la empresa y espera consistencia: mismo estándar entr
 | Cliente recurrente fidelizado | 30–50 años  | 2–3                  | Uso continuo        | Media-alta        | Alta               |
 
 ---
----
 
 ### 2.3.3 Necesidades diferenciadas por segmento
 
@@ -419,7 +418,7 @@ Esta priorización se sustenta en que el mercado colombiano de motocicletas no e
 
 El cliente objetivo principal se caracteriza por ser una persona económicamente activa (trabajo formal o informal), con uso frecuente del vehículo.
 
-* Edad promedio estimada: 21–45 años.
+* Edad promedio estimada: 21–50 años.
 * Estratos predominantes: 1–4.
 * Usuario con alta dependencia de movilidad y necesidad de continuidad operativa.
 * Cliente que valora confianza (taller formal y repuestos confiables) y rapidez (mínima inmovilización).
