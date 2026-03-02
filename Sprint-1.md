@@ -476,6 +476,8 @@ En síntesis, el análisis de mercado soporta que Rallye Motor's opera en un ent
 
 ## 3.1 Descripción del Producto / Servicio
 
+---
+
 ### 3.1.1 Naturaleza estratégica del sistema
 
 La solución desarrollada para Rallye motor’s consiste en una plataforma web de gestión operativa y comercial diseñada para estructurar digitalmente los procesos asociados a la venta de motocicletas, la consulta de repuestos y la gestión del servicio técnico en un entorno multi-sede.
@@ -501,6 +503,8 @@ La plataforma puede comprenderse a partir de cuatro módulos estratégicos integ
 4. Módulo administrativo interno (panel del local).
 
 Cada uno responde a necesidades específicas del negocio.
+
+---
 
 ### 3.1.3 MÓDULO 1. Gestión territorial e información institucional
 
@@ -534,6 +538,8 @@ El usuario puede consultar:
 - Control directo sobre actualización de datos.
 
 Este módulo no es decorativo: consolida el modelo multi-sede y evita fragmentación informativa.
+
+---
 
 ### 3.1.4 MÓDULO 2. Gestión integral del servicio técnico (núcleo estructural)
 
@@ -596,6 +602,8 @@ El radicado cumple funciones estratégicas:
 - Profesionalización institucional.
 
 Este módulo transforma el servicio técnico de una práctica informal a un proceso estructurado y trazable.
+
+---
 
 ### 3.1.5 MÓDULO 3. Gestión comercial (catálogo, cotización y repuestos)
 
