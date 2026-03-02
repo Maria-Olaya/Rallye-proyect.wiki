@@ -1013,7 +1013,7 @@ De esta manera, se demuestra comprensión completa del ciclo de vida del product
 
 ### 1.1 Estándar seleccionado: PEP 8 (Python Enhancement Proposal 8)
 
-Para el desarrollo de **Rallye Motor's**, adoptamos el estándar oficial de estilo para Python: **PEP 8**. PEP 8 constituye la guía de referencia más aceptada para estructurar el código Python de forma consistente, y su aporte principal es convertir el estilo en una práctica verificable: un código con convenciones compartidas se lee más rápido, se revisa mejor, y reduce el margen de interpretaciones diferentes entre integrantes del equipo.
+Para el desarrollo de **Rallye Motor's**, adoptamos el estándar oficial de estilo para Python: **PEP 8**. Constituye la guía de referencia más aceptada para estructurar el código Python de forma consistente, y su aporte principal es convertir el estilo en una práctica verificable: un código con convenciones compartidas se lee más rápido, se revisa mejor, y reduce el margen de interpretaciones diferentes entre integrantes del equipo.
 
 Esta decisión es especialmente relevante porque Rallye Motor's es un proyecto **colaborativo** que continuará creciendo en próximos sprints. En equipos, los problemas de calidad rara vez se originan únicamente por “errores de lógica”; con mucha frecuencia aparecen por fricción en la comunicación técnica del código: cuando cada persona nombra distinto, el repositorio pierde coherencia y se incrementa el costo de entender, modificar y validar el sistema. Esa fricción suele manifestarse como:
 
@@ -1071,8 +1071,6 @@ class Vehicle:
     pass
 ```
 
-Este criterio es particularmente útil en proyectos que evolucionan por módulos, porque ayuda a mantener separación conceptual entre capas (por ejemplo: lógica de negocio vs acceso a datos) y reduce confusión durante code reviews.
-
 ---
 
 #### Constantes → `UPPER_SNAKE_CASE`
@@ -1091,7 +1089,7 @@ Además de mejorar claridad, esto fortalece mantenibilidad y reduce errores: un 
 
 ---
 
-#### Archivos (módulos Python) → `snake_case.py`
+#### Archivos  → `snake_case.py`
 
 Los módulos del proyecto mantendrán coherencia con el estilo general, usando `snake_case.py`. Esto facilita la navegación y hace que la estructura del repositorio sea predecible: si existe un servicio de citas, su módulo naturalmente se identifica con un nombre como `appointment_service.py`.
 
@@ -1153,14 +1151,6 @@ temp = 0
 available_appointments = []
 total_service_duration = 0
 ```
-
-**Aplicación en Rallye Motor's (importante por el dominio):**
-En el contexto del negocio, debemos evitar ambigüedades entre conceptos como:
-
-* `appointment` (cita),
-* `vehicle` (vehículo),
-* `customer` (cliente).
-
 Esto es crítico porque las confusiones de dominio terminan convirtiéndose en:
 
 * Errores de implementación,
@@ -1179,8 +1169,6 @@ Además, PEP 8 no se queda como un acuerdo informal: se vuelve verificable y aut
 ---
 
 ## 2. Análisis estático de código
-
----
 
 ### 2.1 Herramienta adoptada: Ruff
 
@@ -1215,13 +1203,13 @@ Por eso, incorporar análisis estático profesionaliza el flujo del equipo: la c
 pip install ruff
 ```
 
-**Ejecución básica (validación):**
+**Ejecución básica:**
 
 ```bash
 ruff check .
 ```
 
-**Corrección automática (cuando aplique):**
+**Corrección automática:**
 
 ```bash
 ruff check . --fix
@@ -1229,7 +1217,7 @@ ruff check . --fix
 
 ---
 
-### 2.4 Ejemplo aplicado al proyecto
+### 2.4 Ejemplo
 
 Código con problemas de estilo/nombre:
 
@@ -1258,7 +1246,7 @@ def create_appointment(customer_id):
 
 ### 2.5 Configuración
 
-Para asegurar consistencia entre integrantes, se adopta Ruff en `pyproject.toml`. Esto evita que cada persona ejecute reglas diferentes y convierte la configuración en un acuerdo técnico explícito dentro del repositorio.
+Para asegurar la consistencia entre los integrantes del equipo, en Rallye Motor's se adopta **Ruff** como herramienta de análisis y formateo de código, configurada a través del archivo `pyproject.toml`. Esto evita que cada persona ejecute reglas diferentes y convierte la configuración en un acuerdo técnico explícito dentro del repositorio.
 
 ```toml
 [tool.ruff]
