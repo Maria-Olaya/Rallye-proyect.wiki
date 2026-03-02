@@ -165,7 +165,7 @@ El liderazgo regional no puede sustentarse únicamente en volumen de ventas, sin
 
 ## 1.6 Dirección estratégica a largo plazo
 
-La constitución formal en 2024, junto con la expansión territorial y la estructura organizacional definida, sitúan a Rallye Motors en una etapa de crecimiento estructurado.
+La constitución formal en 2024, junto con la expansión territorial y la estructura organizacional definida, sitúan a Rallye Motor's en una etapa de crecimiento estructurado.
 
 La dirección estratégica a largo plazo se orienta hacia:
 
@@ -246,7 +246,7 @@ Desde una perspectiva analítica, estos indicadores permiten sustentar que:
 
 * La motocicleta es el eje dominante del parque automotor colombiano en términos de volumen (RUNT, 2024).
 * El mercado no depende solamente del “momento de compra”, sino de una demanda posterior inevitable y recurrente, porque la base instalada necesita servicio técnico y repuestos a lo largo del tiempo.
-* Una operación orientada a servicio técnico y repuestos (como Rallye Motors) se inserta en un mercado donde la postventa no es “opcional”, sino estructural.
+* Una operación orientada a servicio técnico y repuestos (como Rallye Motor's) se inserta en un mercado donde la postventa no es “opcional”, sino estructural.
 
 ---
 
