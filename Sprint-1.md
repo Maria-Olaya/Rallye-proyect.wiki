@@ -377,6 +377,14 @@ Usuario que compara modelos, busca información centralizada y espera acompañam
 **Segmento 4. Cliente recurrente fidelizado (postventa frecuente)**
 Usuario que ya confía en la empresa y espera consistencia: mismo estándar entre sedes, cumplimiento, claridad y comunicación oportuna.
 
+| Segmento                     | Edad estimada | Estrato predominante | Uso del vehículo    | Nivel de urgencia | Frecuencia técnica |
+|------------------------------|---------------|----------------------|---------------------|-------------------|--------------------|
+| Motociclista de trabajo     | 21–45 años    | 1–3                  | Laboral intensivo   | Muy alta          | Alta               |
+| Usuario particular          | 21–50 años    | 2–4                  | Mixto               | Media             | Media              |
+| Cliente potencial de compra | 20–40 años    | 2–4                  | Evaluativo          | Baja              | Baja               |
+| Cliente recurrente fidelizado | 30–50 años  | 2–3                  | Uso continuo        | Media-alta        | Alta               |
+
+---
 ---
 
 ### 2.3.3 Necesidades diferenciadas por segmento
@@ -412,7 +420,7 @@ Esta priorización se sustenta en que el mercado colombiano de motocicletas no e
 El cliente objetivo principal se caracteriza por ser una persona económicamente activa (trabajo formal o informal), con uso frecuente del vehículo.
 
 * Edad promedio estimada: 21–45 años.
-* Estratos predominantes: 1–3.
+* Estratos predominantes: 1–4.
 * Usuario con alta dependencia de movilidad y necesidad de continuidad operativa.
 * Cliente que valora confianza (taller formal y repuestos confiables) y rapidez (mínima inmovilización).
 * Usuario que utiliza canales móviles como primer punto de contacto (coherente con la magnitud de accesos a internet móvil reportada por MinTIC).
@@ -463,15 +471,9 @@ En síntesis, el análisis de mercado soporta que Rallye Motors opera en un ento
 
 ---
 
-## Documentos adjuntos (fuente primaria del análisis estadístico)
-
 * RUNT.(2024). Balance del Sector Tránsito y Transporte 2024 (corte: 31 de diciembre de 2024). https://www.runt.gov.co/sites/default/files/documentos/Balance%20del%20Sector%20Tr%C3%A1nsito%20y%20Transporte%202024.pdf
 
 * ANDI–Fenalco (2023). Registro de motocicletas nuevas en Colombia - Boletín Octubre 2023. https://www.andi.com.co/Home/Noticia/17559-andi-y-fenalco-en-el-mes-de-octubre-el
-
----
-
-## Fuentes web (enlace directo a la información)
 
 * MinTIC (2024). “Colombia superó los 48 millones de accesos a Internet móvil en el tercer trimestre del 2024”. https://www.mintic.gov.co/portal/inicio/Sala-de-prensa/Noticias/399983:Colombia-supero-los-48-millones-de-accesos-a-Internet-movil-en-el-tercer-trimestre-del-2024
 
