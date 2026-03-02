@@ -1005,6 +1005,7 @@ En este proyecto, el ciclo de vida del producto debe entenderse como un proceso 
 De esta manera, se demuestra comprensión completa del ciclo de vida del producto, adaptado a la naturaleza específica de una herramienta digital organizacional.
 
 ---
+---
 
 # Calidad del Software
 
