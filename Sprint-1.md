@@ -1170,7 +1170,7 @@ Esto es crítico porque las confusiones de dominio terminan convirtiéndose en:
 
 ---
 
-### 1.3 Justificación de la decisión
+### 1.3 Justificación
 
 Adoptar PEP 8 aporta valor a nivel de calidad porque estandariza el lenguaje con el que el equipo “conversa” en el repositorio. En la medida en que el sistema crece por sprints, la consistencia reduce el costo de mantenimiento: el código se vuelve más predecible, más fácil de revisar y menos propenso a interpretaciones divergentes.
 
