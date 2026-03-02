@@ -307,15 +307,15 @@ Este indicador sustenta que los canales digitales (especialmente móviles) const
 
 Ahora bien, en el sector motocicletas, la digitalización suele evidenciarse en tres niveles de madurez:
 
-* Presencia digital informativa: catálogo, fichas técnicas, ubicación, contacto.
-* Interacción digital básica: formularios, WhatsApp, solicitudes de información.
-* Estructuración digital operativa: coordinación formal del servicio, estandarización y trazabilidad (este nivel no es homogéneo en el sector).
+* **Presencia digital informativa:** catálogo, fichas técnicas, ubicación, contacto.
+* **Interacción digital básica:** formularios, WhatsApp, solicitudes de información.
+* **Estructuración digital operativa:** coordinación formal del servicio, estandarización y trazabilidad (este nivel no es homogéneo en el sector).
 
 Este marco permite analizar que muchas empresas han avanzado en “estar en internet”, pero no necesariamente en organizar procesos internos mediante herramientas digitales. Por ello, la diferenciación competitiva puede depender menos de “tener una web” y más de qué tan coherente es la relación entre:
 
-* lo que el usuario solicita,
-* lo que la empresa confirma,
-* y lo que realmente puede ejecutar en cada sede.
+* Lo que el usuario solicita,
+* Lo que la empresa confirma,
+* Lo que realmente puede ejecutar en cada sede.
 
 ---
 
@@ -353,11 +353,11 @@ El valor de usar referentes nacionales no es “copiar” funcionalidades, sino 
 
 El mercado se segmenta con base en criterios complementarios:
 
-* Geográfico: subregión de Urabá (delimitación territorial del mercado objetivo).
-* Demográfico: población económicamente activa y usuarios frecuentes del vehículo.
-* Conductual: frecuencia de mantenimiento y sensibilidad a tiempos de inmovilización.
-* Psicográfico: valoración de confianza, rapidez, claridad y seguridad en repuestos/servicio.
-* Uso del vehículo: motocicleta como herramienta de trabajo vs. uso personal mixto.
+* **Geográfico:** subregión de Urabá (delimitación territorial del mercado objetivo).
+* **Demográfico:** población económicamente activa y usuarios frecuentes del vehículo.
+* **Conductual:** frecuencia de mantenimiento y sensibilidad a tiempos de inmovilización.
+* **Psicográfico:** valoración de confianza, rapidez, claridad y seguridad en repuestos/servicio.
+* **Uso del vehículo:** motocicleta como herramienta de trabajo vs. uso personal mixto.
 
 Este enfoque multi-criterio es coherente con un mercado donde el mismo producto (motocicleta) cumple funciones distintas y, por tanto, produce expectativas distintas frente a la postventa.
 
@@ -381,10 +381,10 @@ Usuario que ya confía en la empresa y espera consistencia: mismo estándar entr
 
 ### 2.3.3 Necesidades diferenciadas por segmento
 
-* Rapidez y continuidad: predominante en el motociclista de trabajo.
-* Confianza y transparencia: dominante en usuario particular y cliente recurrente.
-* Claridad informativa: central en cliente potencial de compra.
-* Estandarización: crítica en cliente recurrente, especialmente en operación multi-sede.
+* **Rapidez y continuidad:** predominante en el motociclista de trabajo.
+* **Confianza y transparencia:** dominante en usuario particular y cliente recurrente.
+* **Claridad informativa:** central en cliente potencial de compra.
+* **Estandarización:** crítica en cliente recurrente, especialmente en operación multi-sede.
 
 Estas necesidades se fundamentan en el contexto: en un país donde las motocicletas dominan el parque automotor y existe base instalada masiva (RUNT, 2024), la postventa se convierte en el elemento que sostiene la relación con el cliente.
 
@@ -394,10 +394,10 @@ Estas necesidades se fundamentan en el contexto: en un país donde las motocicle
 
 Desde una perspectiva de priorización estratégica, el segmento con mayor criticidad operativa es el cliente recurrente de servicio técnico, debido a:
 
-* mayor frecuencia de interacción postventa,
-* mayor sensibilidad al tiempo,
-* mayor probabilidad de retorno (recurrencia),
-* mayor impacto de una experiencia organizada en la percepción de profesionalismo.
+* Mayor frecuencia de interacción postventa,
+* Mayor sensibilidad al tiempo,
+* Mayor probabilidad de retorno (recurrencia),
+* Mayor impacto de una experiencia organizada en la percepción de profesionalismo.
 
 Esta priorización se sustenta en que el mercado colombiano de motocicletas no es marginal: es mayoritario dentro del parque automotor (RUNT, 2024), y su sostenibilidad depende de la postventa.
 
@@ -411,6 +411,8 @@ Esta priorización se sustenta en que el mercado colombiano de motocicletas no e
 
 El cliente objetivo principal se caracteriza por ser una persona económicamente activa (trabajo formal o informal), con uso frecuente del vehículo.
 
+* Edad promedio estimada: 21–45 años.
+* Estratos predominantes: 1–3.
 * Usuario con alta dependencia de movilidad y necesidad de continuidad operativa.
 * Cliente que valora confianza (taller formal y repuestos confiables) y rapidez (mínima inmovilización).
 * Usuario que utiliza canales móviles como primer punto de contacto (coherente con la magnitud de accesos a internet móvil reportada por MinTIC).
@@ -423,20 +425,20 @@ Su motivación central no es únicamente “reparar”, sino reducir incertidumb
 
 En el sector, la conducta observable suele combinar:
 
-* inicio digital (consulta por web/canales móviles),
-* confirmación humana (necesidad de validación directa),
-* alta sensibilidad a tiempos de respuesta (abandono cuando no hay claridad).
+* Inicio digital (consulta por web/canales móviles),
+* Confirmación humana (necesidad de validación directa),
+* Alta sensibilidad a tiempos de respuesta (abandono cuando no hay claridad).
 
 La fricción del mercado aparece cuando el usuario no logra alinear expectativa con realidad operativa (por ejemplo, falta de claridad de disponibilidad entre sedes o ausencia de confirmación).
 
 ---
 
-### 2.4.3 Insights clave (5–8 insights)
+### 2.4.3 Insights clave 
 
-* La recurrencia postventa es estructural: la base instalada de motocicletas (RUNT, 2024) hace inevitable la demanda sostenida de mantenimiento y repuestos.
-* El mercado se sostiene por continuidad: la motocicleta como activo funcional exige minimizar inmovilización, especialmente en usuarios de estratos donde se concentra la compra (ANDI–Fenalco, 2023).
-* La competencia regional ya ofrece postventa visible: Masmotos exhibe red territorial de puntos de venta y talleres, lo cual eleva el estándar mínimo de expectativa del cliente regional (Masmotos).
-* La digitalización real es móvil: el volumen de accesos a internet móvil (MinTIC, 2024) sustenta que el primer contacto ocurre en el teléfono.
+* **La recurrencia postventa es estructural:** la base instalada de motocicletas (RUNT, 2024) hace inevitable la demanda sostenida de mantenimiento y repuestos.
+* **El mercado se sostiene por continuidad:** la motocicleta como activo funcional exige minimizar inmovilización, especialmente en usuarios de estratos donde se concentra la compra (ANDI–Fenalco, 2023).
+* **La competencia regional ya ofrece postventa visible:** Masmotos exhibe red territorial de puntos de venta y talleres, lo cual eleva el estándar mínimo de expectativa del cliente regional (Masmotos).
+* **La digitalización real es móvil:** el volumen de accesos a internet móvil (MinTIC, 2024) sustenta que el primer contacto ocurre en el teléfono.
 * La diferenciación no es “tener web”, sino la coherencia entre la comunicación digital y la capacidad operativa multi-sede.
 * La confianza se construye por claridad, no por promesas: el cliente espera evidencia de organización (sedes claras, canales definidos, información estructurada).
 * El cliente valora estandarización, porque en entornos multi-sede la experiencia inconsistente se percibe como desorden.
@@ -444,7 +446,7 @@ La fricción del mercado aparece cuando el usuario no logra alinear expectativa 
 
 ---
 
-### 2.4.4 Implicaciones estratégicas para el proyecto (sin describir funcionalidades)
+### 2.4.4 Implicaciones estratégicas para el proyecto
 
 De la evidencia sectorial y competitiva se concluye que:
 
@@ -463,16 +465,19 @@ En síntesis, el análisis de mercado soporta que Rallye Motors opera en un ento
 
 ## Documentos adjuntos (fuente primaria del análisis estadístico)
 
-* RUNT. (Balance del Sector Tránsito y Transporte 2024, corte: 31 de diciembre de 2024). Documento PDF adjunto.
-* ANDI–Fenalco. (Boletín Octubre 2023 – Registro de motocicletas nuevas en Colombia). Documento PDF adjunto.
+* RUNT.(2024). Balance del Sector Tránsito y Transporte 2024 (corte: 31 de diciembre de 2024). https://www.runt.gov.co/sites/default/files/documentos/Balance%20del%20Sector%20Tr%C3%A1nsito%20y%20Transporte%202024.pdf
+
+* ANDI–Fenalco (2023). Registro de motocicletas nuevas en Colombia - Boletín Octubre 2023. https://www.andi.com.co/Home/Noticia/17559-andi-y-fenalco-en-el-mes-de-octubre-el
 
 ---
 
 ## Fuentes web (enlace directo a la información)
 
-* MinTIC (2024). “Colombia superó los 48 millones de accesos a Internet móvil en el tercer trimestre del 2024”.
-* Masmotos. “Tiendas Masmotos / puntos de venta y talleres (incluye repuestos y técnico; sedes en Urabá)”.
-* Monterrey Motos. Sección de servicios (referente sectorial nacional).
+* MinTIC (2024). “Colombia superó los 48 millones de accesos a Internet móvil en el tercer trimestre del 2024”. https://www.mintic.gov.co/portal/inicio/Sala-de-prensa/Noticias/399983:Colombia-supero-los-48-millones-de-accesos-a-Internet-movil-en-el-tercer-trimestre-del-2024
+
+* Masmotos. “Tiendas Masmotos / puntos de venta y talleres (incluye repuestos y técnico; sedes en Urabá)”. https://masmotos.co/
+
+* Monterrey Motos. Sección de servicios (referente sectorial nacional). https://monterreymotos.com/?srsltid=AfmBOorel7UG_vEyCtk_RSb6M7DFAIDXhpeTuzHd1HlsvWnVeId6jPGy
 
 ---
 
