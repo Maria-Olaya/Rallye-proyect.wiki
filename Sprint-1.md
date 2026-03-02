@@ -1036,7 +1036,7 @@ A continuación, se detallan las reglas de nombramiento que implementaremos en R
 
 En Rallye Motor's, las **variables** y **funciones** seguirán `snake_case`, donde los nombres deben escribirse en minúscula y las palabras separadas por guion bajo (_). Este estilo es el que Python utiliza de forma predominante para representar datos y acciones. Esto crea un patrón de lectura inmediato: cuando se ve `create_appointment()` se entiende que es una acción del sistema; cuando se ve `available_slots`, se reconoce que es un dato del estado o del cálculo.
 
-**Ejemplos aplicados a Rallye Motors:**
+**Ejemplos:**
 
 ```python
 customer_name = "Juan Pérez"
