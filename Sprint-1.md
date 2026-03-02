@@ -1106,7 +1106,7 @@ En proyectos colaborativos, esta consistencia no solo mejora estética: reduce f
 
 ---
 
-#### * Paquetes / carpetas → `snake_case/`
+#### Paquetes / carpetas → `snake_case/`
 
 Las carpetas y paquetes seguirán `snake_case/` para mantener orden modular y alinear la estructura del repositorio con el dominio. Este enfoque permite que cada módulo crezca con independencia sin que el repositorio se vuelva difícil de mantener.
 
@@ -1121,7 +1121,7 @@ Al estar alineado con el dominio, este orden mejora trazabilidad: facilita ubica
 
 ---
 
-####  * Elementos internos o de uso privado → prefijo `_`
+#### Elementos internos o de uso privado → prefijo `_`
 
 En la práctica del equipo, se marcarán elementos internos con `_` cuando correspondan a funciones o atributos que no deberían consumirse fuera del módulo o clase. Este criterio apoya encapsulación y reduce acoplamiento: otros módulos no deberían depender de detalles internos que podrían cambiar.
 
