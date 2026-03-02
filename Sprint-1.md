@@ -471,7 +471,6 @@ En síntesis, el análisis de mercado soporta que Rallye Motor's opera en un ent
 * Monterrey Motos. Sección de servicios (referente sectorial nacional). https://monterreymotos.com/?srsltid=AfmBOorel7UG_vEyCtk_RSb6M7DFAIDXhpeTuzHd1HlsvWnVeId6jPGy
 
 ---
-# comen
 
 # SECCIÓN 3. PRODUCTO O SERVICIO 
 
