@@ -1003,6 +1003,7 @@ En este proyecto, el ciclo de vida del producto debe entenderse como un proceso 
 5. Posible evolución futura (si la empresa lo decide).
 
 De esta manera, se demuestra comprensión completa del ciclo de vida del producto, adaptado a la naturaleza específica de una herramienta digital organizacional.
+
 ---
 
 # Calidad del Software
