@@ -646,6 +646,8 @@ Este módulo articula tres componentes:
 - Conversión de consultas en información estratégica.
 
 El módulo comercial convierte el interés del cliente en datos estructurados que respaldan decisiones empresariales.
+
+
 ---
 ### 3.1.6 MÓDULO 4. Panel administrativo interno
 
@@ -661,6 +663,8 @@ El sistema incorpora un panel exclusivo para el administrador del local, con fun
 
 Este módulo fortalece la coordinación interna y reduce dependencia de mecanismos manuales.
 
+
+---
 ### 3.1.7 Respuesta directa a los criterios evaluativos
 
 #### ¿Se destacan los beneficios clave para el cliente?
@@ -687,6 +691,8 @@ Sí, porque cada funcionalidad responde directamente a una fricción identificad
 | Desorganización de agenda | Horarios disponibles reales | Eficiencia |
 | Pérdida de seguimiento | Registro en base de datos | Trazabilidad |
 
+
+---
 ## 3.2 Propuesta de Valor
 
 ### 3.2.1 Fundamentación estratégica de la comparación
@@ -717,6 +723,9 @@ Estas empresas comparten el mismo esquema funcional:
 - Presencia digital básica.
 
 Es decir, comparten el mismo modelo de negocio operativo local, lo que las convierte en competencia estructural directa.
+
+
+---
 
 ### 3.2.2 Análisis individual detallado de cada empresa
 
@@ -838,6 +847,8 @@ Rallye motor’s integra:
 
 No es solo un portal de ventas; es una herramienta organizacional.
 
+
+---
 ### 3.2.3 Construcción de la propuesta de valor única
 
 A partir del análisis anterior, la propuesta de valor de Rallye motor’s puede definirse como:
@@ -853,6 +864,9 @@ La diferenciación estratégica se basa en:
 - Coordinación administrativa.
 - Profesionalización del flujo operativo.
 
+
+---
+
 ### 3.2.4 Cuadro comparativo resumen
 
 | Criterio | Multimotos Bike | Súper Motocicletas del Golfo | Motodiversa | Rallye motor’s |
@@ -867,6 +881,8 @@ La diferenciación estratégica se basa en:
 | Registro estadístico de consultas | No | No | No | Sí |
 | Panel administrativo interno | No | No | No | Sí |
 
+
+---
 ## 3.3 Ciclo de Vida del Producto / Servicio
 
 ### 3.3.1 Significado del ciclo de vida en este proyecto
@@ -884,6 +900,7 @@ Por eso, el ciclo de vida en este proyecto no se analiza desde las ventas o el p
 - Evoluciona con el tiempo.
 
 Es decir, el ciclo de vida aquí es organizacional y operativo, no comercial.
+
 
 ---
 
@@ -909,6 +926,7 @@ No se está desarrollando para conectarla directamente con las plataformas inter
 
 Esa posible integración sería una decisión futura de la empresa, pero no hace parte del proyecto actual.
 
+
 ---
 
 ### 3.3.3 Validación operativa sin integración con plataformas internas
@@ -926,6 +944,7 @@ La prueba del sistema se realizará mediante su uso en el entorno operativo real
 - Se construya progresivamente un historial técnico y comercial dentro de la nueva base de datos del sistema.
 
 De esta manera, la plataforma puede implementarse y evaluarse en condiciones reales de funcionamiento sin necesidad de integrarse estructuralmente con otros sistemas de la organización.
+
 
 ---
 
@@ -945,6 +964,7 @@ Esta fase es clave porque el sistema deja de ser una herramienta en prueba y emp
 
 Aquí pueden aparecer ajustes menores, mejoras de experiencia o pequeños cambios operativos.
 
+
 ---
 
 ### 3.3.5 Fase de adopción organizacional
@@ -959,6 +979,7 @@ En esta etapa:
 - El resumen comercial comienza a utilizarse para tomar decisiones.
 
 Aquí la aplicación deja de ser “nueva” y empieza a ser parte del proceso normal de la empresa.
+
 
 ---
 
@@ -983,6 +1004,7 @@ El valor del sistema en esta etapa no está solo en agendar citas, sino en la in
 
 La madurez no depende de que el sistema esté integrado con contabilidad o inventario. Depende de que sea utilizado de forma constante y organizada.
 
+
 ---
 
 ### 3.3.7 Evolución futura (fuera del alcance actual)
@@ -1003,6 +1025,7 @@ El equipo desarrollador entrega la plataforma web funcional como sistema indepen
 
 La decisión de integrarla con otros sistemas internos correspondería exclusivamente a la empresa en una etapa posterior.
 
+
 ---
 
 ### 3.3.8 Conclusión del ciclo de vida en este proyecto
@@ -1016,6 +1039,10 @@ En este proyecto, el ciclo de vida del producto debe entenderse como un proceso 
 5. Posible evolución futura (si la empresa lo decide).
 
 De esta manera, se demuestra comprensión completa del ciclo de vida del producto, adaptado a la naturaleza específica de una herramienta digital organizacional.
+
+
+---
+
 
 ---
 
