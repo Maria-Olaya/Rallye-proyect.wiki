@@ -473,7 +473,206 @@ En síntesis, el análisis de mercado soporta que Rallye Motor's opera en un ent
 ---
 # comen
 
+# SECCIÓN 3. DESCRIPCIÓN DEL PRODUCTO / SERVICIO Y PROPUESTA DE VALOR
 
+## 3.1 Descripción del Producto / Servicio
+
+### 3.1.1 Naturaleza estratégica del sistema
+
+La solución desarrollada para Rallye motor’s consiste en una plataforma web de gestión operativa y comercial diseñada para estructurar digitalmente los procesos asociados a la venta de motocicletas, la consulta de repuestos y la gestión del servicio técnico en un entorno multi-sede.
+
+No se trata de una página institucional informativa ni de una vitrina estática de productos. La plataforma constituye un sistema de soporte organizacional cuyo propósito es formalizar, registrar y respaldar digitalmente flujos que tradicionalmente han sido gestionados mediante llamadas telefónicas, conversaciones por mensajería instantánea o coordinación presencial sin trazabilidad estructurada.
+
+El sistema articula dos dimensiones fundamentales:
+
+1. Dimensión externa (cliente): mejora la experiencia, reduce fricción y genera respaldo formal.
+2. Dimensión interna (administrativa): organiza la operación del taller y consolida información estratégica para la toma de decisiones.
+
+Su propósito no es reemplazar la atención presencial del taller, sino respaldarla digitalmente antes y después del servicio, garantizando coherencia operativa y formalización documental.
+
+### 3.1.2 Estructura funcional organizada por módulos
+
+La plataforma puede comprenderse a partir de cuatro módulos estratégicos integrados:
+
+1. Módulo territorial y de información institucional.
+2. Módulo de servicio técnico (núcleo operativo).
+3. Módulo comercial (catálogo, cotización y repuestos).
+4. Módulo administrativo interno (panel del local).
+
+Cada uno responde a necesidades específicas del negocio.
+
+### 3.1.3 MÓDULO 1. Gestión territorial e información institucional
+
+Este módulo permite visualizar las sedes donde opera Rallye motor’s mediante un mapa interactivo con delimitación de ciudades y marcadores por local.
+
+El usuario puede consultar:
+
+- Dirección del local.
+- Información de contacto.
+- Servicios disponibles.
+- Información descriptiva actualizable desde el panel administrativo.
+
+#### Problemas que resuelve
+
+- Información dispersa en diferentes canales.
+- Confusión sobre cobertura territorial.
+- Datos desactualizados en directorios externos.
+- Dependencia de consultas manuales para datos básicos.
+
+#### Beneficios clave para el cliente
+
+- Claridad inmediata sobre dónde opera la empresa.
+- Identificación del punto de atención más adecuado.
+- Seguridad institucional al visualizar presencia física organizada.
+
+#### Beneficios clave para la empresa
+
+- Unificación de información pública.
+- Reducción de consultas repetitivas.
+- Imagen profesional coherente en todas las sedes.
+- Control directo sobre actualización de datos.
+
+Este módulo no es decorativo: consolida el modelo multi-sede y evita fragmentación informativa.
+
+### 3.1.4 MÓDULO 2. Gestión integral del servicio técnico (núcleo estructural)
+
+Este es el módulo central de la plataforma y el eje del valor estratégico del sistema.
+
+El flujo contempla:
+
+- Registro estructurado del cliente.
+- Registro técnico de la motocicleta.
+- Selección de categoría de servicio.
+- Visualización de horarios disponibles reales.
+- Confirmación automática por correo.
+- Cancelación controlada hasta un día antes.
+- Visualización interna de agenda por parte del administrador.
+- Registro posterior del diagnóstico.
+- Generación de radicado único al finalizar el servicio.
+- Generación y envío de diagnóstico en PDF.
+
+#### Aclaración fundamental sobre el radicado
+
+Existen dos tipos de radicado en el sistema:
+
+1. Radicado de cotización (módulo comercial).
+2. Radicado de servicio técnico (cuando el administrador registra el diagnóstico).
+
+El radicado se genera únicamente después de que el servicio ha sido realizado y el administrador registra el diagnóstico en el sistema.
+
+El radicado cumple funciones estratégicas:
+
+- Identificador único del servicio realizado.
+- Asociación formal entre cliente, motocicleta y diagnóstico.
+- Evidencia documental ante reclamaciones.
+- Construcción de historial técnico.
+- Base de datos estructurada para análisis de fallas recurrentes.
+- Protección reputacional del taller.
+
+#### Problemas que resuelve este módulo
+
+- Agendamientos informales y desorganizados.
+- Doble asignación de horarios.
+- Falta de confirmación estructurada.
+- Ausencia de respaldo documental del trabajo realizado.
+- Dificultad para reconstruir intervenciones anteriores.
+
+#### Beneficios clave para el cliente
+
+- Seguridad en disponibilidad real.
+- Confirmación formal de la cita.
+- Evidencia técnica documentada.
+- Mayor confianza en el profesionalismo del taller.
+- Reducción de incertidumbre en procesos postventa.
+
+#### Beneficios clave para la empresa
+
+- Organización clara de agenda.
+- Disminución de errores operativos.
+- Protección ante conflictos.
+- Consolidación de historial técnico.
+- Mejora en estándares de servicio.
+- Profesionalización institucional.
+
+Este módulo transforma el servicio técnico de una práctica informal a un proceso estructurado y trazable.
+
+### 3.1.5 MÓDULO 3. Gestión comercial (catálogo, cotización y repuestos)
+
+Este módulo articula tres componentes:
+
+- Catálogo dinámico de motocicletas.
+- Filtros por referencia, cilindraje y tipo.
+- Cotización estructurada con desglose.
+- Generación de radicado de cotización para posterior uso al redirigir al wpp.
+- Consulta guiada de repuestos.
+- Registro automático de interés comercial.
+- Visualización de disponibilidad por sede.
+- Resumen comercial interno.
+
+#### Problemas que resuelve
+
+- Cotizaciones informales sin seguimiento.
+- Pérdida de oportunidades comerciales.
+- Respuestas ambiguas sobre repuestos.
+- Falta de datos estructurados sobre demanda.
+
+#### Beneficios clave para el cliente
+
+- Transparencia en precios y desglose.
+- Información técnica clara.
+- Identificador formal de cotización.
+- Seguridad en compatibilidad de repuestos.
+- Continuidad fluida hacia el canal comercial.
+
+#### Beneficios clave para la empresa
+
+- Registro cuantificable de interés.
+- Identificación de modelos más consultados.
+- Análisis de demanda por sede.
+- Soporte para planeación comercial.
+- Conversión de consultas en información estratégica.
+
+El módulo comercial convierte el interés del cliente en datos estructurados que respaldan decisiones empresariales.
+
+### 3.1.6 MÓDULO 4. Panel administrativo interno
+
+El sistema incorpora un panel exclusivo para el administrador del local, con funciones como:
+
+- Inicio de sesión controlado.
+- Gestión de información del local.
+- Visualización de agenda de servicios técnicos.
+- Registro del diagnóstico.
+- Generación y envío de radicados.
+- Visualización de resumen comercial gráfico.
+- Recepción de notificaciones de cancelación.
+
+Este módulo fortalece la coordinación interna y reduce dependencia de mecanismos manuales.
+
+### 3.1.7 Respuesta directa a los criterios evaluativos
+
+#### ¿Se destacan los beneficios clave para el cliente?
+
+Sí. Se destacan de forma explícita:
+
+- Organización y disponibilidad real en agenda.
+- Confirmación formal por correo.
+- Transparencia en cotización.
+- Consulta estructurada de repuestos.
+- Evidencia documental del servicio.
+- Reducción de incertidumbre.
+- Mayor confianza en el taller.
+
+#### ¿Se muestra cómo el producto resuelve el problema del cliente?
+
+Sí, porque cada funcionalidad responde directamente a una fricción identificada:
+
+| Problema Identificado | Mecanismo del Sistema | Resultado |
+|----------------------|----------------------|-----------|
+| Información dispersa | Centralización en plataforma | Claridad |
+| Dependencia de WhatsApp | Flujos estructurados | Orden |
+| Falta de respaldo técnico | Diagnóstico + radicado + PDF | Confianza |
+| Desorganización de agenda | Horarios disponibles reales | Eficiencia |
+| Pérdida de seguimiento | Registro en base de datos | Trazabilidad |
 ---
 
 # Calidad del Software
