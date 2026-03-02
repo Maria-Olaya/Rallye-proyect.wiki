@@ -491,6 +491,7 @@ El sistema articula dos dimensiones fundamentales:
 
 Su propósito no es reemplazar la atención presencial del taller, sino respaldarla digitalmente antes y después del servicio, garantizando coherencia operativa y formalización documental.
 
+
 ---
 
 ### 3.1.2 Estructura funcional organizada por módulos
@@ -503,6 +504,7 @@ La plataforma puede comprenderse a partir de cuatro módulos estratégicos integ
 4. Módulo administrativo interno (panel del local).
 
 Cada uno responde a necesidades específicas del negocio.
+
 
 ---
 
@@ -538,6 +540,7 @@ El usuario puede consultar:
 - Control directo sobre actualización de datos.
 
 Este módulo no es decorativo: consolida el modelo multi-sede y evita fragmentación informativa.
+
 
 ---
 
@@ -603,6 +606,7 @@ El radicado cumple funciones estratégicas:
 
 Este módulo transforma el servicio técnico de una práctica informal a un proceso estructurado y trazable.
 
+
 ---
 
 ### 3.1.5 MÓDULO 3. Gestión comercial (catálogo, cotización y repuestos)
@@ -642,7 +646,7 @@ Este módulo articula tres componentes:
 - Conversión de consultas en información estratégica.
 
 El módulo comercial convierte el interés del cliente en datos estructurados que respaldan decisiones empresariales.
-
+---
 ### 3.1.6 MÓDULO 4. Panel administrativo interno
 
 El sistema incorpora un panel exclusivo para el administrador del local, con funciones como:
