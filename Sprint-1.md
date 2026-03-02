@@ -1297,7 +1297,7 @@ Flujo de trabajo:
 
 ### 3.1.2 Estructura adoptada en Rallye Motor's
 
-* Rama principal: `main` (versión estable del MVP). No se realizan cambios directos sobre ella.
+* Rama principal: `main` . No se realizan cambios directos sobre ella.
 
 Ramas por funcionalidad:
 
