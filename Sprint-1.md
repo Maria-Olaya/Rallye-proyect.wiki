@@ -853,6 +853,156 @@ La diferenciación estratégica se basa en:
 | Cotización con radicado | No estructurado | No | Parcial | Sí |
 | Registro estadístico de consultas | No | No | No | Sí |
 | Panel administrativo interno | No | No | No | Sí |
+
+## 3.3 Ciclo de Vida del Producto / Servicio
+
+### 3.3.1 Significado del ciclo de vida en este proyecto
+
+Cuando se habla de “ciclo de vida del producto”, normalmente se piensa en un producto que se lanza al mercado, crece en ventas, llega a un punto máximo y luego disminuye.
+
+Sin embargo, en este caso la plataforma web de Rallye Motors no es un producto comercial que se venda al mercado. Es una herramienta digital que la empresa va a usar para organizar sus procesos internos.
+
+Por eso, el ciclo de vida en este proyecto no se analiza desde las ventas o el posicionamiento comercial, sino desde cómo el sistema:
+
+- Se desarrolla.
+- Se implementa.
+- Se empieza a usar.
+- Se consolida dentro de la empresa.
+- Evoluciona con el tiempo.
+
+Es decir, el ciclo de vida aquí es organizacional y operativo, no comercial.
+
+---
+
+### 3.3.2 Fase actual: desarrollo y validación con el Product Owner
+
+Actualmente la aplicación web se encuentra en fase de desarrollo.
+
+Esto significa que:
+
+- Se están construyendo los módulos.
+- Se están probando las funcionalidades.
+- Se están haciendo ajustes.
+- Se están corrigiendo detalles.
+- Se está validando todo con el Product Owner.
+
+En esta etapa la plataforma funciona con su propia base de datos, creada específicamente para el proyecto.
+
+Es importante dejar claro que:
+
+El alcance ya fue definido con la empresa.  
+La plataforma se desarrolla como un sistema independiente de gestión.  
+No se está desarrollando para conectarla directamente con las plataformas internas actuales de la empresa (como inventarios físicos, contabilidad o sistemas administrativos previos).
+
+Esa posible integración sería una decisión futura de la empresa, pero no hace parte del proyecto actual.
+
+---
+
+### 3.3.3 Validación operativa sin integración con plataformas internas
+
+La plataforma será diseñada para operar como un sistema autónomo de gestión. Esto significa que contará con una base de datos propia y con módulos funcionales capaces de gestionar de manera independiente los procesos de agendamiento, registro de diagnósticos, generación de radicados y emisión de respaldos en formato PDF.
+
+En consecuencia, su validación no depende de la conexión con plataformas internas preexistentes de la empresa, tales como sistemas contables, inventarios físicos o herramientas administrativas anteriores.
+
+La prueba del sistema se realizará mediante su uso en el entorno operativo real. Esto implica que:
+
+- Los clientes puedan agendar servicios técnicos a través de la plataforma.
+- El administrador registre diagnósticos posteriores a la prestación del servicio.
+- Se generen radicados únicos asociados a cada intervención.
+- Se envíen documentos en formato PDF como respaldo formal al cliente.
+- Se construya progresivamente un historial técnico y comercial dentro de la nueva base de datos del sistema.
+
+De esta manera, la plataforma puede implementarse y evaluarse en condiciones reales de funcionamiento sin necesidad de integrarse estructuralmente con otros sistemas de la organización.
+
+---
+
+### 3.3.4 Fase de implementación
+
+Una vez el desarrollo esté finalizado, la plataforma pasa a una fase de implementación.
+
+En esta etapa:
+
+- El administrador comienza a utilizar el panel.
+- Se usa la agenda digital.
+- Se registran diagnósticos después de cada servicio técnico.
+- Se generan radicados como respaldo formal.
+- Se envían diagnósticos en PDF a los clientes.
+
+Esta fase es clave porque el sistema deja de ser una herramienta en prueba y empieza a formar parte del trabajo real del taller.
+
+Aquí pueden aparecer ajustes menores, mejoras de experiencia o pequeños cambios operativos.
+
+---
+
+### 3.3.5 Fase de adopción organizacional
+
+Un sistema digital no tiene éxito solo porque esté bien programado. Tiene éxito cuando la empresa lo usa de manera constante.
+
+En esta etapa:
+
+- El administrador registra todos los diagnósticos en el sistema.
+- El radicado se convierte en respaldo oficial del servicio.
+- La agenda digital reemplaza coordinaciones informales.
+- El resumen comercial comienza a utilizarse para tomar decisiones.
+
+Aquí la aplicación deja de ser “nueva” y empieza a ser parte del proceso normal de la empresa.
+
+---
+
+### 3.3.6 Fase de consolidación o madurez
+
+Si el sistema se usa correctamente durante el tiempo, entra en una etapa de madurez.
+
+En esta fase:
+
+- La plataforma funciona de manera estable.
+- No requiere cambios estructurales frecuentes.
+- Se ha acumulado historial técnico.
+- Se han acumulado datos comerciales.
+- La empresa puede analizar información real.
+
+El valor del sistema en esta etapa no está solo en agendar citas, sino en la información que se ha construido con el tiempo:
+
+- Tipos de servicios más frecuentes.
+- Modelos más cotizados.
+- Fallas recurrentes.
+- Sedes con mayor demanda.
+
+La madurez no depende de que el sistema esté integrado con contabilidad o inventario. Depende de que sea utilizado de forma constante y organizada.
+
+---
+
+### 3.3.7 Evolución futura (fuera del alcance actual)
+
+Académicamente es correcto reconocer que, en una etapa futura, la empresa podría decidir ampliar el uso del sistema e integrarlo con:
+
+- Inventarios físicos.
+- Facturación.
+- Contabilidad.
+- CRM.
+- Reportes financieros automáticos.
+
+Sin embargo, esto no hace parte del proyecto actual.
+
+El alcance ya fue definido claramente:
+
+El equipo desarrollador entrega la plataforma web funcional como sistema independiente de gestión operativa y comercial.
+
+La decisión de integrarla con otros sistemas internos correspondería exclusivamente a la empresa en una etapa posterior.
+
+---
+
+### 3.3.8 Conclusión del ciclo de vida en este proyecto
+
+En este proyecto, el ciclo de vida del producto debe entenderse como un proceso progresivo:
+
+1. Desarrollo y validación.
+2. Implementación operativa.
+3. Adopción organizacional.
+4. Consolidación y madurez.
+5. Posible evolución futura (si la empresa lo decide).
+
+De esta manera, se demuestra comprensión completa del ciclo de vida del producto, adaptado a la naturaleza específica de una herramienta digital organizacional.
 ---
 
 # Calidad del Software
