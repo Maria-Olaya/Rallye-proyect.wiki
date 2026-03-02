@@ -1,7 +1,7 @@
 
 # SECCIÓN 1. DESCRIPCIÓN DEL NEGOCIO
 
-## 1.1 Caracterización general de Rallye Motors
+## 1.1 Caracterización general de Rallye Motor's
 
 ### 1.1.1 Naturaleza del negocio y constitución formal
 
