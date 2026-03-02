@@ -240,8 +240,6 @@ Puedes copiar y pegar directamente en tu Wiki.
 
 ## 2.1 Investigación de mercado
 
----
-
 ### 2.1.1 Contexto estructural del sector motocicletas en Colombia
 
 El mercado de motocicletas en Colombia presenta una relevancia estructural dentro del sistema nacional de movilidad y del parque automotor. De acuerdo con el **Registro Único Nacional de Tránsito (RUNT)**, el parque automotor registrado asciende a 19.972.482 unidades, y las motocicletas representan el 62%, es decir, 12.417.740 motocicletas registradas (RUNT, *Balance del Sector Tránsito y Transporte*, corte 31-dic-2024).
