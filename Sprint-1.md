@@ -489,6 +489,8 @@ El sistema articula dos dimensiones fundamentales:
 
 Su propósito no es reemplazar la atención presencial del taller, sino respaldarla digitalmente antes y después del servicio, garantizando coherencia operativa y formalización documental.
 
+---
+
 ### 3.1.2 Estructura funcional organizada por módulos
 
 La plataforma puede comprenderse a partir de cuatro módulos estratégicos integrados:
