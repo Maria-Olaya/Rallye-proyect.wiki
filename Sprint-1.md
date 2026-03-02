@@ -246,13 +246,11 @@ El mercado de motocicletas en Colombia presenta una relevancia estructural dentr
 
 Este dato no es únicamente descriptivo: evidencia una **base instalada masiva** que sostiene, por definición, un mercado postventa continuo. En la lógica sectorial, la venta de motocicletas no constituye el final del ciclo económico, sino el inicio de un ciclo prolongado de consumo asociado a:
 
-* mantenimiento preventivo (revisiones periódicas),
-* mantenimiento correctivo (reparaciones por desgaste/uso),
-* repuestos y accesorios (rotación sostenida por uso intensivo).
+* Mantenimiento preventivo (revisiones periódicas),
+* Mantenimiento correctivo (reparaciones por desgaste/uso),
+* Repuestos y accesorios (rotación sostenida por uso intensivo).
 
-En el mismo reporte del RUNT se registra que en 2024 hubo 1.037.067 matrículas iniciales (todas las clases) y que frente a 2023 estas matrículas aumentaron 17,2% (RUNT, 2024).
-
-Adicionalmente, al desagregar por clase, se evidencia que las motocicletas concentraron 816.513 matrículas iniciales en 2024, ubicándose como la clase con mayor volumen dentro del sistema (RUNT, 2024).
+En el mismo reporte del RUNT se registra que en 2024 hubo 1.037.067 matrículas iniciales (todas las clases) y que frente a 2023 estas matrículas aumentaron 17,2% . Adicionalmente, al desagregar por clase, se evidencia que las motocicletas concentraron 816.513 matrículas iniciales en 2024, ubicándose como la clase con mayor volumen dentro del sistema (RUNT, 2024).
 
 Desde una perspectiva analítica, estos indicadores permiten sustentar que:
 
@@ -271,10 +269,6 @@ Este hallazgo tiene un valor interpretativo para el análisis de mercado por dos
 * La motocicleta se asocia, con alta frecuencia, a movilidad esencial y a condiciones de costo/eficiencia (no solo a consumo aspiracional).
 * En estos segmentos, el costo del mantenimiento y el acceso a repuestos no son elementos secundarios, sino parte del cálculo cotidiano de sostenibilidad del vehículo.
 
-En coherencia con lo anterior, el Boletín ANDI–Fenalco reporta que entre enero y octubre de 2023 se registraron 564.205 motocicletas nuevas en Colombia (ANDI–Fenalco, 2023).
-
-Aunque el documento corresponde a 2023, su aporte analítico no depende de “la cifra aislada”, sino de la evidencia de que el mercado se mantiene activo y que el sector realiza seguimiento estadístico periódico, lo cual permite estructurar un análisis con rigor documental.
-
 De esta manera, la motocicleta puede conceptualizarse como un bien con **alto impacto económico individual**: su indisponibilidad afecta la movilidad diaria y, en muchos casos, la capacidad de trabajo. En consecuencia, la demanda de servicio técnico se vincula no solo al “buen estado del vehículo”, sino a la **continuidad funcional del usuario**.
 
 ---
@@ -283,10 +277,10 @@ De esta manera, la motocicleta puede conceptualizarse como un bien con **alto im
 
 El mercado de Rallye Motors se delimita a la subregión de Urabá, donde la dinámica territorial incrementa la relevancia de la motocicleta como medio de movilidad. En contextos regionales con conectividad intermunicipal frecuente y desplazamientos cotidianos, el uso de motocicleta tiende a intensificarse, lo cual incrementa:
 
-* frecuencia de mantenimiento,
-* desgaste de componentes,
-* rotación de repuestos,
-* sensibilidad a tiempos de inmovilización.
+* Frecuencia de mantenimiento,
+* Desgaste de componentes,
+* Rotación de repuestos,
+* Sensibilidad a tiempos de inmovilización.
 
 Este análisis regional no se plantea como una generalización sin evidencia operativa: se articula con un elemento verificable del entorno competitivo. En Urabá existe oferta formal de actores que integran venta, repuestos y servicio técnico.
 
@@ -331,9 +325,9 @@ En el entorno regional, **Masmotos** representa un actor con digitalización vis
 
 La existencia de este tipo de oferta implica que el cliente regional ya interactúa con organizaciones que:
 
-* comunican su cobertura,
-* canalizan solicitudes mediante medios digitales,
-* integran al menos parcialmente la oferta postventa dentro del entorno web.
+* Comunican su cobertura,
+* Canalizan solicitudes mediante medios digitales,
+* Integran al menos parcialmente la oferta postventa dentro del entorno web.
 
 En términos analíticos, esto significa que la competencia ya estableció un piso mínimo de expectativa: el cliente espera poder ubicar sedes, encontrar información y realizar contacto con rapidez.
 
@@ -345,9 +339,9 @@ A nivel nacional, empresas como **Monterrey Motos** funcionan como referente de 
 
 El valor de usar referentes nacionales no es “copiar” funcionalidades, sino sustentar que el sector se mueve hacia modelos híbridos donde el cliente espera:
 
-* información clara,
-* canales de contacto directos,
-* y un puente entre catálogo y servicio.
+* Información clara,
+* Canales de contacto directos,
+* Un puente entre catálogo y servicio.
 
 ---
 
