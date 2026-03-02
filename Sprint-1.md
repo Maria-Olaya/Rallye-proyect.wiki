@@ -473,7 +473,7 @@ En síntesis, el análisis de mercado soporta que Rallye Motor's opera en un ent
 ---
 # comen
 
-# SECCIÓN 3. DESCRIPCIÓN DEL PRODUCTO / SERVICIO Y PROPUESTA DE VALOR
+# SECCIÓN 3. PRODUCTO O SERVICIO 
 
 ## 3.1 Descripción del Producto / Servicio
 
