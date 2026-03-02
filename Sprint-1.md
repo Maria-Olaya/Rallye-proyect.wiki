@@ -452,7 +452,7 @@ De la evidencia sectorial y competitiva se concluye que:
 * En Urabá existe competencia con oferta integrada de repuestos y servicio técnico (Masmotos), por lo cual el proyecto debe sostenerse en argumentos de organización, consistencia y estandarización, más que en la simple existencia del servicio.
 * La conectividad móvil masiva (MinTIC, 2024) legitima la necesidad de interacción digital real.
 
-En síntesis, el análisis de mercado soporta que Rallye Motors opera en un entorno donde la demanda postventa es estructural, la competencia regional ya eleva expectativas mínimas y la digitalización móvil es un componente objetivo del comportamiento del usuario.
+En síntesis, el análisis de mercado soporta que Rallye Motor's opera en un entorno donde la demanda postventa es estructural, la competencia regional ya eleva expectativas mínimas y la digitalización móvil es un componente objetivo del comportamiento del usuario.
 
 ---
 
