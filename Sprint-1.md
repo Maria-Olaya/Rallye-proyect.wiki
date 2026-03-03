@@ -63,6 +63,8 @@ HUMANAS      ADQUISICIÓN         │          │           │
 ```
 
 ---
+![organigrama](https://github.com/user-attachments/assets/a1ecef05-14a4-484a-8b0e-c84249b5d10e)
+
 
 ### 1.2.3 Análisis organizacional
 
