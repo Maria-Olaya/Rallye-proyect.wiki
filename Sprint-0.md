@@ -373,16 +373,15 @@ Este módulo tiene un enfoque **administrativo, informativo y de control**, y no
 
 #### 2.2 Requisitos No Funcionales
 
-| ID | Requisito | Descripción |
-|----|----------|-------------|
-| RNF-01 | Usabilidad | **El sistema debe** ofrecer una interfaz clara, intuitiva y coherente para los diferentes tipos de usuario, permitiendo completar los procesos principales sin necesidad de capacitación previa. |
-| RNF-02 | Rendimiento | **El sistema debe** responder a las acciones del usuario en tiempos adecuados, garantizando una experiencia fluida durante la navegación y el uso de las funcionalidades principales. |
-| RNF-03 | Disponibilidad | **El sistema debe** estar disponible de forma continua para la interacción de los usuarios, permitiendo el acceso a la información y funcionalidades en cualquier momento. |
-| RNF-04 | Seguridad | **El sistema debe** garantizar el acceso seguro a las funcionalidades según el rol del usuario y proteger la información registrada. |
-| RNF-05 | Escalabilidad | **El sistema debe** permitir el crecimiento progresivo de la información gestionada sin requerir cambios estructurales significativos en su diseño. |
-| RNF-06 | Mantenibilidad | **El sistema debe** ser fácil de mantener y evolucionar, permitiendo la corrección de errores y la incorporación de mejoras sin afectar la operación general. |
-| RNF-07 | Compatibilidad | **El sistema debe** ser accesible desde los principales navegadores web modernos y dispositivos comunes, sin requerir la instalación de software adicional. |
-
+| ID | Requisito | Descripción | Tareas |
+|----|----------|-------------|--------|
+| RNF-01 | Usabilidad | **El sistema debe** ofrecer una interfaz clara, intuitiva y coherente para los diferentes tipos de usuario, permitiendo completar los procesos principales sin necesidad de capacitación previa. | • Diseñar interfaz con principios de diseño centrado en el usuario<br>• Mantener coherencia visual en formularios y botones<br>• Implementar validaciones claras con mensajes comprensibles<br>• Diseñar flujos simples para procesos críticos (agendar, cancelar, cotizar)<br>• Realizar pruebas de usabilidad básicas con usuarios de prueba |
+| RNF-02 | Rendimiento | **El sistema debe** responder a las acciones del usuario en tiempos adecuados, garantizando una experiencia fluida durante la navegación y el uso de las funcionalidades principales. | • Optimizar consultas a base de datos<br>• Implementar índices en campos frecuentes (placa, fecha, modelo)<br>• Optimizar carga de imágenes del catálogo<br>• Medir tiempos de respuesta en funcionalidades críticas<br>• Configurar compresión y caché en el servidor |
+| RNF-03 | Disponibilidad | **El sistema debe** estar disponible de forma continua para la interacción de los usuarios, permitiendo el acceso a la información y funcionalidades en cualquier momento. | • Implementar despliegue en servidor confiable (cloud o hosting estable)<br>• Configurar monitoreo básico del servicio<br>• Implementar manejo de errores y mensajes de indisponibilidad controlados<br>• Realizar copias de seguridad periódicas de la base de datos<br>• Documentar procedimiento de recuperación ante fallos |
+| RNF-04 | Seguridad | **El sistema debe** garantizar el acceso seguro a las funcionalidades según el rol del usuario y proteger la información registrada. | • Implementar autenticación para administradores<br>• Configurar control de acceso basado en roles<br>• Encriptar contraseñas almacenadas<br>• Validar entradas del usuario para prevenir inyecciones<br>• Configurar uso de HTTPS en el despliegue |
+| RNF-05 | Escalabilidad | **El sistema debe** permitir el crecimiento progresivo de la información gestionada sin requerir cambios estructurales significativos en su diseño. | • Diseñar arquitectura modular por componentes<br>• Separar lógica de negocio, presentación y datos<br>• Normalizar estructura de base de datos<br>• Implementar paginación en consultas grandes (catálogo, historial)<br>• Documentar estructura para futuras ampliaciones |
+| RNF-06 | Mantenibilidad | **El sistema debe** ser fácil de mantener y evolucionar, permitiendo la corrección de errores y la incorporación de mejoras sin afectar la operación general. | • Aplicar estándar de nombramiento PEP 8<br>• Integrar análisis estático con Ruff<br>• Implementar estrategia de ramas (GitHub Flow)<br>• Documentar código y módulos principales<br>• Configurar integración continua para validación automática |
+| RNF-07 | Compatibilidad | **El sistema debe** ser accesible desde los principales navegadores web modernos y dispositivos comunes, sin requerir la instalación de software adicional. | • Implementar diseño responsive (CSS adaptable)<br>• Probar funcionamiento en Chrome, Edge y Firefox<br>• Validar correcta visualización en dispositivos móviles<br>• Evitar dependencias de plugins externos<br>• Realizar pruebas de interfaz en diferentes resoluciones |
 
 
 #### 2.3 Exploración de antecedentes
