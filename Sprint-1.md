@@ -146,14 +146,7 @@ La historia de Software Solutions no corresponde a la de una empresa tradicional
 
 El antecedente más importante del negocio es la identificación de una problemática concreta en Rallye Motor’s. A partir del acercamiento al contexto de la empresa, el equipo reconoció que existían procesos de atención y operación que aún dependían de mecanismos manuales o canales informales, generando dificultades de continuidad, centralización y organización. Este hallazgo fue decisivo porque permitió que la idea del proyecto dejara de ser una intención genérica de “hacer una aplicación” y se transformara en una propuesta dirigida a resolver fricciones empresariales específicas.
 
-Otro antecedente relevante fue la evolución conceptual del propio producto. En una primera mirada, podía parecer suficiente plantear una página informativa o un catálogo digital. Sin embargo, a medida que se analizó mejor la situación del cliente, el equipo comprendió que una solución de ese tipo aportaría poco valor real. Esta reflexión impulsó un cambio de enfoque:
-
-* En lugar de limitarse a informar
-* La propuesta debía apoyar la operación
-* Ordenar ciertos flujos
-* Generar mayor trazabilidad
-
-Este paso de una idea estática a una visión más funcional representa un hito importante en la maduración del negocio.
+Otro antecedente relevante fue la evolución conceptual del propio producto. En una primera mirada, podía parecer suficiente plantear una página informativa o un catálogo digital. Sin embargo, a medida que se analizó mejor la situación del cliente, el equipo comprendió que una solución de ese tipo aportaría poco valor real. Esta reflexión impulsó un cambio de enfoque, en lugar de limitarse a informar,la propuesta debía apoyar la operación, ordenar ciertos flujos y generar mayor trazabilidad. Este paso de una idea estática a una visión más funcional representa un hito importante en la maduración del negocio.
 
 ---
 
@@ -218,11 +211,7 @@ El modelo de negocio de Software Solutions puede entenderse como una propuesta d
 
 La lógica de funcionamiento del negocio parte de una relación cercana con el cliente. El proceso se desarrolla de manera progresiva:
 
-* Primero se identifica la necesidad
-* Luego se analiza el contexto
-* Después se delimitan prioridades
-* Se diseña una solución inicial
-* Y finalmente se desarrolla una versión mínima viable que pueda validarse en la práctica
+Primero se identifica la necesidad, luego se analiza el contexto, después se delimitan prioridades, se diseña una solución inicial y finalmente se desarrolla una versión mínima viable que pueda validarse en la práctica
 
 Esto significa que el valor no se entrega en un único momento final, sino a lo largo de un proceso de acompañamiento que combina análisis, definición funcional y construcción técnica. En consecuencia, el modelo de negocio no se centra solo en “vender software”, sino en generar una solución contextualizada a partir del entendimiento del problema.
 
