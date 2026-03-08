@@ -1,5 +1,7 @@
 
-# SECCIÓN 1. DESCRIPCIÓN DEL NEGOCIO
+# SECCIÓN 1. DESCRIPCIÓN DEL NEGOC
+![Logo ](https://github.com/user-attachments/assets/5992a7bb-dd52-41a2-9137-9b0230eeda12)
+IO
 
 ## 1.1 Naturaleza del negocio 
 
