@@ -7,19 +7,19 @@ Software Solutions es una empresa emergente de base tecnológica formulada en el
 
 La naturaleza del negocio se plantea como una unidad de trabajo con vocación de servicio tecnológico, enfocada en la digitalización progresiva de procesos empresariales que hoy presentan fricciones derivadas de la informalidad, la fragmentación de la información o la ausencia de herramientas estructuradas. Bajo esta perspectiva, su actividad no gira únicamente en torno al desarrollo de software, sino también a componentes como:
 
-* La interpretación del problema,
-* La delimitación de prioridades,
-* El diseño funcional del producto,
-* La construcción de soluciones viables que respondan al contexto real del cliente.
+* La interpretación del problema
+* La delimitación de prioridades
+* El diseño funcional del producto
+* La construcción de soluciones viables que respondan al contexto real del cliente
 
 Su propósito no es ofrecer transformaciones abstractas ni promesas tecnológicas desproporcionadas, sino construir soluciones concretas, accesibles y útiles, especialmente en escenarios donde una organización ya cuenta con operación activa, pero aún depende de mecanismos manuales o informales para gestionar parte de su relación con clientes, sus flujos internos o su oferta de servicios. Esta definición resulta coherente con el tipo de oportunidad que dio origen al proyecto: una empresa real, Rallye Motor’s, con necesidades claras de organización operativa y comercial, para la cual el equipo identificó la posibilidad de formular una solución web de tipo MVP que aportara valor desde una primera fase.
 
 Desde una perspectiva estratégica, Software Solutions puede entenderse como una empresa orientada a la creación de productos mínimos viables para digitalización empresarial. Su propuesta consiste en:
 
-* Tomar una necesidad del entorno,
-* Traducirla en requerimientos funcionales,
-* Priorizar los componentes con mayor impacto,
-* Convertirlos en una primera solución demostrable que sirva como base de validación, aprendizaje y evolución.
+* Tomar una necesidad del entorno
+* Traducirla en requerimientos funcionales
+* Priorizar los componentes con mayor impacto
+* Convertirlos en una primera solución demostrable que sirva como base de validación, aprendizaje y evolución
 
 Este enfoque hace que la empresa sea realista en su ambición y madura en su planteamiento: no pretende resolverlo todo desde el inicio, sino construir valor progresivo y verificable.
 
@@ -31,17 +31,17 @@ Todo negocio con vocación de sostenibilidad necesita justificarse a partir de u
 
 El problema que atiende el negocio puede formularse de manera general como la necesidad de digitalización estructurada en empresas que han crecido operativamente, pero aún no han consolidado herramientas tecnológicas que acompañen sus procesos de atención, consulta, seguimiento o gestión de información. Muchas organizaciones, especialmente en contextos regionales o en sectores tradicionales, no carecen completamente de presencia digital, pero sí presentan vacíos importantes entre su operación diaria y los canales que ofrecen a sus usuarios. En estos escenarios, por ejemplo:
 
-* La información suele estar dispersa,
-* La continuidad del proceso depende del seguimiento manual,
-* La atención entre sedes o áreas puede ser inconsistente,
-* Parte de las decisiones se sostienen más en experiencia empírica que en trazabilidad organizada.
+* La información suele estar dispersa
+* La continuidad del proceso depende del seguimiento manual
+* La atención entre sedes o áreas puede ser inconsistente
+* Parte de las decisiones se sostienen más en experiencia empírica que en trazabilidad organizada
 
 Rallye Motor’s constituye el caso concreto que permite observar este problema con claridad. La empresa, dedicada a la comercialización de motocicletas Yamaha y a la prestación de servicio técnico, maneja procesos de atención apoyados en buena medida por WhatsApp y atención presencial. Aunque estos canales cumplen una función importante en la cercanía con el cliente, también revelan limitaciones cuando deben soportar procesos que requieren mayor organización, como:
 
-* La consulta estructurada de información,
-* La continuidad comercial,
-* El agendamiento de servicios técnicos,
-* La centralización de solicitudes.
+* La consulta estructurada de información
+* La continuidad comercial
+* El agendamiento de servicios técnicos
+* La centralización de solicitudes
 
 Como resultado, se generan fricciones que no necesariamente impiden la operación, pero sí la vuelven menos ordenada, menos trazable y más difícil de escalar.
 
@@ -57,22 +57,22 @@ La oferta de Software Solutions se compone de una combinación entre servicios p
 
 En cuanto a los **servicios**, la empresa ofrece, en esta fase de desarrollo:
 
-* Análisis del contexto del cliente,
-* Identificación de necesidades de negocio,
-* Levantamiento y estructuración de requerimientos,
-* Priorización funcional del MVP,
-* Diseño de flujos de usuario,
-* Prototipado de interfaces,
-* Construcción progresiva de soluciones web.
+* Análisis del contexto del cliente
+* Identificación de necesidades de negocio
+* Levantamiento y estructuración de requerimientos
+* Priorización funcional del MVP
+* Diseño de flujos de usuario
+* Prototipado de interfaces
+* Construcción progresiva de soluciones web
 
 Estos servicios se enmarcan en una lógica de acompañamiento inicial a procesos de digitalización, particularmente útil para empresas que no necesariamente saben con precisión qué sistema necesitan, pero sí tienen claras ciertas dificultades en su operación cotidiana. Así, Software Solutions agrega valor desde el momento en que ayuda a convertir una necesidad difusa en una solución comprensible y planificable.
 
 En cuanto a los **productos**, el principal producto desarrollado en el marco del proyecto es una plataforma web MVP diseñada para Rallye Motor’s. Esta solución busca atender problemáticas asociadas con:
 
-* La consulta de información,
-* El agendamiento de servicio técnico,
-* La centralización de algunos procesos de atención,
-* La articulación entre el canal digital y la operación presencial del negocio.
+* La consulta de información
+* El agendamiento de servicio técnico
+* La centralización de algunos procesos de atención
+* La articulación entre el canal digital y la operación presencial del negocio
 
 La plataforma no pretende reemplazar toda la dinámica de la empresa ni automatizar de forma absoluta cada una de sus actividades, sino convertirse en una primera herramienta funcional que organice puntos críticos del flujo comercial y operativo.
 
@@ -94,9 +94,9 @@ Ellos asumen conjuntamente la formulación, diseño y desarrollo del proyecto. A
 
 Esta composición permite una interacción valiosa entre:
 
-* Visión académica,
-* Construcción técnica,
-* Lectura del problema desde la realidad organizacional.
+* Visión académica
+* Construcción técnica
+* Lectura del problema desde la realidad organizacional
 
 ### 1.4.1 Rol estratégico del Product Owner
 
@@ -104,11 +104,11 @@ La figura del Product Owner ocupa un lugar estratégico dentro del proyecto porq
 
 El Product Owner cumple, en consecuencia, varias funciones fundamentales:
 
-* Ayuda a precisar el problema,
-* Aporta conocimiento directo sobre la operación de Rallye Motor’s,
-* Orienta la priorización funcional,
-* Evita que el equipo construya un producto desconectado del uso real,
-* Fortalece la validez del proyecto mediante retroalimentación constante.
+* Ayuda a precisar el problema
+* Aporta conocimiento directo sobre la operación de Rallye Motor’s
+* Orienta la priorización funcional
+* Evita que el equipo construya un producto desconectado del uso real
+* Fortalece la validez del proyecto mediante retroalimentación constante
 
 ### 1.4.2 Habilidades, competencias y experiencia del equipo
 
@@ -116,23 +116,23 @@ El valor del equipo no puede medirse únicamente por la experiencia laboral form
 
 Entre las competencias que el equipo pone al servicio del proyecto se encuentran:
 
-* El análisis de requerimientos,
-* La comprensión de procesos,
-* La organización funcional de sistemas,
-* El diseño de interfaces,
-* La estructuración de módulos,
-* La documentación del proyecto,
-* El desarrollo progresivo de software.
+* El análisis de requerimientos
+* La comprensión de procesos
+* La organización funcional de sistemas
+* El diseño de interfaces
+* La estructuración de módulos
+* La documentación del proyecto
+* El desarrollo progresivo de software
 
 Estas capacidades son especialmente relevantes porque el problema planteado exige más que programación: requiere entender una realidad organizacional, identificar fricciones, proponer prioridades y traducirlas en una herramienta digital que pueda ser comprendida y utilizada por distintos actores.
 
 Asimismo, el equipo demuestra competencias transversales que resultan decisivas para el éxito del proyecto, como:
 
-* La comunicación,
-* La responsabilidad compartida,
-* La coordinación del trabajo,
-* La disposición al aprendizaje,
-* La adaptación frente a restricciones técnicas o de tiempo.
+* La comunicación
+* La responsabilidad compartida
+* La coordinación del trabajo
+* La disposición al aprendizaje
+* La adaptación frente a restricciones técnicas o de tiempo
 
 En un entorno de desarrollo de MVP, estas habilidades son tan importantes como el conocimiento técnico, ya que permiten sostener el avance del proyecto dentro de un marco realista, con capacidad para iterar y ajustar decisiones.
 
@@ -148,10 +148,10 @@ El antecedente más importante del negocio es la identificación de una problem�
 
 Otro antecedente relevante fue la evolución conceptual del propio producto. En una primera mirada, podía parecer suficiente plantear una página informativa o un catálogo digital. Sin embargo, a medida que se analizó mejor la situación del cliente, el equipo comprendió que una solución de ese tipo aportaría poco valor real. Esta reflexión impulsó un cambio de enfoque:
 
-* En lugar de limitarse a informar,
-* La propuesta debía apoyar la operación,
-* Ordenar ciertos flujos,
-* Generar mayor trazabilidad.
+* En lugar de limitarse a informar
+* La propuesta debía apoyar la operación
+* Ordenar ciertos flujos
+* Generar mayor trazabilidad
 
 Este paso de una idea estática a una visión más funcional representa un hito importante en la maduración del negocio.
 
@@ -163,11 +163,11 @@ La estructura organizacional de Software Solutions corresponde a la de una empre
 
 En esta estructura, los integrantes fundadores asumen conjuntamente la dirección del proyecto, participando en la toma de decisiones estratégicas relacionadas con el alcance, las prioridades funcionales y la evolución del producto. A su vez, dentro del trabajo cotidiano, se diferencian responsabilidades asociadas a:
 
-* El análisis del problema,
-* La formulación funcional,
-* El diseño de componentes,
-* La implementación técnica,
-* La documentación.
+* El análisis del problema
+* La formulación funcional
+* El diseño de componentes
+* La implementación técnica
+* La documentación
 
 Esta organización por frentes de trabajo permite mantener claridad operativa sin perder la integración del equipo como núcleo de gestión.
 
@@ -192,19 +192,19 @@ El uso del color también cumple una función argumentativa dentro de la identid
 
 El **azul** se asocia tradicionalmente con valores como:
 
-* La confianza,
-* La seguridad,
-* La inteligencia,
-* La estabilidad.
+* La confianza
+* La seguridad
+* La inteligencia
+* La estabilidad
 
 En el contexto del logo, este color representa el carácter confiable que la empresa desea proyectar en sus soluciones y en su relación con el cliente. Además, el azul tiene una fuerte conexión con el ámbito tecnológico, por lo que su presencia resulta coherente con una empresa orientada al desarrollo de software. Desde una lectura estratégica, este color expresa la intención de construir productos sólidos, funcionales y profesionalmente estructurados, transmitiendo la idea de que la tecnología desarrollada por la empresa no responde a la improvisación, sino a procesos pensados con criterio y responsabilidad.
 
 Por su parte, el **morado** o púrpura está relacionado con:
 
-* La creatividad,
-* La innovación,
-* La visión estratégica,
-* La originalidad.
+* La creatividad
+* La innovación
+* La visión estratégica
+* La originalidad
 
 Su inclusión en el logo aporta una dimensión complementaria al azul, ya que sugiere que la empresa no se limita a ofrecer soluciones técnicamente correctas, sino que también busca diferenciación, pensamiento creativo y capacidad de adaptación a contextos específicos. En otras palabras, el morado representa la creatividad aplicada al desarrollo de software, entendida no como un ejercicio estético aislado, sino como la habilidad de diseñar respuestas nuevas, útiles y funcionales frente a problemas reales del entorno empresarial.
 
@@ -218,19 +218,19 @@ El modelo de negocio de Software Solutions puede entenderse como una propuesta d
 
 La lógica de funcionamiento del negocio parte de una relación cercana con el cliente. El proceso se desarrolla de manera progresiva:
 
-* Primero se identifica la necesidad,
-* Luego se analiza el contexto,
-* Después se delimitan prioridades,
-* Se diseña una solución inicial,
-* Y finalmente se desarrolla una versión mínima viable que pueda validarse en la práctica.
+* Primero se identifica la necesidad
+* Luego se analiza el contexto
+* Después se delimitan prioridades
+* Se diseña una solución inicial
+* Y finalmente se desarrolla una versión mínima viable que pueda validarse en la práctica
 
 Esto significa que el valor no se entrega en un único momento final, sino a lo largo de un proceso de acompañamiento que combina análisis, definición funcional y construcción técnica. En consecuencia, el modelo de negocio no se centra solo en “vender software”, sino en generar una solución contextualizada a partir del entendimiento del problema.
 
 Desde el punto de vista estratégico, este modelo presenta varias fortalezas:
 
-* Permite trabajar con problemas reales y bien delimitados,
-* Favorece la adaptación a distintos contextos empresariales,
-* Hace posible una relación de construcción conjunta con el cliente, donde la solución evoluciona a partir de retroalimentación y uso.
+* Permite trabajar con problemas reales y bien delimitados
+* Favorece la adaptación a distintos contextos empresariales
+* Hace posible una relación de construcción conjunta con el cliente, donde la solución evoluciona a partir de retroalimentación y uso
 
 Esta lógica es coherente con la naturaleza de una empresa emergente que aún no opera con productos estandarizados de gran escala, sino con propuestas construidas a medida, con alto componente funcional y enfoque aplicado.
 
@@ -284,9 +284,9 @@ En este punto también aparece la **coherencia institucional con la transformaci
 
 En suma, la propuesta de valor del negocio se sostiene sobre tres pilares:
 
-* Comprensión del problema,
-* Diseño funcional de la solución,
-* Desarrollo progresivo de productos viables.
+* Comprensión del problema
+* Diseño funcional de la solución
+* Desarrollo progresivo de productos viables
 
 Esa combinación le da sentido a la empresa, fortalece su identidad y justifica su existencia más allá de este proyecto puntual.
 
@@ -298,18 +298,18 @@ Los objetivos del negocio permiten traducir la misión y la visión en metas má
 
 En el **corto plazo**, la empresa busca:
 
-* Consolidar una primera solución funcional que evidencie su capacidad para transformar una necesidad empresarial concreta en un producto digital útil;
-* Desarrollar el MVP para Rallye Motor’s como prueba de legitimidad del negocio;
-* Validar la pertinencia de la solución frente al cliente;
-* Fortalecer sus capacidades internas de análisis, diseño, coordinación y desarrollo;
-* Dejar una base metodológica, funcional y técnica que facilite futuras iteraciones o aplicaciones en otros contextos.
+* Consolidar una primera solución funcional que evidencie su capacidad para transformar una necesidad empresarial concreta en un producto digital útil
+* Desarrollar el MVP para Rallye Motor’s como prueba de legitimidad del negocio
+* Validar la pertinencia de la solución frente al cliente
+* Fortalecer sus capacidades internas de análisis, diseño, coordinación y desarrollo
+* Dejar una base metodológica, funcional y técnica que facilite futuras iteraciones o aplicaciones en otros contextos
 
 En el **largo plazo**, Software Solutions se proyecta como una empresa capaz de:
 
-* Consolidar una línea de trabajo en soluciones digitales aplicadas a procesos de transformación operativa y comercial;
-* Evolucionar desde el desarrollo de MVPs puntuales hacia la construcción de productos más robustos, con mejores niveles de integración, seguridad, usabilidad y escalabilidad;
-* Ampliar la aplicabilidad del modelo de servicio hacia otras organizaciones con problemáticas similares;
-* Fortalecer la identidad del negocio como una empresa que integra análisis de contexto, visión funcional y ejecución técnica.
+* Consolidar una línea de trabajo en soluciones digitales aplicadas a procesos de transformación operativa y comercial
+* Evolucionar desde el desarrollo de MVPs puntuales hacia la construcción de productos más robustos, con mejores niveles de integración, seguridad, usabilidad y escalabilidad
+* Ampliar la aplicabilidad del modelo de servicio hacia otras organizaciones con problemáticas similares
+* Fortalecer la identidad del negocio como una empresa que integra análisis de contexto, visión funcional y ejecución técnica
 
 De esta manera, los objetivos a corto y largo plazo no aparecen como una lista aislada, sino como una extensión natural de la misión, la visión y la propuesta de valor. Los objetivos de corto plazo aterrizan la fase actual del negocio; los de largo plazo expresan la dirección estratégica hacia la que la empresa espera evolucionar. Juntos, refuerzan la idea de que Software Solutions no se presenta como una organización plenamente consolidada, pero sí como una iniciativa con propósito, foco y proyección.
 
@@ -319,20 +319,20 @@ De esta manera, los objetivos a corto y largo plazo no aparecen como una lista a
 
 A lo largo de la sección se evidencia que la iniciativa cuenta con:
 
-* Una identidad organizacional,
-* Una comprensión clara del problema que atiende,
-* Una oferta definida en términos de productos y servicios,
-* Un equipo con capacidades complementarias,
-* Una estructura funcional coherente,
-* Un modelo de negocio razonable,
-* Una propuesta de valor alineada con procesos de transformación digital.
+* Una identidad organizacional
+* Una comprensión clara del problema que atiende
+* Una oferta definida en términos de productos y servicios
+* Un equipo con capacidades complementarias
+* Una estructura funcional coherente
+* Un modelo de negocio razonable
+* Una propuesta de valor alineada con procesos de transformación digital
 
 Asimismo, se deja ver que el proyecto está formulado desde una postura madura y realista:
 
-* Reconoce su carácter académico,
-* Adopta la lógica de MVP,
-* Prioriza el valor funcional,
-* Evita presentar como consolidado aquello que todavía se encuentra en fase de construcción.
+* Reconoce su carácter académico
+* Adopta la lógica de MVP
+* Prioriza el valor funcional
+* Evita presentar como consolidado aquello que todavía se encuentra en fase de construcción
 
 Precisamente por ello, la fortaleza de la propuesta no radica en aparentar una madurez empresarial absoluta, sino en demostrar que existe coherencia entre problema, equipo, solución, alcance e intención estratégica. En otras palabras, el negocio resulta creíble porque se presenta como lo que es: una empresa emergente con capacidades reales, una oportunidad concreta de aplicación y una dirección de crecimiento bien fundamentada. Sobre esa base se construyen las siguientes secciones del plan, especialmente aquellas relacionadas con mercado, cliente objetivo y producto, que terminarán de mostrar por qué la propuesta puede considerarse pertinente, viable y académicamente sólida.
 
