@@ -82,7 +82,7 @@ Desde una mirada más amplia, el producto que Software Solutions ofrece no es ú
 
 ## 1.4 Fundadores y equipo de gestión
 
-El equipo fundador está integrado por:
+El equipo está integrado por:
 
 * **Isabela Acosta Pareja**
 * **Sofía Acosta Pareja**
@@ -90,7 +90,7 @@ El equipo fundador está integrado por:
 * **María Mercedes Olaya López**
 * **David Alejandro Ramírez**
 
-Ellos asumen conjuntamente la formulación, diseño y desarrollo del proyecto. A ellos se suma **Alexandra Caro**, representante del cliente y Product Owner, cuya participación aporta dirección funcional, conocimiento del contexto empresarial y validación permanente de la coherencia entre la necesidad del negocio y la solución propuesta.
+Todos asumen conjuntamente la formulación, diseño y desarrollo del proyecto. A ellos se suma **Alexandra Caro**, representante del cliente y Product Owner, cuya participación aporta dirección funcional, conocimiento del contexto empresarial y validación permanente de la coherencia entre la necesidad del negocio y la solución propuesta.
 
 Esta composición permite una interacción valiosa entre:
 
@@ -327,14 +327,7 @@ A lo largo de la sección se evidencia que la iniciativa cuenta con:
 * Un modelo de negocio razonable
 * Una propuesta de valor alineada con procesos de transformación digital
 
-Asimismo, se deja ver que el proyecto está formulado desde una postura madura y realista:
-
-* Reconoce su carácter académico
-* Adopta la lógica de MVP
-* Prioriza el valor funcional
-* Evita presentar como consolidado aquello que todavía se encuentra en fase de construcción
-
-Precisamente por ello, la fortaleza de la propuesta no radica en aparentar una madurez empresarial absoluta, sino en demostrar que existe coherencia entre problema, equipo, solución, alcance e intención estratégica. En otras palabras, el negocio resulta creíble porque se presenta como lo que es: una empresa emergente con capacidades reales, una oportunidad concreta de aplicación y una dirección de crecimiento bien fundamentada. Sobre esa base se construyen las siguientes secciones del plan, especialmente aquellas relacionadas con mercado, cliente objetivo y producto, que terminarán de mostrar por qué la propuesta puede considerarse pertinente, viable y académicamente sólida.
+ Sobre esa base se construyen las siguientes secciones del plan, especialmente aquellas relacionadas con mercado, cliente objetivo y producto, que terminarán de mostrar por qué la propuesta puede considerarse pertinente, viable y académicamente sólida.
 
 ---
 
