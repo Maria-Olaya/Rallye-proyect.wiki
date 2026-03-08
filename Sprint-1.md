@@ -1,1050 +1,173 @@
 
 # SECCIÓN 1. DESCRIPCIÓN DEL NEGOCIO
 
-## 1.1 Caracterización general de Rallye Motor's
+## 1.1 Naturaleza del negocio 
 
-### 1.1.1 Naturaleza del negocio y constitución formal
+Software Solutions es una empresa emergente de base tecnológica formulada en el marco de un proyecto académico, cuya finalidad es diseñar, estructurar y desarrollar soluciones digitales orientadas a resolver problemáticas reales de organizaciones que necesitan fortalecer sus procesos operativos, comerciales o de atención mediante herramientas de software. Aunque su origen se encuentra en un entorno universitario, la iniciativa se concibe con una lógica empresarial aplicada, en la medida en que no se limita a la construcción técnica de un sistema, sino que parte del análisis de necesidades concretas, de la comprensión del contexto del cliente y de la formulación de propuestas tecnológicas con valor funcional y estratégico.
 
-Rallye Motor's es una empresa del sector automotriz constituida formalmente en el año 2024 bajo la figura jurídica de Sociedad por Acciones Simplificada (S.A.S.). Esta constitución no representa únicamente un trámite jurídico, sino un proceso de consolidación organizacional que marca el tránsito hacia una estructura empresarial más formal, con delimitación clara de funciones, responsabilidades y procesos internos.
+La naturaleza del negocio se plantea como una unidad de trabajo con vocación de servicio tecnológico, enfocada en la digitalización progresiva de procesos empresariales que hoy presentan fricciones derivadas de la informalidad, la fragmentación de la información o la ausencia de herramientas estructuradas. Bajo esta perspectiva, su actividad no gira únicamente en torno al desarrollo de software, sino también a la interpretación del problema, la delimitación de prioridades, el diseño funcional del producto y la construcción de soluciones viables que respondan al contexto real del cliente.
 
-Desde su formalización, la empresa orienta su actividad económica hacia la integración de procesos comerciales y técnicos vinculados al sector motocicletas. Esta integración implica no solo la comercialización de vehículos, sino el acompañamiento continuo del cliente a través del mantenimiento, reparación y suministro de repuestos.
+Su propósito no es ofrecer transformaciones abstractas ni promesas tecnológicas desproporcionadas, sino construir soluciones concretas, accesibles y útiles, especialmente en escenarios donde una organización ya cuenta con operación activa, pero aún depende de mecanismos manuales o informales para gestionar parte de su relación con clientes, sus flujos internos o su oferta de servicios. Esta definición resulta coherente con el tipo de oportunidad que dio origen al proyecto: una empresa real, Rallye Motor’s, con necesidades claras de organización operativa y comercial, para la cual el equipo identificó la posibilidad de formular una solución web de tipo MVP que aportara valor desde una primera fase.
 
-La constitución formal en 2024 implica, además, un compromiso institucional con la estructuración administrativa, la trazabilidad de procesos y la proyección de crecimiento regional, elementos coherentes con una organización que opera en múltiples sedes y que aspira a consolidar su posicionamiento en el sector.
-
----
-
-### 1.1.2 Presencia territorial y dinámica operativa multi-sede
-
-Rallye Motor's cuenta con múltiples puntos de atención distribuidos en distintos municipios de la región, lo que configura una operación descentralizada en términos físicos, pero coordinada bajo una misma dirección estratégica.
-
-Esta presencia territorial genera condiciones organizacionales particulares:
-
-* Gestión independiente de agendas en cada sede.
-* Coordinación entre áreas administrativas y comerciales.
-* Necesidad de uniformidad en estándares de servicio.
-* Control de capacidad operativa en función de la demanda local.
-
-La descentralización física implica complejidad operativa, especialmente en lo relacionado con programación de servicios, disponibilidad técnica y flujo de información entre áreas. Esta característica estructural constituye un elemento determinante para comprender las necesidades organizacionales que posteriormente justifican la adopción de herramientas de soporte digital.
+Desde una perspectiva estratégica, Software Solutions puede entenderse como una empresa orientada a la creación de productos mínimos viables para digitalización empresarial. Su propuesta consiste en tomar una necesidad del entorno, traducirla en requerimientos funcionales, priorizar los componentes con mayor impacto y convertirlos en una primera solución demostrable que sirva como base de validación, aprendizaje y evolución. Este enfoque hace que la empresa sea realista en su ambición y madura en su planteamiento: no pretende resolverlo todo desde el inicio, sino construir valor progresivo y verificable.
 
 ---
 
-## 1.2 Estructura organizacional
+## 1.2 Problema que atiende el negocio
 
-### 1.2.1 Distribución funcional formal
+Todo negocio con vocación de sostenibilidad necesita justificarse a partir de un problema real. En el caso de Software Solutions, la razón de ser de la empresa no es la tecnología en sí misma, sino la existencia de organizaciones que, a pesar de contar con actividad comercial estable, presencia en el mercado y procesos operativos definidos, todavía gestionan parte importante de su funcionamiento mediante dinámicas manuales, fragmentadas o dependientes de canales informales. Esta condición genera ineficiencias que afectan tanto el desempeño interno de la empresa como la experiencia del cliente.
 
-De acuerdo con el organigrama suministrado por la organización, Rallye Motor's presenta una estructura jerárquica funcional encabezada por la Gerencia General, desde donde se desprenden dos grandes áreas estratégicas:
+El problema que atiende el negocio puede formularse de manera general como la necesidad de digitalización estructurada en empresas que han crecido operativamente, pero aún no han consolidado herramientas tecnológicas que acompañen sus procesos de atención, consulta, seguimiento o gestión de información. Muchas organizaciones, especialmente en contextos regionales o en sectores tradicionales, no carecen completamente de presencia digital, pero sí presentan vacíos importantes entre su operación diaria y los canales que ofrecen a sus usuarios. En estos escenarios, la información suele estar dispersa, la continuidad del proceso depende del seguimiento manual, la atención entre sedes o áreas puede ser inconsistente y parte de las decisiones se sostienen más en experiencia empírica que en trazabilidad organizada.
 
-* Área Administrativa.
-* Área Comercial.
+Rallye Motor’s constituye el caso concreto que permite observar este problema con claridad. La empresa, dedicada a la comercialización de motocicletas Yamaha y a la prestación de servicio técnico, maneja procesos de atención apoyados en buena medida por WhatsApp y atención presencial. Aunque estos canales cumplen una función importante en la cercanía con el cliente, también revelan limitaciones cuando deben soportar procesos que requieren mayor organización, como la consulta estructurada de información, la continuidad comercial, el agendamiento de servicios técnicos o la centralización de solicitudes. Como resultado, se generan fricciones que no necesariamente impiden la operación, pero sí la vuelven menos ordenada, menos trazable y más difícil de escalar.
 
-Cada una de estas áreas integra subunidades específicas con responsabilidades diferenciadas
+No obstante, el negocio de Software Solutions no se restringe a resolver el caso puntual de Rallye Motor’s. El verdadero problema que atiende la empresa es más amplio: la brecha entre la operación real de muchas organizaciones y las herramientas digitales que necesitan para ordenar su crecimiento, mejorar su atención y fortalecer su eficiencia. Bajo esta lógica, la propuesta empresarial adquiere una proyección mayor, pues el caso de Rallye Motor’s opera como primer escenario de aplicación y validación, pero el problema que se aborda tiene carácter replicable en otros contextos similares.
 
----
-
-### 1.2.2 Organigrama institucional
-
-La estructura organizacional formal de Rallye Motor's se representa de la siguiente manera:
-
-```
-                         GERENCIA GENERAL
-                                 │
-                ┌────────────────┴────────────────┐
-                │                                 │
-        ÁREA ADMINISTRATIVA                ÁREA COMERCIAL
-                │                                 │
-   ┌────────────┼──────────────┐          DEPARTAMENTO DE VENTAS
-   │            │              │                  │
-RELACIONES   DEPTO. DE       CONTADOR       ┌─────┴─────┐
-HUMANAS      ADQUISICIÓN         │          │           │
-                     │          TESORERÍA  VENDEDOR  RELACIONES
-              ┌──────┴──────┐                          PÚBLICAS
-              │             │
-           VALUADOR      SISTEMAS
-```
-
----
-![organigrama](https://github.com/user-attachments/assets/a1ecef05-14a4-484a-8b0e-c84249b5d10e)
-
-
-### 1.2.3 Análisis organizacional
-
-La estructura evidencia una organización funcional clásica, donde:
-
-* La Gerencia General centraliza la dirección estratégica.
-* El Área Administrativa gestiona procesos internos, financieros y de soporte.
-* El Área Comercial concentra la gestión de ventas y relaciones externas.
-
-La subdivisión administrativa incluye:
-
-* Relaciones Humanas → Gestión del talento humano.
-* Departamento de Adquisición → Control de compras e inventarios.
-* Contador y Tesorería → Gestión financiera.
-* Sistemas → Soporte tecnológico.
-* Valuador → Evaluación técnica o comercial.
-
-En el área comercial se identifica:
-
-* Departamento de Ventas.
-* Vendedores.
-* Relaciones Públicas.
-
-lo que demuestra una orientación estructurada hacia la captación y mantenimiento de clientes.
-
-Esta distribución confirma que la empresa opera bajo una lógica organizacional estructurada y con división clara de funciones, lo cual es coherente con su proyección de crecimiento regional.
+Este enfoque es importante porque evita que la empresa se perciba como una iniciativa creada únicamente para cumplir con un entregable. Por el contrario, muestra que el equipo ha identificado un tipo de necesidad empresarial recurrente y ha decidido responder a ella mediante una oferta centrada en soluciones tecnológicas progresivas, contextualizadas y funcionales. En otras palabras, Software Solutions no existe simplemente para construir una plataforma, sino para intervenir de manera inteligente problemas de organización digital en empresas reales.
 
 ---
 
-## 1.3 Modelo de negocio
+## 1.3 Productos y servicios
 
-### 1.3.1 Integración comercial y operativa
+La oferta de Software Solutions se compone de una combinación entre servicios profesionales de estructuración tecnológica y productos digitales desarrollados de acuerdo con necesidades específicas del cliente. Esta dualidad es importante, porque la empresa no se limita a entregar un software terminado, sino que también aporta valor en las etapas previas y complementarias que hacen posible la formulación de una solución pertinente. En un negocio emergente como este, el producto no puede separarse del proceso que le da origen, pues buena parte del valor entregado se encuentra en la capacidad de comprender el problema, traducirlo en requerimientos y convertirlo en una propuesta tecnológica coherente.
 
-El modelo de negocio de Rallye Motor's se fundamenta en la integración de procesos comerciales y técnicos que permiten establecer relaciones continuas con el cliente.
+En cuanto a los **servicios**, la empresa ofrece, en esta fase de desarrollo, actividades como el análisis del contexto del cliente, la identificación de necesidades de negocio, el levantamiento y estructuración de requerimientos, la priorización funcional del MVP, el diseño de flujos de usuario, el prototipado de interfaces y la construcción progresiva de soluciones web. Estos servicios se enmarcan en una lógica de acompañamiento inicial a procesos de digitalización, particularmente útil para empresas que no necesariamente saben con precisión qué sistema necesitan, pero sí tienen claras ciertas dificultades en su operación cotidiana. Así, Software Solutions agrega valor desde el momento en que ayuda a convertir una necesidad difusa en una solución comprensible y planificable.
 
-La venta inicial del vehículo representa el punto de entrada a la relación comercial. Sin embargo, la sostenibilidad del negocio depende del mantenimiento periódico, la reparación especializada y el suministro constante de repuestos.
+En cuanto a los **productos**, el principal producto desarrollado en el marco del proyecto es una plataforma web MVP diseñada para Rallye Motor’s. Esta solución busca atender problemáticas asociadas con la consulta de información, el agendamiento de servicio técnico, la centralización de algunos procesos de atención y la articulación entre el canal digital y la operación presencial del negocio. La plataforma no pretende reemplazar toda la dinámica de la empresa ni automatizar de forma absoluta cada una de sus actividades, sino convertirse en una primera herramienta funcional que organice puntos críticos del flujo comercial y operativo.
 
-En este sentido, el modelo empresarial no se basa exclusivamente en la transacción inicial, sino en la recurrencia del servicio postventa, lo cual exige eficiencia en la programación, ejecución y seguimiento de los servicios prestados.
-
----
-
-### 1.3.2 Centralidad estratégica del servicio técnico
-
-El servicio técnico constituye el eje estructural del modelo empresarial. La motocicleta, por su naturaleza mecánica y uso cotidiano, requiere intervenciones periódicas que garanticen seguridad, rendimiento y prolongación de la vida útil del vehículo.
-
-La gestión eficiente del servicio técnico impacta directamente en:
-
-* Satisfacción del cliente.
-* Fidelización.
-* Percepción de profesionalismo.
-* Reputación institucional.
-* Diferenciación frente a talleres informales.
-
-Dado que la empresa opera en múltiples sedes y cuenta con áreas diferenciadas, la articulación entre programación comercial, gestión administrativa y ejecución técnica se convierte en un factor crítico de coherencia organizacional.
+Desde una mirada más amplia, el producto que Software Solutions ofrece no es únicamente una aplicación, sino una solución digital contextualizada. Esto significa que el valor entregado no depende solo de la existencia de una interfaz o una base de datos, sino de la correspondencia entre esa herramienta y el problema real del cliente. Por ello, la empresa concibe sus productos como sistemas orientados a necesidades específicas, con funcionalidades priorizadas de forma estratégica y con una lógica evolutiva que permita ampliar el alcance en fases posteriores si la validación del MVP resulta positiva.
 
 ---
 
-## 1.4 Misión institucional
+## 1.4 Fundadores y equipo de gestión
 
-### 1.4.1 Declaración oficial
+El equipo fundador está integrado por **Isabela Acosta Pareja, Sofía Acosta Pareja, William Andrés Henao López, María Mercedes Olaya López y David Alejandro Ramírez**, quienes asumen conjuntamente la formulación, diseño y desarrollo del proyecto. A ellos se suma **Alexandra Caro**, representante del cliente y Product Owner, cuya participación aporta dirección funcional, conocimiento del contexto empresarial y validación permanente de la coherencia entre la necesidad del negocio y la solución propuesta. Esta composición permite una interacción valiosa entre visión académica, construcción técnica y lectura del problema desde la realidad organizacional.
 
-> Ofrecemos soluciones integrales en mantenimiento, reparación y comercialización de repuestos para motocicletas, garantizando calidad, seguridad y confianza en cada servicio. Trabajamos con un equipo comprometido con el bienestar físico, mental y social de nuestros colaboradores, promoviendo ambientes laborales seguros que nos permitan brindar una atención eficiente, responsable y orientada a la satisfacción de nuestros clientes.
+### 1.4.1 Rol estratégico del Product Owner
 
----
+La figura del Product Owner ocupa un lugar estratégico dentro del proyecto porque actúa como puente entre la realidad del cliente y la construcción de la solución. En este caso, la participación de Alexandra Caro no debe entenderse como un acompañamiento meramente formal, sino como un mecanismo de validación funcional y de alineación estratégica. Su presencia permite que el equipo no diseñe desde suposiciones aisladas, sino desde necesidades reconocidas, restricciones reales y prioridades efectivas del negocio.
 
-### 1.4.2 Análisis estructural de la misión
+El Product Owner cumple, en consecuencia, varias funciones fundamentales. En primer lugar, ayuda a precisar el problema, pues aporta conocimiento directo sobre la operación de Rallye Motor’s, sus dinámicas de atención, sus limitaciones actuales y los puntos donde una herramienta digital puede generar mayor valor. En segundo lugar, orienta la priorización funcional, evitando que el equipo construya un producto desconectado del uso real o sobrecargado de elementos poco relevantes en una primera fase. En tercer lugar, fortalece la validez del proyecto, ya que su retroalimentación permite verificar si el sistema responde verdaderamente al contexto empresarial al que se dirige.
 
-La misión institucional articula tres dimensiones esenciales:
+### 1.4.2 Habilidades, competencias y experiencia del equipo
 
-1. Calidad técnica en la prestación del servicio.
-2. Seguridad operativa y bienestar laboral.
-3. Orientación explícita a la satisfacción del cliente.
+El valor del equipo no puede medirse únicamente por la experiencia laboral formal, especialmente porque se trata de una empresa naciente enmarcada en un proyecto académico. Sin embargo, esto no significa ausencia de capacidades. Por el contrario, el equipo cuenta con una base de formación en Ingeniería de Sistemas y con competencias desarrolladas en contextos académicos aplicados, que resultan directamente pertinentes para el tipo de solución que se propone.
 
-El concepto de “soluciones integrales” implica coordinación efectiva entre áreas administrativas, comerciales y técnicas. La referencia al bienestar físico, mental y social de los colaboradores evidencia un compromiso con prácticas organizacionales estructuradas y ambientes laborales formales.
+Entre las competencias que el equipo pone al servicio del proyecto se encuentran el análisis de requerimientos, la comprensión de procesos, la organización funcional de sistemas, el diseño de interfaces, la estructuración de módulos, la documentación del proyecto y el desarrollo progresivo de software. Estas capacidades son especialmente relevantes porque el problema planteado exige más que programación: requiere entender una realidad organizacional, identificar fricciones, proponer prioridades y traducirlas en una herramienta digital que pueda ser comprendida y utilizada por distintos actores.
 
-El cumplimiento de esta misión requiere coherencia entre discurso institucional y mecanismos organizacionales que respalden la promesa de calidad y confianza.
+Asimismo, el equipo demuestra competencias transversales que resultan decisivas para el éxito del proyecto, como la comunicación, la responsabilidad compartida, la coordinación del trabajo, la disposición al aprendizaje y la adaptación frente a restricciones técnicas o de tiempo. En un entorno de desarrollo de MVP, estas habilidades son tan importantes como el conocimiento técnico, ya que permiten sostener el avance del proyecto dentro de un marco realista, con capacidad para iterar y ajustar decisiones.
 
----
-
-## 1.5 Visión institucional
-
-### 1.5.1 Declaración oficial
-
-> Para futuros años será reconocida como una empresa líder en el sector de motocicletas a nivel regional, destacándose por la excelencia en el servicio, la innovación constante y la implementación efectiva de sistemas de gestión que garanticen la seguridad, la calidad y la sostenibilidad.
+Aunque no todos los integrantes necesariamente aportan desde el mismo frente, precisamente ahí se encuentra una de las fortalezas del equipo: la complementariedad. Unos pueden tener mayor inclinación hacia el análisis y la estructuración funcional; otros, hacia la implementación técnica; otros, hacia la documentación, el diseño o la coordinación. Esta diversidad de aportes, bien articulada, fortalece la empresa, pues reduce la dependencia de una sola habilidad y favorece una visión más completa del producto.
 
 ---
 
-### 1.5.2 Análisis estructural de la visión
+## 1.5 Historia y antecedentes
 
-La visión proyecta liderazgo regional, excelencia operativa e innovación constante. Estos elementos implican:
+La historia de Software Solutions no corresponde a la de una empresa tradicional con años de existencia, sino a la de una iniciativa emergente que toma forma a partir de un ejercicio académico con vocación aplicada. Su origen se encuentra en la conformación de un equipo de estudiantes que, más allá de responder a las exigencias de una asignatura, decide asumir la construcción de una propuesta de negocio con identidad propia, basada en la capacidad de desarrollar soluciones digitales para atender necesidades reales de organizaciones.
 
-* Homogeneidad en estándares entre sedes.
-* Mejora continua de procesos internos.
-* Implementación de sistemas formales de gestión.
-* Capacidad de adaptación organizacional.
+El antecedente más importante del negocio es la identificación de una problemática concreta en Rallye Motor’s. A partir del acercamiento al contexto de la empresa, el equipo reconoció que existían procesos de atención y operación que aún dependían de mecanismos manuales o canales informales, generando dificultades de continuidad, centralización y organización. Este hallazgo fue decisivo porque permitió que la idea del proyecto dejara de ser una intención genérica de “hacer una aplicación” y se transformara en una propuesta dirigida a resolver fricciones empresariales específicas.
 
-El liderazgo regional no puede sustentarse únicamente en volumen de ventas, sino en consistencia organizacional, control operativo y experiencia uniforme del cliente.
+Otro antecedente relevante fue la evolución conceptual del propio producto. En una primera mirada, podía parecer suficiente plantear una página informativa o un catálogo digital. Sin embargo, a medida que se analizó mejor la situación del cliente, el equipo comprendió que una solución de ese tipo aportaría poco valor real. Esta reflexión impulsó un cambio de enfoque: en lugar de limitarse a informar, la propuesta debía apoyar la operación, ordenar ciertos flujos y generar mayor trazabilidad. Este paso de una idea estática a una visión más funcional representa un hito importante en la maduración del negocio.
 
 ---
 
-## 1.6 Dirección estratégica a largo plazo
+## 1.6 Estructura organizacional e identidad organizacional
 
-La constitución formal en 2024, junto con la expansión territorial y la estructura organizacional definida, sitúan a Rallye Motor's en una etapa de crecimiento estructurado.
+La estructura organizacional de Software Solutions corresponde a la de una empresa emergente pequeña, con una lógica de trabajo colaborativa y una distribución funcional de responsabilidades más que una jerarquía rígida. Dado que se trata de una iniciativa en etapa temprana y de carácter académico-aplicado, la organización interna no responde al modelo de una compañía consolidada con múltiples áreas formalmente separadas, sino a una estructura flexible, orientada a facilitar la coordinación entre análisis, diseño, desarrollo y validación.
 
-La dirección estratégica a largo plazo se orienta hacia:
+En esta estructura, los integrantes fundadores asumen conjuntamente la dirección del proyecto, participando en la toma de decisiones estratégicas relacionadas con el alcance, las prioridades funcionales y la evolución del producto. A su vez, dentro del trabajo cotidiano, se diferencian responsabilidades asociadas al análisis del problema, la formulación funcional, el diseño de componentes, la implementación técnica y la documentación. Esta organización por frentes de trabajo permite mantener claridad operativa sin perder la integración del equipo como núcleo de gestión.
 
-* Consolidación regional.
-* Profesionalización progresiva de procesos internos.
-* Fortalecimiento de coordinación intersedes.
-* Estandarización de prácticas operativas.
-* Incorporación gradual de herramientas de soporte organizacional.
+El Product Owner ocupa una posición complementaria pero estratégica dentro de esta estructura. No hace parte del equipo fundador, pero sí interviene como voz del cliente y referente de validación funcional. Su participación fortalece el equilibrio entre la visión interna del equipo y las necesidades reales del entorno empresarial. De esta manera, la estructura organizacional no solo distribuye trabajo, sino que incorpora un mecanismo de alineación con el contexto externo, lo que resulta crucial en proyectos donde el éxito depende de la pertinencia del producto.
 
-Esta dirección estratégica no implica automatización total de la operación, sino fortalecimiento estructural que respalde la expansión empresarial.
 
----
+### 1.6.1 Identidad visual del negocio
 
-## 1.7 Valores corporativos y cultura organizacional
+Como parte de la construcción de su identidad organizacional, Software Solutions cuenta con un nombre y una representación visual que buscan comunicar, desde lo simbólico, la naturaleza de la empresa y el tipo de valor que pretende ofrecer. En este sentido, el logo no se concibe únicamente como un recurso gráfico o decorativo, sino como un elemento de identidad que resume la orientación tecnológica, creativa y estratégica del negocio. Su incorporación dentro del proyecto responde a la necesidad de consolidar una imagen coherente con la propuesta empresarial formulada por el equipo, reforzando la percepción de que se trata de una iniciativa estructurada, con propósito y con una visión clara sobre el tipo de soluciones que desea construir.
 
-Los valores institucionales declarados son:
 
-* Responsabilidad.
-* Compromiso.
-* Transparencia.
-* Calidad.
-* Trabajo en equipo.
-* Seguridad y bienestar laboral.
+**Figura X. Logo de Software Solutions, identidad visual de la empresa emergente formulada por el equipo para representar su enfoque en soluciones tecnológicas confiables, estructuradas e innovadoras.**
 
-Estos valores no constituyen únicamente principios declarativos, sino que implican exigencias organizacionales concretas:
+Desde el punto de vista compositivo, el logo integra varios elementos que remiten al campo de la tecnología, la innovación y la construcción de soluciones. La presencia del bombillo sugiere generación de ideas, creatividad aplicada y capacidad de transformar necesidades en propuestas concretas. A su vez, los elementos internos vinculados con nodos, conexiones y crecimiento representan el componente tecnológico del negocio, así como la idea de estructuración, análisis y evolución progresiva de las soluciones desarrolladas. El contorno tipo escudo transmite nociones de solidez, protección, confianza y respaldo, aspectos especialmente importantes para una empresa que busca posicionarse como proveedora de soluciones de software funcionales y confiables.
 
-* La transparencia demanda registro estructurado de información.
-* La responsabilidad requiere trazabilidad en compromisos adquiridos.
-* La calidad exige seguimiento y control de procesos.
-* El trabajo en equipo requiere sistemas compartidos de información.
-* La seguridad laboral implica organización formal de operaciones.
+El uso del color también cumple una función argumentativa dentro de la identidad del negocio. En el logo predominan el azul y el morado, dos colores cuya combinación comunica de forma adecuada el equilibrio entre rigurosidad técnica e innovación creativa que define a Software Solutions.
 
-La cultura organizacional se fundamenta, por tanto, en prácticas que respalden dichos valores.
+El **azul** se asocia tradicionalmente con valores como la confianza, la seguridad, la inteligencia y la estabilidad. En el contexto del logo, este color representa el carácter confiable que la empresa desea proyectar en sus soluciones y en su relación con el cliente. Además, el azul tiene una fuerte conexión con el ámbito tecnológico, por lo que su presencia resulta coherente con una empresa orientada al desarrollo de software. Desde una lectura estratégica, este color expresa la intención de construir productos sólidos, funcionales y profesionalmente estructurados, transmitiendo la idea de que la tecnología desarrollada por la empresa no responde a la improvisación, sino a procesos pensados con criterio y responsabilidad.
+
+Por su parte, el **morado** o púrpura está relacionado con la creatividad, la innovación, la visión estratégica y la originalidad. Su inclusión en el logo aporta una dimensión complementaria al azul, ya que sugiere que la empresa no se limita a ofrecer soluciones técnicamente correctas, sino que también busca diferenciación, pensamiento creativo y capacidad de adaptación a contextos específicos. En otras palabras, el morado representa la creatividad aplicada al desarrollo de software, entendida no como un ejercicio estético aislado, sino como la habilidad de diseñar respuestas nuevas, útiles y funcionales frente a problemas reales del entorno empresarial.
+
+En consecuencia, la identidad visual de Software Solutions no solo acompaña al proyecto desde lo gráfico, sino que también refuerza conceptualmente la manera en que la empresa desea ser comprendida. El logo representa una síntesis de sus aspiraciones: construir soluciones confiables, estructuradas e innovadoras, capaces de generar valor real para organizaciones que requieren avanzar en sus procesos de transformación digital.
 
 ---
 
-## 1.8 Coherencia con la solución propuesta
+## 1.7 Modelo de negocio
 
-La implementación de una plataforma web operativa se enmarca dentro del proceso de fortalecimiento organizacional descrito previamente.
+El modelo de negocio de Software Solutions puede entenderse como una propuesta de servicio B2B orientada al diseño y desarrollo de soluciones digitales para organizaciones que requieren fortalecer procesos operativos, comerciales o de atención mediante herramientas tecnológicas. La empresa no se dirige al consumidor masivo, sino a clientes organizacionales que enfrentan problemas de estructuración digital y necesitan una solución funcional ajustada a su contexto.
 
-La solución no sustituye la atención presencial ni automatiza integralmente la ejecución técnica. Su propósito es respaldar y estructurar procesos clave relacionados con gestión de información, coordinación operativa y apoyo administrativo.
+La lógica de funcionamiento del negocio parte de una relación cercana con el cliente. Primero se identifica la necesidad, luego se analiza el contexto, se delimitan prioridades, se diseña una solución inicial y finalmente se desarrolla una versión mínima viable que pueda validarse en la práctica. Esto significa que el valor no se entrega en un único momento final, sino a lo largo de un proceso de acompañamiento que combina análisis, definición funcional y construcción técnica. En consecuencia, el modelo de negocio no se centra solo en “vender software”, sino en generar una solución contextualizada a partir del entendimiento del problema.
 
-En este sentido, la solución se alinea con la misión institucional, respalda la visión de liderazgo regional y contribuye a la profesionalización progresiva del modelo organizacional.
-
----
-
-## 1.9 Claridad en la propuesta de valor
-
-La propuesta de valor del proyecto puede sintetizarse como el desarrollo de una herramienta digital que estructura y respalda la gestión operativa y comercial de Rallye Motor's, facilitando coordinación, trazabilidad y control organizacional en un entorno multi-sede.
-
-Esta propuesta aporta:
-
-* Mejora en organización interna.
-* Mayor coherencia operativa.
-* Soporte a la toma de decisiones.
-* Fortalecimiento institucional.
-* Alineación con la proyección estratégica empresarial.
+Desde el punto de vista estratégico, este modelo presenta varias fortalezas. En primer lugar, permite trabajar con problemas reales y bien delimitados. En segundo lugar, favorece la adaptación a distintos contextos empresariales. En tercer lugar, hace posible una relación de construcción conjunta con el cliente, donde la solución evoluciona a partir de retroalimentación y uso. Esta lógica es coherente con la naturaleza de una empresa emergente que aún no opera con productos estandarizados de gran escala, sino con propuestas construidas a medida, con alto componente funcional y enfoque aplicado.
 
 ---
 
-# SECCIÓN 2. ANÁLISIS DEL MERCADO
+## 1.8 Misión
 
-## 2.1 Investigación de mercado
+> **"Diseñar y desarrollar soluciones digitales funcionales, claras y contextualizadas que permitan a organizaciones con necesidades reales de transformación operativa y comercial mejorar sus procesos, centralizar información y fortalecer la experiencia de sus usuarios, mediante productos tecnológicos viables, construidos con rigor analítico, sentido práctico y orientación al valor."**
 
-### 2.1.1 Contexto estructural del sector motocicletas en Colombia
-
-El mercado de motocicletas en Colombia presenta una relevancia estructural dentro del sistema nacional de movilidad y del parque automotor. De acuerdo con el **Registro Único Nacional de Tránsito (RUNT)**, el parque automotor registrado asciende a 19.972.482 unidades, y las motocicletas representan el 62%, es decir, 12.417.740 motocicletas registradas (RUNT, *Balance del Sector Tránsito y Transporte*, corte 31-dic-2024).
-
-Este dato no es únicamente descriptivo: evidencia una **base instalada masiva** que sostiene, por definición, un mercado postventa continuo. En la lógica sectorial, la venta de motocicletas no constituye el final del ciclo económico, sino el inicio de un ciclo prolongado de consumo asociado a:
-
-* Mantenimiento preventivo (revisiones periódicas),
-* Mantenimiento correctivo (reparaciones por desgaste/uso),
-* Repuestos y accesorios (rotación sostenida por uso intensivo).
-
-En el mismo reporte del RUNT se registra que en 2024 hubo 1.037.067 matrículas iniciales (todas las clases) y que frente a 2023 estas matrículas aumentaron 17,2% . Adicionalmente, al desagregar por clase, se evidencia que las motocicletas concentraron 816.513 matrículas iniciales en 2024, ubicándose como la clase con mayor volumen dentro del sistema (RUNT, 2024).
-
-Desde una perspectiva analítica, estos indicadores permiten sustentar que:
-
-* La motocicleta es el eje dominante del parque automotor colombiano en términos de volumen (RUNT, 2024).
-* El mercado no depende solamente del “momento de compra”, sino de una demanda posterior inevitable y recurrente, porque la base instalada necesita servicio técnico y repuestos a lo largo del tiempo.
-* Una operación orientada a servicio técnico y repuestos (como Rallye Motor's) se inserta en un mercado donde la postventa no es “opcional”, sino estructural.
+Esta misión refleja que la empresa no existe para producir software de manera indiscriminada, sino para responder a necesidades concretas del entorno empresarial. Asimismo, muestra que la propuesta se fundamenta tanto en la comprensión del problema como en la construcción de una solución realizable. El énfasis en lo funcional, lo contextualizado y lo viable resulta especialmente importante, porque evita caer en discursos de innovación vacíos y reafirma que el valor de la empresa se encuentra en su capacidad para traducir necesidades en herramientas útiles.
 
 ---
 
-### 2.1.2 Relevancia socioeconómica del uso de motocicleta
+## 1.9 Visión
 
-Para comprender el mercado, no basta con cuantificar unidades: debe incorporarse la función social y económica del vehículo. El **Boletín ANDI–Fenalco (octubre 2023)**, elaborado con datos del RUNT, indica que una parte significativa de los compradores de motocicletas nuevas se concentra en los estratos 1, 2 y 3, al señalar explícitamente que el comportamiento del sector depende de señales positivas para dichos consumidores, donde “se concentra la mayor parte de los compradores de motos nuevas” (ANDI–Fenalco, *Boletín Octubre 2023*).
+> **"Consolidarse, en el mediano y largo plazo, como una empresa emergente de base tecnológica reconocida por su capacidad para comprender problemáticas reales de organizaciones, transformarlas en soluciones digitales útiles y evolucionar productos mínimos viables hacia herramientas más robustas, escalables y alineadas con procesos de transformación digital sostenibles."**
 
-Este hallazgo tiene un valor interpretativo para el análisis de mercado por dos razones:
-
-* La motocicleta se asocia, con alta frecuencia, a movilidad esencial y a condiciones de costo/eficiencia (no solo a consumo aspiracional).
-* En estos segmentos, el costo del mantenimiento y el acceso a repuestos no son elementos secundarios, sino parte del cálculo cotidiano de sostenibilidad del vehículo.
-
-De esta manera, la motocicleta puede conceptualizarse como un bien con **alto impacto económico individual**: su indisponibilidad afecta la movilidad diaria y, en muchos casos, la capacidad de trabajo. En consecuencia, la demanda de servicio técnico se vincula no solo al “buen estado del vehículo”, sino a la **continuidad funcional del usuario**.
+Esta visión expresa una aspiración coherente con la etapa actual del negocio. No plantea una expansión desmedida ni una promesa de liderazgo absoluto, sino una trayectoria razonable de crecimiento basada en el fortalecimiento de capacidades, en la validación de soluciones y en la ampliación progresiva del alcance de sus productos. De este modo, la visión mantiene coherencia con el proyecto actual, al entender el caso de Rallye Motor’s como un primer escenario de aprendizaje aplicado y de construcción de legitimidad para la empresa.
 
 ---
 
-### 2.1.3 Enfoque regional: dinámica del mercado en la subregión de Urabá
+## 1.10 Valores
 
-El mercado de Rallye Motor's se delimita a la subregión de Urabá, donde la dinámica territorial incrementa la relevancia de la motocicleta como medio de movilidad. En contextos regionales con conectividad intermunicipal frecuente y desplazamientos cotidianos, el uso de motocicleta tiende a intensificarse, lo cual incrementa:
+Los valores de Software Solutions constituyen la base ética y operativa sobre la cual se construye la propuesta empresarial. En una empresa emergente, los valores no solo orientan la cultura interna, sino que también definen la manera en que se comprende el trabajo, se asume el compromiso con el cliente y se toman decisiones sobre el producto.
 
-* Frecuencia de mantenimiento,
-* Desgaste de componentes,
-* Rotación de repuestos,
-* Sensibilidad a tiempos de inmovilización.
+El primer valor esencial es el **compromiso**, entendido como la disposición del equipo para asumir con seriedad las responsabilidades del proyecto, sostener el trabajo con constancia y responder de manera responsable a las metas propuestas. Este valor es especialmente importante en un contexto académico, donde el resultado depende en gran medida de la disciplina y la corresponsabilidad de cada integrante.
 
-Este análisis regional no se plantea como una generalización sin evidencia operativa: se articula con un elemento verificable del entorno competitivo. En Urabá existe oferta formal de actores que integran venta, repuestos y servicio técnico.
+El segundo valor es la **responsabilidad**, no solo en el cumplimiento de tareas, sino también en la formulación del negocio mismo. Ser responsables implica reconocer las limitaciones reales del equipo, evitar promesas inviables y construir una propuesta honesta, sólida y proporcional a las capacidades disponibles. Este principio fortalece la credibilidad de la empresa, ya que muestra que su ambición está acompañada de realismo.
 
-Por ejemplo, **Masmotos** publica una red de puntos de venta y talleres que incluye explícitamente servicios de “Repuestos” y “Técnico” en distintas sedes, y muestra presencia territorial en municipios de Urabá como Apartadó, Carepa, Chigorodó y Necoclí, entre otros (Masmotos, “Tiendas Masmotos / puntos de venta y talleres”).
+El tercer valor es el **trabajo colaborativo**. La naturaleza del proyecto exige articulación constante entre distintas habilidades, por lo que la construcción del producto depende de la capacidad del equipo para coordinarse, complementarse y tomar decisiones conjuntas. Este valor también refuerza la idea de empresa, pues muestra que la iniciativa no descansa en el esfuerzo individual aislado, sino en una dinámica compartida.
 
-En términos de mercado, este hecho soporta dos argumentos relevantes:
+El cuarto valor es la **orientación al cliente**, que implica escuchar, interpretar y responder a necesidades reales en lugar de imponer soluciones desconectadas del contexto. Este valor es central en la relación con Rallye Motor’s y constituye una condición necesaria para que el software tenga sentido y utilidad.
 
-* La región no es un entorno “sin oferta”, sino un entorno con actores que ya combinan comercialización y postventa, lo cual evidencia demanda real.
-* Si existen talleres y puntos de servicio distribuidos, el cliente regional probablemente valora atributos como cercanía, rapidez, claridad y certeza sobre disponibilidad.
+Finalmente, la empresa asume como valor la **innovación útil**, entendida como el uso estratégico de la tecnología para resolver problemas concretos. Para Software Solutions, innovar no significa incorporar complejidad por moda, sino construir herramientas que simplifiquen, organicen y aporten valor tangible. Este principio se encuentra en el núcleo mismo de la propuesta empresarial.
 
 ---
 
-## 2.2 Nivel de digitalización del sector y comportamiento competitivo
+## 1.11 Coherencia estratégica
+
+La coherencia estratégica del negocio se hace evidente en varios niveles. En primer lugar, hay coherencia entre la naturaleza de la empresa y el tipo de producto que desarrolla: al definirse como una empresa orientada a soluciones digitales aplicadas, su respuesta frente a Rallye Motor’s no es genérica, sino una plataforma concebida para ordenar y apoyar procesos reales. En segundo lugar, existe coherencia entre el alcance del MVP y las capacidades del equipo: la propuesta es ambiciosa en intención, pero realista en ejecución. En tercer lugar, se observa coherencia entre la identidad de marca, la estructura organizacional y la visión de negocio: el nombre, el logo, la forma de presentar la empresa y la orientación hacia la transformación digital comunican un mismo mensaje institucional.
+
+En este punto también aparece la **coherencia institucional con la transformación digital**. Software Solutions no presenta la tecnología como un fin autónomo, sino como una respuesta estructurada a necesidades organizacionales concretas. Esta posición es estratégicamente sólida porque evita los discursos vacíos de innovación y ubica al negocio en un terreno más creíble: el de una empresa joven que entiende que transformar digitalmente no significa reemplazar todo lo existente, sino intervenir con criterio allí donde una herramienta puede mejorar la organización, la atención y la experiencia del usuario.
+
+En suma, la propuesta de valor del negocio se sostiene sobre tres pilares: comprensión del problema, diseño funcional de la solución y desarrollo progresivo de productos viables. Esa combinación le da sentido a la empresa, fortalece su identidad y justifica su existencia más allá de este proyecto puntual.
 
 ---
 
-### 2.2.1 Digitalización del mercado motocicletas en Colombia
+## 1.12 Objetivos de corto y largo plazo
 
-El análisis del mercado debe incorporar el nivel de digitalización, porque la competencia no se expresa únicamente en precios o cobertura física, sino también en la forma en que el cliente logra informarse, contactar, comparar y coordinar servicios.
+Los objetivos del negocio permiten traducir la misión y la visión en metas más concretas, diferenciando aquello que la empresa busca consolidar en el corto plazo de lo que aspira a construir en un horizonte más amplio. En una iniciativa emergente como Software Solutions, esta distinción es especialmente importante, porque ayuda a mostrar que la propuesta no se limita a una formulación conceptual, sino que cuenta con dirección estratégica y con criterios de evolución progresiva.
 
-En términos de conectividad, el **Ministerio TIC (MinTIC)** reporta que Colombia superó los 48 millones de accesos a Internet móvil en el tercer trimestre de 2024 (MinTIC, noticia institucional).
+En el **corto plazo**, la empresa busca, en primer lugar, consolidar una primera solución funcional que evidencie su capacidad para transformar una necesidad empresarial concreta en un producto digital útil. En este contexto, el desarrollo del MVP para Rallye Motor’s constituye la meta principal, no solo por su valor técnico, sino porque actúa como prueba de legitimidad del negocio. En segundo lugar, se pretende validar la pertinencia de la solución frente al cliente, obteniendo retroalimentación suficiente para determinar si el producto efectivamente mejora u organiza alguno de los procesos intervenidos. En tercer lugar, la empresa busca fortalecer sus propias capacidades internas de análisis, diseño, coordinación y desarrollo, entendiendo que el crecimiento del negocio depende directamente de la maduración de su equipo fundador. Finalmente, también se plantea como objetivo cercano dejar una base metodológica, funcional y técnica que facilite futuras iteraciones o aplicaciones en otros contextos.
 
-Este indicador sustenta que los canales digitales (especialmente móviles) constituyen un componente realista del comportamiento del consumidor, incluso en regiones donde el contacto presencial sigue siendo importante.
+En el **largo plazo**, Software Solutions se proyecta como una empresa capaz de consolidar una línea de trabajo en soluciones digitales aplicadas a procesos de transformación operativa y comercial. Uno de sus objetivos más relevantes es evolucionar desde el desarrollo de MVPs puntuales hacia la construcción de productos más robustos, con mejores niveles de integración, seguridad, usabilidad y escalabilidad. Otro objetivo estratégico consiste en ampliar la aplicabilidad del modelo de servicio hacia otras organizaciones con problemáticas similares, especialmente empresas que operan con alta dependencia de procesos manuales, atención presencial y canales informales. Asimismo, se proyecta fortalecer la identidad del negocio como una empresa que integra análisis de contexto, visión funcional y ejecución técnica, de modo que su valor no dependa solo de la codificación de software, sino de su capacidad de comprender y resolver problemas empresariales con sentido práctico.
 
-Ahora bien, en el sector motocicletas, la digitalización suele evidenciarse en tres niveles de madurez:
-
-* **Presencia digital informativa:** catálogo, fichas técnicas, ubicación, contacto.
-* **Interacción digital básica:** formularios, WhatsApp, solicitudes de información.
-* **Estructuración digital operativa:** coordinación formal del servicio, estandarización y trazabilidad (este nivel no es homogéneo en el sector).
-
-Este marco permite analizar que muchas empresas han avanzado en “estar en internet”, pero no necesariamente en organizar procesos internos mediante herramientas digitales. Por ello, la diferenciación competitiva puede depender menos de “tener una web” y más de qué tan coherente es la relación entre:
-
-* Lo que el usuario solicita,
-* Lo que la empresa confirma,
-* Lo que realmente puede ejecutar en cada sede.
+De esta manera, los objetivos a corto y largo plazo no aparecen como una lista aislada, sino como una extensión natural de la misión, la visión y la propuesta de valor. Los objetivos de corto plazo aterrizan la fase actual del negocio; los de largo plazo expresan la dirección estratégica hacia la que la empresa espera evolucionar. Juntos, refuerzan la idea de que Software Solutions no se presenta como una organización plenamente consolidada, pero sí como una iniciativa con propósito, foco y proyección.
 
 ---
 
-### 2.2.2 Competencia regional directa
+## 1.13 Cierre de la sección
 
-En el entorno regional, **Masmotos** representa un actor con digitalización visible orientada a acompañar la operación comercial y postventa: evidencia red territorial, identifica sedes y ofrece información asociada a taller/servicio técnico y repuestos (Masmotos, “Tiendas Masmotos / puntos de venta y talleres”).
+A lo largo de la sección se evidencia que la iniciativa cuenta con una identidad organizacional, una comprensión clara del problema que atiende, una oferta definida en términos de productos y servicios, un equipo con capacidades complementarias, una estructura funcional coherente, un modelo de negocio razonable y una propuesta de valor alineada con procesos de transformación digital. Asimismo, se deja ver que el proyecto está formulado desde una postura madura y realista: reconoce su carácter académico, adopta la lógica de MVP, prioriza el valor funcional y evita presentar como consolidado aquello que todavía se encuentra en fase de construcción.
 
-La existencia de este tipo de oferta implica que el cliente regional ya interactúa con organizaciones que:
-
-* Comunican su cobertura,
-* Canalizan solicitudes mediante medios digitales,
-* Integran al menos parcialmente la oferta postventa dentro del entorno web.
-
-En términos analíticos, esto significa que la competencia ya estableció un piso mínimo de expectativa: el cliente espera poder ubicar sedes, encontrar información y realizar contacto con rapidez.
-
----
-
-### 2.2.3 Referentes sectoriales nacionales
-
-A nivel nacional, empresas como **Monterrey Motos** funcionan como referente de vitrina digital e información de servicios (aunque no sean competencia directa en Urabá). Su sitio presenta una estructura de navegación con componentes asociados a servicios, lo cual evidencia la tendencia sectorial hacia entornos web que integran comercialización y postventa (Monterrey Motos, sección de servicios).
-
-El valor de usar referentes nacionales no es “copiar” funcionalidades, sino sustentar que el sector se mueve hacia modelos híbridos donde el cliente espera:
-
-* Información clara,
-* Canales de contacto directos,
-* Un puente entre catálogo y servicio.
-
----
-
-## 2.3 Segmentación del mercado
-
----
-
-### 2.3.1 Criterios de segmentación utilizados
-
-El mercado se segmenta con base en criterios complementarios:
-
-* **Geográfico:** subregión de Urabá (delimitación territorial del mercado objetivo).
-* **Demográfico:** población económicamente activa y usuarios frecuentes del vehículo.
-* **Conductual:** frecuencia de mantenimiento y sensibilidad a tiempos de inmovilización.
-* **Psicográfico:** valoración de confianza, rapidez, claridad y seguridad en repuestos/servicio.
-* **Uso del vehículo:** motocicleta como herramienta de trabajo vs. uso personal mixto.
-
-Este enfoque multi-criterio es coherente con un mercado donde el mismo producto (motocicleta) cumple funciones distintas y, por tanto, produce expectativas distintas frente a la postventa.
-
----
-
-### 2.3.2 Segmentos identificados
-
-**Segmento 1. Motociclista de trabajo (alta urgencia operativa)**
-Usuario que depende del vehículo para generar ingresos o sostener su actividad cotidiana. Presenta alta sensibilidad a la inmovilización y prioriza la rapidez, la confirmación y la certeza del servicio.
-
-**Segmento 2. Usuario particular (uso personal o mixto)**
-Usuario que valora confianza y claridad; tolera mayor flexibilidad temporal que el motociclista de trabajo, pero exige transparencia sobre repuestos, costos estimados y seriedad del taller.
-
-**Segmento 3. Cliente potencial de compra (fase de decisión)**
-Usuario que compara modelos, busca información centralizada y espera acompañamiento comercial. Aunque aún no es “cliente postventa”, puede transformarse en cliente recurrente si la experiencia inicial es consistente.
-
-**Segmento 4. Cliente recurrente fidelizado (postventa frecuente)**
-Usuario que ya confía en la empresa y espera consistencia: mismo estándar entre sedes, cumplimiento, claridad y comunicación oportuna.
-
-| Segmento                     | Edad estimada | Estrato predominante | Uso del vehículo    | Nivel de urgencia | Frecuencia técnica |
-|------------------------------|---------------|----------------------|---------------------|-------------------|--------------------|
-| Motociclista de trabajo     | 21–45 años    | 1–3                  | Laboral intensivo   | Muy alta          | Alta               |
-| Usuario particular          | 21–50 años    | 2–4                  | Mixto               | Media             | Media              |
-| Cliente potencial de compra | 20–40 años    | 2–4                  | Evaluativo          | Baja              | Baja               |
-| Cliente recurrente fidelizado | 30–50 años  | 2–3                  | Uso continuo        | Media-alta        | Alta               |
-
----
-
-### 2.3.3 Necesidades diferenciadas por segmento
-
-* **Rapidez y continuidad:** predominante en el motociclista de trabajo.
-* **Confianza y transparencia:** dominante en usuario particular y cliente recurrente.
-* **Claridad informativa:** central en cliente potencial de compra.
-* **Estandarización:** crítica en cliente recurrente, especialmente en operación multi-sede.
-
-Estas necesidades se fundamentan en el contexto: en un país donde las motocicletas dominan el parque automotor y existe base instalada masiva (RUNT, 2024), la postventa se convierte en el elemento que sostiene la relación con el cliente.
-
----
-
-### 2.3.4 Segmento priorizado para el MVP
-
-Desde una perspectiva de priorización estratégica, el segmento con mayor criticidad operativa es el cliente recurrente de servicio técnico, debido a:
-
-* Mayor frecuencia de interacción postventa,
-* Mayor sensibilidad al tiempo,
-* Mayor probabilidad de retorno (recurrencia),
-* Mayor impacto de una experiencia organizada en la percepción de profesionalismo.
-
-Esta priorización se sustenta en que el mercado colombiano de motocicletas no es marginal: es mayoritario dentro del parque automotor (RUNT, 2024), y su sostenibilidad depende de la postventa.
-
----
-
-## 2.4 Clientes objetivo e insights
-
----
-
-### 2.4.1 Cliente objetivo principal: perfil y motivaciones
-
-El cliente objetivo principal se caracteriza por ser una persona económicamente activa (trabajo formal o informal), con uso frecuente del vehículo.
-
-* Edad promedio estimada: 21–50 años.
-* Estratos predominantes: 1–4.
-* Usuario con alta dependencia de movilidad y necesidad de continuidad operativa.
-* Cliente que valora confianza (taller formal y repuestos confiables) y rapidez (mínima inmovilización).
-* Usuario que utiliza canales móviles como primer punto de contacto (coherente con la magnitud de accesos a internet móvil reportada por MinTIC).
-
-Su motivación central no es únicamente “reparar”, sino reducir incertidumbre: saber cuándo, dónde y bajo qué condiciones puede recibir el servicio.
-
----
-
-### 2.4.2 Comportamientos y preferencias (canales, decisión, fricción)
-
-En el sector, la conducta observable suele combinar:
-
-* Inicio digital (consulta por web/canales móviles),
-* Confirmación humana (necesidad de validación directa),
-* Alta sensibilidad a tiempos de respuesta (abandono cuando no hay claridad).
-
-La fricción del mercado aparece cuando el usuario no logra alinear expectativa con realidad operativa (por ejemplo, falta de claridad de disponibilidad entre sedes o ausencia de confirmación).
-
----
-
-### 2.4.3 Insights clave 
-
-* **La recurrencia postventa es estructural:** la base instalada de motocicletas (RUNT, 2024) hace inevitable la demanda sostenida de mantenimiento y repuestos.
-* **El mercado se sostiene por continuidad:** la motocicleta como activo funcional exige minimizar inmovilización, especialmente en usuarios de estratos donde se concentra la compra (ANDI–Fenalco, 2023).
-* **La competencia regional ya ofrece postventa visible:** Masmotos exhibe red territorial de puntos de venta y talleres, lo cual eleva el estándar mínimo de expectativa del cliente regional (Masmotos).
-* **La digitalización real es móvil:** el volumen de accesos a internet móvil (MinTIC, 2024) sustenta que el primer contacto ocurre en el teléfono.
-* La diferenciación no es “tener web”, sino la coherencia entre la comunicación digital y la capacidad operativa multi-sede.
-* La confianza se construye por claridad, no por promesas: el cliente espera evidencia de organización (sedes claras, canales definidos, información estructurada).
-* El cliente valora estandarización, porque en entornos multi-sede la experiencia inconsistente se percibe como desorden.
-* El servicio técnico es núcleo del valor, porque sostiene la relación y la recurrencia del cliente más allá de la venta.
-
----
-
-### 2.4.4 Implicaciones estratégicas para el proyecto
-
-De la evidencia sectorial y competitiva se concluye que:
-
-* El mercado colombiano de motocicletas presenta volumen dominante dentro del parque automotor (RUNT, 2024).
-* La postventa constituye un componente permanente del ciclo económico, por la base instalada y el desgaste asociado al uso.
-* En Urabá existe competencia con oferta integrada de repuestos y servicio técnico (Masmotos), por lo cual el proyecto debe sostenerse en argumentos de organización, consistencia y estandarización, más que en la simple existencia del servicio.
-* La conectividad móvil masiva (MinTIC, 2024) legitima la necesidad de interacción digital real.
-
-En síntesis, el análisis de mercado soporta que Rallye Motor's opera en un entorno donde la demanda postventa es estructural, la competencia regional ya eleva expectativas mínimas y la digitalización móvil es un componente objetivo del comportamiento del usuario.
-
----
-
-# Referencias
-
----
-
-* RUNT.(2024). Balance del Sector Tránsito y Transporte 2024 (corte: 31 de diciembre de 2024). https://www.runt.gov.co/sites/default/files/documentos/Balance%20del%20Sector%20Tr%C3%A1nsito%20y%20Transporte%202024.pdf
-
-* ANDI–Fenalco (2023). Registro de motocicletas nuevas en Colombia - Boletín Octubre 2023. https://www.andi.com.co/Home/Noticia/17559-andi-y-fenalco-en-el-mes-de-octubre-el
-
-* MinTIC (2024). “Colombia superó los 48 millones de accesos a Internet móvil en el tercer trimestre del 2024”. https://www.mintic.gov.co/portal/inicio/Sala-de-prensa/Noticias/399983:Colombia-supero-los-48-millones-de-accesos-a-Internet-movil-en-el-tercer-trimestre-del-2024
-
-* Masmotos. “Tiendas Masmotos / puntos de venta y talleres (incluye repuestos y técnico; sedes en Urabá)”. https://masmotos.co/
-
-* Monterrey Motos. Sección de servicios (referente sectorial nacional). https://monterreymotos.com/?srsltid=AfmBOorel7UG_vEyCtk_RSb6M7DFAIDXhpeTuzHd1HlsvWnVeId6jPGy
-
----
-
-# SECCIÓN 3. PRODUCTO O SERVICIO 
-
-## 3.1 Descripción del Producto / Servicio
-
----
-
-### 3.1.1 Naturaleza estratégica del sistema
-
-La solución desarrollada para Rallye motor’s consiste en una plataforma web de gestión operativa y comercial diseñada para estructurar digitalmente los procesos asociados a la venta de motocicletas, la consulta de repuestos y la gestión del servicio técnico en un entorno multi-sede.
-
-No se trata de una página institucional informativa ni de una vitrina estática de productos. La plataforma constituye un sistema de soporte organizacional cuyo propósito es formalizar, registrar y respaldar digitalmente flujos que tradicionalmente han sido gestionados mediante llamadas telefónicas, conversaciones por mensajería instantánea o coordinación presencial sin trazabilidad estructurada.
-
-El sistema articula dos dimensiones fundamentales:
-
-1. Dimensión externa (cliente): mejora la experiencia, reduce fricción y genera respaldo formal.
-2. Dimensión interna (administrativa): organiza la operación del taller y consolida información estratégica para la toma de decisiones.
-
-Su propósito no es reemplazar la atención presencial del taller, sino respaldarla digitalmente antes y después del servicio, garantizando coherencia operativa y formalización documental.
-
-
----
-
-### 3.1.2 Estructura funcional organizada por módulos
-
-La plataforma puede comprenderse a partir de cuatro módulos estratégicos integrados:
-
-1. Módulo territorial y de información institucional.
-2. Módulo de servicio técnico (núcleo operativo).
-3. Módulo comercial (catálogo, cotización y repuestos).
-4. Módulo administrativo interno (panel del local).
-
-Cada uno responde a necesidades específicas del negocio.
-
-
----
-
-### 3.1.3 MÓDULO 1. Gestión territorial e información institucional
-
-Este módulo permite visualizar las sedes donde opera Rallye motor’s mediante un mapa interactivo con delimitación de ciudades y marcadores por local.
-
-El usuario puede consultar:
-
-- Dirección del local.
-- Información de contacto.
-- Servicios disponibles.
-- Información descriptiva actualizable desde el panel administrativo.
-
-#### Problemas que resuelve
-
-- Información dispersa en diferentes canales.
-- Confusión sobre cobertura territorial.
-- Datos desactualizados en directorios externos.
-- Dependencia de consultas manuales para datos básicos.
-
-#### Beneficios clave para el cliente
-
-- Claridad inmediata sobre dónde opera la empresa.
-- Identificación del punto de atención más adecuado.
-- Seguridad institucional al visualizar presencia física organizada.
-
-#### Beneficios clave para la empresa
-
-- Unificación de información pública.
-- Reducción de consultas repetitivas.
-- Imagen profesional coherente en todas las sedes.
-- Control directo sobre actualización de datos.
-
-Este módulo no es decorativo: consolida el modelo multi-sede y evita fragmentación informativa.
-
-
----
-
-### 3.1.4 MÓDULO 2. Gestión integral del servicio técnico (núcleo estructural)
-
-Este es el módulo central de la plataforma y el eje del valor estratégico del sistema.
-
-El flujo contempla:
-
-- Registro estructurado del cliente.
-- Registro técnico de la motocicleta.
-- Selección de categoría de servicio.
-- Visualización de horarios disponibles reales.
-- Confirmación automática por correo.
-- Cancelación controlada hasta un día antes.
-- Visualización interna de agenda por parte del administrador.
-- Registro posterior del diagnóstico.
-- Generación de radicado único al finalizar el servicio.
-- Generación y envío de diagnóstico en PDF.
-
-#### Aclaración fundamental sobre el radicado
-
-Existen dos tipos de radicado en el sistema:
-
-1. Radicado de cotización (módulo comercial).
-2. Radicado de servicio técnico (cuando el administrador registra el diagnóstico).
-
-El radicado se genera únicamente después de que el servicio ha sido realizado y el administrador registra el diagnóstico en el sistema.
-
-El radicado cumple funciones estratégicas:
-
-- Identificador único del servicio realizado.
-- Asociación formal entre cliente, motocicleta y diagnóstico.
-- Evidencia documental ante reclamaciones.
-- Construcción de historial técnico.
-- Base de datos estructurada para análisis de fallas recurrentes.
-- Protección reputacional del taller.
-
-#### Problemas que resuelve este módulo
-
-- Agendamientos informales y desorganizados.
-- Doble asignación de horarios.
-- Falta de confirmación estructurada.
-- Ausencia de respaldo documental del trabajo realizado.
-- Dificultad para reconstruir intervenciones anteriores.
-
-#### Beneficios clave para el cliente
-
-- Seguridad en disponibilidad real.
-- Confirmación formal de la cita.
-- Evidencia técnica documentada.
-- Mayor confianza en el profesionalismo del taller.
-- Reducción de incertidumbre en procesos postventa.
-
-#### Beneficios clave para la empresa
-
-- Organización clara de agenda.
-- Disminución de errores operativos.
-- Protección ante conflictos.
-- Consolidación de historial técnico.
-- Mejora en estándares de servicio.
-- Profesionalización institucional.
-
-Este módulo transforma el servicio técnico de una práctica informal a un proceso estructurado y trazable.
-
-
----
-
-### 3.1.5 MÓDULO 3. Gestión comercial (catálogo, cotización y repuestos)
-
-Este módulo articula tres componentes:
-
-- Catálogo dinámico de motocicletas.
-- Filtros por referencia, cilindraje y tipo.
-- Cotización estructurada con desglose.
-- Generación de radicado de cotización para posterior uso al redirigir al wpp.
-- Consulta guiada de repuestos.
-- Registro automático de interés comercial.
-- Visualización de disponibilidad por sede.
-- Resumen comercial interno.
-
-#### Problemas que resuelve
-
-- Cotizaciones informales sin seguimiento.
-- Pérdida de oportunidades comerciales.
-- Respuestas ambiguas sobre repuestos.
-- Falta de datos estructurados sobre demanda.
-
-#### Beneficios clave para el cliente
-
-- Transparencia en precios y desglose.
-- Información técnica clara.
-- Identificador formal de cotización.
-- Seguridad en compatibilidad de repuestos.
-- Continuidad fluida hacia el canal comercial.
-
-#### Beneficios clave para la empresa
-
-- Registro cuantificable de interés.
-- Identificación de modelos más consultados.
-- Análisis de demanda por sede.
-- Soporte para planeación comercial.
-- Conversión de consultas en información estratégica.
-
-El módulo comercial convierte el interés del cliente en datos estructurados que respaldan decisiones empresariales.
-
-
----
-### 3.1.6 MÓDULO 4. Panel administrativo interno
-
-El sistema incorpora un panel exclusivo para el administrador del local, con funciones como:
-
-- Inicio de sesión controlado.
-- Gestión de información del local.
-- Visualización de agenda de servicios técnicos.
-- Registro del diagnóstico.
-- Generación y envío de radicados.
-- Visualización de resumen comercial gráfico.
-- Recepción de notificaciones de cancelación.
-
-Este módulo fortalece la coordinación interna y reduce dependencia de mecanismos manuales.
-
-
----
-### 3.1.7 Respuesta directa a los criterios evaluativos
-
-#### ¿Se destacan los beneficios clave para el cliente?
-
-Sí. Se destacan de forma explícita:
-
-- Organización y disponibilidad real en agenda.
-- Confirmación formal por correo.
-- Transparencia en cotización.
-- Consulta estructurada de repuestos.
-- Evidencia documental del servicio.
-- Reducción de incertidumbre.
-- Mayor confianza en el taller.
-
-#### ¿Se muestra cómo el producto resuelve el problema del cliente?
-
-Sí, porque cada funcionalidad responde directamente a una fricción identificada:
-
-| Problema Identificado | Mecanismo del Sistema | Resultado |
-|----------------------|----------------------|-----------|
-| Información dispersa | Centralización en plataforma | Claridad |
-| Dependencia de WhatsApp | Flujos estructurados | Orden |
-| Falta de respaldo técnico | Diagnóstico + radicado + PDF | Confianza |
-| Desorganización de agenda | Horarios disponibles reales | Eficiencia |
-| Pérdida de seguimiento | Registro en base de datos | Trazabilidad |
-
-
----
-## 3.2 Propuesta de Valor
-
-### 3.2.1 Fundamentación estratégica de la comparación
-
-La construcción de la propuesta de valor no puede realizarse de manera abstracta ni únicamente conceptual. Debe construirse en contraste con el entorno competitivo real en el que opera Rallye motor’s.
-
-En este sentido, la comparación estratégica no se realiza frente a ensambladoras nacionales como Yamaha, Auteco o Hero, debido a que estas operan bajo un modelo corporativo de producción, posicionamiento de marca y red nacional de distribución. Su estructura responde a dinámicas industriales de fabricación, comercialización mayorista y branding internacional.
-
-Rallye motor’s, en cambio, opera como concesionario local y gestor integral de servicios asociados a motocicletas: venta, repuestos y servicio técnico. Su competencia directa no son los fabricantes, sino empresas que comparten el mismo modelo operativo local.
-
-Por tanto, la comparación estratégica se realiza frente a:
-
-1. Multimotos Bike  
-   https://www.amarillasdeuraba.com/multimotos-bike/
-
-2. Súper Motocicletas del Golfo S.A.S.  
-   https://www.amarillasdeuraba.com/super-motocicletas-del-golfo-s-a-s-apartado/
-
-3. Motodiversa  
-   https://inicio.motodiversa.com/hero
-
-Estas empresas comparten el mismo esquema funcional:
-
-- Venta de motocicletas.
-- Comercialización de repuestos.
-- Servicio técnico.
-- Atención presencial.
-- Presencia digital básica.
-
-Es decir, comparten el mismo modelo de negocio operativo local, lo que las convierte en competencia estructural directa.
-
-
----
-
-### 3.2.2 Análisis individual detallado de cada empresa
-
-#### A. Multimotos Bike
-
-Enlace:  
-https://www.amarillasdeuraba.com/multimotos-bike/
-
-Multimotos Bike presenta una presencia digital alojada dentro de un directorio empresarial. Su contenido se limita a:
-
-- Información general del establecimiento.
-- Servicios ofrecidos en texto descriptivo.
-- Imágenes representativas.
-- Datos de contacto.
-
-No se observa:
-
-- Plataforma de agendamiento estructurada.
-- Gestión digital de servicio técnico.
-- Registro de diagnóstico.
-- Generación de radicados.
-- Catálogo dinámico con filtros técnicos.
-- Sistema de cotización formal.
-- Panel administrativo con análisis estadístico.
-
-El flujo digital se reduce a la visualización informativa y contacto manual posterior, generalmente vía llamada o WhatsApp.
-
-**Limitación estructural identificada:**  
-La operación depende completamente de interacción humana posterior sin trazabilidad digital.
-
-**Comparación estratégica con Rallye motor’s:**
-
-Rallye motor’s incorpora:
-
-- Agendamiento con horarios disponibles reales.
-- Confirmación automática por correo.
-- Registro posterior del diagnóstico técnico.
-- Generación de radicado único.
-- Envío de diagnóstico en PDF.
-- Registro estadístico de consultas.
-- Gestión multi-sede estructurada.
-
-La diferencia no radica en vender motocicletas, sino en estructurar el proceso completo.
-
-#### B. Súper Motocicletas del Golfo S.A.S.
-
-Enlace:  
-https://www.amarillasdeuraba.com/super-motocicletas-del-golfo-s-a-s-apartado/
-
-Esta empresa también presenta una presencia digital alojada en directorios empresariales con:
-
-- Información general.
-- Fotografías.
-- Datos de contacto.
-- Formulario general de mensaje.
-
-El formulario no segmenta el tipo de solicitud:
-
-- No distingue entre servicio técnico.
-- No distingue cotización.
-- No clasifica repuestos.
-- No integra agenda visible.
-
-El contacto es generalista y depende de respuesta manual posterior.
-
-**Limitación estructural identificada:**  
-Ausencia de especialización digital por proceso.  
-El canal digital no estructura la operación interna.
-
-**Comparación estratégica con Rallye motor’s:**
-
-Rallye motor’s no utiliza un formulario genérico.  
-Segmenta procesos por módulos específicos:
-
-- Agendamiento estructurado.
-- Consulta guiada de repuestos.
-- Cotización con desglose.
-- Registro formal del diagnóstico.
-- Generación automática de radicados.
-
-La diferenciación está en la estructuración del flujo operativo.
-
-#### C. Motodiversa
-
-Enlace:  
-https://inicio.motodiversa.com/hero
-
-Motodiversa presenta un portal con mayor desarrollo visual orientado a:
-
-- Exhibición de motocicletas.
-- Información comercial.
-- Cotización.
-- Posicionamiento de marca.
-
-Sin embargo:
-
-- No se observa mapa interactivo de sedes.
-- No hay gestión estructurada de agenda.
-- No hay visualización de disponibilidad real.
-- No existe registro formal de diagnóstico.
-- No se envía PDF como respaldo técnico.
-- No existe panel administrativo visible con análisis estadístico.
-
-Su enfoque es predominantemente comercial, centrado en promoción de producto.
-
-**Limitación estructural identificada:**  
-La plataforma está orientada a la venta, no a la formalización operativa del servicio técnico.
-
-**Comparación estratégica con Rallye motor’s:**
-
-Rallye motor’s integra:
-
-- Servicio técnico estructurado.
-- Registro documental.
-- Trazabilidad histórica.
-- Formalización del diagnóstico.
-- Coordinación multi-sede.
-- Resumen comercial interno.
-
-No es solo un portal de ventas; es una herramienta organizacional.
-
-
----
-### 3.2.3 Construcción de la propuesta de valor única
-
-A partir del análisis anterior, la propuesta de valor de Rallye motor’s puede definirse como:
-
-Una plataforma que no solo exhibe productos, sino que organiza, formaliza y respalda digitalmente el ciclo completo de atención comercial y técnica en un entorno multi-sede.
-
-La diferenciación estratégica se basa en:
-
-- Formalización del servicio técnico mediante radicado.
-- Generación de respaldo documental en PDF.
-- Trazabilidad histórica por motocicleta.
-- Registro estructurado de interés comercial.
-- Coordinación administrativa.
-- Profesionalización del flujo operativo.
-
-
----
-
-### 3.2.4 Cuadro comparativo resumen
-
-| Criterio | Multimotos Bike | Súper Motocicletas del Golfo | Motodiversa | Rallye motor’s |
-|----------|----------------|-----------------------------|-------------|----------------|
-| Mapa interactivo multi-sede | No | No | No | Sí |
-| Agendamiento con horarios reales | No | No | No | Sí |
-| Confirmación automática por correo | No | No | No | Sí |
-| Registro formal de diagnóstico | No | No | No | Sí |
-| Generación de radicado de servicio | No | No | No | Sí |
-| Envío de diagnóstico en PDF | No | No | No | Sí |
-| Cotización con radicado | No estructurado | No | Parcial | Sí |
-| Registro estadístico de consultas | No | No | No | Sí |
-| Panel administrativo interno | No | No | No | Sí |
-
-
----
-## 3.3 Ciclo de Vida del Producto / Servicio
-
-### 3.3.1 Significado del ciclo de vida en este proyecto
-
-Cuando se habla de “ciclo de vida del producto”, normalmente se piensa en un producto que se lanza al mercado, crece en ventas, llega a un punto máximo y luego disminuye.
-
-Sin embargo, en este caso la plataforma web de Rallye Motors no es un producto comercial que se venda al mercado. Es una herramienta digital que la empresa va a usar para organizar sus procesos internos.
-
-Por eso, el ciclo de vida en este proyecto no se analiza desde las ventas o el posicionamiento comercial, sino desde cómo el sistema:
-
-- Se desarrolla.
-- Se implementa.
-- Se empieza a usar.
-- Se consolida dentro de la empresa.
-- Evoluciona con el tiempo.
-
-Es decir, el ciclo de vida aquí es organizacional y operativo, no comercial.
-
-
----
-
-### 3.3.2 Fase actual: desarrollo y validación con el Product Owner
-
-Actualmente la aplicación web se encuentra en fase de desarrollo.
-
-Esto significa que:
-
-- Se están construyendo los módulos.
-- Se están probando las funcionalidades.
-- Se están haciendo ajustes.
-- Se están corrigiendo detalles.
-- Se está validando todo con el Product Owner.
-
-En esta etapa la plataforma funciona con su propia base de datos, creada específicamente para el proyecto.
-
-Es importante dejar claro que:
-
-El alcance ya fue definido con la empresa.  
-La plataforma se desarrolla como un sistema independiente de gestión.  
-No se está desarrollando para conectarla directamente con las plataformas internas actuales de la empresa (como inventarios físicos, contabilidad o sistemas administrativos previos).
-
-Esa posible integración sería una decisión futura de la empresa, pero no hace parte del proyecto actual.
-
-
----
-
-### 3.3.3 Validación operativa sin integración con plataformas internas
-
-La plataforma será diseñada para operar como un sistema autónomo de gestión. Esto significa que contará con una base de datos propia y con módulos funcionales capaces de gestionar de manera independiente los procesos de agendamiento, registro de diagnósticos, generación de radicados y emisión de respaldos en formato PDF.
-
-En consecuencia, su validación no depende de la conexión con plataformas internas preexistentes de la empresa, tales como sistemas contables, inventarios físicos o herramientas administrativas anteriores.
-
-La prueba del sistema se realizará mediante su uso en el entorno operativo real. Esto implica que:
-
-- Los clientes puedan agendar servicios técnicos a través de la plataforma.
-- El administrador registre diagnósticos posteriores a la prestación del servicio.
-- Se generen radicados únicos asociados a cada intervención.
-- Se envíen documentos en formato PDF como respaldo formal al cliente.
-- Se construya progresivamente un historial técnico y comercial dentro de la nueva base de datos del sistema.
-
-De esta manera, la plataforma puede implementarse y evaluarse en condiciones reales de funcionamiento sin necesidad de integrarse estructuralmente con otros sistemas de la organización.
-
-
----
-
-### 3.3.4 Fase de implementación
-
-Una vez el desarrollo esté finalizado, la plataforma pasa a una fase de implementación.
-
-En esta etapa:
-
-- El administrador comienza a utilizar el panel.
-- Se usa la agenda digital.
-- Se registran diagnósticos después de cada servicio técnico.
-- Se generan radicados como respaldo formal.
-- Se envían diagnósticos en PDF a los clientes.
-
-Esta fase es clave porque el sistema deja de ser una herramienta en prueba y empieza a formar parte del trabajo real del taller.
-
-Aquí pueden aparecer ajustes menores, mejoras de experiencia o pequeños cambios operativos.
-
-
----
-
-### 3.3.5 Fase de adopción organizacional
-
-Un sistema digital no tiene éxito solo porque esté bien programado. Tiene éxito cuando la empresa lo usa de manera constante.
-
-En esta etapa:
-
-- El administrador registra todos los diagnósticos en el sistema.
-- El radicado se convierte en respaldo oficial del servicio.
-- La agenda digital reemplaza coordinaciones informales.
-- El resumen comercial comienza a utilizarse para tomar decisiones.
-
-Aquí la aplicación deja de ser “nueva” y empieza a ser parte del proceso normal de la empresa.
-
-
----
-
-### 3.3.6 Fase de consolidación o madurez
-
-Si el sistema se usa correctamente durante el tiempo, entra en una etapa de madurez.
-
-En esta fase:
-
-- La plataforma funciona de manera estable.
-- No requiere cambios estructurales frecuentes.
-- Se ha acumulado historial técnico.
-- Se han acumulado datos comerciales.
-- La empresa puede analizar información real.
-
-El valor del sistema en esta etapa no está solo en agendar citas, sino en la información que se ha construido con el tiempo:
-
-- Tipos de servicios más frecuentes.
-- Modelos más cotizados.
-- Fallas recurrentes.
-- Sedes con mayor demanda.
-
-La madurez no depende de que el sistema esté integrado con contabilidad o inventario. Depende de que sea utilizado de forma constante y organizada.
-
-
----
-
-### 3.3.7 Evolución futura (fuera del alcance actual)
-
-Académicamente es correcto reconocer que, en una etapa futura, la empresa podría decidir ampliar el uso del sistema e integrarlo con:
-
-- Inventarios físicos.
-- Facturación.
-- Contabilidad.
-- CRM.
-- Reportes financieros automáticos.
-
-Sin embargo, esto no hace parte del proyecto actual.
-
-El alcance ya fue definido claramente:
-
-El equipo desarrollador entrega la plataforma web funcional como sistema independiente de gestión operativa y comercial.
-
-La decisión de integrarla con otros sistemas internos correspondería exclusivamente a la empresa en una etapa posterior.
-
-
----
-
-### 3.3.8 Conclusión del ciclo de vida en este proyecto
-
-En este proyecto, el ciclo de vida del producto debe entenderse como un proceso progresivo:
-
-1. Desarrollo y validación.
-2. Implementación operativa.
-3. Adopción organizacional.
-4. Consolidación y madurez.
-5. Posible evolución futura (si la empresa lo decide).
-
-De esta manera, se demuestra comprensión completa del ciclo de vida del producto, adaptado a la naturaleza específica de una herramienta digital organizacional.
-
-
----
-
+Precisamente por ello, la fortaleza de la propuesta no radica en aparentar una madurez empresarial absoluta, sino en demostrar que existe coherencia entre problema, equipo, solución, alcance e intención estratégica. En otras palabras, el negocio resulta creíble porque se presenta como lo que es: una empresa emergente con capacidades reales, una oportunidad concreta de aplicación y una dirección de crecimiento bien fundamentada. Sobre esa base se construyen las siguientes secciones del plan, especialmente aquellas relacionadas con mercado, cliente objetivo y producto, que terminarán de mostrar por qué la propuesta puede considerarse pertinente, viable y académicamente sólida.
 
 ---
 
