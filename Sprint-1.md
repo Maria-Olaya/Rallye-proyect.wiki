@@ -84,8 +84,7 @@ El Product Owner ocupa una posición complementaria pero estratégica dentro de 
 
 Como parte de la construcción de su identidad organizacional, Software Solutions cuenta con un nombre y una representación visual que buscan comunicar, desde lo simbólico, la naturaleza de la empresa y el tipo de valor que pretende ofrecer. En este sentido, el logo no se concibe únicamente como un recurso gráfico o decorativo, sino como un elemento de identidad que resume la orientación tecnológica, creativa y estratégica del negocio. Su incorporación dentro del proyecto responde a la necesidad de consolidar una imagen coherente con la propuesta empresarial formulada por el equipo, reforzando la percepción de que se trata de una iniciativa estructurada, con propósito y con una visión clara sobre el tipo de soluciones que desea construir.
 
-[sdfg](Logo .jpeg)
-
+![LOgo](Logo .jpeg)
 **Figura X. Logo de Software Solutions, identidad visual de la empresa emergente formulada por el equipo para representar su enfoque en soluciones tecnológicas confiables, estructuradas e innovadoras.**
 
 Desde el punto de vista compositivo, el logo integra varios elementos que remiten al campo de la tecnología, la innovación y la construcción de soluciones. La presencia del bombillo sugiere generación de ideas, creatividad aplicada y capacidad de transformar necesidades en propuestas concretas. A su vez, los elementos internos vinculados con nodos, conexiones y crecimiento representan el componente tecnológico del negocio, así como la idea de estructuración, análisis y evolución progresiva de las soluciones desarrolladas. El contorno tipo escudo transmite nociones de solidez, protección, confianza y respaldo, aspectos especialmente importantes para una empresa que busca posicionarse como proveedora de soluciones de software funcionales y confiables.
