@@ -267,7 +267,6 @@ Los objetivos del negocio permiten traducir la misión y la visión en metas má
 En el **corto plazo**, la empresa busca:
 
 * Consolidar una primera solución funcional que evidencie su capacidad para transformar una necesidad empresarial concreta en un producto digital útil
-* Desarrollar el MVP para Rallye Motor’s como prueba de legitimidad del negocio
 * Validar la pertinencia de la solución frente al cliente
 * Fortalecer sus capacidades internas de análisis, diseño, coordinación y desarrollo
 * Dejar una base metodológica, funcional y técnica que facilite futuras iteraciones o aplicaciones en otros contextos
