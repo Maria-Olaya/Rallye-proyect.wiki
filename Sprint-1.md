@@ -260,29 +260,7 @@ Los valores principales de la empresa son los siguientes:
 
 ---
 
-## 1.12 Coherencia estratégica
-
-La coherencia estratégica del negocio se hace evidente en varios niveles. En primer lugar, hay coherencia entre la naturaleza de la empresa y el tipo de producto que desarrolla: al definirse como una empresa orientada a soluciones digitales aplicadas, su respuesta frente a Rallye Motor’s no es genérica, sino una plataforma concebida para ordenar y apoyar procesos reales. En segundo lugar, existe coherencia entre el alcance del MVP y las capacidades del equipo: la propuesta es ambiciosa en intención, pero realista en ejecución. En tercer lugar, se observa coherencia entre la identidad de marca, la estructura organizacional y la visión de negocio: el nombre, el logo, la forma de presentar la empresa y la orientación hacia la transformación digital comunican un mismo mensaje institucional.
-
-Esta coherencia puede resumirse en tres dimensiones principales:
-
-* **Coherencia entre empresa y solución**, porque Software Solutions se define precisamente como una organización orientada a resolver problemas reales mediante software aplicado;
-* **Coherencia entre alcance y capacidades**, porque el MVP responde a una ambición controlada y técnicamente realista;
-* **Coherencia entre identidad y proyección**, porque la marca, el discurso y la propuesta de valor apuntan hacia una misma dirección estratégica.
-
-En este punto también aparece la **coherencia institucional con la transformación digital**. Software Solutions no presenta la tecnología como un fin autónomo, sino como una respuesta estructurada a necesidades organizacionales concretas. Esta posición es estratégicamente sólida porque evita los discursos vacíos de innovación y ubica al negocio en un terreno más creíble: el de una empresa joven que entiende que transformar digitalmente no significa reemplazar todo lo existente, sino intervenir con criterio allí donde una herramienta puede mejorar la organización, la atención y la experiencia del usuario.
-
-En suma, la propuesta de valor del negocio se sostiene sobre tres pilares:
-
-* Comprensión del problema
-* Diseño funcional de la solución
-* Desarrollo progresivo de productos viables
-
-Esa combinación le da sentido a la empresa, fortalece su identidad y justifica su existencia más allá de este proyecto puntual.
-
----
-
-## 1.13 Objetivos de corto y largo plazo
+## 1.12 Objetivos de corto y largo plazo
 
 Los objetivos del negocio permiten traducir la misión y la visión en metas más concretas, diferenciando aquello que la empresa busca consolidar en el corto plazo de lo que aspira a construir en un horizonte más amplio. En una iniciativa emergente como Software Solutions, esta distinción es especialmente importante, porque ayuda a mostrar que la propuesta no se limita a una formulación conceptual, sino que cuenta con dirección estratégica y con criterios de evolución progresiva.
 
@@ -302,6 +280,28 @@ En el **largo plazo**, Software Solutions se proyecta como una empresa capaz de:
 * Fortalecer la identidad del negocio como una empresa que integra análisis de contexto, visión funcional y ejecución técnica
 
 De esta manera, los objetivos a corto y largo plazo no aparecen como una lista aislada, sino como una extensión natural de la misión, la visión y la propuesta de valor. Los objetivos de corto plazo aterrizan la fase actual del negocio; los de largo plazo expresan la dirección estratégica hacia la que la empresa espera evolucionar. Juntos, refuerzan la idea de que Software Solutions no se presenta como una organización plenamente consolidada, pero sí como una iniciativa con propósito, foco y proyección.
+
+---
+
+## 1.13 Coherencia estratégica
+
+La coherencia estratégica del negocio se hace evidente en varios niveles. En primer lugar, hay coherencia entre la naturaleza de la empresa y el tipo de producto que desarrolla: al definirse como una empresa orientada a soluciones digitales aplicadas, su respuesta frente a Rallye Motor’s no es genérica, sino una plataforma concebida para ordenar y apoyar procesos reales. En segundo lugar, existe coherencia entre el alcance del MVP y las capacidades del equipo: la propuesta es ambiciosa en intención, pero realista en ejecución. En tercer lugar, se observa coherencia entre la identidad de marca, la estructura organizacional y la visión de negocio: el nombre, el logo, la forma de presentar la empresa y la orientación hacia la transformación digital comunican un mismo mensaje institucional.
+
+Esta coherencia puede resumirse en tres dimensiones principales:
+
+* **Coherencia entre empresa y solución**, porque Software Solutions se define precisamente como una organización orientada a resolver problemas reales mediante software aplicado;
+* **Coherencia entre alcance y capacidades**, porque el MVP responde a una ambición controlada y técnicamente realista;
+* **Coherencia entre identidad y proyección**, porque la marca, el discurso y la propuesta de valor apuntan hacia una misma dirección estratégica.
+
+En este punto también aparece la **coherencia institucional con la transformación digital**. Software Solutions no presenta la tecnología como un fin autónomo, sino como una respuesta estructurada a necesidades organizacionales concretas. Esta posición es estratégicamente sólida porque evita los discursos vacíos de innovación y ubica al negocio en un terreno más creíble: el de una empresa joven que entiende que transformar digitalmente no significa reemplazar todo lo existente, sino intervenir con criterio allí donde una herramienta puede mejorar la organización, la atención y la experiencia del usuario.
+
+En suma, la propuesta de valor del negocio se sostiene sobre tres pilares:
+
+* Comprensión del problema
+* Diseño funcional de la solución
+* Desarrollo progresivo de productos viables
+
+Esa combinación le da sentido a la empresa, fortalece su identidad y justifica su existencia más allá de este proyecto puntual.
 
 ---
 
