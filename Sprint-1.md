@@ -238,7 +238,7 @@ Esta misión refleja que la empresa no existe para producir software de manera i
 
 > **"Consolidarse, en el mediano y largo plazo, como una empresa emergente de base tecnológica reconocida por su capacidad para comprender problemáticas reales de organizaciones, transformarlas en soluciones digitales útiles y evolucionar productos mínimos viables hacia herramientas más robustas, escalables y alineadas con procesos de transformación digital sostenibles."**
 
-Esta visión expresa una aspiración coherente con la etapa actual del negocio. No plantea una expansión desmedida ni una promesa de liderazgo absoluto, sino una trayectoria razonable de crecimiento basada en el fortalecimiento de capacidades, en la validación de soluciones y en la ampliación progresiva del alcance de sus productos. De este modo, la visión mantiene coherencia con el proyecto actual, al entender el caso de Rallye Motor’s como un primer escenario de aprendizaje aplicado y de construcción de legitimidad para la empresa.
+Esta visión expresa una aspiración coherente con la etapa actual del negocio. No plantea una expansión desmedida ni una promesa de liderazgo absoluto, sino una trayectoria razonable de crecimiento basada en el fortalecimiento de capacidades, en la validación de soluciones y en la ampliación progresiva del alcance de sus productos. 
 
 ---
 
