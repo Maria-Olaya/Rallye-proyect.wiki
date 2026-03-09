@@ -31,9 +31,6 @@ Como parte de la construcción de su identidad organizacional, Software Solution
 
 ![Logo ](https://github.com/user-attachments/assets/3995a071-26ad-484e-8c74-7a59938730d3)
 
-
-**Logo de Software Solutions, identidad visual de la empresa emergente formulada por el equipo para representar su enfoque en soluciones tecnológicas confiables, estructuradas e innovadoras.**
-
 Desde el punto de vista compositivo, el logo integra varios elementos que remiten al campo de la tecnología, la innovación y la construcción de soluciones. Entre ellos se destacan:
 
 * El bombillo, que sugiere generación de ideas y creatividad aplicada;
