@@ -28,8 +28,7 @@ Este enfoque hace que la empresa sea realista en su ambición y madura en su pla
 
 Como parte de la construcción de su identidad organizacional, Software Solutions cuenta con un nombre y una representación visual que buscan comunicar, desde lo simbólico, la naturaleza de la empresa y el tipo de valor que pretende ofrecer. En este sentido, el logo no se concibe únicamente como un recurso gráfico o decorativo, sino como un elemento de identidad que resume la orientación tecnológica, creativa y estratégica del negocio. Su incorporación dentro del proyecto responde a la necesidad de consolidar una imagen coherente con la propuesta empresarial formulada por el equipo, reforzando la percepción de que se trata de una iniciativa estructurada, con propósito y con una visión clara sobre el tipo de soluciones que desea construir.
 
-<img width="678" height="277" alt="Logo_SS" src="https://github.com/user-attachments/assets/679e88b3-723b-4f79-99cc-f51b9b8b6186" />
-<img width="678" height="277" alt="Logo_SS" src="https://github.com/user-attachments/assets/679e88b3-723b-4f79-99cc-f51b9b8b6186" />
+![Logo](https://github.com/user-attachments/assets/679e88b3-723b-4f79-99cc-f51b9b8b6186)
 
 Desde el punto de vista compositivo, el logo integra varios elementos que remiten al campo de la tecnología, la innovación y la construcción de soluciones. Entre ellos se destacan:
 
