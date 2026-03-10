@@ -300,20 +300,366 @@ En suma, la propuesta de valor del negocio se sostiene sobre tres pilares:
 Esa combinación le da sentido a la empresa, fortalece su identidad y justifica su existencia más allá de este proyecto puntual.
 
 ---
+# SECCIÓN 2. ANÁLISIS DEL MERCADO
 
-## 1.14 Cierre de la sección
+## 2.1 Contexto general del mercado
 
-A lo largo de la sección se evidencia que la iniciativa cuenta con:
+Software Solutions se ubica en el mercado de soluciones digitales empresariales, específicamente en el segmento de análisis, diseño y desarrollo de herramientas tecnológicas orientadas a la digitalización progresiva de procesos operativos, comerciales y de atención. Por tanto, su actividad no se relaciona con el mercado de aplicaciones de consumo masivo ni con productos tecnológicos genéricos para usuarios finales, sino con un entorno **B2B**, en el que los clientes son organizaciones que necesitan fortalecer su operación mediante soluciones de software ajustadas a sus necesidades reales.
 
-* Una identidad organizacional
-* Una comprensión clara del problema que atiende
-* Una oferta definida en términos de productos y servicios
-* Un equipo con capacidades complementarias
-* Una estructura funcional coherente
-* Un modelo de negocio razonable
-* Una propuesta de valor alineada con procesos de transformación digital
+La pertinencia de este mercado en Colombia puede justificarse, en primer lugar, por la composición del tejido empresarial del país. De acuerdo con Confecámaras, en 2024 el **91,7 %** de las empresas registradas correspondía a microempresas, el **6,2 %** a pequeñas, el **1,6 %** a medianas y el **0,5 %** a grandes empresas (Confecámaras, *Informe resultados SSME 2024*). Este dato no solo permite describir la estructura empresarial colombiana, sino también interpretar que una parte muy importante del mercado está formada por organizaciones que, por su tamaño, capacidad operativa y nivel de madurez, tienden a requerir soluciones graduales, funcionales y acordes con su realidad, en lugar de plataformas sobredimensionadas o transformaciones complejas desde la primera fase.
 
- Sobre esa base se construyen las siguientes secciones del plan, especialmente aquellas relacionadas con mercado, cliente objetivo y producto, que terminarán de mostrar por qué la propuesta puede considerarse pertinente, viable y académicamente sólida.
+Del mismo modo, la transformación digital ya hace parte del marco estratégico nacional. La Estrategia Nacional Digital 2023–2026 plantea que la política pública debe articular acciones orientadas al desarrollo económico, el bienestar social y la sostenibilidad mediante el uso y apropiación de tecnologías digitales (MinTIC, *Estrategia Nacional Digital 2023–2026*). Esto resulta importante porque sitúa a Software Solutions en un contexto donde la digitalización empresarial no se entiende como una tendencia aislada o complementaria, sino como una línea estructural de competitividad y fortalecimiento organizacional.
+
+El propio sector tecnológico colombiano tiene un peso económico creciente. Fedesoft reportó que la industria TI en Colombia movió **$44,25 billones** en 2024, con **6.805 compañías activas**, y que Bogotá y Antioquia concentraron el **85 %** de las ventas del sector (Fedesoft, *El software se consolida como nuevo motor de empleo y exportaciones en Colombia*). Este dato es especialmente relevante para Software Solutions porque confirma no solo la importancia económica del sector software, sino también la relevancia estratégica de Antioquia como entorno de actividad tecnológica y empresarial.
+
+En conjunto, estos elementos permiten sostener que Software Solutions se formula en un mercado real, con necesidad visible, respaldo contextual y condiciones favorables para la inserción de una propuesta centrada en digitalización progresiva. Es decir, la empresa no surge como una idea aislada, sino como una respuesta posible dentro de un entorno donde la digitalización empresarial tiene sentido práctico, estratégico y de mercado.
+
+---
+
+## 2.2 Investigación de mercado
+
+### 2.2.1 Necesidad de mercado identificada
+
+La necesidad de mercado que sustenta a Software Solutions se relaciona con la existencia de organizaciones que, aunque ya operan, venden y atienden clientes, todavía gestionan parte importante de sus procesos mediante mecanismos manuales, fragmentados o apoyados en herramientas informales. En este tipo de escenarios suelen aparecer problemas como dispersión de información, baja trazabilidad, dependencia de personas específicas, reprocesos y dificultades para hacer seguimiento de manera consistente.
+
+Esta necesidad no se explica únicamente por el caso puntual de Rallye Motor’s, aunque dicho caso sí funciona como una validación concreta. El problema es más amplio y se vincula con las brechas que todavía enfrentan muchas pequeñas y medianas empresas en sus procesos de digitalización. El informe de la OCDE sobre políticas para PyMEs en América Latina y el Caribe muestra que Colombia ha sido proactiva en la promoción de la digitalización, pero también mantiene desafíos en dimensiones asociadas a capacidades, adopción y apoyo efectivo a las pymes. En la dimensión específica de transformación digital, Colombia obtuvo una calificación de **3,96 sobre 5**, lo que evidencia avances, pero también un margen real de mejora (OCDE, *SME Policy Index: Latin America and the Caribbean 2024*).
+
+A partir de esto, como equipo entendemos que la necesidad de mercado que atiende Software Solutions puede formularse así: **existe una demanda potencial por soluciones tecnológicas que permitan ordenar procesos, centralizar información y mejorar la operación sin exigir desde el inicio transformaciones empresariales complejas, costosas o difíciles de implementar**. Esta formulación resulta importante porque conecta de manera directa el problema del mercado con la lógica de producto mínimo viable que caracteriza la propuesta de la empresa.
+
+### 2.2.2 Tendencias del mercado
+
+El mercado al que se dirige Software Solutions está atravesado por varias tendencias que refuerzan su pertinencia. Entre las más relevantes identificamos las siguientes:
+
+- La Consolidación de la Transformación Digital Como Prioridad Estratégica
+- El Incremento Del Acompañamiento A Empresas En Procesos De Innovación Y Madurez Digital
+- La Creciente Relevancia Del Software Como Factor De Competitividad
+- La Preferencia Por Soluciones Progresivas Y Ajustadas Al Contexto Real De Las Organizaciones
+
+En relación con la segunda tendencia, MinTIC informó que la estrategia PotencIA Digital destinó cerca de **$42.500 millones** para acompañar a **1.000 empresas** y fortalecer ecosistemas de innovación (MinTIC, *PotencIA Digital*). Este dato aporta valor porque demuestra que el acompañamiento a organizaciones en procesos de maduración tecnológica ya no es solo una expectativa abstracta, sino una necesidad reconocida institucionalmente y materializada a través de programas concretos.
+
+En conjunto, estas tendencias muestran que el mercado no solo admite una propuesta como la de Software Solutions, sino que crea condiciones favorables para ella. La empresa aparece, entonces, en un momento en el que la necesidad es visible, la transformación digital está legitimada y existe espacio para soluciones que no prometan una transformación total inmediata, sino avances estructurados, progresivos y viables.
+
+### 2.2.3 Tamaño y relevancia del mercado
+
+El tamaño del mercado puede observarse desde dos dimensiones complementarias: la amplitud del tejido empresarial y el dinamismo en la creación de nuevas empresas. Confecámaras reportó que en el primer semestre de 2024 se crearon **174.937 empresas** en Colombia, con una variación de **-0,4 %** frente al mismo periodo de 2023. De ese total, el **74 %** correspondió a personas naturales y el **26 %** a sociedades (Confecámaras, *Dinámica de creación de empresas en Colombia – primer semestre 2024*).
+
+Aunque no todas estas organizaciones son clientes potenciales directos de Software Solutions, la cifra sí permite evidenciar un entorno empresarial amplio, activo y en constante renovación. Si a ello se suma que la mayor parte del tejido empresarial del país está compuesta por micro y pequeñas empresas, se fortalece la idea de que existe un universo significativo de organizaciones que, en algún punto de su crecimiento, pueden necesitar herramientas para centralizar información, ordenar procesos, mejorar seguimiento o validar una primera solución tecnológica.
+
+Por ello, el mercado de Software Solutions no depende de un grupo excepcionalmente pequeño de clientes, sino de una realidad transversal del ecosistema empresarial colombiano. Esa amplitud no implica que todos sean clientes inmediatos, pero sí confirma que la necesidad que atiende la empresa no es marginal ni aislada.
+
+### 2.2.4 Factores que impulsan la demanda
+
+La demanda potencial por los servicios de Software Solutions puede explicarse a partir de varios factores convergentes:
+
+- **La Necesidad De Centralizar Información**, especialmente en organizaciones donde los datos se dispersan entre personas, áreas y canales no integrados
+- **La Presión Por Mejorar La Experiencia Del Cliente**, ofreciendo respuestas más claras, consistentes y trazables
+- **La Búsqueda De Mayor Trazabilidad Y Seguimiento**, tanto en la operación interna como en la interacción con usuarios
+- **La Necesidad De Reducir Reprocesos Y Dependencia De Mecanismos Manuales**, que afectan eficiencia y coordinación
+- **La Preferencia Por Soluciones De Bajo Riesgo E Implementación Gradual**, en lugar de transformaciones empresariales extensas desde la primera fase
+
+Estos factores son coherentes con un contexto en el que muchas empresas reconocen que necesitan digitalizarse, pero no siempre tienen claridad sobre qué solución implementar ni cómo iniciar ese proceso. Justamente en ese punto se sitúa la propuesta de valor de Software Solutions: ofrecer una entrada más ordenada, contextualizada y progresiva a la digitalización.
+
+---
+
+## 2.3 Segmentación del mercado
+
+La segmentación del mercado no debe entenderse únicamente como una clasificación descriptiva de posibles clientes, sino como un ejercicio estratégico que nos permite identificar qué grupos presentan mayor afinidad con la propuesta de valor de Software Solutions y, al mismo tiempo, un mejor ajuste con sus capacidades actuales como empresa emergente.
+
+Desde esta perspectiva, el mercado no se segmenta solo por tamaño de empresa, sino también por nivel de madurez digital, tipo de necesidad y posibilidad real de adopción de una solución tecnológica progresiva. Esto significa que no todos los segmentos empresariales resultan igualmente atractivos en la etapa inicial del negocio. Aunque las grandes organizaciones también pueden requerir soluciones tecnológicas, suelen demandar escalas, tiempos, integraciones y capacidades de soporte que no necesariamente se ajustan al modelo de una empresa emergente centrada en MVPs y soluciones contextualizadas. En cambio, pequeñas y medianas empresas con procesos manuales o fragmentados presentan una combinación más coherente entre necesidad, urgencia y viabilidad de intervención.
+
+### 2.3.1 Segmentación por tipo de empresa
+
+El primer criterio de segmentación relevante es el tamaño y la naturaleza organizacional. Desde esta perspectiva, Software Solutions se orienta principalmente a:
+
+- Microempresas
+- Pequeñas Empresas
+- Medianas Empresas
+- Negocios Regionales
+- Empresas De Servicios O Comercio
+- Organizaciones Con Procesos Operativos O Comerciales Repetitivos
+
+Este segmento resulta atractivo porque suele presentar problemas visibles de organización y menor afinidad con sistemas empresariales sobredimensionados.
+
+### 2.3.2 Segmentación geográfica
+
+Desde el punto de vista geográfico, el mercado puede leerse a escala nacional, pero con un foco inicial más coherente en:
+
+- Empresas Colombianas
+- Organizaciones Regionales
+- Negocios Ubicados En Antioquia Y Otras Regiones Intermedias
+- Empresas Con Operación Multisede O Distribuida
+
+Esta segmentación responde a una lógica realista: una empresa emergente construye primero legitimidad y validación cuando logra comprender de forma cercana los contextos en los que interviene.
+
+### 2.3.3 Segmentación por madurez digital
+
+Un criterio especialmente importante para Software Solutions es el nivel de madurez digital del cliente. Aquí los segmentos más relevantes son:
+
+- Empresas Con Procesos Mayoritariamente Manuales
+- Empresas Que Utilizan Herramientas Digitales De Forma Dispersa
+- Organizaciones Que Requieren Un MVP Antes De Una Solución Más Robusta
+- Negocios Que Reconocen La Necesidad De Digitalizarse, Pero No Tienen Claridad Sobre Qué Herramienta Necesitan
+
+Este criterio es particularmente valioso porque conecta de manera directa el mercado con la lógica de implementación progresiva que caracteriza a la empresa.
+
+### 2.3.4 Segmentación por necesidad
+
+También es útil segmentar el mercado según el problema principal que cada organización busca resolver. En este sentido, los grupos más afines a Software Solutions son aquellos que necesitan:
+
+- Centralizar Información
+- Ordenar La Atención Al Cliente
+- Digitalizar Procesos Operativos Repetitivos
+- Mejorar El Seguimiento Y La Trazabilidad
+- Validar Una Solución Tecnológica Con Alcance Controlado
+
+### 2.3.5 Cuadro de síntesis de la segmentación
+
+| Criterio de segmentación | Segmento | Justificación estratégica | Nivel de prioridad |
+|---|---|---|---|
+| Tamaño empresarial | Micro, pequeñas y medianas empresas | Tienen necesidades visibles de organización y menor afinidad con sistemas sobredimensionados | Alta |
+| Ubicación | Empresas colombianas, especialmente regionales | Valoran cercanía, comprensión contextual y soluciones aplicables a su operación real | Alta |
+| Madurez digital | Empresas con procesos manuales o herramientas dispersas | Presentan mayor urgencia de ordenamiento y mejor ajuste con una solución progresiva | Muy alta |
+| Tipo de necesidad | Empresas que necesitan centralizar información, ordenar atención o mejorar seguimiento | Conectan directamente con la propuesta funcional de Software Solutions | Muy alta |
+
+Este cuadro permite ver que la segmentación no responde a una división arbitraria, sino a una lectura estratégica del tipo de organizaciones para las cuales Software Solutions puede generar mayor valor en su etapa inicial.
+
+Aunque todos los segmentos identificados presentan algún nivel de afinidad con la propuesta de valor de Software Solutions, el segmento de mayor prioridad en esta etapa está conformado por pequeñas y medianas empresas regionales con procesos manuales o herramientas digitales dispersas. Este segmento combina tres elementos especialmente favorables para la empresa: la existencia de un problema claramente reconocible, una necesidad de solución progresiva y una complejidad de intervención compatible con el alcance de un MVP.
+
+---
+
+## 2.4 Clientes objetivo
+
+El cliente objetivo principal de Software Solutions no se selecciona únicamente porque “pueda necesitar software”, sino porque representa el punto de mejor ajuste entre necesidad de mercado, posibilidad de adopción y viabilidad estratégica para la empresa en su fase actual.
+
+### 2.4.1 Cliente objetivo principal
+
+En ese sentido, el cliente objetivo principal está constituido por **pequeñas y medianas empresas colombianas, especialmente regionales, que gestionan procesos comerciales u operativos de forma manual o fragmentada y que requieren una solución digital inicial para ordenar su operación, centralizar información y mejorar su capacidad de respuesta**.
+
+Este perfil resulta prioritario porque combina tres condiciones especialmente favorables para Software Solutions:
+
+- Un Problema Visible
+- Una Necesidad Reconocible
+- Una Barrera De Entrada Relativamente Baja Frente A Una Propuesta Gradual Basada En MVP
+
+La prioridad de este segmento también se explica porque no se trata de organizaciones que demanden una transformación empresarial total desde el inicio, sino de empresas que suelen obtener valor al resolver primero un problema concreto y funcional. En otras palabras, la selección de este perfil como cliente objetivo principal no responde únicamente a su tamaño o ubicación, sino al hecho de que representa el punto de mejor equilibrio entre urgencia del problema, viabilidad de adopción y coherencia con la propuesta de implementación progresiva de Software Solutions.
+
+### 2.4.2 Cliente objetivo secundario
+
+Como cliente objetivo secundario pueden considerarse organizaciones que:
+
+- **Ya Tienen Cierta Digitalización Parcial**
+- **Operan Con Herramientas Poco Integradas**
+- **Necesitan Mejorar Trazabilidad Y Articulación**
+- **Buscan Validar Un MVP Antes De Invertir En Una Solución Más Completa**
+
+### 2.4.3 Necesidades, dolores y expectativas
+
+Las principales **necesidades** del cliente objetivo son:
+
+- **Centralizar Información**
+- **Ordenar Procesos De Atención O Gestión**
+- **Mejorar Trazabilidad**
+- **Contar Con Una Solución Comprensible Y Útil**
+- **Digitalizar De Forma Progresiva**
+
+Los principales **dolores** del cliente son:
+
+- **Uso Excesivo De Herramientas Informales Como WhatsApp O Excel**
+- **Reprocesos**
+- **Fragmentación De Información**
+- **Poca Visibilidad Del Estado De Los Procesos**
+- **Dependencia De Personas Específicas Para Sostener La Operación**
+
+Las principales **expectativas** del cliente incluyen:
+
+- **Una Solución Funcional Y Clara**
+- **Implementación De Bajo Riesgo**
+- **Acompañamiento Cercano**
+- **Personalización Según El Contexto**
+- **Posibilidad De Crecer Por Fases**
+
+### 2.4.4 Insights del cliente
+
+A partir del análisis del mercado y del comportamiento esperado de este tipo de organizaciones, pueden formularse los siguientes insights:
+
+- **Muchas Empresas Saben Que Necesitan Digitalizarse, Pero No Tienen Claridad Sobre Qué Solución Requieren**
+- **Existe Temor A Invertir En Sistemas Grandes, Costosos O Difíciles De Adaptar**
+- **Se Prefiere Una Solución Que Resuelva Un Problema Específico A Una Plataforma Muy Amplia Pero Poco Aterrizada**
+- **La Cercanía Y La Comprensión Del Contexto Del Negocio Son Factores De DecISIÓN Muy Relevantes**
+- **El Cliente Empresarial No Solo Busca Quien Desarrolle, Sino Quien Comprenda Su Operación**
+
+### 2.4.5 Cuadro de síntesis de clientes objetivo
+
+| Tipo de cliente | Perfil | Razón de priorización | Ajuste con el MVP |
+|---|---|---|---|
+| Cliente objetivo principal | Pyme regional con procesos manuales o fragmentados | Problema visible, necesidad clara y adopción viable | Muy alto |
+| Cliente objetivo secundario | Empresa con digitalización parcial pero desarticulada | Requiere integración y mejora de trazabilidad | Alto |
+| Cliente no prioritario en etapa inicial | Empresa grande con transformaciones amplias | Mayor complejidad, escala y exigencia operativa | Bajo |
+
+Este cuadro muestra que la empresa no se dirige a un cliente abstracto, sino a perfiles claramente identificables y priorizados con criterio estratégico.
+
+---
+
+## 2.5 Buyer persona
+
+Para aterrizar mejor el análisis del cliente objetivo, como equipo nos parece más útil pensar en una persona que represente de forma concreta el tipo de decisor con el que probablemente conectaría Software Solutions en su etapa inicial. No se trata solo de ponerle nombre a un cliente ideal, sino de entender mejor qué responsabilidades tiene, qué le preocupa, qué lo frena y qué lo llevaría a buscar una solución.
+
+- **Nombre:** Laura Gómez
+- **Rol:** Administradora General De Una Pyme Regional De Servicios
+- **Edad:** 34 Años
+- **Ubicación:** Antioquia
+- **Tipo De Empresa:** Empresa Con Dos Sedes Y Operación Híbrida Entre Atención Presencial Y Gestión Por Canales Informales
+
+**Responsabilidades principales:**
+
+- **Coordinar La Operación Diaria**
+- **Dar Seguimiento A Solicitudes De Clientes**
+- **Supervisar Información Administrativa Y Comercial**
+- **Identificar Mejoras Prácticas Para Ordenar Procesos**
+
+**Problemas que enfrenta:**
+
+- **La Información Se Encuentra Dispersa Entre WhatsApp, Hojas De Cálculo Y Registros Manuales**
+- **Existe Dificultad Para Hacer Seguimiento Consistente A Solicitudes Y Procesos**
+- **La Operación Depende Demasiado De Personas Específicas Y De Prácticas Poco Estandarizadas**
+
+**Motivaciones:**
+
+- **Quiere Una Solución Que Le Permita Ordenar La Operación Sin Generar Una Carga Excesiva De Implementación**
+- **Valora Herramientas Que Produzcan Mejoras Visibles En Tiempos De Respuesta Y Trazabilidad**
+- **Prefiere Proveedores Que Comprendan El Contexto Del Negocio Y No Solo Hablen En Lenguaje Técnico**
+
+**Objeciones más probables:**
+
+- **Temor A Invertir En Una Herramienta Que Luego No Se Adapte Al Negocio**
+- **Duda Frente A Soluciones Demasiado Complejas Para El Nivel Actual De La Empresa**
+- **Preocupación Por Costos, Tiempos De Implementación Y Resistencia Del Equipo Interno Al Cambio**
+
+**Criterios de decisión:**
+
+- **Claridad En La Propuesta**
+- **Comprensión Del Problema Específico**
+- **Posibilidad De Implementación Progresiva**
+- **Costo Razonable Frente Al Beneficio Esperado**
+- **Acompañamiento Cercano Durante La Construcción E Introducción De La Solución**
+
+**Disparador de compra:**
+
+La decisión de buscar una solución suele activarse cuando la empresa empieza a experimentar pérdidas de tiempo, reprocesos o fallos de coordinación que afectan directamente la atención al cliente o la capacidad de seguimiento interno.
+
+Por eso, más que una ficha demográfica, este buyer persona nos ayuda a sintetizar la posición real de decisión que existe dentro de muchas organizaciones pequeñas y medianas: alguien que no busca innovación por sí misma, sino una herramienta que resuelva fricciones concretas sin alterar de forma desproporcionada la operación existente.
+
+---
+
+## 2.6 Panorama competitivo y alternativas del mercado
+
+El análisis competitivo de Software Solutions no busca únicamente identificar empresas existentes, sino comprender qué espacio real puede ocupar la empresa dentro del mercado. Desde esta perspectiva, el valor del análisis no está en enumerar actores, sino en interpretar qué tipo de cliente podría elegir a cada uno y bajo qué condiciones Software Solutions puede resultar una opción más pertinente.
+
+Por esta razón, el panorama competitivo se organiza en tres niveles:
+
+- **Competencia Directa**
+- **Alternativa Tecnológica Parcial**
+- **Sustitutos Operativos Actuales**
+
+Esta clasificación es más adecuada que tratar a todos los actores como si compitieran desde el mismo modelo de negocio, porque permite leer el mercado con mayor precisión.
+
+### 2.6.1 Competencia directa
+
+La comparación con Heinsohn, Ceiba y Pragma muestra que la competencia directa de Software Solutions se concentra en actores con mayor trayectoria, capacidad operativa y amplitud de portafolio.
+
+Heinsohn reporta **45+ años de experiencia** y **200+ proyectos implementados en LATAM y Norteamérica**, además de ofrecer desarrollo de software a la medida, transformación digital, analítica, inteligencia artificial y aplicaciones empresariales (Heinsohn, *Desarrollo de software a la medida*). Estos datos permiten interpretar que Heinsohn resulta especialmente atractivo para clientes que buscan un proveedor consolidado, con reputación y capacidad instalada robusta. Sin embargo, esa misma fortaleza también sugiere que no necesariamente es la opción más natural para organizaciones que buscan comenzar con un problema acotado o con una solución tipo MVP.
+
+Ceiba destaca **20 años** de trayectoria y se posiciona en desarrollo de software, inteligencia artificial y analítica avanzada (Ceiba, *Nuestra trayectoria*). Esta consolidación técnica la hace especialmente pertinente para organizaciones que valoran robustez tecnológica y experiencia empresarial. Aun así, precisamente por esa misma escala, Software Solutions puede diferenciarse ofreciendo una propuesta más cercana, más flexible y más ajustada a organizaciones que todavía están en una etapa inicial de digitalización.
+
+Pragma también entra en la comparación directa al reportar **1.100+ personas**, **1.000+ proyectos** y **200+ clientes**, junto con un enfoque claro en desarrollo de software personalizado y transformación digital (Pragma, *Custom Software Development*). Estos datos muestran una organización con músculo técnico y operativo considerable. No obstante, también sugieren que su enfoque está más alineado con procesos de transformación amplios y clientes con mayor capacidad de inversión o madurez tecnológica. En ese sentido, Software Solutions no compite con Pragma por escala, sino por cercanía, especificidad del problema y viabilidad progresiva de la solución.
+
+### 2.6.2 Alternativa tecnológica parcial
+
+La comparación con Zoho Creator introduce una dimensión distinta del panorama competitivo. En este caso, no se trata de una empresa que dispute el mercado desde el mismo modelo consultivo, sino de una plataforma que ofrece una vía alternativa para construir soluciones internas. Zoho Creator reporta **22.000+ marcas**, **7 millones de aplicaciones** y **6 millones de usuarios**, lo que permite entender que muchas organizaciones sí contemplan la posibilidad de resolver parte de sus necesidades mediante herramientas configurables (Zoho Creator, *Low-code platform*).
+
+La existencia de esta alternativa no elimina el valor de Software Solutions; más bien lo precisa. Una plataforma low-code puede facilitar construcción y automatización, pero no sustituye por sí sola el análisis del problema, la priorización funcional, la comprensión del contexto ni el acompañamiento cercano que forman parte del servicio de la empresa. Por ello, Zoho Creator debe entenderse como una alternativa tecnológica parcial que disputa la decisión del cliente, pero no desde la misma naturaleza de servicio.
+
+### 2.6.3 Sustitutos operativos actuales
+
+El análisis sería incompleto si no incorporara los sustitutos operativos actuales. Para muchas organizaciones, la alternativa real no es contratar a otra firma ni adoptar una plataforma tecnológica, sino continuar operando con Excel, WhatsApp, llamadas y procesos manuales.
+
+Entre los sustitutos operativos actuales más frecuentes se encuentran:
+
+- **Excel**
+- **WhatsApp**
+- **Llamadas**
+- **Formularios Manuales**
+- **Procesos Presenciales**
+- **Documentos Dispersos**
+- **Herramientas Sin Integración**
+
+Este hallazgo es estratégico porque muestra que una parte importante de la competencia de Software Solutions no proviene de actores sofisticados, sino de la permanencia de hábitos organizacionales informales. Por ello, una de las tareas más importantes de la empresa no será solo diferenciarse de otros oferentes, sino demostrar que seguir operando con mecanismos dispersos también implica costos reales en trazabilidad, coordinación y eficiencia.
+
+### 2.6.4 Cuadro comparativo del panorama competitivo
+
+| Categoría | Actor | Cliente que probablemente lo elige | Ventaja principal del actor | Espacio defendible para Software Solutions |
+|---|---|---|---|---|
+| Competencia directa | Heinsohn | Empresa que busca proveedor consolidado y amplio portafolio | Trayectoria, reputación, capacidad instalada | Proyectos más acotados, cercanos y progresivos |
+| Competencia directa | Ceiba | Organización que valora alto soporte técnico y robustez | Madurez técnica y experiencia empresarial | Soluciones más flexibles y contextualizadas para adopción inicial |
+| Competencia directa | Pragma | Cliente con necesidades más amplias de transformación | Escala operativa, experiencia, proyección internacional | Nicho de empresas que requieren una primera solución funcional, no una transformación total |
+| Alternativa tecnológica parcial | Zoho Creator | Empresa que intenta resolver internamente su necesidad con plataforma low-code | Rapidez, flexibilidad, autoservicio | Acompañamiento, interpretación del problema y diseño funcional desde el contexto |
+| Sustituto operativo actual | Excel / WhatsApp / Llamadas | Organización que posterga inversión y sigue operando informalmente | Familiaridad y bajo costo aparente | Mostrar el valor de ordenar procesos y reducir costos ocultos de informalidad |
+
+### 2.6.5 Lectura estratégica del panorama competitivo
+
+A partir de esta comparación, puede sostenerse que Software Solutions no necesita posicionarse como réplica de una gran firma tecnológica ni como simple plataforma configurable. Su ventaja defendible está en otro lugar: atender organizaciones que sí necesitan digitalización, pero que requieren comenzar por soluciones más comprensibles, más cercanas y más ajustadas a un problema concreto.
+
+Mientras los actores consolidados participan con mayor naturalidad en procesos amplios, integraciones complejas o clientes con estructuras más robustas, Software Solutions puede resultar más pertinente para empresas que valoran una relación cercana, una lectura más detallada del problema y una construcción progresiva de la solución. Del mismo modo, frente a una alternativa como Zoho Creator, la empresa no compite por la existencia de la herramienta, sino por el valor de traducir una necesidad empresarial real en una respuesta funcional contextualizada. Finalmente, frente a los sustitutos operativos informales, la oportunidad está en demostrar que la aparente comodidad de seguir igual también tiene costos reales.
+
+En consecuencia, la ventaja defendible de Software Solutions no se encuentra en la amplitud de su portafolio, en la escala de operación ni en la sofisticación tecnológica aislada, sino en su capacidad para intervenir problemas empresariales concretos mediante soluciones progresivas, comprensibles y cercanas al contexto del cliente. Esa posición le permite diferenciarse tanto de firmas más consolidadas, orientadas a transformaciones de mayor escala, como de plataformas configurables que no sustituyen el análisis funcional ni el acompañamiento en la definición de la solución.
+
+---
+
+## 2.7 Oportunidad de mercado y posicionamiento estratégico
+
+La oportunidad de mercado para Software Solutions puede explicarse a partir de la convergencia de tres factores principales:
+
+- **Un Tejido Empresarial Ampliamente Compuesto Por Micro, Pequeñas Y Medianas Empresas**
+- **Un Entorno Institucional Que Reconoce La Transformación Digital Como Prioridad Estratégica**
+- **La Persistencia De Brechas Reales Entre La Operación Empresarial Y Las Herramientas Digitales Utilizadas**
+
+A partir de esa convergencia, Software Solutions puede posicionarse como una empresa emergente de base tecnológica orientada a la **digitalización progresiva y al desarrollo de soluciones MVP personalizadas para organizaciones que necesitan ordenar procesos sin asumir transformaciones sobredimensionadas**.
+
+Este posicionamiento es coherente con las capacidades actuales del equipo, con la naturaleza del cliente objetivo y con el vacío que existe entre grandes empresas tecnológicas, plataformas autoservicio y prácticas informales de operación. Su fortaleza no está en competir por escala, sino en competir por interpretación del problema, foco funcional y cercanía en el acompañamiento.
+
+---
+
+## 2.8 Cierre analítico de la sección
+
+El análisis de mercado permite concluir que Software Solutions participa en un entorno real, relevante y metodológicamente defendible como base de negocio. La composición del tejido empresarial colombiano, el dinamismo en la creación de empresas, el peso creciente del sector software y la agenda pública de transformación digital configuran un escenario que justifica la existencia de propuestas orientadas a soluciones tecnológicas empresariales.
+
+Asimismo, la sección muestra que el negocio no se dirige a un mercado indiferenciado, sino a segmentos concretos de organizaciones con necesidades visibles, dolores operativos específicos y expectativas coherentes con una implementación progresiva. Esta precisión se ve reforzada por la segmentación del mercado, la definición del cliente objetivo y la construcción de un buyer persona.
+
+Finalmente, el panorama competitivo demuestra que Software Solutions no solo debe comprender a otras empresas tecnológicas, sino también las plataformas parciales y los sustitutos operativos informales con los que muchas organizaciones siguen funcionando. Precisamente por ello, su oportunidad de posicionamiento radica en ofrecer una respuesta funcionalmente pertinente, progresiva y contextualizada, donde la tecnología actúe como medio de resolución del problema y no como un fin autónomo.
+
+---
+
+## Referencias
+
+° Confecámaras (2025). *Informe resultados SSME 2024*. https://confecamaras.org.co/wp-content/uploads/2025/08/informe-resultados-ssme-2024-web.pdf
+
+° Confecámaras (2024). *Dinámica de creación de empresas en Colombia – primer semestre 2024*. https://confecamaras.org.co/wp-content/uploads/2024/07/2024-1-dinamica-de-creacion-de-empresas.pdf
+
+° Ministerio de Tecnologías de la Información y las Comunicaciones – MinTIC (2023). *Estrategia Nacional Digital 2023–2026*. https://www.mintic.gov.co/portal/715/articles-334120_recurso_1.pdf
+
+° Ministerio de Tecnologías de la Información y las Comunicaciones – MinTIC (2024). *Durante 2024, la estrategia PotencIA Digital invirtió cerca de $42.500 millones para acompañar a mil empresas y fortalecer Ecosistemas de Innovación en todo el país*. https://www.mintic.gov.co/portal/715/w3-article-399426.html
+
+° OCDE/CAF/SELA (2024). *SME Policy Index: Latin America and the Caribbean 2024*. https://www.oecd.org/content/dam/oecd/es/publications/reports/2024/07/sme-policy-index-latin-america-and-the-caribbean-2024_d0ab1c40/807e9eaf-es.pdf
+
+° Fedesoft (2024). *El software se consolida como nuevo motor de empleo y exportaciones en Colombia*. https://fedesoft.org/el-software-se-consolida-como-nuevo-motor-de-empleo-y-exportaciones-en-colombia/
+
+° Heinsohn (s.f.). *Desarrollo de software a la medida*. https://www.heinsohn.co/co/servicios-ti/desarrollo-de-software-medida/
+
+° Ceiba Software (s.f.). *Nuestra trayectoria*. https://www.ceiba.com.co/conocenos/
+
+° Pragma (s.f.). *Custom Software Development*. https://www.pragma.co/services/custom-software-development
+
+° Zoho Creator (s.f.). *Low-code platform*. https://www.zoho.com/creator/low-code-platform.html
 
 
 ---
