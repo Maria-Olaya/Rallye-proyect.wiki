@@ -489,9 +489,7 @@ En esta fase se realiza una validaci√≥n funcional del sistema sin incluir todav√
 
 # Diagrama del ciclo del servicio
 
-
-
-
+[Ciclo del servicio de Software Solutions](https://github.com/SoFia1023/experimentado-flujos/blob/main/diagrama_ciclo_servicio_software_solutions.html)
 
 ---
 
