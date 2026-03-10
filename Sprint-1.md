@@ -619,6 +619,7 @@ Este posicionamiento es coherente con las capacidades actuales del equipo, con l
 ° Pragma (s.f.). *Custom Software Development*. https://www.pragma.co/services/custom-software-development
 
 ° Zoho Creator (s.f.). *Low-code platform*. https://www.zoho.com/creator/low-code-platform.html
+
 ---
 
 # SECCIÓN 3. PRODUCTO O SERVICIO
