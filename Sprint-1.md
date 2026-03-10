@@ -365,8 +365,6 @@ Estos factores son coherentes con un contexto en el que muchas empresas reconoce
 
 La segmentación del mercado no debe entenderse únicamente como una clasificación descriptiva de posibles clientes, sino como un ejercicio estratégico que nos permite identificar qué grupos presentan mayor afinidad con la propuesta de valor de Software Solutions y, al mismo tiempo, un mejor ajuste con sus capacidades actuales como empresa emergente.
 
-Desde esta perspectiva, el mercado no se segmenta solo por tamaño de empresa, sino también por nivel de madurez digital, tipo de necesidad y posibilidad real de adopción de una solución tecnológica progresiva. Esto significa que no todos los segmentos empresariales resultan igualmente atractivos en la etapa inicial del negocio. Aunque las grandes organizaciones también pueden requerir soluciones tecnológicas, suelen demandar escalas, tiempos, integraciones y capacidades de soporte que no necesariamente se ajustan al modelo de una empresa emergente centrada en MVPs y soluciones contextualizadas. En cambio, pequeñas y medianas empresas con procesos manuales o fragmentados presentan una combinación más coherente entre necesidad, urgencia y viabilidad de intervención.
-
 ### 2.3.1 Segmentación por tipo de empresa
 
 El primer criterio de segmentación relevante es el tamaño y la naturaleza organizacional. Desde esta perspectiva, Software Solutions se orienta principalmente a:
