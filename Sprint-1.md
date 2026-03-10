@@ -483,6 +483,20 @@ Este conjunto de elementos nos permite entender que el cliente de Software Solut
 
 Para aterrizar mejor el análisis del cliente objetivo, como equipo nos parece más útil pensar en una persona que represente de forma concreta el tipo de decisor con el que probablemente conectaría Software Solutions en su etapa inicial. No se trata solo de ponerle nombre a un cliente ideal, sino de entender mejor qué responsabilidades tiene, qué le preocupa, qué lo frena y qué lo llevaría a buscar una solución.
 
+| Aspecto | Descripción |
+|---|---|
+| Nombre | Laura Gómez |
+| Rol | Administradora general de una pyme regional de servicios |
+| Edad | 34 años |
+| Ubicación | Antioquia |
+| Tipo de empresa | Empresa con dos sedes y operación híbrida entre atención presencial y gestión por canales informales |
+| Responsabilidades principales | - Coordinar la operación diaria<br>- Dar seguimiento a solicitudes de clientes<br>- Supervisar información administrativa y comercial<br>- Identificar mejoras prácticas para ordenar procesos |
+| Problemas que enfrenta | - La información se encuentra dispersa entre WhatsApp, hojas de cálculo y registros manuales<br>- Existe dificultad para hacer seguimiento consistente a solicitudes y procesos<br>- La operación depende demasiado de personas específicas y de prácticas poco estandarizadas |
+| Motivaciones | - Quiere una solución que le permita ordenar la operación sin generar una carga excesiva de implementación<br>- Valora herramientas que produzcan mejoras visibles en tiempos de respuesta y trazabilidad<br>- Prefiere proveedores que comprendan el contexto del negocio y no solo hablen en lenguaje técnico |
+| Objeciones más probables | - Temor a invertir en una herramienta que luego no se adapte al negocio<br>- Duda frente a soluciones demasiado complejas para el nivel actual de la empresa<br>- Preocupación por costos, tiempos de implementación y resistencia del equipo interno al cambio |
+| Criterios de decisión | - Claridad en la propuesta<br>- Comprensión del problema específico<br>- Posibilidad de implementación progresiva<br>- Costo razonable frente al beneficio esperado<br>- Acompañamiento cercano durante la construcción e introducción de la solución |
+
+
 - Nombre: Laura Gómez
 - Rol: Administradora general de una pyme regional de servicios
 - Edad: 34 años
