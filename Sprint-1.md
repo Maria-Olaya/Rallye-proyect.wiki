@@ -574,17 +574,7 @@ Entre los sustitutos operativos actuales más frecuentes se encuentran:
 
 Este hallazgo es estratégico porque muestra que una parte importante de la competencia de Software Solutions no proviene de actores sofisticados, sino de la permanencia de hábitos organizacionales informales. Por ello, una de las tareas más importantes de la empresa no será solo diferenciarse de otros oferentes, sino demostrar que seguir operando con mecanismos dispersos también implica costos reales en trazabilidad, coordinación y eficiencia.
 
-### 2.6.4 Cuadro comparativo del panorama competitivo
-
-| Categoría | Actor | Cliente que probablemente lo elige | Ventaja principal del actor | Espacio defendible para Software Solutions |
-|---|---|---|---|---|
-| Competencia directa | Heinsohn | Empresa que busca proveedor consolidado y amplio portafolio | Trayectoria, reputación, capacidad instalada | Proyectos más acotados, cercanos y progresivos |
-| Competencia directa | Ceiba | Organización que valora alto soporte técnico y robustez | Madurez técnica y experiencia empresarial | Soluciones más flexibles y contextualizadas para adopción inicial |
-| Competencia directa | Pragma | Cliente con necesidades más amplias de transformación | Escala operativa, experiencia, proyección internacional | Nicho de empresas que requieren una primera solución funcional, no una transformación total |
-| Alternativa tecnológica parcial | Zoho Creator | Empresa que intenta resolver internamente su necesidad con plataforma low-code | Rapidez, flexibilidad, autoservicio | Acompañamiento, interpretación del problema y diseño funcional desde el contexto |
-| Sustituto operativo actual | Excel / WhatsApp / Llamadas | Organización que posterga inversión y sigue operando informalmente | Familiaridad y bajo costo aparente | Mostrar el valor de ordenar procesos y reducir costos ocultos de informalidad |
-
-### 2.6.5 Lectura estratégica del panorama competitivo
+### 2.6.4 Lectura estratégica del panorama competitivo
 
 A partir de esta comparación, puede sostenerse que Software Solutions no necesita posicionarse como réplica de una gran firma tecnológica ni como simple plataforma configurable. Su ventaja defendible está en otro lugar: atender organizaciones que sí necesitan digitalización, pero que requieren comenzar por soluciones más comprensibles, más cercanas y más ajustadas a un problema concreto.
 
