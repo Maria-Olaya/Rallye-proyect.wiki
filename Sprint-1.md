@@ -458,6 +458,20 @@ Finalmente, la solución desarrollada se evalúa para verificar si responde adec
 **Figura. Ciclo del servicio de Software Solutions.**  
 El servicio inicia con el análisis del problema empresarial del cliente, continúa con el diseño funcional de la solución y el desarrollo iterativo del MVP mediante metodologías ágiles como Scrum. Finalmente, se realiza una validación conceptual del sistema que permite evaluar la utilidad de la solución y establecer posibles mejoras futuras.
 
+## Value Proposition Canvas – Software Solutions
+
+El siguiente diagrama representa el **Value Proposition Canvas de Software Solutions**, donde se analiza la relación entre las necesidades del cliente y la propuesta de valor de la empresa.
+
+![Value Proposition Canvas – Software Solutions](https://github.com/SoFia1023/experimentado-flujos/blob/main/Airbrush-IMAGE-ENHANCER-1773104184427-1773104184427.jpg?raw=true)
+
+Este canvas permite identificar:
+
+- Los **problemas que enfrentan las empresas** al gestionar procesos manuales o información dispersa.
+- Los **beneficios que esperan obtener** mediante soluciones digitales.
+- La **propuesta de valor de Software Solutions**, basada en el análisis de procesos, el desarrollo de soluciones digitales y la construcción de MVP mediante metodologías ágiles como Scrum.
+
+A través de este enfoque, Software Solutions busca ayudar a las empresas a **organizar sus procesos, centralizar la información y mejorar la eficiencia operativa mediante herramientas tecnológicas adaptadas a su contexto**.
+
 ---
 
 
