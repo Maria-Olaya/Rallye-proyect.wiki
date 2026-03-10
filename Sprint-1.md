@@ -1,4 +1,3 @@
-
 # SECCIÓN 1. DESCRIPCIÓN DEL NEGOCIO
 
 ## 1.1 Naturaleza del negocio
@@ -12,9 +11,9 @@ La naturaleza del negocio se plantea como una unidad de trabajo con vocación de
 * El diseño funcional del producto
 * La construcción de soluciones viables que respondan al contexto real del cliente
 
-Su propósito no es ofrecer transformaciones abstractas ni promesas tecnológicas desproporcionadas, sino construir soluciones concretas, accesibles y útiles, especialmente en escenarios donde una organización ya cuenta con operación activa, pero aún depende de mecanismos manuales o informales para gestionar parte de su relación con clientes, sus flujos internos o su oferta de servicios. Esta definición resulta coherente con el tipo de oportunidad que dio origen al proyecto: una empresa real, Rallye Motor’s, con necesidades claras de organización operativa y comercial, para la cual el equipo identificó la posibilidad de formular una solución web de tipo MVP que aportara valor desde una primera fase.
+Su propósito no es ofrecer transformaciones abstractas ni promesas tecnológicas desproporcionadas, sino construir soluciones concretas, accesibles y útiles, especialmente en escenarios donde una organización ya cuenta con operación activa, pero aún depende de mecanismos manuales o informales para gestionar parte de su relación con clientes, sus flujos internos o su oferta de servicios. Esta definición resulta coherente con el tipo de oportunidad que dio origen al proyecto: una empresa real, Rallye Motor’s, con necesidades claras de organización operativa y comercial, para la cual el equipo identificó la posibilidad de formular una primera solución funcional que aportara valor desde una fase inicial.
 
-Desde una perspectiva estratégica, Software Solutions puede entenderse como una empresa orientada a la creación de productos mínimos viables para digitalización empresarial. Su propuesta consiste en:
+Desde una perspectiva estratégica, Software Solutions puede entenderse como una empresa orientada al desarrollo progresivo de soluciones digitales para la transformación empresarial. Su propuesta consiste en:
 
 * Tomar una necesidad del entorno
 * Traducirla en requerimientos funcionales
@@ -25,17 +24,17 @@ Este enfoque hace que la empresa sea realista en su ambición y madura en su pla
 
 ---
 
-### 1.2 Identidad visual del negocio
+## 1.2 Identidad visual del negocio
 
 Como parte de la construcción de su identidad organizacional, Software Solutions cuenta con un nombre y una representación visual que buscan comunicar, desde lo simbólico, la naturaleza de la empresa y el tipo de valor que pretende ofrecer. En este sentido, el logo no se concibe únicamente como un recurso gráfico o decorativo, sino como un elemento de identidad que resume la orientación tecnológica, creativa y estratégica del negocio. Su incorporación dentro del proyecto responde a la necesidad de consolidar una imagen coherente con la propuesta empresarial formulada por el equipo, reforzando la percepción de que se trata de una iniciativa estructurada, con propósito y con una visión clara sobre el tipo de soluciones que desea construir.
 
-![Logo ](https://github.com/user-attachments/assets/3995a071-26ad-484e-8c74-7a59938730d3)
+![Logo](https://github.com/user-attachments/assets/3995a071-26ad-484e-8c74-7a59938730d3)
 
 Desde el punto de vista compositivo, el logo integra varios elementos que remiten al campo de la tecnología, la innovación y la construcción de soluciones. Entre ellos se destacan:
 
-* El bombillo, que sugiere generación de ideas y creatividad aplicada;
-* Los nodos, conexiones y elementos de crecimiento, que representan el componente tecnológico del negocio;
-* El contorno tipo escudo, que transmite solidez, protección, confianza y respaldo.
+* El bombillo, que sugiere generación de ideas y creatividad aplicada
+* Los nodos, conexiones y elementos de crecimiento, que representan el componente tecnológico del negocio
+* El contorno tipo escudo, que transmite solidez, protección, confianza y respaldo
 
 El uso del color también cumple una función argumentativa dentro de la identidad del negocio. En el logo predominan el azul y el morado, dos colores cuya combinación comunica de forma adecuada el equilibrio entre rigurosidad técnica e innovación creativa que define a Software Solutions.
 
@@ -60,6 +59,7 @@ Su inclusión en el logo aporta una dimensión complementaria al azul, ya que su
 En consecuencia, la identidad visual de Software Solutions no solo acompaña al proyecto desde lo gráfico, sino que también refuerza conceptualmente la manera en que la empresa desea ser comprendida. El logo representa una síntesis de sus aspiraciones: construir soluciones confiables, estructuradas e innovadoras, capaces de generar valor real para organizaciones que requieren avanzar en sus procesos de transformación digital.
 
 ---
+
 ## 1.3 Problema que atiende el negocio
 
 Todo negocio con vocación de sostenibilidad necesita justificarse a partir de un problema real. En el caso de Software Solutions, la razón de ser de la empresa no es la tecnología en sí misma, sino la existencia de organizaciones que, a pesar de contar con actividad comercial estable, presencia en el mercado y procesos operativos definidos, todavía gestionan parte importante de su funcionamiento mediante dinámicas manuales, fragmentadas o dependientes de canales informales. Esta condición genera ineficiencias que afectan tanto el desempeño interno de la empresa como la experiencia del cliente.
@@ -95,14 +95,14 @@ En cuanto a los **servicios**, la empresa ofrece, en esta fase de desarrollo:
 * Análisis del contexto del cliente
 * Identificación de necesidades de negocio
 * Levantamiento y estructuración de requerimientos
-* Priorización funcional del MVP
+* Priorización funcional de una primera solución viable
 * Diseño de flujos de usuario
 * Prototipado de interfaces
 * Construcción progresiva de soluciones web
 
 Estos servicios se enmarcan en una lógica de acompañamiento inicial a procesos de digitalización, particularmente útil para empresas que no necesariamente saben con precisión qué sistema necesitan, pero sí tienen claras ciertas dificultades en su operación cotidiana. Así, Software Solutions agrega valor desde el momento en que ayuda a convertir una necesidad difusa en una solución comprensible y planificable.
 
-En cuanto a los **productos**, el principal producto desarrollado en el marco del proyecto es una plataforma web MVP diseñada para Rallye Motor’s. Esta solución busca atender problemáticas asociadas con:
+En cuanto a los **productos**, el principal producto desarrollado en el marco del proyecto es una plataforma web inicial diseñada para Rallye Motor’s. Esta solución busca atender problemáticas asociadas con:
 
 * La consulta de información
 * El agendamiento de servicio técnico
@@ -111,7 +111,7 @@ En cuanto a los **productos**, el principal producto desarrollado en el marco de
 
 La plataforma no pretende reemplazar toda la dinámica de la empresa ni automatizar de forma absoluta cada una de sus actividades, sino convertirse en una primera herramienta funcional que organice puntos críticos del flujo comercial y operativo.
 
-Desde una mirada más amplia, el producto que Software Solutions ofrece no es únicamente una aplicación, sino una solución digital contextualizada. Esto significa que el valor entregado no depende solo de la existencia de una interfaz o una base de datos, sino de la correspondencia entre esa herramienta y el problema real del cliente. Por ello, la empresa concibe sus productos como sistemas orientados a necesidades específicas, con funcionalidades priorizadas de forma estratégica y con una lógica evolutiva que permita ampliar el alcance en fases posteriores si la validación del MVP resulta positiva.
+Desde una mirada más amplia, el producto que Software Solutions ofrece no es únicamente una aplicación, sino una solución digital contextualizada. Esto significa que el valor entregado no depende solo de la existencia de una interfaz o una base de datos, sino de la correspondencia entre esa herramienta y el problema real del cliente. Por ello, la empresa concibe sus productos como sistemas orientados a necesidades específicas, con funcionalidades priorizadas de forma estratégica y con una lógica evolutiva que permita ampliar el alcance en fases posteriores si la validación inicial resulta positiva.
 
 ---
 
@@ -169,7 +169,7 @@ Asimismo, el equipo demuestra competencias transversales que resultan decisivas 
 * La disposición al aprendizaje
 * La adaptación frente a restricciones técnicas o de tiempo
 
-En un entorno de desarrollo de MVP, estas habilidades son tan importantes como el conocimiento técnico, ya que permiten sostener el avance del proyecto dentro de un marco realista, con capacidad para iterar y ajustar decisiones.
+En un entorno de desarrollo de una primera solución funcional, estas habilidades son tan importantes como el conocimiento técnico, ya que permiten sostener el avance del proyecto dentro de un marco realista, con capacidad para iterar y ajustar decisiones.
 
 Aunque no todos los integrantes necesariamente aportan desde el mismo frente, precisamente ahí se encuentra una de las fortalezas del equipo: la complementariedad. Unos pueden tener mayor inclinación hacia el análisis y la estructuración funcional; otros, hacia la implementación técnica; otros, hacia la documentación, el diseño o la coordinación. Esta diversidad de aportes, bien articulada, fortalece la empresa, pues reduce la dependencia de una sola habilidad y favorece una visión más completa del producto.
 
@@ -181,11 +181,11 @@ La historia de Software Solutions no corresponde a la de una empresa tradicional
 
 El antecedente más importante del negocio es la identificación de una problemática concreta en Rallye Motor’s. A partir del acercamiento al contexto de la empresa, el equipo reconoció que existían procesos de atención y operación que aún dependían de mecanismos manuales o canales informales, generando dificultades de continuidad, centralización y organización. Este hallazgo fue decisivo porque permitió que la idea del proyecto dejara de ser una intención genérica de “hacer una aplicación” y se transformara en una propuesta dirigida a resolver fricciones empresariales específicas.
 
-Otro antecedente relevante fue la evolución conceptual del propio producto. En una primera mirada, podía parecer suficiente plantear una página informativa o un catálogo digital. Sin embargo, a medida que se analizó mejor la situación del cliente, el equipo comprendió que una solución de ese tipo aportaría poco valor real. Esta reflexión impulsó un cambio de enfoque, en lugar de limitarse a informar,la propuesta debía apoyar la operación, ordenar ciertos flujos y generar mayor trazabilidad. Este paso de una idea estática a una visión más funcional representa un hito importante en la maduración del negocio.
+Otro antecedente relevante fue la evolución conceptual del propio producto. En una primera mirada, podía parecer suficiente plantear una página informativa o un catálogo digital. Sin embargo, a medida que se analizó mejor la situación del cliente, el equipo comprendió que una solución de ese tipo aportaría poco valor real. Esta reflexión impulsó un cambio de enfoque: en lugar de limitarse a informar, la propuesta debía apoyar la operación, ordenar ciertos flujos y generar mayor trazabilidad. Este paso de una idea estática a una visión más funcional representa un hito importante en la maduración del negocio.
 
 ---
 
-## 1.7 Estructura organizacional 
+## 1.7 Estructura organizacional
 
 La estructura organizacional de Software Solutions corresponde a la de una empresa emergente pequeña, con una lógica de trabajo colaborativa y una distribución funcional de responsabilidades más que una jerarquía rígida. Dado que se trata de una iniciativa en etapa temprana y de carácter académico-aplicado, la organización interna no responde al modelo de una compañía consolidada con múltiples áreas formalmente separadas, sino a una estructura flexible, orientada a facilitar la coordinación entre análisis, diseño, desarrollo y validación.
 
@@ -209,7 +209,7 @@ El modelo de negocio de Software Solutions puede entenderse como una propuesta d
 
 La lógica de funcionamiento del negocio parte de una relación cercana con el cliente. El proceso se desarrolla de manera progresiva:
 
-Primero se identifica la necesidad, luego se analiza el contexto, después se delimitan prioridades, se diseña una solución inicial y finalmente se desarrolla una versión mínima viable que pueda validarse en la práctica
+Primero se identifica la necesidad, luego se analiza el contexto, después se delimitan prioridades, se diseña una solución inicial y finalmente se desarrolla una primera versión funcional que pueda validarse en la práctica.
 
 Esto significa que el valor no se entrega en un único momento final, sino a lo largo de un proceso de acompañamiento que combina análisis, definición funcional y construcción técnica. En consecuencia, el modelo de negocio no se centra solo en “vender software”, sino en generar una solución contextualizada a partir del entendimiento del problema.
 
@@ -219,7 +219,7 @@ Desde el punto de vista estratégico, este modelo presenta varias fortalezas:
 * Favorece la adaptación a distintos contextos empresariales
 * Hace posible una relación de construcción conjunta con el cliente, donde la solución evoluciona a partir de retroalimentación y uso
 
-Esta lógica es coherente con la naturaleza de una empresa emergente que aún no opera con productos estandarizados de gran escala, sino con propuestas construidas a medida, con alto componente funcional y enfoque aplicado.
+Esta lógica es coherente con la naturaleza de una empresa emergente que aún no opera con productos estandarizados de gran escala, sino con propuestas construidas a medida, con alto componente funcional y enfoque aplicado. En su etapa actual, la empresa ingresa al mercado mediante soluciones progresivas que comienzan con una primera versión viable; no como punto final del servicio, sino como base para validar necesidades, consolidar experiencia y abrir la posibilidad de evoluciones posteriores más robustas.
 
 ---
 
@@ -233,9 +233,9 @@ Esta misión refleja que la empresa no existe para producir software de manera i
 
 ## 1.10 Visión
 
-> **"Consolidarse, en el mediano y largo plazo, como una empresa emergente de base tecnológica reconocida por su capacidad para comprender problemáticas reales de organizaciones, transformarlas en soluciones digitales útiles y evolucionar productos mínimos viables hacia herramientas más robustas, escalables y alineadas con procesos de transformación digital sostenibles."**
+> **"Consolidarse, en el mediano y largo plazo, como una empresa emergente de base tecnológica reconocida por su capacidad para comprender problemáticas reales de organizaciones, transformarlas en soluciones digitales útiles y evolucionar sus primeras soluciones funcionales hacia herramientas más robustas, escalables y alineadas con procesos de transformación digital sostenibles."**
 
-Esta visión expresa una aspiración coherente con la etapa actual del negocio. No plantea una expansión desmedida ni una promesa de liderazgo absoluto, sino una trayectoria razonable de crecimiento basada en el fortalecimiento de capacidades, en la validación de soluciones y en la ampliación progresiva del alcance de sus productos. 
+Esta visión expresa una aspiración coherente con la etapa actual del negocio. No plantea una expansión desmedida ni una promesa de liderazgo absoluto, sino una trayectoria razonable de crecimiento basada en el fortalecimiento de capacidades, en la validación de soluciones y en la ampliación progresiva del alcance de sus productos. En ese sentido, la visión no contradice el enfoque actual de la empresa en soluciones progresivas; por el contrario, expresa la intención de partir de intervenciones viables y funcionales para evolucionar, con mayor experiencia y validación, hacia desarrollos más robustos.
 
 ---
 
@@ -271,25 +271,27 @@ En el **corto plazo**, la empresa busca:
 En el **largo plazo**, Software Solutions se proyecta como una empresa capaz de:
 
 * Consolidar una línea de trabajo en soluciones digitales aplicadas a procesos de transformación operativa y comercial
-* Evolucionar desde el desarrollo de MVPs puntuales hacia la construcción de productos más robustos, con mejores niveles de integración, seguridad, usabilidad y escalabilidad
+* Evolucionar desde sus primeras soluciones funcionales hacia la construcción de productos más robustos, con mejores niveles de integración, seguridad, usabilidad y escalabilidad
 * Ampliar la aplicabilidad del modelo de servicio hacia otras organizaciones con problemáticas similares
 * Fortalecer la identidad del negocio como una empresa que integra análisis de contexto, visión funcional y ejecución técnica
 
-De esta manera, los objetivos a corto y largo plazo no aparecen como una lista aislada, sino como una extensión natural de la misión, la visión y la propuesta de valor. Los objetivos de corto plazo aterrizan la fase actual del negocio; los de largo plazo expresan la dirección estratégica hacia la que la empresa espera evolucionar. Juntos, refuerzan la idea de que Software Solutions no se presenta como una organización plenamente consolidada, pero sí como una iniciativa con propósito, foco y proyección.
+De esta manera, los objetivos a corto y largo plazo no aparecen como una lista aislada, sino como una extensión natural de la misión, la visión y la propuesta de valor. Los objetivos de corto plazo aterrizan la fase actual del negocio; los de largo plazo expresan la dirección estratégica hacia la que la empresa espera evolucionar. Juntos, refuerzan la idea de que Software Solutions no se presenta como una organización plenamente consolidada, pero sí como una iniciativa con propósito, foco y proyección. En este sentido, la fase inicial de soluciones funcionales viables no se plantea como un límite permanente, sino como el punto de partida más realista para construir experiencia, validar resultados y evolucionar con solidez.
 
 ---
 
 ## 1.13 Coherencia estratégica
 
-La coherencia estratégica del negocio se hace evidente en varios niveles. En primer lugar, hay coherencia entre la naturaleza de la empresa y el tipo de producto que desarrolla: al definirse como una empresa orientada a soluciones digitales aplicadas, su respuesta frente a Rallye Motor’s no es genérica, sino una plataforma concebida para ordenar y apoyar procesos reales. En segundo lugar, existe coherencia entre el alcance del MVP y las capacidades del equipo: la propuesta es ambiciosa en intención, pero realista en ejecución. En tercer lugar, se observa coherencia entre la identidad de marca, la estructura organizacional y la visión de negocio: el nombre, el logo, la forma de presentar la empresa y la orientación hacia la transformación digital comunican un mismo mensaje institucional.
+La coherencia estratégica del negocio se hace evidente en varios niveles. En primer lugar, hay coherencia entre la naturaleza de la empresa y el tipo de producto que desarrolla: al definirse como una empresa orientada a soluciones digitales aplicadas, su respuesta frente a Rallye Motor’s no es genérica, sino una plataforma concebida para ordenar y apoyar procesos reales. En segundo lugar, existe coherencia entre el alcance inicial del proyecto y las capacidades del equipo: la propuesta es ambiciosa en intención, pero realista en ejecución. En tercer lugar, se observa coherencia entre la identidad de marca, la estructura organizacional y la visión de negocio: el nombre, el logo, la forma de presentar la empresa y la orientación hacia la transformación digital comunican un mismo mensaje institucional.
 
 Esta coherencia puede resumirse en tres dimensiones principales:
 
-* **Coherencia entre empresa y solución**, porque Software Solutions se define precisamente como una organización orientada a resolver problemas reales mediante software aplicado;
-* **Coherencia entre alcance y capacidades**, porque el MVP responde a una ambición controlada y técnicamente realista;
-* **Coherencia entre identidad y proyección**, porque la marca, el discurso y la propuesta de valor apuntan hacia una misma dirección estratégica.
+* **Coherencia entre empresa y solución**, porque Software Solutions se define precisamente como una organización orientada a resolver problemas reales mediante software aplicado
+* **Coherencia entre alcance y capacidades**, porque la primera solución responde a una ambición controlada y técnicamente realista
+* **Coherencia entre identidad y proyección**, porque la marca, el discurso y la propuesta de valor apuntan hacia una misma dirección estratégica
 
 En este punto también aparece la **coherencia institucional con la transformación digital**. Software Solutions no presenta la tecnología como un fin autónomo, sino como una respuesta estructurada a necesidades organizacionales concretas. Esta posición es estratégicamente sólida porque evita los discursos vacíos de innovación y ubica al negocio en un terreno más creíble: el de una empresa joven que entiende que transformar digitalmente no significa reemplazar todo lo existente, sino intervenir con criterio allí donde una herramienta puede mejorar la organización, la atención y la experiencia del usuario.
+
+Asimismo, existe coherencia entre el posicionamiento actual de la empresa y su proyección futura. En el presente, Software Solutions se define por su capacidad para intervenir problemas concretos mediante soluciones funcionales, progresivas y de alcance controlado. A futuro, la empresa aspira a fortalecer sus capacidades y evolucionar hacia soluciones más robustas y escalables. Estas dos dimensiones no se contradicen: la segunda depende de la primera. En otras palabras, la apuesta actual por una primera solución viable no reduce la ambición del negocio, sino que le da una base metodológica y estratégica realista para crecer con solidez.
 
 En suma, la propuesta de valor del negocio se sostiene sobre tres pilares:
 
@@ -300,6 +302,7 @@ En suma, la propuesta de valor del negocio se sostiene sobre tres pilares:
 Esa combinación le da sentido a la empresa, fortalece su identidad y justifica su existencia más allá de este proyecto puntual.
 
 ---
+
 # SECCIÓN 2. ANÁLISIS DEL MERCADO
 
 ## 2.1 Contexto general del mercado
@@ -324,16 +327,16 @@ La necesidad de mercado que sustenta a Software Solutions se relaciona con la ex
 
 Esta necesidad no se explica únicamente por el caso puntual de Rallye Motor’s, aunque dicho caso sí funciona como una validación concreta. El problema es más amplio y se vincula con las brechas que todavía enfrentan muchas pequeñas y medianas empresas en sus procesos de digitalización. El informe de la OCDE sobre políticas para PyMEs en América Latina y el Caribe muestra que Colombia ha sido proactiva en la promoción de la digitalización, pero también mantiene desafíos en dimensiones asociadas a capacidades, adopción y apoyo efectivo a las pymes. En la dimensión específica de transformación digital, Colombia obtuvo una calificación de **3,96 sobre 5**, lo que evidencia avances, pero también un margen real de mejora (OCDE, *SME Policy Index: Latin America and the Caribbean 2024*).
 
-A partir de esto, como equipo entendemos que la necesidad de mercado que atiende Software Solutions puede formularse así: **existe una demanda potencial por soluciones tecnológicas que permitan ordenar procesos, centralizar información y mejorar la operación sin exigir desde el inicio transformaciones empresariales complejas, costosas o difíciles de implementar**. Esta formulación resulta importante porque conecta de manera directa el problema del mercado con la lógica de producto mínimo viable que caracteriza la propuesta de la empresa.
+A partir de esto, como equipo entendemos que la necesidad de mercado que atiende Software Solutions puede formularse así: **existe una demanda potencial por soluciones tecnológicas que permitan ordenar procesos, centralizar información y mejorar la operación sin exigir desde el inicio transformaciones empresariales complejas, costosas o difíciles de implementar**. Esta formulación resulta importante porque conecta de manera directa el problema del mercado con la lógica de desarrollo progresivo que caracteriza la propuesta de la empresa.
 
 ### 2.2.2 Tendencias del mercado
 
 El mercado al que se dirige Software Solutions está atravesado por varias tendencias que refuerzan su pertinencia. Entre las más relevantes identificamos las siguientes:
 
-- La consolidación de la transformación digital como prioridad estratégica
-- El incremento del acompañamiento a empresas en procesos de innovación y madurez digital
-- La creciente relevancia del software como factor de competitividad
-- La preferencia por soluciones progresivas y ajustadas al contexto real de las organizaciones
+* La consolidación de la transformación digital como prioridad estratégica
+* El incremento del acompañamiento a empresas en procesos de innovación y madurez digital
+* La creciente relevancia del software como factor de competitividad
+* La preferencia por soluciones progresivas y ajustadas al contexto real de las organizaciones
 
 En relación con la segunda tendencia, MinTIC informó que la estrategia PotencIA Digital destinó cerca de **$42.500 millones** para acompañar a **1.000 empresas** y fortalecer ecosistemas de innovación (MinTIC, *PotencIA Digital*). Este dato aporta valor porque demuestra que el acompañamiento a organizaciones en procesos de maduración tecnológica ya no es solo una expectativa abstracta, sino una necesidad reconocida institucionalmente y materializada a través de programas concretos.
 
@@ -351,11 +354,11 @@ Por ello, el mercado de Software Solutions no depende de un grupo excepcionalmen
 
 La demanda potencial por los servicios de Software Solutions puede explicarse a partir de varios factores convergentes:
 
-- La necesidad de centralizar información, especialmente en organizaciones donde los datos se dispersan entre personas, áreas y canales no integrados
-- La presión por mejorar la experiencia del cliente, ofreciendo respuestas más claras, consistentes y trazables
-- La búsqueda de mayor trazabilidad y seguimiento, tanto en la operación interna como en la interacción con usuarios
-- La necesidad de reducir reprocesos y dependencia de mecanismos manuales, que afectan eficiencia y coordinación
-- La preferencia por soluciones de bajo riesgo e implementación gradual, en lugar de transformaciones empresariales extensas desde la primera fase
+* La necesidad de centralizar información, especialmente en organizaciones donde los datos se dispersan entre personas, áreas y canales no integrados
+* La presión por mejorar la experiencia del cliente, ofreciendo respuestas más claras, consistentes y trazables
+* La búsqueda de mayor trazabilidad y seguimiento, tanto en la operación interna como en la interacción con usuarios
+* La necesidad de reducir reprocesos y dependencia de mecanismos manuales, que afectan eficiencia y coordinación
+* La preferencia por soluciones de bajo riesgo e implementación gradual, en lugar de transformaciones empresariales extensas desde la primera fase
 
 Estos factores son coherentes con un contexto en el que muchas empresas reconocen que necesitan digitalizarse, pero no siempre tienen claridad sobre qué solución implementar ni cómo iniciar ese proceso. Justamente en ese punto se sitúa la propuesta de valor de Software Solutions: ofrecer una entrada más ordenada, contextualizada y progresiva a la digitalización.
 
@@ -369,12 +372,12 @@ La segmentación del mercado no debe entenderse únicamente como una clasificaci
 
 El primer criterio de segmentación relevante es el tamaño y la naturaleza organizacional. Desde esta perspectiva, Software Solutions se orienta principalmente a:
 
-- Microempresas
-- Pequeñas empresas
-- Medianas empresas
-- Negocios regionales
-- Empresas de servicios o comercio
-- Organizaciones con procesos operativos o comerciales repetitivos
+* Microempresas
+* Pequeñas empresas
+* Medianas empresas
+* Negocios regionales
+* Empresas de servicios o comercio
+* Organizaciones con procesos operativos o comerciales repetitivos
 
 Este segmento resulta atractivo porque suele presentar problemas visibles de organización y menor afinidad con sistemas empresariales sobredimensionados.
 
@@ -382,10 +385,10 @@ Este segmento resulta atractivo porque suele presentar problemas visibles de org
 
 Desde el punto de vista geográfico, el mercado puede leerse a escala nacional, pero con un foco inicial más coherente en:
 
-- Empresas colombianas
-- Organizaciones regionales
-- Negocios ubicados en Antioquia y otras regiones intermedias
-- Empresas con operación multisede o distribuida
+* Empresas colombianas
+* Organizaciones regionales
+* Negocios ubicados en Antioquia y otras regiones intermedias
+* Empresas con operación multisede o distribuida
 
 Esta segmentación responde a una lógica realista: una empresa emergente construye primero legitimidad y validación cuando logra comprender de forma cercana los contextos en los que interviene.
 
@@ -393,10 +396,10 @@ Esta segmentación responde a una lógica realista: una empresa emergente constr
 
 Un criterio especialmente importante para Software Solutions es el nivel de madurez digital del cliente. Aquí los segmentos más relevantes son:
 
-- Empresas con procesos mayoritariamente manuales
-- Empresas que utilizan herramientas digitales de forma dispersa
-- Organizaciones que requieren un MVP antes de una solución más robusta
-- Negocios que reconocen la necesidad de digitalizarse, pero no tienen claridad sobre qué herramienta necesitan
+* Empresas con procesos mayoritariamente manuales
+* Empresas que utilizan herramientas digitales de forma dispersa
+* Organizaciones que requieren una primera solución funcional antes de una solución más robusta
+* Negocios que reconocen la necesidad de digitalizarse, pero no tienen claridad sobre qué herramienta necesitan
 
 Este criterio es particularmente valioso porque conecta de manera directa el mercado con la lógica de implementación progresiva que caracteriza a la empresa.
 
@@ -404,13 +407,13 @@ Este criterio es particularmente valioso porque conecta de manera directa el mer
 
 También es útil segmentar el mercado según el problema principal que cada organización busca resolver. En este sentido, los grupos más afines a Software Solutions son aquellos que necesitan:
 
-- Centralizar información
-- Ordenar la atención al cliente
-- Digitalizar procesos operativos repetitivos
-- Mejorar el seguimiento y la trazabilidad
-- Validar una solución tecnológica con alcance controlado
+* Centralizar información
+* Ordenar la atención al cliente
+* Digitalizar procesos operativos repetitivos
+* Mejorar el seguimiento y la trazabilidad
+* Validar una solución tecnológica con alcance controlado
 
-Aunque todos los segmentos identificados presentan algún nivel de afinidad con la propuesta de valor de Software Solutions, el segmento de mayor prioridad en esta etapa está conformado por pequeñas y medianas empresas regionales con procesos manuales o herramientas digitales dispersas. Este segmento combina tres elementos especialmente favorables para la empresa: la existencia de un problema claramente reconocible, una necesidad de solución progresiva y una complejidad de intervención compatible con el alcance de un MVP.
+Aunque todos los segmentos identificados presentan algún nivel de afinidad con la propuesta de valor de Software Solutions, el segmento de mayor prioridad en esta etapa está conformado por pequeñas y medianas empresas regionales con procesos manuales o herramientas digitales dispersas. Este segmento combina tres elementos especialmente favorables para la empresa: la existencia de un problema claramente reconocible, una necesidad de solución progresiva y una complejidad de intervención compatible con el alcance actual del proyecto.
 
 ---
 
@@ -424,9 +427,9 @@ En ese sentido, el cliente objetivo principal está constituido por **pequeñas 
 
 Este perfil resulta prioritario porque combina tres condiciones especialmente favorables para Software Solutions:
 
-- Un problema visible
-- Una necesidad reconocible
-- Una barrera de entrada relativamente baja frente a una propuesta gradual basada en MVP
+* Un problema visible
+* Una necesidad reconocible
+* Una barrera de entrada relativamente baja frente a una propuesta gradual de implementación
 
 La prioridad de este segmento también se explica porque no se trata de organizaciones que demanden una transformación empresarial total desde el inicio, sino de empresas que suelen obtener valor al resolver primero un problema concreto y funcional. En otras palabras, la selección de este perfil como cliente objetivo principal no responde únicamente a su tamaño o ubicación, sino al hecho de que representa el punto de mejor equilibrio entre urgencia del problema, viabilidad de adopción y coherencia con la propuesta de implementación progresiva de Software Solutions.
 
@@ -434,46 +437,46 @@ La prioridad de este segmento también se explica porque no se trata de organiza
 
 Como cliente objetivo secundario pueden considerarse organizaciones que:
 
-- Ya tienen cierta digitalización parcial
-- Operan con herramientas poco integradas
-- Necesitan mejorar trazabilidad y articulación
-- Buscan validar un MVP antes de invertir en una solución más completa
+* Ya tienen cierta digitalización parcial
+* Operan con herramientas poco integradas
+* Necesitan mejorar trazabilidad y articulación
+* Buscan validar una primera solución antes de invertir en una solución más completa
 
 ### 2.4.3 Necesidades, dolores y expectativas
 
 Las principales necesidades del cliente objetivo son:
 
-- Centralizar información
-- Ordenar procesos de atención o gestión
-- Mejorar trazabilidad
-- Contar con una solución comprensible y útil
-- Digitalizar de forma progresiva
+* Centralizar información
+* Ordenar procesos de atención o gestión
+* Mejorar trazabilidad
+* Contar con una solución comprensible y útil
+* Digitalizar de forma progresiva
 
 Los principales dolores del cliente son:
 
-- Uso excesivo de herramientas informales como WhatsApp o Excel
-- Reprocesos
-- Fragmentación de información
-- Poca visibilidad del estado de los procesos
-- Dependencia de personas específicas para sostener la operación
+* Uso excesivo de herramientas informales como WhatsApp o Excel
+* Reprocesos
+* Fragmentación de información
+* Poca visibilidad del estado de los procesos
+* Dependencia de personas específicas para sostener la operación
 
 Las principales expectativas del cliente incluyen:
 
-- Una solución funcional y clara
-- Implementación de bajo riesgo
-- Acompañamiento cercano
-- Personalización según el contexto
-- Posibilidad de crecer por fases
+* Una solución funcional y clara
+* Implementación de bajo riesgo
+* Acompañamiento cercano
+* Personalización según el contexto
+* Posibilidad de crecer por fases
 
 ### 2.4.4 Insights del cliente
 
 A partir del análisis del mercado y del comportamiento esperado de este tipo de organizaciones, pueden formularse los siguientes insights:
 
-- Muchas empresas saben que necesitan digitalizarse, pero no tienen claridad sobre qué solución requieren
-- Existe temor a invertir en sistemas grandes, costosos o difíciles de adaptar
-- Se prefiere una solución que resuelva un problema específico a una plataforma muy amplia pero poco aterrizada
-- La cercanía y la comprensión del contexto del negocio son factores de decisión muy relevantes
-- El cliente empresarial no solo busca quien desarrolle, sino quien comprenda su operación
+* Muchas empresas saben que necesitan digitalizarse, pero no tienen claridad sobre qué solución requieren
+* Existe temor a invertir en sistemas grandes, costosos o difíciles de adaptar
+* Se prefiere una solución que resuelva un problema específico a una plataforma muy amplia pero poco aterrizada
+* La cercanía y la comprensión del contexto del negocio son factores de decisión muy relevantes
+* El cliente empresarial no solo busca quien desarrolle, sino quien comprenda su operación
 
 Este conjunto de elementos nos permite entender que el cliente de Software Solutions no solo necesita una herramienta, sino también confianza en que esa herramienta responde realmente a su problema y puede implementarse sin alterar de manera desproporcionada su operación.
 
@@ -496,9 +499,7 @@ Para aterrizar mejor el análisis del cliente objetivo, como equipo nos parece m
 | Objeciones más probables | - Temor a invertir en una herramienta que luego no se adapte al negocio<br>- Duda frente a soluciones demasiado complejas para el nivel actual de la empresa<br>- Preocupación por costos, tiempos de implementación y resistencia del equipo interno al cambio |
 | Criterios de decisión | - Claridad en la propuesta<br>- Comprensión del problema específico<br>- Posibilidad de implementación progresiva<br>- Costo razonable frente al beneficio esperado<br>- Acompañamiento cercano durante la construcción e introducción de la solución |
 
-
-Disparador de compra:
-
+**Disparador de compra:**  
 La decisión de buscar una solución suele activarse cuando la empresa empieza a experimentar pérdidas de tiempo, reprocesos o fallos de coordinación que afectan directamente la atención al cliente o la capacidad de seguimiento interno.
 
 Por eso, más que una ficha demográfica, este buyer persona nos ayuda a sintetizar la posición real de decisión que existe dentro de muchas organizaciones pequeñas y medianas: alguien que no busca innovación por sí misma, sino una herramienta que resuelva fricciones concretas sin alterar de forma desproporcionada la operación existente.
@@ -511,9 +512,9 @@ El análisis competitivo de Software Solutions no busca únicamente identificar 
 
 Por esta razón, el panorama competitivo se organiza en tres niveles:
 
-- Competencia directa
-- Alternativa tecnológica parcial
-- Sustitutos operativos actuales
+* Competencia directa
+* Alternativa tecnológica parcial
+* Sustitutos operativos actuales
 
 Esta clasificación es más adecuada que tratar a todos los actores como si compitieran desde el mismo modelo de negocio, porque permite leer el mercado con mayor precisión.
 
@@ -521,7 +522,7 @@ Esta clasificación es más adecuada que tratar a todos los actores como si comp
 
 La comparación con Heinsohn, Ceiba y Pragma muestra que la competencia directa de Software Solutions se concentra en actores con mayor trayectoria, capacidad operativa y amplitud de portafolio.
 
-Heinsohn reporta **45+ años de experiencia** y **200+ proyectos implementados en LATAM y Norteamérica**, además de ofrecer desarrollo de software a la medida, transformación digital, analítica, inteligencia artificial y aplicaciones empresariales (Heinsohn, *Desarrollo de software a la medida*). Estos datos permiten interpretar que Heinsohn resulta especialmente atractivo para clientes que buscan un proveedor consolidado, con reputación y capacidad instalada robusta. Sin embargo, esa misma fortaleza también sugiere que no necesariamente es la opción más natural para organizaciones que buscan comenzar con un problema acotado o con una solución tipo MVP.
+Heinsohn reporta **45+ años de experiencia** y **200+ proyectos implementados en LATAM y Norteamérica**, además de ofrecer desarrollo de software a la medida, transformación digital, analítica, inteligencia artificial y aplicaciones empresariales (Heinsohn, *Desarrollo de software a la medida*). Estos datos permiten interpretar que Heinsohn resulta especialmente atractivo para clientes que buscan un proveedor consolidado, con reputación y capacidad instalada robusta. Sin embargo, esa misma fortaleza también sugiere que no necesariamente es la opción más natural para organizaciones que buscan comenzar con un problema acotado o con una primera solución funcional.
 
 Ceiba destaca **20 años** de trayectoria y se posiciona en desarrollo de software, inteligencia artificial y analítica avanzada (Ceiba, *Nuestra trayectoria*). Esta consolidación técnica la hace especialmente pertinente para organizaciones que valoran robustez tecnológica y experiencia empresarial. Aun así, precisamente por esa misma escala, Software Solutions puede diferenciarse ofreciendo una propuesta más cercana, más flexible y más ajustada a organizaciones que todavía están en una etapa inicial de digitalización.
 
@@ -539,13 +540,13 @@ El análisis sería incompleto si no incorporara los sustitutos operativos actua
 
 Entre los sustitutos operativos actuales más frecuentes se encuentran:
 
-- Excel
-- WhatsApp
-- Llamadas
-- Formularios manuales
-- Procesos presenciales
-- Documentos dispersos
-- Herramientas sin integración
+* Excel
+* WhatsApp
+* Llamadas
+* Formularios manuales
+* Procesos presenciales
+* Documentos dispersos
+* Herramientas sin integración
 
 Este hallazgo es estratégico porque muestra que una parte importante de la competencia de Software Solutions no proviene de actores sofisticados, sino de la permanencia de hábitos organizacionales informales. Por ello, una de las tareas más importantes de la empresa no será solo diferenciarse de otros oferentes, sino demostrar que seguir operando con mecanismos dispersos también implica costos reales en trazabilidad, coordinación y eficiencia.
 
@@ -563,13 +564,13 @@ En consecuencia, la ventaja defendible de Software Solutions no se encuentra en 
 
 La oportunidad de mercado para Software Solutions puede explicarse a partir de la convergencia de tres factores principales:
 
-- Un tejido empresarial ampliamente compuesto por micro, pequeñas y medianas empresas
-- Un entorno institucional que reconoce la transformación digital como prioridad estratégica
-- La persistencia de brechas reales entre la operación empresarial y las herramientas digitales utilizadas
+* Un tejido empresarial ampliamente compuesto por micro, pequeñas y medianas empresas
+* Un entorno institucional que reconoce la transformación digital como prioridad estratégica
+* La persistencia de brechas reales entre la operación empresarial y las herramientas digitales utilizadas
 
-A partir de esa convergencia, Software Solutions puede posicionarse como una empresa emergente de base tecnológica orientada a la **digitalización progresiva y al desarrollo de soluciones MVP personalizadas para organizaciones que necesitan ordenar procesos sin asumir transformaciones sobredimensionadas**.
+A partir de esa convergencia, Software Solutions puede posicionarse como una empresa emergente de base tecnológica orientada a la **digitalización progresiva y al desarrollo de soluciones funcionales personalizadas para organizaciones que necesitan ordenar procesos sin asumir transformaciones sobredimensionadas**.
 
-Este posicionamiento es coherente con las capacidades actuales del equipo, con la naturaleza del cliente objetivo y con el vacío que existe entre grandes empresas tecnológicas, plataformas autoservicio y prácticas informales de operación. Su fortaleza no está en competir por escala, sino en competir por interpretación del problema, foco funcional y cercanía en el acompañamiento.
+Este posicionamiento es coherente con las capacidades actuales del equipo, con la naturaleza del cliente objetivo y con el vacío que existe entre grandes empresas tecnológicas, plataformas autoservicio y prácticas informales de operación. Su fortaleza no está en competir por escala, sino en competir por interpretación del problema, foco funcional y cercanía en el acompañamiento. En su etapa actual, esta entrada al mercado se apoya en soluciones progresivas de alcance controlado, no como un límite permanente, sino como una estrategia realista para validar necesidades, construir experiencia y abrir camino a desarrollos posteriores de mayor robustez.
 
 ---
 
