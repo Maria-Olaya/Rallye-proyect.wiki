@@ -497,45 +497,6 @@ Para aterrizar mejor el análisis del cliente objetivo, como equipo nos parece m
 | Criterios de decisión | - Claridad en la propuesta<br>- Comprensión del problema específico<br>- Posibilidad de implementación progresiva<br>- Costo razonable frente al beneficio esperado<br>- Acompañamiento cercano durante la construcción e introducción de la solución |
 
 
-- Nombre: Laura Gómez
-- Rol: Administradora general de una pyme regional de servicios
-- Edad: 34 años
-- Ubicación: Antioquia
-- Tipo de empresa: Empresa con dos sedes y operación híbrida entre atención presencial y gestión por canales informales
-
-Responsabilidades principales:
-
-- Coordinar la operación diaria
-- Dar seguimiento a solicitudes de clientes
-- Supervisar información administrativa y comercial
-- Identificar mejoras prácticas para ordenar procesos
-
-Problemas que enfrenta:
-
-- La información se encuentra dispersa entre WhatsApp, hojas de cálculo y registros manuales
-- Existe dificultad para hacer seguimiento consistente a solicitudes y procesos
-- La operación depende demasiado de personas específicas y de prácticas poco estandarizadas
-
-Motivaciones:
-
-- Quiere una solución que le permita ordenar la operación sin generar una carga excesiva de implementación
-- Valora herramientas que produzcan mejoras visibles en tiempos de respuesta y trazabilidad
-- Prefiere proveedores que comprendan el contexto del negocio y no solo hablen en lenguaje técnico
-
-Objeciones más probables:
-
-- Temor a invertir en una herramienta que luego no se adapte al negocio
-- Duda frente a soluciones demasiado complejas para el nivel actual de la empresa
-- Preocupación por costos, tiempos de implementación y resistencia del equipo interno al cambio
-
-Criterios de decisión:
-
-- Claridad en la propuesta
-- Comprensión del problema específico
-- Posibilidad de implementación progresiva
-- Costo razonable frente al beneficio esperado
-- Acompañamiento cercano durante la construcción e introducción de la solución
-
 Disparador de compra:
 
 La decisión de buscar una solución suele activarse cuando la empresa empieza a experimentar pérdidas de tiempo, reprocesos o fallos de coordinación que afectan directamente la atención al cliente o la capacidad de seguimiento interno.
