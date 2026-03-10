@@ -610,16 +610,6 @@ Este posicionamiento es coherente con las capacidades actuales del equipo, con l
 
 ---
 
-## 2.8 Cierre analítico de la sección
-
-El análisis de mercado permite concluir que Software Solutions participa en un entorno real, relevante y metodológicamente defendible como base de negocio. La composición del tejido empresarial colombiano, el dinamismo en la creación de empresas, el peso creciente del sector software y la agenda pública de transformación digital configuran un escenario que justifica la existencia de propuestas orientadas a soluciones tecnológicas empresariales.
-
-Asimismo, la sección muestra que el negocio no se dirige a un mercado indiferenciado, sino a segmentos concretos de organizaciones con necesidades visibles, dolores operativos específicos y expectativas coherentes con una implementación progresiva. Esta precisión se ve reforzada por la segmentación del mercado, la definición del cliente objetivo y la construcción de un buyer persona.
-
-Finalmente, el panorama competitivo demuestra que Software Solutions no solo debe comprender a otras empresas tecnológicas, sino también las plataformas parciales y los sustitutos operativos informales con los que muchas organizaciones siguen funcionando. Precisamente por ello, su oportunidad de posicionamiento radica en ofrecer una respuesta funcionalmente pertinente, progresiva y contextualizada, donde la tecnología actúe como medio de resolución del problema y no como un fin autónomo.
-
----
-
 ## Referencias
 
 ° Confecámaras (2025). *Informe resultados SSME 2024*. https://confecamaras.org.co/wp-content/uploads/2025/08/informe-resultados-ssme-2024-web.pdf
