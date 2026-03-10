@@ -317,7 +317,6 @@ A lo largo de la sección se evidencia que la iniciativa cuenta con:
 
 
 ---
-comienza
 
 # SECCIÓN 3. PRODUCTO O SERVICIO
 
