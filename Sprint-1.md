@@ -315,7 +315,186 @@ A lo largo de la sección se evidencia que la iniciativa cuenta con:
 
  Sobre esa base se construyen las siguientes secciones del plan, especialmente aquellas relacionadas con mercado, cliente objetivo y producto, que terminarán de mostrar por qué la propuesta puede considerarse pertinente, viable y académicamente sólida.
 
+
 ---
+
+# SECCIÓN 3. PRODUCTO O SERVICIO
+
+## 3.1 Naturaleza del servicio ofrecido
+
+El ofrecimiento principal de **Software Solutions** corresponde a un **servicio especializado en el análisis, diseño y desarrollo de soluciones digitales orientadas a mejorar procesos operativos, comerciales o de atención dentro de las organizaciones**.
+
+A diferencia de empresas tecnológicas que comercializan productos de software estandarizados para múltiples clientes, Software Solutions se orienta al desarrollo de **soluciones tecnológicas ajustadas al contexto específico de cada empresa**.
+
+En este sentido, la empresa no ofrece un producto de software que se distribuya de forma idéntica a todos los clientes. Por el contrario, su modelo de trabajo consiste en analizar las necesidades particulares de cada organización y desarrollar herramientas digitales que respondan a los problemas identificados en su operación.
+
+Esto implica que el software desarrollado en cada proyecto no debe entenderse como un producto independiente que se vende de forma masiva, sino como **el resultado del servicio tecnológico prestado por la empresa**.
+
+El valor central que ofrece Software Solutions radica en su capacidad para **comprender problemas empresariales concretos y traducirlos en soluciones digitales funcionales**.
+
+Este enfoque es característico de empresas dedicadas al desarrollo de software a medida, cuyo modelo de negocio se basa en ofrecer servicios tecnológicos que permiten a las organizaciones mejorar la eficiencia de sus procesos mediante herramientas digitales diseñadas específicamente para su realidad operativa.
+
+En términos generales, el servicio ofrecido por Software Solutions incluye las siguientes actividades:
+
+* análisis del contexto organizacional del cliente;
+* identificación de necesidades operativas o comerciales;
+* levantamiento y estructuración de requerimientos del sistema;
+* diseño funcional de soluciones digitales;
+* desarrollo tecnológico de herramientas web;
+* validación conceptual de la solución desarrollada.
+
+De esta manera, Software Solutions actúa como un **aliado tecnológico para organizaciones que necesitan avanzar en procesos de digitalización**, pero que requieren acompañamiento para transformar sus necesidades empresariales en soluciones tecnológicas viables.
+
+---
+
+# 3.2 Descripción del servicio
+
+El servicio ofrecido por Software Solutions consiste en el **desarrollo de soluciones digitales orientadas a organizar procesos empresariales que actualmente se gestionan de manera manual, fragmentada o informal**.
+
+Estas soluciones suelen materializarse en **plataformas web** que permiten:
+
+* centralizar información;
+* estructurar flujos de atención;
+* mejorar la trazabilidad de los procesos dentro de la organización.
+
+En muchas empresas, especialmente pequeñas y medianas organizaciones, procesos como la atención al cliente, el registro de solicitudes o la coordinación de servicios todavía se apoyan en herramientas dispersas como:
+
+* hojas de cálculo;
+* mensajes de WhatsApp;
+* registros manuales;
+* documentos aislados.
+
+Aunque estas herramientas permiten que el negocio funcione, su uso combinado puede generar dificultades para:
+
+* organizar la información;
+* hacer seguimiento a procesos;
+* mantener continuidad en la atención al cliente.
+
+Las soluciones digitales desarrolladas por Software Solutions buscan intervenir precisamente en estos puntos de fricción, permitiendo que las empresas **transformen procesos informales en sistemas digitales organizados**.
+
+Entre las funcionalidades que pueden incorporarse en este tipo de soluciones se encuentran:
+
+* consulta estructurada de información del negocio;
+* registro digital de solicitudes o requerimientos;
+* organización de procesos de atención o servicio;
+* seguimiento del estado de solicitudes;
+* centralización de información operativa;
+* interacción digital entre la empresa y sus clientes.
+
+El alcance exacto de cada solución depende del contexto del cliente y de los requerimientos identificados durante el proceso de análisis.
+
+Bajo esta perspectiva, **el caso de Rallye Motor’s representa el primer escenario real de aplicación del modelo de trabajo de Software Solutions**, en el cual se desarrolló una solución digital inicial orientada a mejorar la organización de ciertos procesos de información y atención dentro del negocio.
+
+Sin embargo, el modelo de servicio de Software Solutions no se limita a este caso específico, sino que puede aplicarse a otras organizaciones que enfrenten desafíos similares relacionados con la organización de procesos o la digitalización inicial de su operación.
+
+---
+
+# 3.3 Metodología de desarrollo del servicio
+
+Para gestionar el desarrollo de estas soluciones digitales, Software Solutions adopta **metodologías ágiles de desarrollo de software**, particularmente el marco de trabajo **Scrum**.
+
+Scrum es un enfoque ampliamente utilizado en proyectos tecnológicos que permite organizar el desarrollo mediante ciclos iterativos llamados **sprints**.
+
+Cada sprint corresponde a un periodo corto de trabajo en el cual el equipo implementa nuevas funcionalidades del sistema y evalúa su funcionamiento.
+
+El uso de Scrum permite:
+
+* desarrollar soluciones de manera progresiva;
+* adaptarse a los requerimientos del cliente;
+* incorporar mejoras continuas durante el proceso.
+
+El proceso de trabajo del servicio se organiza generalmente en las siguientes etapas:
+
+1. **Análisis del contexto empresarial**
+   Se estudian los procesos actuales del cliente para identificar problemas operativos o necesidades de digitalización.
+
+2. **Definición y priorización de requerimientos**
+   Se estructuran las funcionalidades necesarias del sistema y se priorizan aquellas que aportan mayor valor al negocio.
+
+3. **Diseño funcional de la solución**
+   Se definen los flujos de usuario, los módulos del sistema y la arquitectura general de la solución.
+
+4. **Desarrollo iterativo mediante sprints**
+   El equipo implementa progresivamente las funcionalidades del sistema mediante ciclos de desarrollo.
+
+5. **Revisión y mejora continua**
+   Cada versión del sistema puede evaluarse y ajustarse a partir de la retroalimentación obtenida durante el proceso.
+
+Este enfoque permite que las soluciones desarrolladas evolucionen progresivamente y se adapten a las necesidades reales del cliente.
+
+---
+
+# 3.4 Propuesta de valor
+
+La propuesta de valor de Software Solutions consiste en **ayudar a empresas que gestionan parte de su operación mediante procesos manuales o informales a organizar dichos procesos mediante soluciones digitales accesibles, progresivas y adaptadas a su contexto real**.
+
+En muchas organizaciones, la información operativa se encuentra dispersa entre diferentes herramientas y canales de comunicación, lo que puede generar:
+
+* pérdida de información;
+* dificultades para hacer seguimiento de procesos;
+* falta de trazabilidad en la atención al cliente.
+
+Las soluciones desarrolladas por Software Solutions permiten que las empresas:
+
+* centralicen información;
+* estructuren procesos de atención;
+* digitalicen flujos operativos;
+* mejoren la trazabilidad de su operación.
+
+A diferencia de plataformas **low-code o no-code** como Airtable o Zoho Creator, que ofrecen herramientas tecnológicas para que las empresas construyan sus propias aplicaciones, Software Solutions ofrece **acompañamiento completo en la comprensión del problema y en el diseño de la solución tecnológica**.
+
+Asimismo, a diferencia de grandes empresas de desarrollo de software que trabajan en proyectos tecnológicos de gran escala, Software Solutions se enfoca en **soluciones progresivas mediante MVP**, lo que permite a las organizaciones avanzar en su digitalización sin asumir proyectos tecnológicos excesivamente complejos.
+
+El principal diferenciador de Software Solutions se basa en tres elementos:
+
+* comprensión del problema empresarial antes de desarrollar tecnología;
+* desarrollo progresivo de soluciones mediante MVP;
+* adaptación de las herramientas digitales al contexto real del cliente.
+
+---
+
+# 3.5 Ciclo de vida del servicio
+
+Las soluciones digitales desarrolladas por Software Solutions siguen un **ciclo de vida estructurado que abarca desde la comprensión del problema empresarial hasta el desarrollo de una solución funcional en forma de Producto Mínimo Viable (MVP)**.
+
+Es importante señalar que, dentro del alcance de este proyecto, el servicio **no incluye la implementación completa del sistema en la infraestructura tecnológica del cliente ni la integración con otras plataformas empresariales**.
+
+El ciclo de vida del servicio se compone de las siguientes etapas.
+
+### 1. Análisis del problema y levantamiento de requerimientos
+
+Se estudia el contexto empresarial del cliente para identificar los problemas que afectan la organización de sus procesos.
+
+Durante esta etapa se realiza el levantamiento de requerimientos que permite definir qué funcionalidades debe tener la solución digital.
+
+### 2. Diseño funcional de la solución
+
+Se estructuran los flujos de usuario, la organización de módulos y la lógica de funcionamiento de la plataforma.
+
+Este diseño sirve como base conceptual para el desarrollo del sistema.
+
+### 3. Desarrollo del Producto Mínimo Viable (MVP)
+
+Se construye una primera versión funcional del sistema que incorpora las funcionalidades esenciales necesarias para validar la solución.
+
+El desarrollo se realiza mediante metodologías ágiles, particularmente Scrum.
+
+### 4. Validación conceptual de la solución
+
+Se evalúa si la solución desarrollada responde adecuadamente a los requerimientos planteados.
+
+En esta fase se realiza una validación funcional del sistema sin incluir todavía la implementación completa en la infraestructura del cliente.
+
+---
+
+# Diagrama del ciclo del servicio
+
+
+
+
+
+---
+
 
 # Calidad del Software
 
