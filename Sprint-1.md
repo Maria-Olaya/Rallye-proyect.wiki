@@ -1334,11 +1334,21 @@ Las pruebas funcionales manuales de este sprint siguen el protocolo del equipo R
 
 | CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
 |---|---|---|---|---|---|---|---|
-| CP-HU21-01 | Caja negra — flujo feliz | Cálculo correcto para horario completo | Apertura 6am · Cierre 6pm · 3 mecánicos | `citas_por_dia` = 18 · 18 registros en BD estado LIBRE | CA-01 | ✅ PASS | Shell Django |
-| CP-HU21-02 | Caja negra — restricción de negocio | Hora sobrante se ignora | Apertura 6am · Cierre 7pm · 3 mecánicos | `citas_por_dia` = 18 (hora extra no genera slot) | CA-01 | ✅ PASS | Shell Django |
-| CP-HU21-03 | Caja negra — restricción de negocio | No se duplican al llamar la función dos veces | Mismo local · misma fecha · llamada doble | Segunda llamada retorna lista vacía · BD sin duplicados | CA-02 | ✅ PASS | Shell Django |
-| CP-HU21-04 | Integración | Citas pertenecen al local y fecha correctos | Local X · Fecha 2025-01-15 | Todos los registros tienen local=X y fecha correcta | CA-01 | ✅ PASS | Shell Django |
-| CP-HU21-05 | Caja negra — flujo feliz | Generación correcta para rango de 30 días | Local 6am-6pm · 3 mecánicos · fecha inicio 2025-01-16 · dias=30 | Total = 540 citas (18 × 30 días) · BD con registros correctos | CA-01 | ✅ PASS | Shell Django |
+| CP-HU21-01 | Caja negra — flujo feliz | Cálculo correcto para horario completo | Apertura 6am · Cierre 6pm · 3 mecánicos | `citas_por_dia` = 18 · 18 registros en BD estado LIBRE | CA-01 | ✅ PASS |
+<img width="1122" height="277" alt="cp 1" src="https://github.com/user-attachments/assets/75d84033-5b9e-42ee-92ca-411aa99b1cbe" />
+ |
+| CP-HU21-02 | Caja negra — restricción de negocio | Hora sobrante se ignora | Apertura 6am · Cierre 7pm · 3 mecánicos | `citas_por_dia` = 18 (hora extra no genera slot) | CA-01 | ✅ PASS |
+<img width="927" height="463" alt="cp2" src="https://github.com/user-attachments/assets/f1e90ff9-b616-4627-a79d-d2a4586050bc" />
+  |
+| CP-HU21-03 | Caja negra — restricción de negocio | No se duplican al llamar la función dos veces | Mismo local · misma fecha · llamada doble | Segunda llamada retorna lista vacía · BD sin duplicados | CA-02 | ✅ PASS |
+<img width="1132" height="295" alt="cp3" src="https://github.com/user-attachments/assets/8cabb1f4-6e45-469f-bb8b-fbaccf8d4d11" />
+|
+| CP-HU21-04 | Integración | Citas pertenecen al local y fecha correctos | Local X · Fecha 2025-01-15 | Todos los registros tienen local=X y fecha correcta | CA-01 | ✅ PASS | 
+<img width="1127" height="327" alt="cp4" src="https://github.com/user-attachments/assets/98ad17f2-b8eb-44d0-9bd5-d1c26a7a963d" />
+|
+| CP-HU21-05 | Caja negra — flujo feliz | Generación correcta para rango de 30 días | Local 6am-6pm · 3 mecánicos · fecha inicio 2025-01-16 · dias=30 | Total = 540 citas (18 × 30 días) · BD con registros correctos | CA-01 | ✅ PASS |
+<img width="1077" height="463" alt="cp5" src="https://github.com/user-attachments/assets/e382a40d-6bdb-4d15-85fc-2b6dcdf8f23b" />
+ |
 
 ---
 
