@@ -1157,4 +1157,129 @@ pipeline
   [https://docs.github.com/en/actions](https://docs.github.com/en/actions)
 
 
-#4holA
+# 4 Pruebas Funcionales Manuales — Sprint 1
+ 
+## 4.1 Protocolo Seguido
+ 
+Las pruebas funcionales manuales de este sprint siguen el protocolo del equipo Rallye Motor's, definido para garantizar cobertura de los criterios de aceptación de cada historia de usuario con un número manejable de casos manuales (3-4 por HU).
+ 
+**Principios del protocolo:**
+ 
+- Cada HU tiene entre 3 y 4 casos de prueba manuales priorizando: flujo feliz, validación de campos obligatorios y restricciones de negocio.
+- Cada caso especifica el **tipo de prueba** aplicado.
+- Los resultados se clasifican como **✅ Aprobado**, **❌ Fallido** o **⚠️ Bloqueado**.
+- Los defectos se registran con severidad, responsable y estado de cierre.
+- Se adjuntan evidencias (capturas de pantalla) por cada caso ejecutado.
+ 
+**Tipos de prueba utilizados:**
+ 
+| Tipo | Descripción |
+|---|---|
+| **Caja negra — flujo feliz** | Verifica que el sistema funciona correctamente con datos válidos y completos |
+| **Caja negra — validación** | Verifica el comportamiento ante datos inválidos, vacíos o fuera de rango |
+| **Caja negra — restricción de negocio** | Verifica reglas del dominio (ej: no cancelar el mismo día, no duplicar citas) |
+| **Control de acceso** | Verifica que rutas protegidas requieren autenticación |
+| **Integración** | Verifica que los datos se persisten correctamente en la base de datos |
+ 
+---
+ 
+## 4.2 Casos de Prueba
+ 
+### HU-01 · Agendar servicio técnico `#15` `RF-01`
+ 
+> **Como** usuario, **quiero** agendar un servicio técnico, **para** que mi motocicleta sea atendida según su necesidad.
+ 
+| CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
+|---|---|---|---|---|---|---|---|
+| CP-HU01-01 | Caja negra — flujo feliz | Agendamiento completo con todos los datos válidos | Nombre, doc, teléfono, correo, referencia moto, modelo/año, sede, categoría, fecha y hora disponibles | Cita registrada en BD · Estado LIBRE asignado | CA-01 | ⬜ | |
+| CP-HU01-02 | Caja negra — validación | Campo obligatorio vacío (nombre) | Nombre = `""`, demás datos válidos | 400 Bad Request · Mensaje de error en campo nombre | CA-01 | ⬜ | |
+| CP-HU01-03 | Caja negra — restricción de negocio | Solo se muestran horarios disponibles | Local con slots parcialmente ocupados | El selector solo muestra horas libres | CA-02 | ⬜ | |
+| CP-HU01-04 | Integración | Cita queda persistida correctamente en BD | Agendamiento válido completo | Registro visible en BD con todos los campos correctos | CA-01 | ⬜ | |
+ 
+---
+ 
+### HU-02 · Cancelar cita de servicio técnico `#16` `RF-02`
+ 
+> **Como** usuario, **quiero** cancelar una cita, **para** desistir del proceso antes de la atención presencial.
+ 
+| CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
+|---|---|---|---|---|---|---|---|
+| CP-HU02-01 | Caja negra — flujo feliz | Cancelación exitosa con más de 1 día de anticipación | Placa válida · Fecha cita > hoy + 1 | 200 OK · Estado actualizado · Datos de cita visibles (categoría, fecha, hora, sede) | CA-01 | ⬜ | |
+| CP-HU02-02 | Caja negra — restricción de negocio | Intentar cancelar el mismo día de la cita | Placa válida · Fecha cita = hoy | 400 Bad Request · No se puede cancelar con menos de 1 día de anticipación | CA-02 | ⬜ | |
+| CP-HU02-03 | Caja negra — validación | Placa no registrada en el sistema | Placa = `"XYZ999"` inexistente | 404 Not Found · Cita no encontrada | CA-01 | ⬜ | |
+| CP-HU02-04 | Integración | Estado de cita se actualiza en BD tras cancelación | Cancelación válida | Cita refleja estado CANCELADA en base de datos | CA-01 | ⬜ | |
+ 
+---
+ 
+### HU-03 · Recibir confirmación del servicio técnico `#18` `RF-03`
+ 
+> **Como** usuario, **quiero** recibir un correo de confirmación, **para** tener constancia de mi cita agendada.
+ 
+| CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
+|---|---|---|---|---|---|---|---|
+| CP-HU03-01 | Caja negra — flujo feliz | Correo enviado automáticamente tras agendamiento | Agendamiento válido con correo real | Correo recibido con fecha, hora, sede y categoría correctas | CA-01 | ⬜ | |
+| CP-HU03-02 | Caja negra — validación | Correo no se envía si el agendamiento falla | Datos inválidos en el formulario | No se envía correo · Error mostrado al usuario | CA-01 | ⬜ | |
+| CP-HU03-03 | Integración | Estado de envío queda registrado | Agendamiento exitoso | Sistema registra el envío como exitoso | CA-02 | ⬜ | |
+ 
+---
+ 
+### HU-04 · Registrar diagnóstico del servicio `#19` `RF-04`
+ 
+> **Como** administrador, **quiero** registrar el diagnóstico del servicio realizado, **para** generar un radicado.
+ 
+| CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
+|---|---|---|---|---|---|---|---|
+| CP-HU04-01 | Caja negra — flujo feliz | Diagnóstico registrado y radicado generado | Placa válida con cita ASIGNADA · Texto diagnóstico completo | 200 OK · Radicado único generado · Datos almacenados | CA-01 | ⬜ | |
+| CP-HU04-02 | Caja negra — validación | Diagnóstico vacío no se guarda | Texto diagnóstico = `""` | 400 Bad Request · El diagnóstico es obligatorio | CA-01 | ⬜ | |
+| CP-HU04-03 | Control de acceso | Solo admin autenticado puede registrar | Request sin token JWT | 401 Unauthorized | CA-01 | ⬜ | |
+| CP-HU04-04 | Caja negra — restricción de negocio | Radicado único por servicio | Dos diagnósticos distintos registrados | Cada uno tiene radicado diferente | CA-02 | ⬜ | |
+ 
+---
+ 
+### HU-05 · Enviar radicado por correo `#20` `RF-05`
+ 
+> **Como** administrador, **quiero** enviar el radicado al correo, **para** que el usuario tenga soporte del servicio.
+ 
+| CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
+|---|---|---|---|---|---|---|---|
+| CP-HU05-01 | Caja negra — flujo feliz | Radicado enviado automáticamente tras diagnóstico | Diagnóstico registrado con correo cliente válido | Correo recibido con PDF adjunto que incluye diagnóstico y radicado | CA-01 | ⬜ | |
+| CP-HU05-02 | Caja negra — validación | No se envía si correo del cliente es inválido | correo_cliente = `""` | Sistema registra error · No lanza excepción no controlada | CA-01 | ⬜ | |
+| CP-HU05-03 | Integración | Estado de envío registrado en sistema | Envío exitoso | Sistema marca confirmación de envío en BD | CA-02 | ⬜ | |
+ 
+---
+ 
+### HU-06 · Recibir notificación de cancelación `#13` `RF-06`
+ 
+> **Como** administrador, **quiero** recibir notificación cuando se cancele una cita, **para** reorganizar la agenda.
+ 
+| CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
+|---|---|---|---|---|---|---|---|
+| CP-HU06-01 | Caja negra — flujo feliz | Notificación enviada al admin tras cancelación | Cliente cancela cita válida | Admin recibe correo con fecha, hora y categoría del servicio cancelado | CA-01 | ⬜ | |
+| CP-HU06-02 | Caja negra — restricción de negocio | Notificación llega solo al admin del local correcto | Local con correo_admin definido | El correo llega únicamente al admin de ese local | CA-02 | ⬜ | |
+| CP-HU06-03 | Caja negra — validación | No se envía si no hay evento de cancelación | Sin cancelación activa | No se genera correo | CA-01 | ⬜ | |
+ 
+---
+ 
+### HU-07 · Iniciar sesión `#25` `RF-07`
+ 
+> **Como** administrador, **quiero** iniciar sesión, **para** acceder al panel administrativo.
+ 
+| CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
+|---|---|---|---|---|---|---|---|
+| CP-HU07-01 | Caja negra — flujo feliz | Credenciales correctas | Usuario válido / contraseña correcta | 200 OK · Tokens JWT (access + refresh) · Redirección al panel | CA-01 | ⬜ | |
+| CP-HU07-02 | Caja negra — validación | Contraseña incorrecta | Usuario válido / contraseña errónea | 400 Bad Request · Mensaje de error · No revela si el usuario existe | CA-02 | ⬜ | |
+| CP-HU07-03 | Caja negra — validación | Ambos campos vacíos | `""` / `""` | 400 Bad Request | CA-02 | ⬜ | |
+| CP-HU07-04 | Control de acceso | Sin token no accede a rutas protegidas | Request sin Authorization header | 401 Unauthorized | CA-04 | ⬜ | |
+ 
+---
+ 
+### HU-21 · Calcular disponibilidad de citas `#32` `RF-21`
+ 
+> **Como** sistema, **quiero** calcular automáticamente las citas disponibles de un local, **para** mostrar solo horarios reales.
+ 
+| CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
+|---|---|---|---|---|---|---|---|
+| CP-HU21-01 | Caja negra — flujo feliz | Cálculo correcto para horario completo | Apertura 6am · Cierre 6pm · 3 mecánicos | `citas_por_dia` = 18 · 18 registros en BD estado LIBRE | CA-01 | ⬜ | |
+| CP-HU21-02 | Caja negra — restricción de negocio | Hora sobrante se ignora | Apertura 6am · Cierre 7pm · 3 mecánicos | `citas_por_dia` = 18 (hora extra no genera slot) | CA-02 | ⬜ | |
+| CP-HU21-03 | Caja negra — restricción de negocio | No se duplican al llamar la función dos veces | Mismo local · misma fecha · llamada doble | Segunda llamada retorna lista vacía · BD sin duplicados | CA-02 | ⬜ | |
+| CP-HU21-04 | Integración | Citas generadas pertenecen al local y fecha correctos | Local X · Fecha 2025-01-15 | Todos los registros en BD tienen local=X y fecha correcta | CA-01 | ⬜ | |
