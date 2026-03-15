@@ -1131,7 +1131,7 @@ jobs:
 ```
 
 
-#3.3 ejemplos de su uso en el proyecto
+## 3.3 ejemplos de su uso en el proyecto
 Ruff
 ![WhatsApp Image 2026-03-14 at 21 41 14](https://github.com/user-attachments/assets/a07db912-1a8f-46dc-9f78-215e4d6b1eb0)
 
