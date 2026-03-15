@@ -1311,7 +1311,7 @@ Las pruebas funcionales manuales de este sprint siguen el protocolo del equipo R
  
 | ID | CP | Descripción | Severidad | Estado | Responsable |
 |---|---|---|---|---|---|
-| DEF-001 | CP-HU07-04 | La ruta `/panel/` es accesible sin autenticación — no tiene `LoginRequiredMixin` ni verificación de token JWT | 🟡 Menor | Abierto | Responsable del panel administrativo |
+| DEF-001 | CP-HU07-04 | La ruta `/panel/` es accesible sin autenticación — no tiene `LoginRequiredMixin` ni verificación de token JWT | 🟡 Menor | [Abierto](https://github.com/Maria-Olaya/Rallye-proyect/issues/36) | Responsable del panel administrativo |
  
 **Nota sobre DEF-001:** No bloquea el sprint ni el login. La protección de rutas del panel corresponde a la HU del panel administrativo en un sprint futuro. El backend rechaza correctamente las llamadas API sin token (401), el problema es solo a nivel de template/frontend.
  
