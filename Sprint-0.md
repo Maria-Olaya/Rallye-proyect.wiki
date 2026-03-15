@@ -145,151 +145,221 @@ incluir un **diagrama de contexto** que represente las relaciones
 
 ---
 
-# 1.4 Descripción del proceso de interacción 
+# 1.4 Descripción del proceso de interacción
 
-El sistema web de **Rallye Motor’s** define claramente **dos tipos de usuario**, cada uno con un nivel de acceso y responsabilidades diferentes, permitiendo una interacción ordenada y coherente con los procesos reales del negocio.
-
----
-
-## 1.4.1 Tipos de usuario
-
-### Usuario cliente (sin autenticación)
-
-El **cliente** accede al sistema web sin necesidad de crear una cuenta o iniciar sesión.
+El sistema web de **Rallye Motor’s** define claramente **dos tipos de usuario**, cada uno con diferentes niveles de acceso y responsabilidades. Esta diferenciación permite estructurar la interacción con el sistema de manera coherente con los procesos reales del negocio, separando las funcionalidades dirigidas a los clientes de aquellas orientadas a la gestión operativa del taller.
 
 ---
 
-### Administrador de local (con autenticación)
+# 1.4.1 Tipos de usuario
 
-El **administrador de local** accede al sistema mediante **inicio de sesión**, y es responsable de la gestión operativa y administrativa del taller.
+## Usuario cliente (sin autenticación)
 
----
+El **cliente** accede al sistema web sin necesidad de crear una cuenta o iniciar sesión.  
+Desde la página principal puede navegar libremente entre las diferentes secciones de la plataforma para consultar información, cotizar productos o solicitar servicios.
 
-## 1.4.2 Flujo general del cliente (usuario externo)
-
-### Paso 1 · Acceso al sistema
-
-El cliente accede a la aplicación web desde un navegador (dispositivo móvil o computador).
-Desde la página principal puede navegar libremente entre las secciones disponibles sin autenticarse.
+Este tipo de usuario interactúa principalmente con los módulos informativos y comerciales del sistema.
 
 ---
 
-## MÓDULO 1 · Mapa de sedes y contexto operativo
+## Administrador de local (con autenticación)
 
-El cliente visualiza un **mapa interactivo** con las sedes donde opera Rallye Motor’s.
+El **administrador de local** accede al sistema mediante **inicio de sesión**, utilizando credenciales previamente registradas.
 
-Desde este módulo, el cliente puede:
-
-* Identificar las sedes mediante delimitaciones visuales en color rojo.
-* Seleccionar un local específico para consultar:
-
-  * Dirección.
-  * Información de contacto.
-  * Servicios disponibles (comercio y/o taller).
-
-Este módulo cumple una función **informativa y de orientación**.
+Este usuario tiene acceso al **panel administrativo**, desde donde puede gestionar información del local, visualizar la agenda de servicios técnicos, registrar diagnósticos de atención y consultar información comercial relevante para la operación del negocio.
 
 ---
 
-## MÓDULO 2 · Repuestos
+# 1.4.2 Flujo general del cliente (usuario externo)
 
-El cliente accede directamente a la sección **Repuestos** desde el menú principal.
+## Paso 1 · Acceso al sistema
 
-En esta sección:
+El cliente accede a la aplicación web desde un navegador, ya sea en un dispositivo móvil o en un computador.
 
-* El sistema guía al usuario mediante preguntas relacionadas con:
-
-  * Referencia (línea).
-  * Modelo/año.
-* Se muestran únicamente repuestos originales Yamaha.
-* Se indica el precio y la disponibilidad por sede (informativo).
-
-Si el cliente desea continuar la atención, es redirigido al **WhatsApp del local**, y la consulta queda registrada como interés comercial.
+Desde la página principal puede navegar libremente entre las secciones disponibles del sistema sin necesidad de autenticarse.
 
 ---
 
-## MÓDULO 3 · Catálogo de motocicletas y cotización
+# MÓDULO 1 · Mapa de sedes y contexto operativo
 
-### Visualización del catálogo
+El cliente puede visualizar un **mapa interactivo** que muestra las sedes donde opera Rallye Motor’s.
 
-El cliente accede a la sección **Motos**, donde:
+Desde este módulo el usuario puede:
 
-* Visualiza el catálogo de motocicletas disponibles.
-* Consulta información general, imágenes y especificaciones.
+- Identificar las sedes mediante marcadores visuales en el mapa.
+- Seleccionar un local específico para consultar:
+
+  - Dirección  
+  - Información de contacto  
+  - Servicios disponibles (comercio y/o taller)
+
+Este módulo cumple una función **informativa y de orientación**, permitiendo al usuario conocer las ubicaciones físicas donde se prestan los servicios de la empresa.
 
 ---
 
-### Detalle de motocicleta
+# MÓDULO 2 · Repuestos
 
-Desde el catálogo, el cliente selecciona una motocicleta y accede a la opción **Ver detalles**, donde puede consultar información ampliada del modelo.
+El cliente accede a la sección **Repuestos** desde el menú principal del sistema.
+
+En esta sección el sistema guía al usuario mediante un flujo de preguntas relacionadas con:
+
+- Referencia o línea de motocicleta  
+- Modelo o año  
+
+A partir de esta información, el sistema consulta la base de datos y muestra únicamente **repuestos originales Yamaha** compatibles con la motocicleta seleccionada.
+
+Para cada repuesto se presenta información como:
+
+- nombre del repuesto  
+- referencia  
+- precio estimado  
+- disponibilidad informativa por sede  
+
+Si el cliente desea continuar con el proceso de compra o solicitar mayor información, puede comunicarse directamente con el local mediante **WhatsApp**.
+
+La consulta realizada queda registrada en el sistema como **interés comercial** para análisis posterior.
 
 ---
 
-### Cotización de motocicleta
+# MÓDULO 3 · Catálogo de motocicletas y cotización
 
-Desde la vista de detalles, el cliente selecciona la opción **Cotizar motocicleta**.
+## Visualización del catálogo
+
+El cliente accede a la sección **Motocicletas**, donde puede:
+
+- Visualizar el catálogo de motocicletas disponibles.
+- Consultar información general, imágenes y características básicas de cada modelo.
+
+---
+
+## Detalle de motocicleta
+
+Desde el catálogo el cliente puede seleccionar una motocicleta específica y acceder a la opción **Ver detalles**, donde se muestra información ampliada del modelo, incluyendo especificaciones y características relevantes.
+
+---
+
+## Cotización de motocicleta
+
+Desde la vista de detalles el cliente puede seleccionar la opción **Cotizar motocicleta**.
 
 El sistema:
 
-* Calcula automáticamente el valor total estimado.
-* Muestra el desglose de costos.
-* Genera un **radicado de cotización**.
+- Calcula automáticamente el valor total estimado de la motocicleta.
+- Presenta un desglose de costos asociados.
+- Genera un **radicado de cotización**.
 
-Finalmente, el cliente es redirigido al **WhatsApp del local** para continuar el proceso comercial, utilizando el radicado como referencia.
+Finalmente, el cliente es redirigido al **WhatsApp del local** para continuar el proceso comercial utilizando el radicado como referencia.
 
 ---
 
-## MÓDULO 4 · Servicio técnico
+# MÓDULO 4 · Servicio técnico
 
-### Agendamiento del servicio técnico
+## Agendamiento del servicio técnico
 
 El cliente accede a la sección **Agendamientos** y selecciona la opción **Agendar servicio técnico**.
 
-Para completar el agendamiento:
+Para completar el proceso de agendamiento el usuario debe registrar tres tipos de información.
 
-* Ingresa datos personales.
-* Registra información de la motocicleta.
-* Selecciona la sede de atención.
-* Elige una **categoría de servicio técnico**, la cual define la duración del servicio (ej. mantenimiento general, revisión general, alistamiento, revisión por garantía).
-* Selecciona fecha y hora disponibles.
+### Datos personales del cliente
 
-El sistema:
+El usuario ingresa información básica de contacto, como por ejemplo:
 
-* Muestra únicamente horarios disponibles según la disponibilidad del taller.
-* Registra la cita.
-* Envía un **correo electrónico de confirmación**.
+- Nombre
+- Documento de identificación
 
-El cliente puede cancelar la cita hasta un día antes de la fecha programada.
+Estos datos permiten identificar al cliente y asociar la cita con la persona que solicita el servicio.
 
 ---
 
-### Atención presencial y cierre del servicio
+### Datos de la motocicleta
 
-* El servicio técnico se realiza de forma presencial.
-* Posteriormente, el administrador registra el diagnóstico del servicio.
-* El sistema genera un **radicado** y lo envía al cliente por correo electrónico.
+El sistema solicita información básica de la motocicleta que será atendida, como:
 
----
+- Referencia de la motocicleta
+- Modelo o año
 
-## 1.4.3 Flujo del administrador de local
-
-### Acceso al sistema
-
-El administrador de local accede al sistema mediante **inicio de sesión**, ingresando sus credenciales.
+Esta información permite registrar correctamente el vehículo que será atendido en el taller.
 
 ---
 
-## MÓDULO 5 · Panel administrativo
+### Datos del servicio técnico
 
-Una vez autenticado, el administrador accede al **panel administrativo**, desde el cual puede:
+El usuario debe seleccionar la información relacionada con la atención del taller:
 
-* Gestionar la **disponibilidad del taller por jornadas**.
-* Visualizar la **agenda diaria de servicios técnicos**.
-* Registrar diagnósticos de servicios realizados.
-* Visualizar **gráficos y resúmenes operativos** (consultas, cotizaciones).
-* **Agregar, editar o desactivar motocicletas** del catálogo.
+- **Sede de atención**
+- **Categoría de servicio técnico**
+- **Fecha del servicio**
+- **Franja horaria disponible**
 
-Este módulo tiene un enfoque **administrativo, informativo y de control**, y no reemplaza la atención presencial del taller.
+La disponibilidad de horarios se calcula automáticamente a partir de:
+
+- la **hora de apertura y cierre del local**
+- el **número de mecánicos disponibles**
+- las **citas previamente registradas**
+
+El sistema divide la jornada del taller en **franjas horarias de atención de dos horas**.
+
+Cada franja horaria permite un número máximo de citas igual al número de mecánicos disponibles en el local.
+
+Con base en esta información el sistema:
+
+- muestra únicamente **horarios con cupos disponibles**
+- evita sobrecargar la agenda del taller
+
+---
+
+## Confirmación del agendamiento
+
+Una vez el usuario completa la información del formulario y confirma la solicitud:
+
+- el sistema registra la cita en la base de datos
+- envía un **correo electrónico de confirmación** al cliente con los detalles de la cita
+
+El cliente puede **cancelar la cita hasta un día antes de la fecha programada**.
+
+---
+
+## Atención presencial y cierre del servicio
+
+El servicio técnico se realiza de forma **presencial en el taller**.
+
+Una vez finalizada la atención:
+
+- el administrador registra el **diagnóstico del servicio realizado**
+- el sistema genera un **radicado del servicio**
+- el radicado se envía al cliente por **correo electrónico**
+
+---
+
+# 1.4.3 Flujo del administrador de local
+
+## Acceso al sistema
+
+El administrador accede al sistema mediante **inicio de sesión**, ingresando sus credenciales en la plataforma.
+
+Una vez autenticado, el sistema permite el acceso a las funcionalidades administrativas del local.
+
+---
+
+# MÓDULO 5 · Panel administrativo
+
+Una vez autenticado, el administrador accede al **panel administrativo**, desde el cual puede realizar diversas tareas relacionadas con la operación del taller y la gestión comercial.
+
+Entre las funcionalidades disponibles se encuentran:
+
+- Visualizar la **agenda de servicios técnicos**, consultando las citas registradas por **fecha y franja horaria**
+- Registrar diagnósticos de servicios realizados
+- Visualizar **resúmenes y estadísticas comerciales** (consultas de repuestos y cotizaciones)
+- **Agregar, editar o desactivar motocicletas** dentro del catálogo
+- Actualizar la **información general del local** (dirección, teléfono, servicios)
+
+La disponibilidad de atención del taller se calcula automáticamente a partir de:
+
+- el horario de apertura y cierre del local
+- el número de mecánicos disponibles
+- las citas previamente registradas en cada franja horaria
+
+Este módulo tiene un enfoque **administrativo, informativo y de control**, apoyando la gestión del taller sin reemplazar la atención presencial que se realiza en el local.
 
 ---
 
