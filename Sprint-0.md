@@ -356,7 +356,7 @@ Este módulo tiene un enfoque **administrativo, informativo y de control**, apoy
 
 🔗 [Ver diagrama de flujo del admi](https://github.com/SoFia1023/experimentado-flujos/blob/main/README%20(2).md)
 
-<img src="https://github.com/SoFia1023/experimentado-flujos/blob/main/WhatsApp%20Image%202026-02-09%20at%2011.54.27%20AM.jpeg" 
+<img src="https://github.com/SoFia1023/experimentado-flujos/blob/main/WhatsApp%20Image%202026-03-15%20at%203.55.36%20PM.jpeg" 
      width="600" 
      alt="Flujo del administrador">
 
