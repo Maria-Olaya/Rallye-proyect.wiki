@@ -1275,12 +1275,10 @@ Las pruebas funcionales manuales de este sprint siguen el protocolo del equipo R
  
 **Usuario de prueba:** `Jenny@rallye.motors.co`
  
-| CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
-|---|---|---|---|---|---|---|---|
-| CP-HU07-01 | Caja negra — flujo feliz | Credenciales correctas | `Jenny@rallye.motors.co` / contraseña correcta | Mensaje "Acceso concedido. Redirigiendo al panel..." · Redirección a `/panel/` | CA-01 | ✅ PASS | Captura_2026-03-15_105934 |
-| CP-HU07-02 | Caja negra — validación | Contraseña incorrecta | `Jenny@rallye.motors.co` / contraseña errónea | Mensaje "Credenciales incorrectas." · No revela si el usuario existe | CA-02 | ✅ PASS | Captura_2026-03-15_110301 |
-| CP-HU07-03 | Caja negra — validación | Ambos campos vacíos | `""` / `""` | Mensaje "Por favor ingresa correo y contraseña." | CA-02 | ✅ PASS | Captura_2026-03-15_110341 |
-| CP-HU07-04 | Control de acceso | Acceso directo a `/panel/` sin autenticación | Sin token · URL directa | Redirigir al login o 401 Unauthorized | CA-04 | ❌ FAIL | Captura_2026-03-15_110331 |
+| CP-HU07-01 | Caja negra — flujo feliz | Credenciales correctas | `Jenny@rallye.motors.co` / contraseña correcta | Mensaje "Acceso concedido. Redirigiendo al panel..." · Redirección a `/panel/` | CA-01 | ✅ PASS | [<img width="200" src="https://github.com/user-attachments/assets/ad70a0f4-bcee-4d42-b8cf-af057e52f4d5" />](https://github.com/user-attachments/assets/ad70a0f4-bcee-4d42-b8cf-af057e52f4d5) |
+| CP-HU07-02 | Caja negra — validación | Contraseña incorrecta | `Jenny@rallye.motors.co` / contraseña errónea | Mensaje "Credenciales incorrectas." · No revela si el usuario existe | CA-02 | ✅ PASS | [<img width="200" src="https://github.com/user-attachments/assets/6de6e855-978b-4372-b3a6-18623325ef1c" />](https://github.com/user-attachments/assets/6de6e855-978b-4372-b3a6-18623325ef1c) |
+| CP-HU07-03 | Caja negra — validación | Ambos campos vacíos | `""` / `""` | Mensaje "Por favor ingresa correo y contraseña." | CA-02 | ✅ PASS | [<img width="200" src="https://github.com/user-attachments/assets/bfce1e89-5d26-4e98-be36-733e6be784aa" />](https://github.com/user-attachments/assets/bfce1e89-5d26-4e98-be36-733e6be784aa) |
+| CP-HU07-04 | Control de acceso | Acceso directo a `/panel/` sin autenticación | Sin token · URL directa | Redirigir al login o 401 Unauthorized | CA-04 | ❌ FAIL | [<img width="200" src="https://github.com/user-attachments/assets/14512003-82ff-4002-8dcb-fd8c5b3674db" />](https://github.com/user-attachments/assets/14512003-82ff-4002-8dcb-fd8c5b3674db) |
  
 ---
  
