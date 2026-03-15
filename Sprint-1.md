@@ -999,17 +999,28 @@ def create_appointment(customer_id):
 Para asegurar la consistencia entre los integrantes del equipo, en Rallye Motor's se adopta **Ruff** como herramienta de análisis y formateo de código, configurada a través del archivo `pyproject.toml`. Esto evita que cada persona ejecute reglas diferentes y convierte la configuración en un acuerdo técnico explícito dentro del repositorio.
 
 ```toml
-[tool.ruff]
-line-length = 88
-target-version = "py312"
+line-length = 120
 
-[tool.ruff.lint]
-select = ["E", "F", "I", "B", "UP"]
-ignore = []
-fixable = ["ALL"]
+[lint]
+select = [
+    "E",
+    "F",
+    "N",
+    "W",
+]
+ignore = [
+    "N999",
+]
+exclude = [
+    "*/migrations/*",
+]
 
-[tool.ruff.format]
+[lint.pep8-naming]
+classmethod-decorators = ["classmethod"]
+
+[format]
 quote-style = "double"
+indent-style = "space"
 ```
 
 Cuando esta configuración se documenta y se deja en el repositorio, la revisión de PR se enfoca en lo realmente crítico (arquitectura, lógica, integridad de datos), mientras el estilo se valida automáticamente y de forma consistente.
@@ -1087,6 +1098,43 @@ Se adopta **GitHub Actions** como herramienta de integración continua por su in
 * Ejecuta análisis estático con Ruff.
 * Si hay errores, el pipeline falla.
 * Si falla, el merge queda bloqueado hasta corregir.
+```toml
+name: Quality Check - Ruff + PEP 8
+
+on:
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  ruff-check:
+    name: Analisis estatico con Ruff
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout del codigo
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalar Ruff
+        run: pip install ruff
+
+      - name: Ejecutar Ruff
+        run: python -m ruff check backend/
+
+      - name: Verificar formato
+        run: python -m ruff format --check backend/
+```
+###3.3 ejemplos de su uso en el proyecto
+Ruff
+![WhatsApp Image 2026-03-14 at 21 41 14](https://github.com/user-attachments/assets/a07db912-1a8f-46dc-9f78-215e4d6b1eb0)
+
+pipeline 
+<img width="1268" height="455" alt="image" src="https://github.com/user-attachments/assets/10e3b2eb-05c9-496a-8f11-7a26e0bfe87c" />
 
 ---
 
@@ -1108,3 +1156,4 @@ Se adopta **GitHub Actions** como herramienta de integración continua por su in
   [https://docs.github.com/en/actions](https://docs.github.com/en/actions)
 
 ---
+##4
