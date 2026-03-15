@@ -1275,6 +1275,8 @@ Las pruebas funcionales manuales de este sprint siguen el protocolo del equipo R
  
 **Usuario de prueba:** `Jenny@rallye.motors.co`
  
+| CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
+|---|---|---|---|---|---|---|---|
 | CP-HU07-01 | Caja negra — flujo feliz | Credenciales correctas | `Jenny@rallye.motors.co` / contraseña correcta | Mensaje "Acceso concedido. Redirigiendo al panel..." · Redirección a `/panel/` | CA-01 | ✅ PASS | [<img width="200" src="https://github.com/user-attachments/assets/ad70a0f4-bcee-4d42-b8cf-af057e52f4d5" />](https://github.com/user-attachments/assets/ad70a0f4-bcee-4d42-b8cf-af057e52f4d5) |
 | CP-HU07-02 | Caja negra — validación | Contraseña incorrecta | `Jenny@rallye.motors.co` / contraseña errónea | Mensaje "Credenciales incorrectas." · No revela si el usuario existe | CA-02 | ✅ PASS | [<img width="200" src="https://github.com/user-attachments/assets/6de6e855-978b-4372-b3a6-18623325ef1c" />](https://github.com/user-attachments/assets/6de6e855-978b-4372-b3a6-18623325ef1c) |
 | CP-HU07-03 | Caja negra — validación | Ambos campos vacíos | `""` / `""` | Mensaje "Por favor ingresa correo y contraseña." | CA-02 | ✅ PASS | [<img width="200" src="https://github.com/user-attachments/assets/bfce1e89-5d26-4e98-be36-733e6be784aa" />](https://github.com/user-attachments/assets/bfce1e89-5d26-4e98-be36-733e6be784aa) |
@@ -1332,21 +1334,11 @@ Las pruebas funcionales manuales de este sprint siguen el protocolo del equipo R
 
 | CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
 |---|---|---|---|---|---|---|---|
-| CP-HU21-01 | Caja negra — flujo feliz | Cálculo correcto para horario completo | Apertura 6am · Cierre 6pm · 3 mecánicos | `citas_por_dia` = 18 · 18 registros en BD estado LIBRE | CA-01 | ✅ PASS |
-<img width="1122" height="277" alt="cp 1" src="https://github.com/user-attachments/assets/75d84033-5b9e-42ee-92ca-411aa99b1cbe" />
- |
-| CP-HU21-02 | Caja negra — restricción de negocio | Hora sobrante se ignora | Apertura 6am · Cierre 7pm · 3 mecánicos | `citas_por_dia` = 18 (hora extra no genera slot) | CA-01 | ✅ PASS |
-<img width="927" height="463" alt="cp2" src="https://github.com/user-attachments/assets/f1e90ff9-b616-4627-a79d-d2a4586050bc" />
-  |
-| CP-HU21-03 | Caja negra — restricción de negocio | No se duplican al llamar la función dos veces | Mismo local · misma fecha · llamada doble | Segunda llamada retorna lista vacía · BD sin duplicados | CA-02 | ✅ PASS |
-<img width="1132" height="295" alt="cp3" src="https://github.com/user-attachments/assets/8cabb1f4-6e45-469f-bb8b-fbaccf8d4d11" />
-|
-| CP-HU21-04 | Integración | Citas pertenecen al local y fecha correctos | Local X · Fecha 2025-01-15 | Todos los registros tienen local=X y fecha correcta | CA-01 | ✅ PASS | 
-<img width="1127" height="327" alt="cp4" src="https://github.com/user-attachments/assets/98ad17f2-b8eb-44d0-9bd5-d1c26a7a963d" />
-|
-| CP-HU21-05 | Caja negra — flujo feliz | Generación correcta para rango de 30 días | Local 6am-6pm · 3 mecánicos · fecha inicio 2025-01-16 · dias=30 | Total = 540 citas (18 × 30 días) · BD con registros correctos | CA-01 | ✅ PASS |
-<img width="1077" height="463" alt="cp5" src="https://github.com/user-attachments/assets/e382a40d-6bdb-4d15-85fc-2b6dcdf8f23b" />
- |
+| CP-HU21-01 | Caja negra — flujo feliz | Cálculo correcto para horario completo | Apertura 6am · Cierre 6pm · 3 mecánicos | `citas_por_dia` = 18 · 18 registros en BD estado LIBRE | CA-01 | ✅ PASS | [<img width="200" src="https://github.com/user-attachments/assets/75d84033-5b9e-42ee-92ca-411aa99b1cbe" />](https://github.com/user-attachments/assets/75d84033-5b9e-42ee-92ca-411aa99b1cbe) |
+| CP-HU21-02 | Caja negra — restricción de negocio | Hora sobrante se ignora | Apertura 6am · Cierre 7pm · 3 mecánicos | `citas_por_dia` = 18 (hora extra no genera slot) | CA-01 | ✅ PASS | [<img width="200" src="https://github.com/user-attachments/assets/f1e90ff9-b616-4627-a79d-d2a4586050bc" />](https://github.com/user-attachments/assets/f1e90ff9-b616-4627-a79d-d2a4586050bc) |
+| CP-HU21-03 | Caja negra — restricción de negocio | No se duplican al llamar la función dos veces | Mismo local · misma fecha · llamada doble | Segunda llamada retorna lista vacía · BD sin duplicados | CA-02 | ✅ PASS | [<img width="200" src="https://github.com/user-attachments/assets/8cabb1f4-6e45-469f-bb8b-fbaccf8d4d11" />](https://github.com/user-attachments/assets/8cabb1f4-6e45-469f-bb8b-fbaccf8d4d11) |
+| CP-HU21-04 | Integración | Citas pertenecen al local y fecha correctos | Local X · Fecha 2025-01-15 | Todos los registros tienen local=X y fecha correcta | CA-01 | ✅ PASS | [<img width="200" src="https://github.com/user-attachments/assets/98ad17f2-b8eb-44d0-9bd5-d1c26a7a963d" />](https://github.com/user-attachments/assets/98ad17f2-b8eb-44d0-9bd5-d1c26a7a963d) |
+| CP-HU21-05 | Caja negra — flujo feliz | Generación correcta para rango de 30 días | Local 6am-6pm · 3 mecánicos · fecha inicio 2025-01-16 · dias=30 | Total = 540 citas (18 × 30 días) · BD con registros correctos | CA-01 | ✅ PASS | [<img width="200" src="https://github.com/user-attachments/assets/e382a40d-6bdb-4d15-85fc-2b6dcdf8f23b" />](https://github.com/user-attachments/assets/e382a40d-6bdb-4d15-85fc-2b6dcdf8f23b) |
 
 ---
 
