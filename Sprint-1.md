@@ -1277,9 +1277,50 @@ Las pruebas funcionales manuales de este sprint siguen el protocolo del equipo R
  
 > **Como** sistema, **quiero** calcular automáticamente las citas disponibles de un local, **para** mostrar solo horarios reales.
  
+
+**Criterios de aceptación:**
+
+- **CA-01:** *Dado que un local tiene hora de apertura, cierre y número de mecánicos configurados, cuando se solicita calcular la disponibilidad, entonces el sistema genera las citas correctas en estado LIBRE con slots de 2 horas exactas.*
+- **CA-02:** *Dado que ya existen citas para un local en una fecha determinada, cuando se intenta generar nuevamente para el mismo local y fecha, entonces el sistema no duplica registros y retorna lista vacía.*
+
+**Método de ejecución:** Django shell (`python manage.py shell`) — prueba directa sobre la base de datos de desarrollo.
+
 | CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
 |---|---|---|---|---|---|---|---|
-| CP-HU21-01 | Caja negra — flujo feliz | Cálculo correcto para horario completo | Apertura 6am · Cierre 6pm · 3 mecánicos | `citas_por_dia` = 18 · 18 registros en BD estado LIBRE | CA-01 | ⬜ | |
-| CP-HU21-02 | Caja negra — restricción de negocio | Hora sobrante se ignora | Apertura 6am · Cierre 7pm · 3 mecánicos | `citas_por_dia` = 18 (hora extra no genera slot) | CA-02 | ⬜ | |
-| CP-HU21-03 | Caja negra — restricción de negocio | No se duplican al llamar la función dos veces | Mismo local · misma fecha · llamada doble | Segunda llamada retorna lista vacía · BD sin duplicados | CA-02 | ⬜ | |
-| CP-HU21-04 | Integración | Citas generadas pertenecen al local y fecha correctos | Local X · Fecha 2025-01-15 | Todos los registros en BD tienen local=X y fecha correcta | CA-01 | ⬜ | |
+| CP-HU21-01 | Caja negra — flujo feliz | Cálculo correcto para horario completo | Apertura 6am · Cierre 6pm · 3 mecánicos | `citas_por_dia` = 18 · 18 registros en BD estado LIBRE | CA-01 | ✅ PASS | Shell Django |
+| CP-HU21-02 | Caja negra — restricción de negocio | Hora sobrante se ignora | Apertura 6am · Cierre 7pm · 3 mecánicos | `citas_por_dia` = 18 (hora extra no genera slot) | CA-01 | ✅ PASS | Shell Django |
+| CP-HU21-03 | Caja negra — restricción de negocio | No se duplican al llamar la función dos veces | Mismo local · misma fecha · llamada doble | Segunda llamada retorna lista vacía · BD sin duplicados | CA-02 | ✅ PASS | Shell Django |
+| CP-HU21-04 | Integración | Citas pertenecen al local y fecha correctos | Local X · Fecha 2025-01-15 | Todos los registros tienen local=X y fecha correcta | CA-01 | ✅ PASS | Shell Django |
+| CP-HU21-05 | Caja negra — flujo feliz | Generación correcta para rango de 30 días | Local 6am-6pm · 3 mecánicos · fecha inicio 2025-01-16 · dias=30 | Total = 540 citas (18 × 30 días) · BD con registros correctos | CA-01 | ✅ PASS | Shell Django |
+
+---
+
+### Informe de ejecución — HU-21
+
+**Fecha de ejecución:** Marzo 2026
+**Responsable QA:** María Mercedes Olaya López
+**Entorno:** Django shell · SQLite (desarrollo) · Python 3.13.1
+
+**Resumen:**
+
+| Métrica | Valor |
+|---|---|
+| Total CPs diseñados | 5 |
+| CPs ejecutados | 5 |
+| CPs aprobados (PASS) | 5 |
+| CPs fallidos (FAIL) | 0 |
+| Defectos encontrados | 0 |
+
+**Hallazgos:**
+
+- `citas_por_dia()` calcula correctamente usando división entera de minutos — las horas sobrantes que no completan un slot de 2h son ignoradas.
+- `generar_citas_para_local()` verifica existencia previa antes de insertar — garantiza idempotencia.
+- `generar_citas_rango()` genera correctamente 540 citas para 30 días con un local de 18 citas/día.
+- Todos los registros en BD tienen el `local` y `fecha` correctos.
+- No se encontraron defectos ni comportamientos inesperados.
+
+**Nota sobre CP-HU21-05:** El total en BD mostró 558 en lugar de 540 porque el local ya tenía 18 citas del día 2025-01-15 creadas en CP-HU21-01. El rango generó desde 2025-01-16, sumando correctamente 540 citas nuevas. El total acumulado en BD (558 = 18 + 540) es consistente y esperado.
+
+**Defectos:** Ninguno.
+
+**Conclusión:** HU-21 cumple todos sus criterios de aceptación. La lógica de disponibilidad es correcta, idempotente y escalable para 30 días.
