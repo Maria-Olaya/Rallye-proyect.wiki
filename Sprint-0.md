@@ -174,9 +174,7 @@ Este usuario tiene acceso al **panel administrativo**, desde donde puede gestion
 
 ## Paso 1 · Acceso al sistema
 
-El cliente accede a la aplicación web desde un navegador, ya sea en un dispositivo móvil o en un computador.
-
-Desde la página principal puede navegar libremente entre las secciones disponibles del sistema sin necesidad de autenticarse.
+El cliente accede a la aplicación web. Desde la página principal puede navegar libremente entre las secciones disponibles del sistema sin necesidad de autenticarse.
 
 ---
 
@@ -190,7 +188,7 @@ Desde este módulo el usuario puede:
 - Seleccionar un local específico para consultar:
 
   - Dirección  
-  - Información de contacto  
+  - Información de contacto y horarios
   - Servicios disponibles (comercio y/o taller)
 
 Este módulo cumple una función **informativa y de orientación**, permitiendo al usuario conocer las ubicaciones físicas donde se prestan los servicios de la empresa.
@@ -262,10 +260,7 @@ Para completar el proceso de agendamiento el usuario debe registrar tres tipos d
 
 ### Datos personales del cliente
 
-El usuario ingresa información básica de contacto, como por ejemplo:
-
-- Nombre
-- Documento de identificación
+El usuario ingresa información básica de contacto.
 
 Estos datos permiten identificar al cliente y asociar la cita con la persona que solicita el servicio.
 
@@ -351,13 +346,7 @@ Entre las funcionalidades disponibles se encuentran:
 - Registrar diagnósticos de servicios realizados
 - Visualizar **resúmenes y estadísticas comerciales** (consultas de repuestos y cotizaciones)
 - **Agregar, editar o desactivar motocicletas** dentro del catálogo
-- Actualizar la **información general del local** (dirección, teléfono, servicios)
-
-La disponibilidad de atención del taller se calcula automáticamente a partir de:
-
-- el horario de apertura y cierre del local
-- el número de mecánicos disponibles
-- las citas previamente registradas en cada franja horaria
+- Actualizar la **información general del local** (dirección, teléfono, servicios, horarios de atención)
 
 Este módulo tiene un enfoque **administrativo, informativo y de control**, apoyando la gestión del taller sin reemplazar la atención presencial que se realiza en el local.
 
