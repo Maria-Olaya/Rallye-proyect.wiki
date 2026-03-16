@@ -144,7 +144,6 @@ Este grupo requiere:
 incluir un **diagrama de contexto** que represente las relaciones
 
 ---
-
 # 1.4 Descripción del proceso de interacción
 
 El sistema web de **Rallye Motor’s** define claramente **dos tipos de usuario**, cada uno con diferentes niveles de acceso y responsabilidades. Esta diferenciación permite estructurar la interacción con el sistema de manera coherente con los procesos reales del negocio, separando las funcionalidades dirigidas a los clientes de aquellas orientadas a la gestión operativa del taller.
@@ -303,6 +302,64 @@ Con base en esta información el sistema:
 
 ---
 
+## Categorías de servicio técnico
+
+Para facilitar el agendamiento, el sistema permite al cliente seleccionar una **categoría de servicio técnico** según la necesidad de su motocicleta. Estas categorías orientan la atención del taller y ayudan a clasificar el tipo de revisión solicitada.
+
+### Mantenimiento general
+
+Se enfoca en conservar la motocicleta en buen estado y prevenir fallas, con el fin de alargar su vida útil y mantener su rendimiento en el uso diario.
+
+**Ejemplos:**
+
+- Cambio de aceite de motor
+- Limpieza o cambio de filtro de aire
+- Ajuste y lubricación de cadena
+- Revisión y ajuste de frenos
+- Revisión de luces, pito y tablero
+- Ajustes básicos de tornillería
+
+### Revisión general
+
+Se enfoca en una inspección completa del estado mecánico y eléctrico de la motocicleta, con el fin de detectar fallas actuales o futuras y recomendar mantenimientos o reparaciones antes de que el problema sea mayor.
+
+**Ejemplos:**
+
+- Revisión de motor (ruidos, fugas o vibraciones)
+- Revisión del sistema de frenos
+- Revisión de suspensión delantera y trasera
+- Revisión del sistema eléctrico y de batería
+- Revisión de llantas y rines
+- Revisión de dirección y chasis
+
+### Alistamientos
+
+Se enfoca en preparar la motocicleta para una entrega, un uso específico o una situación puntual, asegurando que la moto esté lista, segura y en condiciones adecuadas para rodar.
+
+**Ejemplos:**
+
+- Ajustes generales
+- Revisión de niveles
+- Calibración de llantas
+- Pruebas de funcionamiento
+- Limpieza básica o detallada
+
+Este tipo de servicio puede aplicar, por ejemplo, en la entrega de una motocicleta nueva o de una motocicleta recién reparada.
+
+### Revisión por garantía
+
+Se enfoca en evaluar fallas cubiertas por la garantía del fabricante o distribuidor, determinando si el problema corresponde a una condición de fabricación para realizar el trámite correspondiente sin costo para el cliente.
+
+**Ejemplos:**
+
+- Diagnóstico técnico del problema
+- Verificación de condiciones de garantía
+- Revisión de historial de mantenimientos
+- Elaboración de reporte técnico y soporte fotográfico
+- Gestión con la marca o el proveedor
+
+---
+
 ## Confirmación del agendamiento
 
 Una vez el usuario completa la información del formulario y confirma la solicitud:
@@ -346,9 +403,11 @@ Entre las funcionalidades disponibles se encuentran:
 - Registrar diagnósticos de servicios realizados
 - Visualizar **resúmenes y estadísticas comerciales** (consultas de repuestos y cotizaciones)
 - **Agregar, editar o desactivar motocicletas** dentro del catálogo
-- Actualizar la **información general del local** (dirección, teléfono, servicios, horarios de atención)
+- Actualizar la **información general del local** (dirección, teléfono, servicios, horarios de atención y número de mecánicos)
 
 Este módulo tiene un enfoque **administrativo, informativo y de control**, apoyando la gestión del taller sin reemplazar la atención presencial que se realiza en el local.
+
+---
 
 ---
 
