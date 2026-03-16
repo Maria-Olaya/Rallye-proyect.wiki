@@ -597,18 +597,20 @@ Este posicionamiento es coherente con las capacidades actuales del equipo, con l
 ° Zoho Creator (s.f.). *Low-code platform*. https://www.zoho.com/creator/low-code-platform.html
 
 ---
-
+por hermosa
 # SECCIÓN 3. PRODUCTO O SERVICIO
 
 ## 3.1 Naturaleza del servicio ofrecido
 
-El ofrecimiento principal de **Software Solutions** corresponde a un servicio especializado en el análisis, diseño y desarrollo de soluciones digitales orientadas a mejorar procesos operativos, comerciales o de atención dentro de las organizaciones. A diferencia de empresas tecnológicas que comercializan productos de software estandarizados para múltiples clientes, Software Solutions se orienta al desarrollo de soluciones tecnológicas ajustadas al contexto específico de cada empresa.
+El ofrecimiento principal de **Software Solutions** corresponde a un servicio especializado en el análisis, diseño y desarrollo de soluciones digitales orientadas a mejorar procesos operativos, comerciales o de atención dentro de las organizaciones.
 
-En este sentido, la empresa no ofrece un producto de software que se distribuya de forma idéntica a todos los clientes. Por el contrario, su modelo de trabajo consiste en analizar las necesidades particulares de cada organización y desarrollar herramientas digitales que respondan a los problemas identificados en su operación.
+A diferencia de empresas tecnológicas que comercializan productos de software estandarizados para múltiples clientes, Software Solutions se orienta al desarrollo de **soluciones tecnológicas ajustadas al contexto específico de cada empresa**. Esto significa que el software desarrollado no se distribuye como un producto idéntico para todos los clientes, sino que se diseña a partir del análisis de las necesidades particulares de cada organización.
 
-Esto implica que el software desarrollado en cada proyecto no debe entenderse como un producto independiente que se vende de forma masiva, sino como el resultado del servicio tecnológico prestado por la empresa. El valor central que ofrece Software Solutions radica en su capacidad para comprender problemas empresariales concretos y traducirlos en soluciones digitales funcionales.
+En este modelo de trabajo, el software desarrollado constituye el **resultado del servicio tecnológico prestado por la empresa**. Por lo tanto, el valor central que ofrece Software Solutions no se encuentra únicamente en la programación de un sistema, sino en la capacidad de comprender problemas empresariales concretos y transformarlos en herramientas digitales funcionales.
 
-Este enfoque es característico de empresas dedicadas al desarrollo de software a medida, cuyo modelo de negocio se basa en ofrecer servicios tecnológicos que permiten a las organizaciones mejorar la eficiencia de sus procesos mediante herramientas digitales diseñadas específicamente para su realidad operativa.
+Este enfoque es característico de empresas dedicadas al **desarrollo de software a medida**, cuyo modelo de negocio consiste en acompañar a las organizaciones en procesos de digitalización mediante soluciones tecnológicas diseñadas específicamente para su realidad operativa.
+
+En coherencia con la propuesta estratégica presentada en las secciones anteriores, el servicio ofrecido por Software Solutions se orienta a procesos de **digitalización progresiva**. Esto significa que las organizaciones pueden incorporar herramientas tecnológicas de manera gradual, comenzando por la resolución de problemas operativos específicos antes de avanzar hacia sistemas más complejos o integrados.
 
 En términos generales, el servicio ofrecido por Software Solutions incluye las siguientes actividades:
 
@@ -616,119 +618,164 @@ En términos generales, el servicio ofrecido por Software Solutions incluye las 
 - identificación de necesidades operativas o comerciales;
 - levantamiento y estructuración de requerimientos del sistema;
 - diseño funcional de soluciones digitales;
-- desarrollo tecnológico de herramientas web;
+- desarrollo tecnológico de plataformas web;
 - validación conceptual de la solución desarrollada.
 
-De esta manera, Software Solutions actúa como un aliado tecnológico para organizaciones que necesitan avanzar en procesos de digitalización, pero que requieren acompañamiento para transformar sus necesidades empresariales en soluciones tecnológicas viables.
+A partir de este proceso, el resultado final del servicio se materializa en una **plataforma digital funcional**, diseñada para organizar procesos empresariales y mejorar la gestión de la información dentro de la organización.
 
 ---
 
-## 3.2 Descripción del servicio
+# 3.2 Descripción del producto digital
 
-El servicio ofrecido por Software Solutions consiste en el desarrollo de soluciones digitales orientadas a organizar procesos empresariales que actualmente se gestionan de manera manual, fragmentada o informal. Estas soluciones suelen materializarse en plataformas web que permiten centralizar información, estructurar flujos de atención y mejorar la trazabilidad de los procesos dentro de la organización.
+Aunque Software Solutions se posiciona como una empresa de servicios tecnológicos, el resultado de cada proyecto se materializa en un **producto digital concreto**, generalmente una plataforma web diseñada para organizar procesos empresariales.
 
-En muchas empresas, especialmente pequeñas y medianas organizaciones, procesos como la atención al cliente, el registro de solicitudes o la coordinación de servicios todavía se apoyan en herramientas dispersas como hojas de cálculo, mensajes de WhatsApp o registros manuales. Aunque estas herramientas permiten que el negocio funcione, su uso combinado puede generar dificultades para organizar la información, hacer seguimiento a procesos o mantener la continuidad de la atención al cliente.
+Este tipo de plataforma permite transformar procesos que actualmente se gestionan mediante herramientas informales o dispersas en sistemas digitales estructurados que facilitan la gestión de información, el seguimiento de procesos y la interacción con los clientes.
 
-Las soluciones digitales desarrolladas por Software Solutions buscan intervenir precisamente en estos puntos de fricción, permitiendo que las empresas transformen procesos informales en sistemas digitales organizados que faciliten la gestión de la información y mejoren la eficiencia de la operación.
+Las plataformas desarrolladas por Software Solutions suelen estructurarse en distintos **módulos funcionales**, entre los cuales pueden encontrarse:
 
-Entre las funcionalidades que pueden incorporarse en este tipo de soluciones se encuentran:
+### Módulo de información del negocio
 
-- consulta estructurada de información del negocio;
-- registro digital de solicitudes o requerimientos;
-- organización de procesos de atención o servicio;
-- seguimiento del estado de solicitudes o procesos;
-- centralización de información operativa;
-- interacción digital entre la empresa y sus clientes.
+Permite centralizar información relevante de la empresa, como servicios ofrecidos, horarios de atención, sedes, productos o información general del negocio. Este módulo facilita que tanto clientes como empleados puedan consultar información de forma organizada.
 
-El alcance exacto de cada solución depende del contexto del cliente y de los requerimientos identificados durante el proceso de análisis.
+### Módulo de registro de solicitudes
 
-Bajo esta perspectiva, el caso de **Rallye Motor’s** representa el primer escenario real de aplicación del modelo de trabajo de Software Solutions, en el cual se desarrolló una solución digital inicial orientada a mejorar la organización de ciertos procesos de información y atención dentro del negocio. Este proyecto permite demostrar cómo una necesidad empresarial concreta puede traducirse en una herramienta digital funcional.
+Permite registrar digitalmente solicitudes realizadas por los usuarios o clientes, evitando que estas queden dispersas en canales informales como mensajes, llamadas o registros manuales.
 
-Sin embargo, el modelo de servicio de Software Solutions no se limita a este caso específico, sino que puede aplicarse a otras organizaciones que enfrenten desafíos similares relacionados con la organización de procesos o la digitalización inicial de su operación.
+### Módulo de seguimiento de procesos
+
+Permite visualizar el estado de solicitudes o servicios dentro del sistema, facilitando la trazabilidad de los procesos y permitiendo a la empresa conocer en qué etapa se encuentra cada caso.
+
+### Módulo de gestión de usuarios
+
+Permite administrar el acceso a la plataforma mediante diferentes roles, como administradores o usuarios del sistema, garantizando una gestión organizada de la información.
+
+### Módulo de interacción digital
+
+Permite establecer un canal estructurado de interacción entre la empresa y sus clientes mediante formularios, consultas o solicitudes de servicio.
+
+Desde la perspectiva del usuario, el acceso a la plataforma se realiza a través de una interfaz web que permite consultar información, registrar solicitudes o interactuar con los servicios ofrecidos por la empresa.
+
+El alcance exacto de las funcionalidades depende del contexto del cliente y de los requerimientos identificados durante el proceso de análisis.
+
+### Ejemplo de aplicación: plataforma desarrollada para Rallye Motor’s
+
+Bajo esta perspectiva, el caso de **Rallye Motor’s** representa el primer escenario real de aplicación del modelo de trabajo de Software Solutions. En este proyecto se desarrolló una solución digital inicial orientada a mejorar la organización de ciertos procesos de información y atención dentro del negocio.
+
+La plataforma desarrollada incorpora varias funcionalidades orientadas a digitalizar y estructurar procesos que anteriormente se gestionaban mediante canales informales o registros manuales. Entre las principales funcionalidades implementadas se encuentran:
+
+- **Catálogo digital de repuestos**, que permite consultar información organizada sobre los productos disponibles.
+- **Módulo de agendamiento de servicio técnico**, mediante el cual los clientes pueden programar citas para mantenimiento o revisión de motocicletas.
+- **Registro estructurado de solicitudes**, lo que permite organizar la atención de servicios y mantener trazabilidad de las solicitudes realizadas.
+- **Panel de administración**, desde el cual el personal autorizado puede visualizar resúmenes de solicitudes, gestionar información del sistema y realizar seguimiento a los procesos.
+
+Estas funcionalidades permiten transformar procesos que antes dependían de comunicación informal o registros dispersos en un sistema digital organizado que facilita la gestión de la información y mejora la trazabilidad de las solicitudes.
+
+No obstante, este caso debe entenderse únicamente como un **ejemplo de aplicación del servicio**, ya que el modelo de desarrollo de Software Solutions puede aplicarse a múltiples organizaciones que enfrenten desafíos similares relacionados con la organización de procesos y la digitalización inicial de su operación.
 
 ---
 
-## 3.3 Metodología de desarrollo del servicio
+# 3.3 Cómo el producto resuelve el problema del cliente
+
+Las soluciones digitales desarrolladas por Software Solutions buscan resolver problemas comunes en muchas organizaciones que todavía gestionan parte de su operación mediante mecanismos manuales o herramientas dispersas.
+
+Entre los problemas más frecuentes que enfrentan estas empresas se encuentran:
+
+- información distribuida entre diferentes herramientas o canales;
+- dificultad para hacer seguimiento a procesos o solicitudes;
+- dependencia de registros manuales o comunicación informal;
+- falta de trazabilidad en la atención al cliente.
+
+La implementación de una plataforma digital permite intervenir estos problemas mediante varias mejoras estructurales.
+
+En primer lugar, el sistema permite **centralizar la información del negocio**, evitando que los datos se encuentren dispersos en diferentes herramientas o registros manuales.
+
+En segundo lugar, la plataforma facilita la **organización de procesos de atención o servicio**, permitiendo registrar solicitudes de forma estructurada y realizar seguimiento de su estado.
+
+En tercer lugar, el sistema contribuye a mejorar la **trazabilidad de los procesos**, lo que permite a la empresa conocer qué solicitudes se han realizado, en qué estado se encuentran y quién es responsable de cada etapa.
+
+Finalmente, la plataforma digital mejora la **experiencia de interacción entre la empresa y sus clientes**, ofreciendo un canal más organizado para consultar información o realizar solicitudes.
+
+De esta manera, el producto desarrollado no solo digitaliza información, sino que contribuye a mejorar la eficiencia operativa y la organización interna de la empresa.
+
+---
+
+# 3.4 Propuesta de valor
+
+La propuesta de valor de **Software Solutions** consiste en ofrecer soluciones digitales que permitan a las organizaciones organizar su operación mediante herramientas tecnológicas accesibles, funcionales y adaptadas a su contexto real.
+
+Uno de los elementos centrales de esta propuesta es el enfoque de **digitalización progresiva de procesos empresariales**. En lugar de proponer transformaciones tecnológicas complejas desde el inicio, Software Solutions busca intervenir primero aquellos puntos de la operación donde una herramienta digital puede generar mejoras visibles en organización, trazabilidad o atención al cliente.
+
+Este enfoque permite que las empresas puedan avanzar gradualmente en su proceso de digitalización, comenzando por soluciones funcionales que respondan a problemas específicos.
+
+La propuesta de valor se comprende mejor cuando se compara con algunas alternativas existentes en el mercado.
+
+Por un lado, existen plataformas **low-code o no-code**, como **Zoho Creator** o **Airtable**, que permiten a las empresas construir aplicaciones internas mediante interfaces visuales. Estas herramientas proporcionan flexibilidad tecnológica, pero funcionan principalmente como plataformas autoservicio, lo que implica que la organización usuaria debe estructurar el problema y diseñar la solución por su cuenta.
+
+Por otro lado, existen empresas consolidadas de desarrollo de software, como **Heinsohn**, **Ceiba** o **Pragma**, que cuentan con amplia experiencia en proyectos de transformación digital para organizaciones de mayor escala. Estas empresas ofrecen soluciones robustas y equipos altamente especializados, pero suelen participar en proyectos de mayor complejidad y con mayores requerimientos de inversión.
+
+Frente a estas alternativas, Software Solutions se posiciona en un **punto intermedio del mercado**.
+
+La empresa no se limita a ofrecer una herramienta tecnológica para que el cliente la configure por su cuenta, ni requiere estructuras organizacionales complejas para iniciar un proceso de digitalización. En cambio, su propuesta consiste en acompañar a las organizaciones desde la comprensión del problema hasta la construcción de una solución digital funcional.
+
+Este posicionamiento se sustenta en tres elementos principales:
+
+- comprensión del problema empresarial antes de desarrollar tecnología;
+- desarrollo progresivo de soluciones mediante Productos Mínimos Viables (MVP);
+- adaptación de las herramientas digitales al contexto real del cliente.
+
+Gracias a este enfoque, Software Solutions puede ofrecer soluciones tecnológicas que resultan **comprensibles, funcionales y proporcionales al nivel de madurez digital de cada empresa**.
+
+---
+
+# 3.5 Metodología de desarrollo
 
 Para gestionar el desarrollo de estas soluciones digitales, Software Solutions adopta metodologías ágiles de desarrollo de software, particularmente el marco de trabajo **Scrum**.
 
 Scrum es un enfoque ampliamente utilizado en proyectos tecnológicos que permite organizar el desarrollo de productos mediante ciclos iterativos de trabajo llamados **sprints**. Cada sprint corresponde a un periodo corto de desarrollo en el cual el equipo implementa nuevas funcionalidades del sistema y evalúa su funcionamiento.
 
-Según **Scrum Alliance**, Scrum permite gestionar proyectos complejos mediante iteraciones cortas que facilitan la entrega incremental de valor y la adaptación continua del producto a los requerimientos del cliente.
-
-La aplicación de Scrum dentro del modelo de trabajo de Software Solutions permite desarrollar soluciones digitales de manera progresiva, evitando la construcción de sistemas rígidos que no puedan adaptarse a las necesidades reales del negocio.
-
 El proceso de desarrollo se organiza generalmente en las siguientes etapas:
 
-1. **Análisis del contexto empresarial**  
-   Se estudian los procesos actuales del cliente para identificar problemas operativos o necesidades de digitalización.
-
-2. **Definición y priorización de requerimientos**  
-   Se estructuran las funcionalidades necesarias del sistema y se priorizan aquellas que aportan mayor valor al negocio.
-
-3. **Diseño funcional de la solución**  
-   Se definen los flujos de usuario, los módulos del sistema y la arquitectura general de la solución.
-
-4. **Desarrollo iterativo mediante sprints**  
-   El equipo implementa progresivamente las funcionalidades del sistema mediante ciclos de desarrollo.
-
-5. **Revisión y mejora continua**  
-   Cada versión del sistema puede evaluarse y ajustarse a partir de la retroalimentación obtenida durante el proceso.
+1. **Análisis del contexto empresarial**
+2. **Definición y priorización de requerimientos**
+3. **Diseño funcional de la solución**
+4. **Desarrollo iterativo mediante sprints**
+5. **Revisión y mejora continua**
 
 Este enfoque permite que las soluciones desarrolladas evolucionen progresivamente y se adapten a las necesidades reales del cliente.
 
 ---
 
-## 3.4 Propuesta de valor
-
-La propuesta de valor de Software Solutions consiste en ayudar a empresas que gestionan parte de su operación mediante procesos manuales o informales a organizar dichos procesos mediante soluciones digitales accesibles, progresivas y adaptadas a su contexto real.
-
-En muchas organizaciones, la información operativa se encuentra dispersa entre diferentes herramientas y canales de comunicación. Esta situación puede dificultar el seguimiento de procesos, generar pérdida de información o afectar la continuidad de la atención al cliente.
-
-Las soluciones desarrolladas por Software Solutions buscan resolver este problema permitiendo que las empresas centralicen información, organicen procesos y mejoren la trazabilidad de sus operaciones mediante herramientas digitales diseñadas específicamente para su contexto.
-
-Para comprender mejor el valor de esta propuesta, es útil compararla con algunas alternativas disponibles en el mercado.
-
-Una primera alternativa son las plataformas de desarrollo **low-code o no-code**, como Airtable o Zoho Creator. Estas herramientas permiten a las empresas crear aplicaciones internas mediante interfaces visuales sin necesidad de programación avanzada.
-
-Sin embargo, estas plataformas funcionan principalmente como herramientas autoservicio. Es decir, proporcionan la tecnología, pero requieren que la empresa usuaria estructure el problema, diseñe la solución y configure el sistema por su cuenta.
-
-Otra alternativa consiste en contratar empresas de desarrollo de software que ofrecen equipos técnicos especializados para construir sistemas tecnológicos. Un ejemplo es **BairesDev**, que proporciona servicios de desarrollo de software para distintas industrias.
-
-Software Solutions se posiciona en un punto intermedio dentro de este panorama. Por un lado, no ofrece únicamente una herramienta tecnológica para que el cliente la configure por su cuenta. Por otro, tampoco requiere una infraestructura tecnológica compleja para iniciar un proyecto.
-
-El principal diferenciador de la empresa se basa en tres elementos:
-
-- comprensión del problema empresarial antes de desarrollar tecnología;
-- desarrollo progresivo de soluciones mediante MVP;
-- adaptación de las herramientas digitales al contexto real del cliente.
-
-Gracias a este enfoque, Software Solutions puede ofrecer soluciones tecnológicas que resultan comprensibles, funcionales y proporcionales al nivel de madurez digital de la empresa cliente.
-
----
-
-## 3.5 Ciclo de vida del servicio
+# 3.6 Ciclo de vida del producto
 
 Las soluciones digitales desarrolladas por Software Solutions siguen un ciclo de vida estructurado que abarca desde la comprensión del problema empresarial hasta el desarrollo de una solución funcional en forma de **Producto Mínimo Viable (MVP)**.
 
-Es importante señalar que, dentro del alcance de este proyecto, el servicio no incluye la implementación completa del sistema dentro de la infraestructura tecnológica del cliente ni la integración con plataformas empresariales existentes. En esta fase, el servicio se enfoca en la estructuración del problema, el diseño de la solución y el desarrollo de una versión funcional inicial del sistema.
+Dentro del alcance de este proyecto académico, el ciclo de vida del servicio se desarrolla hasta la **validación conceptual del producto**, sin incluir la implementación completa dentro de la infraestructura tecnológica del cliente.
 
 ### 1. Análisis del problema y levantamiento de requerimientos
 
-La primera etapa consiste en comprender el contexto empresarial del cliente y detectar los problemas que afectan la organización de sus procesos. Durante esta fase se identifican las necesidades del negocio y se traducen en requerimientos funcionales que orientan el desarrollo del sistema.
+Se estudia el contexto empresarial del cliente para identificar los problemas que afectan la organización de sus procesos y traducirlos en requerimientos funcionales.
+
+**Objetivo:** comprender la operación del negocio y detectar oportunidades de digitalización.
 
 ### 2. Diseño funcional de la solución
 
-Una vez identificados los requerimientos, se realiza el diseño funcional del sistema. En esta etapa se estructuran los flujos de usuario, la organización de módulos y la lógica de funcionamiento de la plataforma.
+Se estructuran los flujos de usuario, los módulos del sistema y la lógica de funcionamiento de la plataforma.
+
+**Objetivo:** definir cómo funcionará la solución antes de iniciar el desarrollo.
 
 ### 3. Desarrollo del Producto Mínimo Viable (MVP)
 
 Se construye una primera versión funcional del sistema con las funcionalidades esenciales necesarias para demostrar la utilidad de la solución.
 
+El MVP constituye una etapa clave dentro del enfoque de **digitalización progresiva**, ya que permite validar una solución inicial antes de considerar ampliaciones posteriores del sistema.
+
+**Objetivo:** demostrar la viabilidad de la herramienta digital.
+
 ### 4. Validación conceptual de la solución
 
-Finalmente, la solución desarrollada se evalúa para verificar si responde adecuadamente a los requerimientos planteados durante el análisis inicial.
+La solución desarrollada se evalúa para verificar si responde adecuadamente a los requerimientos planteados durante el análisis inicial.
 
+**Objetivo:** comprobar que la solución aporta valor real al negocio y establecer la base para futuras evoluciones del sistema.
 ---
 
 ## Ciclo del servicio de Software Solutions
