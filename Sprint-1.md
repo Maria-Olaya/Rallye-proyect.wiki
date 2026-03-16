@@ -663,7 +663,7 @@ Bajo esta perspectiva, el caso de **Rallye Motor’s** representa el primer esce
 
 La plataforma desarrollada incorpora varias funcionalidades orientadas a digitalizar y estructurar procesos que anteriormente se gestionaban mediante canales informales o registros manuales. Entre las principales funcionalidades implementadas se encuentran:
 
-- **Catálogo digital de repuestos**, que permite consultar información organizada sobre los productos disponibles.
+- **Catálogo digital de motos**, que permite consultar información organizada sobre los productos disponibles.
 - **Módulo de agendamiento de servicio técnico**, mediante el cual los clientes pueden programar citas para mantenimiento o revisión de motocicletas.
 - **Registro estructurado de solicitudes**, lo que permite organizar la atención de servicios y mantener trazabilidad de las solicitudes realizadas.
 - **Panel de administración**, desde el cual el personal autorizado puede visualizar resúmenes de solicitudes, gestionar información del sistema y realizar seguimiento a los procesos.
