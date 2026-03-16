@@ -776,6 +776,7 @@ El MVP constituye una etapa clave dentro del enfoque de **digitalización progre
 La solución desarrollada se evalúa para verificar si responde adecuadamente a los requerimientos planteados durante el análisis inicial.
 
 **Objetivo:** comprobar que la solución aporta valor real al negocio y establecer la base para futuras evoluciones del sistema.
+
 ---
 
 ## Ciclo del servicio de Software Solutions
