@@ -659,16 +659,18 @@ El alcance exacto de las funcionalidades depende del contexto del cliente y de l
 
 ### Ejemplo de aplicación: plataforma desarrollada para Rallye Motor’s
 
-Bajo esta perspectiva, el caso de **Rallye Motor’s** representa el primer escenario real de aplicación del modelo de trabajo de Software Solutions. En este proyecto se desarrolló una solución digital inicial orientada a mejorar la organización de ciertos procesos de información y atención dentro del negocio.
+Bajo esta perspectiva, el caso de **Rallye Motor’s** representa el primer escenario real de aplicación del modelo de trabajo de Software Solutions. En este proyecto se desarrolló una solución digital inicial orientada a mejorar la organización de ciertos procesos de información, atención al cliente y gestión del servicio técnico dentro del negocio.
 
-La plataforma desarrollada incorpora varias funcionalidades orientadas a digitalizar y estructurar procesos que anteriormente se gestionaban mediante canales informales o registros manuales. Entre las principales funcionalidades implementadas se encuentran:
+La plataforma web desarrollada integra varios módulos funcionales que permiten digitalizar procesos que anteriormente se gestionaban mediante comunicación informal o registros manuales. Entre los componentes principales del sistema se encuentran:
 
-- **Catálogo digital de motos**, que permite consultar información organizada sobre los productos disponibles.
-- **Módulo de agendamiento de servicio técnico**, mediante el cual los clientes pueden programar citas para mantenimiento o revisión de motocicletas.
-- **Registro estructurado de solicitudes**, lo que permite organizar la atención de servicios y mantener trazabilidad de las solicitudes realizadas.
-- **Panel de administración**, desde el cual el personal autorizado puede visualizar resúmenes de solicitudes, gestionar información del sistema y realizar seguimiento a los procesos.
+- **Mapa de sedes**, que permite a los usuarios visualizar las diferentes ubicaciones del negocio, consultar información de contacto, horarios de atención y servicios disponibles en cada local.
+- **Catálogo digital de motocicletas**, donde los usuarios pueden explorar los modelos disponibles, consultar características básicas y generar cotizaciones estimadas de motocicletas.
+- **Consulta de repuestos**, que permite a los clientes identificar repuestos originales compatibles con su motocicleta mediante un flujo de selección por referencia, modelo o año.
+- **Agendamiento de servicio técnico**, mediante el cual los clientes pueden programar citas para mantenimiento, revisiones, alistamientos o servicios por garantía, seleccionando sede, fecha y franja horaria disponible.
+- **Registro estructurado de solicitudes**, que permite mantener trazabilidad sobre las consultas comerciales y los servicios solicitados por los clientes.
+- **Panel administrativo**, desde el cual el administrador del local puede visualizar la agenda de servicios técnicos, registrar diagnósticos de atención, consultar resúmenes de actividad comercial y gestionar información del catálogo o del local.
 
-Estas funcionalidades permiten transformar procesos que antes dependían de comunicación informal o registros dispersos en un sistema digital organizado que facilita la gestión de la información y mejora la trazabilidad de las solicitudes.
+A través de estos módulos, la plataforma permite transformar procesos que antes dependían de mensajes, llamadas o registros dispersos en un sistema digital organizado que facilita la gestión de la información, mejora la trazabilidad de las solicitudes y apoya la coordinación operativa del negocio.
 
 No obstante, este caso debe entenderse únicamente como un **ejemplo de aplicación del servicio**, ya que el modelo de desarrollo de Software Solutions puede aplicarse a múltiples organizaciones que enfrenten desafíos similares relacionados con la organización de procesos y la digitalización inicial de su operación.
 
