@@ -144,6 +144,7 @@ Este grupo requiere:
 incluir un **diagrama de contexto** que represente las relaciones
 
 ---
+
 # 1.4 Descripción del proceso de interacción
 
 El sistema web de **Rallye Motor’s** define claramente **dos tipos de usuario**, cada uno con diferentes niveles de acceso y responsabilidades. Esta diferenciación permite estructurar la interacción con el sistema de manera coherente con los procesos reales del negocio, separando las funcionalidades dirigidas a los clientes de aquellas orientadas a la gestión operativa del taller.
@@ -154,8 +155,7 @@ El sistema web de **Rallye Motor’s** define claramente **dos tipos de usuario*
 
 ## Usuario cliente (sin autenticación)
 
-El **cliente** accede al sistema web sin necesidad de crear una cuenta o iniciar sesión.  
-Desde la página principal puede navegar libremente entre las diferentes secciones de la plataforma para consultar información, cotizar productos o solicitar servicios.
+El **cliente** accede al sistema web sin necesidad de crear una cuenta o iniciar sesión. Desde la página principal puede navegar libremente entre las diferentes secciones de la plataforma para consultar información, cotizar productos o solicitar servicios.
 
 Este tipo de usuario interactúa principalmente con los módulos informativos y comerciales del sistema.
 
@@ -185,8 +185,7 @@ Desde este módulo el usuario puede:
 
 - Identificar las sedes mediante marcadores visuales en el mapa.
 - Seleccionar un local específico para consultar:
-
-  - Dirección  
+  - Dirección
   - Información de contacto y horarios
   - Servicios disponibles (comercio y/o taller)
 
@@ -200,17 +199,17 @@ El cliente accede a la sección **Repuestos** desde el menú principal del siste
 
 En esta sección el sistema guía al usuario mediante un flujo de preguntas relacionadas con:
 
-- Referencia o línea de motocicleta  
-- Modelo o año  
+- Referencia o línea de motocicleta
+- Modelo o año
 
 A partir de esta información, el sistema consulta la base de datos y muestra únicamente **repuestos originales Yamaha** compatibles con la motocicleta seleccionada.
 
 Para cada repuesto se presenta información como:
 
-- nombre del repuesto  
-- referencia  
-- precio estimado  
-- disponibilidad informativa por sede  
+- Nombre del repuesto
+- Referencia
+- Precio estimado
+- Disponibilidad informativa por sede
 
 Si el cliente desea continuar con el proceso de compra o solicitar mayor información, puede comunicarse directamente con el local mediante **WhatsApp**.
 
@@ -224,16 +223,12 @@ La consulta realizada queda registrada en el sistema como **interés comercial**
 
 El cliente accede a la sección **Motocicletas**, donde puede:
 
-- Visualizar el catálogo de motocicletas disponibles.
-- Consultar información general, imágenes y características básicas de cada modelo.
-
----
+- Visualizar el catálogo de motocicletas disponibles
+- Consultar información general, imágenes y características básicas de cada modelo
 
 ## Detalle de motocicleta
 
 Desde el catálogo el cliente puede seleccionar una motocicleta específica y acceder a la opción **Ver detalles**, donde se muestra información ampliada del modelo, incluyendo especificaciones y características relevantes.
-
----
 
 ## Cotización de motocicleta
 
@@ -241,9 +236,9 @@ Desde la vista de detalles el cliente puede seleccionar la opción **Cotizar mot
 
 El sistema:
 
-- Calcula automáticamente el valor total estimado de la motocicleta.
-- Presenta un desglose de costos asociados.
-- Genera un **radicado de cotización**.
+- Calcula automáticamente el valor total estimado de la motocicleta
+- Presenta un desglose de costos asociados
+- Genera un **radicado de cotización**
 
 Finalmente, el cliente es redirigido al **WhatsApp del local** para continuar el proceso comercial utilizando el radicado como referencia.
 
@@ -255,17 +250,15 @@ Finalmente, el cliente es redirigido al **WhatsApp del local** para continuar el
 
 El cliente accede a la sección **Agendamientos** y selecciona la opción **Agendar servicio técnico**.
 
-Para completar el proceso de agendamiento el usuario debe registrar tres tipos de información.
+Para completar el proceso de agendamiento, el usuario debe registrar información correspondiente al cliente, a la motocicleta y al servicio solicitado.
 
-### Datos personales del cliente
+### Información registrada en el agendamiento
 
-El usuario ingresa información básica de contacto.
+**Datos personales del cliente**
 
-Estos datos permiten identificar al cliente y asociar la cita con la persona que solicita el servicio.
+El usuario ingresa información básica de contacto. Estos datos permiten identificar al cliente y asociar la cita con la persona que solicita el servicio.
 
----
-
-### Datos de la motocicleta
+**Datos de la motocicleta**
 
 El sistema solicita información básica de la motocicleta que será atendida, como:
 
@@ -274,16 +267,21 @@ El sistema solicita información básica de la motocicleta que será atendida, c
 
 Esta información permite registrar correctamente el vehículo que será atendido en el taller.
 
----
+**Datos del servicio técnico**
 
-### Datos del servicio técnico
-
-El usuario debe seleccionar la información relacionada con la atención del taller:
+El usuario debe seleccionar:
 
 - **Sede de atención**
 - **Categoría de servicio técnico**
 - **Fecha del servicio**
 - **Franja horaria disponible**
+
+Las categorías de servicio técnico disponibles en el sistema son las siguientes:
+
+- **Mantenimiento general:** orientado a conservar la motocicleta en buen estado y prevenir fallas, con actividades como cambio de aceite, limpieza o cambio de filtro de aire, ajuste y lubricación de cadena, revisión de frenos, luces y ajustes básicos.
+- **Revisión general:** enfocada en una inspección completa del estado mecánico y eléctrico de la motocicleta, incluyendo revisión de motor, frenos, suspensión, batería, llantas, rines, dirección y chasis.
+- **Alistamientos:** orientados a preparar la motocicleta para una entrega, un uso específico o una situación puntual, mediante ajustes generales, revisión de niveles, calibración de llantas, pruebas de funcionamiento y limpieza.
+- **Revisión por garantía:** enfocada en evaluar fallas cubiertas por la garantía del fabricante o distribuidor, incluyendo diagnóstico técnico, validación de condiciones de garantía, revisión de historial de mantenimientos y elaboración de soporte técnico.
 
 La disponibilidad de horarios se calcula automáticamente a partir de:
 
@@ -291,85 +289,21 @@ La disponibilidad de horarios se calcula automáticamente a partir de:
 - el **número de mecánicos disponibles**
 - las **citas previamente registradas**
 
-El sistema divide la jornada del taller en **franjas horarias de atención de dos horas**.
+El sistema divide la jornada del taller en **franjas horarias de atención de dos horas**. Cada franja horaria permite un número máximo de citas igual al número de mecánicos disponibles en el local.
 
-Cada franja horaria permite un número máximo de citas igual al número de mecánicos disponibles en el local.
+Con base en esta información, el sistema:
 
-Con base en esta información el sistema:
-
-- muestra únicamente **horarios con cupos disponibles**
-- evita sobrecargar la agenda del taller
-
----
-
-## Categorías de servicio técnico
-
-Para facilitar el agendamiento, el sistema permite al cliente seleccionar una **categoría de servicio técnico** según la necesidad de su motocicleta. Estas categorías orientan la atención del taller y ayudan a clasificar el tipo de revisión solicitada.
-
-### Mantenimiento general
-
-Se enfoca en conservar la motocicleta en buen estado y prevenir fallas, con el fin de alargar su vida útil y mantener su rendimiento en el uso diario.
-
-**Ejemplos:**
-
-- Cambio de aceite de motor
-- Limpieza o cambio de filtro de aire
-- Ajuste y lubricación de cadena
-- Revisión y ajuste de frenos
-- Revisión de luces, pito y tablero
-- Ajustes básicos de tornillería
-
-### Revisión general
-
-Se enfoca en una inspección completa del estado mecánico y eléctrico de la motocicleta, con el fin de detectar fallas actuales o futuras y recomendar mantenimientos o reparaciones antes de que el problema sea mayor.
-
-**Ejemplos:**
-
-- Revisión de motor (ruidos, fugas o vibraciones)
-- Revisión del sistema de frenos
-- Revisión de suspensión delantera y trasera
-- Revisión del sistema eléctrico y de batería
-- Revisión de llantas y rines
-- Revisión de dirección y chasis
-
-### Alistamientos
-
-Se enfoca en preparar la motocicleta para una entrega, un uso específico o una situación puntual, asegurando que la moto esté lista, segura y en condiciones adecuadas para rodar.
-
-**Ejemplos:**
-
-- Ajustes generales
-- Revisión de niveles
-- Calibración de llantas
-- Pruebas de funcionamiento
-- Limpieza básica o detallada
-
-Este tipo de servicio puede aplicar, por ejemplo, en la entrega de una motocicleta nueva o de una motocicleta recién reparada.
-
-### Revisión por garantía
-
-Se enfoca en evaluar fallas cubiertas por la garantía del fabricante o distribuidor, determinando si el problema corresponde a una condición de fabricación para realizar el trámite correspondiente sin costo para el cliente.
-
-**Ejemplos:**
-
-- Diagnóstico técnico del problema
-- Verificación de condiciones de garantía
-- Revisión de historial de mantenimientos
-- Elaboración de reporte técnico y soporte fotográfico
-- Gestión con la marca o el proveedor
-
----
+- Muestra únicamente **horarios con cupos disponibles**
+- Evita sobrecargar la agenda del taller
 
 ## Confirmación del agendamiento
 
 Una vez el usuario completa la información del formulario y confirma la solicitud:
 
-- el sistema registra la cita en la base de datos
-- envía un **correo electrónico de confirmación** al cliente con los detalles de la cita
+- El sistema registra la cita en la base de datos
+- Envía un **correo electrónico de confirmación** al cliente con los detalles de la cita
 
 El cliente puede **cancelar la cita hasta un día antes de la fecha programada**.
-
----
 
 ## Atención presencial y cierre del servicio
 
@@ -377,9 +311,9 @@ El servicio técnico se realiza de forma **presencial en el taller**.
 
 Una vez finalizada la atención:
 
-- el administrador registra el **diagnóstico del servicio realizado**
-- el sistema genera un **radicado del servicio**
-- el radicado se envía al cliente por **correo electrónico**
+- El administrador registra el **diagnóstico del servicio realizado**
+- El sistema genera un **radicado del servicio**
+- El radicado se envía al cliente por **correo electrónico**
 
 ---
 
@@ -406,8 +340,6 @@ Entre las funcionalidades disponibles se encuentran:
 - Actualizar la **información general del local** (dirección, teléfono, servicios, horarios de atención y número de mecánicos)
 
 Este módulo tiene un enfoque **administrativo, informativo y de control**, apoyando la gestión del taller sin reemplazar la atención presencial que se realiza en el local.
-
----
 
 ---
 
