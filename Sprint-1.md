@@ -1236,50 +1236,68 @@ Las pruebas funcionales manuales de este sprint siguen el protocolo del equipo R
 ## 4.2 Casos de Prueba
  
 ### HU-01 · Agendar servicio técnico `#15` `RF-01`
- 
+
 > **Como** usuario, **quiero** agendar un servicio técnico, **para** que mi motocicleta sea atendida según su necesidad.
- 
+
+**Criterios de aceptación:**
+- **CA-01:** El usuario ingresa datos personales (tipo de documento, número de identificación, teléfono, correo electrónico) y datos de la motocicleta (referencia, modelo/año) y la sede donde se encuentra.
+- **CA-02:** El sistema muestra únicamente horarios disponibles.
+- **CA-03:** El sistema permite seleccionar una categoría de servicio técnico y programar el servicio eligiendo sede, fecha y hora con duración previamente definida.
+
 | CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
 |---|---|---|---|---|---|---|---|
-| CP-HU01-01 | Caja negra — flujo feliz | Agendamiento completo con todos los datos válidos | Nombre, doc, teléfono, correo, referencia moto, modelo/año, sede, categoría, fecha y hora disponibles | Cita registrada en BD · Estado LIBRE asignado | CA-01 | ⬜ | |
+| CP-HU01-01 | Caja negra — flujo feliz | Agendamiento completo con todos los datos válidos | Nombre, doc, teléfono, correo, referencia moto, modelo/año, sede, categoría, fecha y hora disponibles | Cita registrada en BD · Estado LIBRE asignado | CA-01 · CA-03 | ⬜ | |
 | CP-HU01-02 | Caja negra — validación | Campo obligatorio vacío (nombre) | Nombre = `""`, demás datos válidos | 400 Bad Request · Mensaje de error en campo nombre | CA-01 | ⬜ | |
 | CP-HU01-03 | Caja negra — restricción de negocio | Solo se muestran horarios disponibles | Local con slots parcialmente ocupados | El selector solo muestra horas libres | CA-02 | ⬜ | |
-| CP-HU01-04 | Integración | Cita queda persistida correctamente en BD | Agendamiento válido completo | Registro visible en BD con todos los campos correctos | CA-01 | ⬜ | |
+| CP-HU01-04 | Integración | Cita queda persistida correctamente en BD | Agendamiento válido completo | Registro visible en BD con todos los campos correctos | CA-01 · CA-03 | ⬜ | |
  
 ---
  
 ### HU-02 · Cancelar cita de servicio técnico `#16` `RF-02`
- 
+
 > **Como** usuario, **quiero** cancelar una cita, **para** desistir del proceso antes de la atención presencial.
- 
+
+**Criterios de aceptación:**
+- **CA-01:** El usuario cancela la cita usando la placa de la motocicleta y se muestran los datos de la cita (categoría, fecha, hora, sede).
+- **CA-02:** La cancelación solo es posible hasta un día antes de la cita.
+
 | CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
 |---|---|---|---|---|---|---|---|
 | CP-HU02-01 | Caja negra — flujo feliz | Cancelación exitosa con más de 1 día de anticipación | Placa válida · Fecha cita > hoy + 1 | 200 OK · Estado actualizado · Datos de cita visibles (categoría, fecha, hora, sede) | CA-01 | ⬜ | |
 | CP-HU02-02 | Caja negra — restricción de negocio | Intentar cancelar el mismo día de la cita | Placa válida · Fecha cita = hoy | 400 Bad Request · No se puede cancelar con menos de 1 día de anticipación | CA-02 | ⬜ | |
 | CP-HU02-03 | Caja negra — validación | Placa no registrada en el sistema | Placa = `"XYZ999"` inexistente | 404 Not Found · Cita no encontrada | CA-01 | ⬜ | |
 | CP-HU02-04 | Integración | Estado de cita se actualiza en BD tras cancelación | Cancelación válida | Cita refleja estado CANCELADA en base de datos | CA-01 | ⬜ | |
- 
 ---
  
+
 ### HU-03 · Recibir confirmación del servicio técnico `#18` `RF-03`
- 
+
 > **Como** usuario, **quiero** recibir un correo de confirmación, **para** tener constancia de mi cita agendada.
- 
+
+**Criterios de aceptación:**
+- **CA-01:** El correo se envía automáticamente tras el agendamiento e incluye fecha, hora, sede, categoría y duración estimada.
+- **CA-02:** El envío queda registrado como exitoso en el sistema.
+
 | CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
 |---|---|---|---|---|---|---|---|
 | CP-HU03-01 | Caja negra — flujo feliz | Correo enviado automáticamente tras agendamiento | Agendamiento válido con correo real | Correo recibido con fecha, hora, sede y categoría correctas | CA-01 | ⬜ | |
 | CP-HU03-02 | Caja negra — validación | Correo no se envía si el agendamiento falla | Datos inválidos en el formulario | No se envía correo · Error mostrado al usuario | CA-01 | ⬜ | |
 | CP-HU03-03 | Integración | Estado de envío queda registrado | Agendamiento exitoso | Sistema registra el envío como exitoso | CA-02 | ⬜ | |
- 
+
 ---
  
 ### HU-04 · Registrar diagnóstico del servicio `#19` `RF-04`
- 
+
 > **Como** administrador, **quiero** registrar el diagnóstico del servicio realizado, **para** generar un radicado.
- 
+
+**Criterios de aceptación:**
+- **CA-01:** El diagnóstico solo puede registrarse si el servicio fue realizado · El administrador recupera los datos del cliente seleccionando la placa de la moto.
+- **CA-02:** Al guardar el diagnóstico se genera un radicado único asociado al servicio técnico.
+- **CA-03:** La información queda almacenada correctamente en la base de datos.
+
 | CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
 |---|---|---|---|---|---|---|---|
-| CP-HU04-01 | Caja negra — flujo feliz | Diagnóstico registrado y radicado generado | Placa válida con cita ASIGNADA · Texto diagnóstico completo | 200 OK · Radicado único generado · Datos almacenados | CA-01 | ⬜ | |
+| CP-HU04-01 | Caja negra — flujo feliz | Diagnóstico registrado y radicado generado | Placa válida con cita ASIGNADA · Texto diagnóstico completo | 200 OK · Radicado único generado · Datos almacenados | CA-01 · CA-02 · CA-03 | ⬜ | |
 | CP-HU04-02 | Caja negra — validación | Diagnóstico vacío no se guarda | Texto diagnóstico = `""` | 400 Bad Request · El diagnóstico es obligatorio | CA-01 | ⬜ | |
 | CP-HU04-03 | Control de acceso | Solo admin autenticado puede registrar | Request sin token JWT | 401 Unauthorized | CA-01 | ⬜ | |
 | CP-HU04-04 | Caja negra — restricción de negocio | Radicado único por servicio | Dos diagnósticos distintos registrados | Cada uno tiene radicado diferente | CA-02 | ⬜ | |
@@ -1287,50 +1305,55 @@ Las pruebas funcionales manuales de este sprint siguen el protocolo del equipo R
 ---
  
 ### HU-05 · Enviar radicado por correo `#20` `RF-05`
- 
+
 > **Como** administrador, **quiero** enviar el radicado al correo, **para** que el usuario tenga soporte del servicio.
- 
+
+**Criterios de aceptación:**
+- **CA-01:** El correo se envía automáticamente con el radicado en formato PDF que incluye el diagnóstico.
+- **CA-02:** El envío queda registrado como exitoso en el sistema.
+
 | CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
 |---|---|---|---|---|---|---|---|
 | CP-HU05-01 | Caja negra — flujo feliz | Radicado enviado automáticamente tras diagnóstico | Diagnóstico registrado con correo cliente válido | Correo recibido con PDF adjunto que incluye diagnóstico y radicado | CA-01 | ⬜ | |
 | CP-HU05-02 | Caja negra — validación | No se envía si correo del cliente es inválido | correo_cliente = `""` | Sistema registra error · No lanza excepción no controlada | CA-01 | ⬜ | |
 | CP-HU05-03 | Integración | Estado de envío registrado en sistema | Envío exitoso | Sistema marca confirmación de envío en BD | CA-02 | ⬜ | |
- 
 ---
  
 ### HU-06 · Recibir notificación de cancelación `#13` `RF-06`
- 
+
 > **Como** administrador, **quiero** recibir notificación cuando se cancele una cita, **para** reorganizar la agenda.
- 
+
+**Criterios de aceptación:**
+- **CA-01:** El sistema envía una notificación automática al administrador cuando se cancela una cita.
+- **CA-02:** El correo indica fecha, hora y categoría del servicio cancelado y llega únicamente al admin del local correspondiente.
+
 | CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
 |---|---|---|---|---|---|---|---|
-| CP-HU06-01 | Caja negra — flujo feliz | Notificación enviada al admin tras cancelación | Cliente cancela cita válida | Admin recibe correo con fecha, hora y categoría del servicio cancelado | CA-01 | ⬜ | |
+| CP-HU06-01 | Caja negra — flujo feliz | Notificación enviada al admin tras cancelación | Cliente cancela cita válida | Admin recibe correo con fecha, hora y categoría del servicio cancelado | CA-01 · CA-02 | ⬜ | |
 | CP-HU06-02 | Caja negra — restricción de negocio | Notificación llega solo al admin del local correcto | Local con correo_admin definido | El correo llega únicamente al admin de ese local | CA-02 | ⬜ | |
 | CP-HU06-03 | Caja negra — validación | No se envía si no hay evento de cancelación | Sin cancelación activa | No se genera correo | CA-01 | ⬜ | |
- 
 ---
  
 ### HU-07 · Iniciar sesión `#25` `RF-07`
- 
+
 > **Como** administrador, **quiero** iniciar sesión, **para** acceder al panel administrativo.
- 
+
 **Criterios de aceptación:**
- 
 - **CA-01:** El administrador puede ingresar sus credenciales (correo + contraseña).
-- **CA-02:** El sistema valida las credenciales ingresadas.
-- **CA-03:** El acceso solo se permite a cuentas registradas y activas.
-- **CA-04:** Al iniciar sesión correctamente se redirige al panel administrativo.
- 
+- **CA-02:** El sistema valida las credenciales ingresadas y el acceso solo se permite a cuentas registradas y activas.
+- **CA-03:** Al iniciar sesión correctamente se redirige al panel administrativo.
+
 **Método de ejecución:** Interfaz web · `http://127.0.0.1:8000/login/` · Navegador Chrome · Entorno de desarrollo local.
- 
+
 **Usuario de prueba:** `Jenny@rallye.motors.co`
- 
+
 | CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
 |---|---|---|---|---|---|---|---|
-| CP-HU07-01 | Caja negra — flujo feliz | Credenciales correctas | `Jenny@rallye.motors.co` / contraseña correcta | Mensaje "Acceso concedido. Redirigiendo al panel..." · Redirección a `/panel/` | CA-01 | ✅ PASS | [<img width="200" src="https://github.com/user-attachments/assets/ad70a0f4-bcee-4d42-b8cf-af057e52f4d5" />](https://github.com/user-attachments/assets/ad70a0f4-bcee-4d42-b8cf-af057e52f4d5) |
+| CP-HU07-01 | Caja negra — flujo feliz | Credenciales correctas | `Jenny@rallye.motors.co` / contraseña correcta | Mensaje "Acceso concedido. Redirigiendo al panel..." · Redirección a `/panel/` | CA-01 · CA-03 | ✅ PASS | [<img width="200" src="https://github.com/user-attachments/assets/ad70a0f4-bcee-4d42-b8cf-af057e52f4d5" />](https://github.com/user-attachments/assets/ad70a0f4-bcee-4d42-b8cf-af057e52f4d5) |
 | CP-HU07-02 | Caja negra — validación | Contraseña incorrecta | `Jenny@rallye.motors.co` / contraseña errónea | Mensaje "Credenciales incorrectas." · No revela si el usuario existe | CA-02 | ✅ PASS | [<img width="200" src="https://github.com/user-attachments/assets/6de6e855-978b-4372-b3a6-18623325ef1c" />](https://github.com/user-attachments/assets/6de6e855-978b-4372-b3a6-18623325ef1c) |
 | CP-HU07-03 | Caja negra — validación | Ambos campos vacíos | `""` / `""` | Mensaje "Por favor ingresa correo y contraseña." | CA-02 | ✅ PASS | [<img width="200" src="https://github.com/user-attachments/assets/bfce1e89-5d26-4e98-be36-733e6be784aa" />](https://github.com/user-attachments/assets/bfce1e89-5d26-4e98-be36-733e6be784aa) |
-| CP-HU07-04 | Control de acceso | Acceso directo a `/panel/` sin autenticación | Sin token · URL directa | Redirigir al login o 401 Unauthorized | CA-04 | ❌ FAIL | [<img width="200" src="https://github.com/user-attachments/assets/14512003-82ff-4002-8dcb-fd8c5b3674db" />](https://github.com/user-attachments/assets/14512003-82ff-4002-8dcb-fd8c5b3674db) |
+| CP-HU07-04 | Control de acceso | Acceso directo a `/panel/` sin autenticación | Sin token · URL directa | Redirigir al login o 401 Unauthorized | CA-03 | ❌ FAIL | [<img width="200" src="https://github.com/user-attachments/assets/14512003-82ff-4002-8dcb-fd8c5b3674db" />](https://github.com/user-attachments/assets/14512003-82ff-4002-8dcb-fd8c5b3674db) |
+
  
 ---
  
@@ -1371,14 +1394,12 @@ Las pruebas funcionales manuales de este sprint siguen el protocolo del equipo R
 ---
  
 ### HU-21 · Calcular disponibilidad de citas `#32` `RF-21`
- 
+
 > **Como** sistema, **quiero** calcular automáticamente las citas disponibles de un local, **para** mostrar solo horarios reales.
- 
 
 **Criterios de aceptación:**
-
-- **CA-01:** *Dado que un local tiene hora de apertura, cierre y número de mecánicos configurados, cuando se solicita calcular la disponibilidad, entonces el sistema genera las citas correctas en estado LIBRE con slots de 2 horas exactas.*
-- **CA-02:** *Dado que ya existen citas para un local en una fecha determinada, cuando se intenta generar nuevamente para el mismo local y fecha, entonces el sistema no duplica registros y retorna lista vacía.*
+- **CA-01:** El sistema calcula correctamente el número de citas diarias según horario y mecánicos · Los slots son siempre de 2 horas fijas · La hora sobrante que no completa un slot se ignora · Cada mecánico representa una cita disponible por slot.
+- **CA-02:** No se generan citas duplicadas para el mismo local y fecha.
 
 **Método de ejecución:** Django shell (`python manage.py shell`) — prueba directa sobre la base de datos de desarrollo.
 
@@ -1389,7 +1410,6 @@ Las pruebas funcionales manuales de este sprint siguen el protocolo del equipo R
 | CP-HU21-03 | Caja negra — restricción de negocio | No se duplican al llamar la función dos veces | Mismo local · misma fecha · llamada doble | Segunda llamada retorna lista vacía · BD sin duplicados | CA-02 | ✅ PASS | [<img width="200" src="https://github.com/user-attachments/assets/8cabb1f4-6e45-469f-bb8b-fbaccf8d4d11" />](https://github.com/user-attachments/assets/8cabb1f4-6e45-469f-bb8b-fbaccf8d4d11) |
 | CP-HU21-04 | Integración | Citas pertenecen al local y fecha correctos | Local X · Fecha 2025-01-15 | Todos los registros tienen local=X y fecha correcta | CA-01 | ✅ PASS | [<img width="200" src="https://github.com/user-attachments/assets/98ad17f2-b8eb-44d0-9bd5-d1c26a7a963d" />](https://github.com/user-attachments/assets/98ad17f2-b8eb-44d0-9bd5-d1c26a7a963d) |
 | CP-HU21-05 | Caja negra — flujo feliz | Generación correcta para rango de 30 días | Local 6am-6pm · 3 mecánicos · fecha inicio 2025-01-16 · dias=30 | Total = 540 citas (18 × 30 días) · BD con registros correctos | CA-01 | ✅ PASS | [<img width="200" src="https://github.com/user-attachments/assets/e382a40d-6bdb-4d15-85fc-2b6dcdf8f23b" />](https://github.com/user-attachments/assets/e382a40d-6bdb-4d15-85fc-2b6dcdf8f23b) |
-
 ---
 
 ### Informe de ejecución — HU-21
