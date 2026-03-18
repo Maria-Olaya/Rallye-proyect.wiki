@@ -1240,9 +1240,9 @@ Las pruebas funcionales manuales de este sprint siguen el protocolo del equipo R
 > **Como** usuario, **quiero** agendar un servicio técnico, **para** que mi motocicleta sea atendida según su necesidad.
 
 **Criterios de aceptación:**
-- **CA-01:** El usuario ingresa datos personales (tipo de documento, número de identificación, teléfono, correo electrónico) y datos de la motocicleta (referencia, modelo/año) y la sede donde se encuentra.
+- **CA-01:** El usuario ingresa datos personales (tipo de documento, número de identificación, teléfono, correo electrónico) y datos de la motocicleta (referencia, modelo/año) y local donde se encuentra.
 - **CA-02:** El sistema muestra únicamente horarios disponibles.
-- **CA-03:** El sistema permite seleccionar una categoría de servicio técnico y programar el servicio eligiendo sede, fecha y hora con duración previamente definida.
+- **CA-03:** El sistema permite seleccionar una categoría de servicio técnico y programar el servicio eligiendo local, fecha y hora con duración previamente definida.
 
 **Método de ejecución:** Interfaz web · `http://127.0.0.1:8000/agendamientos/` · Navegador Chrome · Entorno de desarrollo local.  
 **Apoyo técnico adicional:** Django admin · consola del navegador · pruebas automatizadas con `python manage.py test scheduling.tests.AgendarCitaAPITest`.
