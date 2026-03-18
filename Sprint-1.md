@@ -1283,7 +1283,7 @@ Las pruebas funcionales manuales de este sprint siguen el protocolo del equipo R
 
 | ID | CP | Descripción | Severidad | Estado | Responsable |
 |---|---|---|---|---|---|
-| DEF-002 | CP-HU01-02 | El backend permite agendar una cita con el campo nombre vacío y responde `200 OK` en lugar de `400 Bad Request` | 🟡 Media |  ✅ [Cerrado]| Sofía Acosta Pareja |
+| DEF-002 | CP-HU01-02 | El backend permite agendar una cita con el campo nombre vacío y responde `200 OK` en lugar de `400 Bad Request` | 🟡 Media |  ✅ Cerrado| Sofía Acosta Pareja |
 
 **Conclusión:** HU-01 cumple 3 de 4 casos de prueba ejecutados.  El defecto DEF-002 fue identificado, documentado y resuelto dentro del mismo sprint. Al cierre, todos los criterios de aceptación están cubiertos.
  
