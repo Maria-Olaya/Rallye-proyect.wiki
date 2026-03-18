@@ -1234,7 +1234,7 @@ Las pruebas funcionales manuales de este sprint siguen el protocolo del equipo R
 ---
  
 ## 4.2 Casos de Prueba
- 
+
 ### HU-01 · Agendar servicio técnico `#15` `RF-01`
 
 > **Como** usuario, **quiero** agendar un servicio técnico, **para** que mi motocicleta sea atendida según su necesidad.
@@ -1244,12 +1244,48 @@ Las pruebas funcionales manuales de este sprint siguen el protocolo del equipo R
 - **CA-02:** El sistema muestra únicamente horarios disponibles.
 - **CA-03:** El sistema permite seleccionar una categoría de servicio técnico y programar el servicio eligiendo sede, fecha y hora con duración previamente definida.
 
+**Método de ejecución:** Interfaz web · `http://127.0.0.1:8000/agendamientos/` · Navegador Chrome · Entorno de desarrollo local.  
+**Apoyo técnico adicional:** Django admin · consola del navegador · pruebas automatizadas con `python manage.py test scheduling.tests.AgendarCitaAPITest`.
+
 | CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
 |---|---|---|---|---|---|---|---|
 | CP-HU01-01 | Caja negra — flujo feliz | Agendamiento completo con todos los datos válidos | Nombre, doc, teléfono, correo, referencia moto, modelo/año, sede, categoría, fecha y hora disponibles | Cita registrada en BD · Estado ASIGNADA | CA-01 · CA-03 | ✅ PASS | [<img width="200" src="https://raw.githubusercontent.com/SoFia1023/experimentado-flujos/main/WhatsApp%20Image%202026-03-18%20at%201.04.18%20PM.jpeg" />](https://github.com/SoFia1023/experimentado-flujos/blob/main/WhatsApp%20Image%202026-03-18%20at%201.04.18%20PM.jpeg) [<img width="200" src="https://raw.githubusercontent.com/SoFia1023/experimentado-flujos/main/WhatsApp%20Image%202026-03-18%20at%201.05.05%20PM.jpeg" />](https://github.com/SoFia1023/experimentado-flujos/blob/main/WhatsApp%20Image%202026-03-18%20at%201.05.05%20PM.jpeg) |
 | CP-HU01-02 | Caja negra — validación | Campo obligatorio vacío (nombre) | Nombre = `""`, demás datos válidos | 400 Bad Request · Mensaje de error en campo nombre | CA-01 | ❌ FAIL | [<img width="200" src="https://raw.githubusercontent.com/SoFia1023/experimentado-flujos/main/WhatsApp%20Image%202026-03-18%20at%202.37.26%20PM.jpeg" />](https://github.com/SoFia1023/experimentado-flujos/blob/main/WhatsApp%20Image%202026-03-18%20at%202.37.26%20PM.jpeg) |
 | CP-HU01-03 | Caja negra — restricción de negocio | Solo se muestran horarios disponibles | Local Necoclí con 2 mecánicos · mismo horario reservado dos veces | El selector muestra un horario mientras existan cupos disponibles. Cuando los 2 cupos del mismo horario se ocupan, ese horario deja de mostrarse | CA-02 | ✅ PASS | [<img width="200" src="https://raw.githubusercontent.com/SoFia1023/experimentado-flujos/main/WhatsApp%20Image%202026-03-18%20at%201.18.57%20PM.jpeg" />](https://github.com/SoFia1023/experimentado-flujos/blob/main/WhatsApp%20Image%202026-03-18%20at%201.18.57%20PM.jpeg) [<img width="200" src="https://raw.githubusercontent.com/SoFia1023/experimentado-flujos/main/WhatsApp%20Image%202026-03-18%20at%201.19.00%20PM.jpeg" />](https://github.com/SoFia1023/experimentado-flujos/blob/main/WhatsApp%20Image%202026-03-18%20at%201.19.00%20PM.jpeg) [<img width="200" src="https://raw.githubusercontent.com/SoFia1023/experimentado-flujos/main/WhatsApp%20Image%202026-03-18%20at%201.19.03%20PM.jpeg" />](https://github.com/SoFia1023/experimentado-flujos/blob/main/WhatsApp%20Image%202026-03-18%20at%201.19.03%20PM.jpeg) |
 | CP-HU01-04 | Integración | Cita queda persistida correctamente en BD | Agendamiento válido completo | Registro visible en BD con todos los campos correctos | CA-01 · CA-03 | ✅ PASS | [<img width="200" src="https://raw.githubusercontent.com/SoFia1023/experimentado-flujos/main/WhatsApp%20Image%202026-03-18%20at%201.24.47%20PM.jpeg" />](https://github.com/SoFia1023/experimentado-flujos/blob/main/WhatsApp%20Image%202026-03-18%20at%201.24.47%20PM.jpeg) |
+
+---
+
+### Informe de ejecución — HU-01
+
+**Fecha de ejecución:** Marzo 2026  
+**Responsable QA:** Sofía Acosta Pareja  
+**Entorno:** Interfaz web · Django 5.2 · SQLite (desarrollo) · Chrome · Python 3.12.10
+
+**Resumen:**
+
+| Métrica | Valor |
+|---|---|
+| Total CPs diseñados | 4 |
+| CPs ejecutados | 4 |
+| CPs aprobados (PASS) | 3 |
+| CPs fallidos (FAIL) | 1 |
+| Defectos encontrados | 1 |
+| Defectos solucionados | 1 |
+
+**Hallazgos:**
+- El flujo principal de agendamiento funciona correctamente cuando se ingresan todos los datos válidos.
+- La cita queda registrada correctamente en base de datos y cambia su estado a `ASIGNADA`.
+- La disponibilidad se comporta de forma correcta respecto al número de mecánicos del local: cuando se ocupan todos los cupos de un mismo horario, este deja de mostrarse en la interfaz.
+- Se detectó una validación faltante en backend para el campo `nombre`: al enviar manualmente una petición con `cliente_nombre=""`, la API respondió `200 OK` y confirmó el agendamiento, cuando el resultado esperado era `400 Bad Request`.
+
+**Defectos:**
+
+| ID | CP | Descripción | Severidad | Estado | Responsable |
+|---|---|---|---|---|---|
+| DEF-002 | CP-HU01-02 | El backend permite agendar una cita con el campo nombre vacío y responde `200 OK` en lugar de `400 Bad Request` | 🟡 Media | Abierto | Sofía Acosta Pareja |
+
+**Conclusión:** HU-01 cumple 3 de 4 casos de prueba ejecutados. El flujo principal de agendamiento, la disponibilidad y la persistencia en base de datos funcionan correctamente. Sin embargo, queda abierto un defecto de validación en backend para el campo `nombre`, el cual debe corregirse antes de cerrar completamente la historia.
  
 ---
  
