@@ -1319,9 +1319,9 @@ Las pruebas funcionales manuales de este sprint siguen el protocolo del equipo R
 
 | CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
 |---|---|---|---|---|---|---|---|
-| CP-HU03-01 | Caja negra — flujo feliz | Correo enviado automáticamente tras agendamiento | Nombre, doc, teléfono, correo real, referencia moto, modelo/año, placa, categoría, fecha y hora disponibles | Correo recibido con categoría, fecha, hora, duración, sede, local y dirección · Pantalla de confirmación exitosa | CA-01 | ✅ PASS | EVIDENCIA |
-| CP-HU03-02 | Caja negra — validación | Correo no se envía si el agendamiento falla | Correo con formato inválido (`lili345`) · demás datos válidos | No se envía correo · Error mostrado al usuario indicando el campo inválido | CA-01 | ❌ FAIL | EVIDENCIA |
-| CP-HU03-03 | Integración | Estado de envío queda registrado | Agendamiento exitoso con correo real | Sistema registra `correo_confirmacion_enviado = True` y `fecha_envio_confirmacion` con fecha y hora | CA-02 | ✅ PASS | EVIDENCIA |
+| CP-HU03-01 | Caja negra<br>flujo feliz | Correo enviado automáticamente<br>tras agendamiento | Nombre<br>Doc<br>Teléfono<br>Correo real<br>Referencia moto<br>Modelo/año<br>Placa<br>Categoría<br>Fecha y hora | Correo con:<br>Categoría<br>Fecha<br>Hora<br>Duración<br>Sede<br>Local<br>Dirección<br><br>Pantalla de confirmación exitosa | CA-01 | ✅ PASS | EVIDENCIA |
+| CP-HU03-02 | Caja negra<br>validación | Correo no se envía<br>si el agendamiento falla | Correo inválido (`lili345`)<br>Demás datos válidos | No se envía correo<br>Error indicando campo inválido | CA-01 | ❌ FAIL | EVIDENCIA |
+| CP-HU03-03 | Integración | Estado de envío<br>queda registrado | Agendamiento exitoso<br>con correo real | Registro en sistema:<br>`correo_confirmacion_enviado = True`<br>`fecha_envio_confirmacion` con fecha y hora | CA-02 | ✅ PASS | EVIDENCIA |
 
 ---
 
