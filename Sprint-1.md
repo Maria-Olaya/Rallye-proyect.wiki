@@ -1311,12 +1311,12 @@ Las pruebas funcionales manuales de este sprint siguen el protocolo del equipo R
 > **Como** usuario, **quiero** recibir un correo de confirmación, **para** tener constancia de mi cita agendada.
 
 **Criterios de aceptación:**
-- **CA-01:** El correo se envía automáticamente tras el agendamiento e incluye fecha, hora, sede, categoría y duración estimada.
+- **CA-01:** El correo se envía automáticamente tras el agendamiento e incluye categoría, fecha, hora, duración, sede, local , dirección.
 - **CA-02:** El envío queda registrado como exitoso en el sistema.
 
 | CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
 |---|---|---|---|---|---|---|---|
-| CP-HU03-01 | Caja negra — flujo feliz | Correo enviado automáticamente tras agendamiento | Agendamiento válido con correo real | Correo recibido con fecha, hora, sede y categoría correctas | CA-01 | ⬜ | |
+| CP-HU03-01 | Caja negra — flujo feliz | Correo enviado automáticamente tras agendamiento | Agendamiento válido con correo real | Correo recibido con categoría, fecha, hora, duración, sede, local , dirección | CA-01 | ⬜ | |
 | CP-HU03-02 | Caja negra — validación | Correo no se envía si el agendamiento falla | Datos inválidos en el formulario | No se envía correo · Error mostrado al usuario | CA-01 | ⬜ | |
 | CP-HU03-03 | Integración | Estado de envío queda registrado | Agendamiento exitoso | Sistema registra el envío como exitoso | CA-02 | ⬜ | |
 
