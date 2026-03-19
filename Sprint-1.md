@@ -1311,14 +1311,49 @@ Las pruebas funcionales manuales de este sprint siguen el protocolo del equipo R
 > **Como** usuario, **quiero** recibir un correo de confirmación, **para** tener constancia de mi cita agendada.
 
 **Criterios de aceptación:**
-- **CA-01:** El correo se envía automáticamente tras el agendamiento e incluye categoría, fecha, hora, duración, sede, local , dirección.
+- **CA-01:** El correo se envía automáticamente tras el agendamiento e incluye categoría, fecha, hora, duración, sede, local y dirección.
 - **CA-02:** El envío queda registrado como exitoso en el sistema.
+
+**Método de ejecución:** Interfaz web · `http://127.0.0.1:8000/agendamientos/` · Navegador Chrome · Entorno de desarrollo local.  
+**Apoyo técnico adicional:** Django admin · consola del navegador · pruebas automatizadas con `python manage.py test scheduling.tests.ConfirmacionCorreoTest`.
 
 | CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
 |---|---|---|---|---|---|---|---|
-| CP-HU03-01 | Caja negra — flujo feliz | Correo enviado automáticamente tras agendamiento | Agendamiento válido con correo real | Correo recibido con categoría, fecha, hora, duración, sede, local , dirección | CA-01 | ⬜ | |
-| CP-HU03-02 | Caja negra — validación | Correo no se envía si el agendamiento falla | Datos inválidos en el formulario | No se envía correo · Error mostrado al usuario | CA-01 | ⬜ | |
-| CP-HU03-03 | Integración | Estado de envío queda registrado | Agendamiento exitoso | Sistema registra el envío como exitoso | CA-02 | ⬜ | |
+| CP-HU03-01 | Caja negra — flujo feliz | Correo enviado automáticamente tras agendamiento | Nombre, doc, teléfono, correo real, referencia moto, modelo/año, placa, categoría, fecha y hora disponibles | Correo recibido con categoría, fecha, hora, duración, sede, local y dirección · Pantalla de confirmación exitosa | CA-01 | ✅ PASS | EVIDENCIA |
+| CP-HU03-02 | Caja negra — validación | Correo no se envía si el agendamiento falla | Correo con formato inválido (`lili345`) · demás datos válidos | No se envía correo · Error mostrado al usuario indicando el campo inválido | CA-01 | ❌ FAIL | EVIDENCIA |
+| CP-HU03-03 | Integración | Estado de envío queda registrado | Agendamiento exitoso con correo real | Sistema registra `correo_confirmacion_enviado = True` y `fecha_envio_confirmacion` con fecha y hora | CA-02 | ✅ PASS | EVIDENCIA |
+
+---
+
+### Informe de ejecución — HU-03
+
+**Fecha de ejecución:** Marzo 2026  
+**Responsable QA:** Sofía Acosta Pareja  
+**Entorno:** Interfaz web · Django 5.2 · SQLite (desarrollo) · Chrome · Python 3.12.10
+
+**Resumen:**
+
+| Métrica | Valor |
+|---|---|
+| Total CPs diseñados | 3 |
+| CPs ejecutados | 3 |
+| CPs aprobados (PASS) | 2 |
+| CPs fallidos (FAIL) | 1 |
+| Defectos encontrados | 1 |
+| Defectos solucionados | 1 |
+
+**Hallazgos:**
+- El correo de confirmación se envía automáticamente tras un agendamiento exitoso e incluye todos los datos requeridos: categoría, fecha, hora, duración, sede, local y dirección.
+- El sistema registra correctamente en base de datos el envío del correo — `correo_confirmacion_enviado = True` y `fecha_envio_confirmacion` con la fecha y hora exacta del envío.
+- Se detectó que el frontend no validaba el formato del correo, teléfono ni placa antes de enviar al backend — el backend rechazaba con `400 Bad Request` pero el frontend mostraba genéricamente "No se pudo agendar la cita" sin indicar el campo específico que fallaba, por lo que el usuario no sabía qué corregir.
+
+**Defectos:**
+
+| ID | CP | Descripción | Severidad | Estado | Responsable |
+|---|---|---|---|---|---|
+| DEF-003 | CP-HU03-02 | El frontend no validaba formato de correo, teléfono ni placa antes de enviar al backend — el error `400` del backend se mostraba genéricamente como "No se pudo agendar la cita" sin indicar el campo específico que fallaba | 🟡 Media | ✅ Cerrado | Sofía Acosta Pareja |
+
+**Conclusión:** HU-03 cumple 2 de 3 casos de prueba en la primera ejecución. El defecto DEF-003 fue identificado, documentado y resuelto dentro del mismo sprint agregando validaciones de formato en frontend y reforzando las del backend. Al cierre, todos los criterios de aceptación están cubiertos.
 
 ---
  
