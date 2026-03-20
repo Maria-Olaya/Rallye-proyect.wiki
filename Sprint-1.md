@@ -1390,32 +1390,17 @@ Las pruebas funcionales manuales de este sprint siguen el protocolo del equipo R
 | CP-HU05-03 | Integración | Estado de envío registrado en sistema | Envío exitoso | Sistema marca confirmación de envío en BD | CA-02 | ⬜ | |
 ---
  
-### HU-06 · Recibir notificación de cancelación `#13` `RF-06`
-
-> **Como** administrador, **quiero** recibir notificación cuando se cancele una cita, **para** reorganizar la agenda.
+### HU-06 · Recibir notificación de cancelación #13 RF-06  
+**Como** administrador, **quiero** recibir notificación cuando se cancele una cita, **para** reorganizar la agenda.
 
 **Criterios de aceptación:**
-- **CA-01:** El sistema envía una notificación automática al administrador cuando se cancela una cita.
+
+- **CA-01:** El sistema envía una notificación automática al administrador cuando se cancela una cita.  
 - **CA-02:** El correo indica fecha, hora y categoría del servicio cancelado y llega únicamente al admin del local correspondiente.
 
-| CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
-|---|---|---|---|---|---|---|---|
-| CP-HU06-01 | Caja negra — flujo feliz | Notificación enviada al admin tras cancelación | Cliente cancela cita válida | Admin recibe correo con fecha, hora y categoría del servicio cancelado | CA-01 · CA-02 | ⬜ | |
-| CP-HU06-02 | Caja negra — restricción de negocio | Notificación llega solo al admin del local correcto | Local con correo_admin definido | El correo llega únicamente al admin de ese local | CA-02 | ⬜ | |
-| CP-HU06-03 | Caja negra — validación | No se envía si no hay evento de cancelación | Sin cancelación activa | No se genera correo | CA-01 | ⬜ | |
+**Método de ejecución:** Django shell (`python manage.py shell`) + pruebas automatizadas (`python manage.py test scheduling.tests.NotificacionCancelacionTest`) + SQLite (desarrollo) + correo SMTP configurado en entorno local.
 
-
-HU-06 · Recibir notificación de cancelación #13 RF-06  
-Como administrador, quiero recibir notificación cuando se cancele una cita, para reorganizar la agenda.
-
-Criterios de aceptación:
-
-CA-01: El sistema envía una notificación automática al administrador cuando se cancela una cita.  
-CA-02: El correo indica fecha, hora y categoría del servicio cancelado y llega únicamente al admin del local correspondiente.
-
-Método de ejecución: Django shell (`python manage.py shell`) + pruebas automatizadas (`python manage.py test scheduling.tests.NotificacionCancelacionTest`) + SQLite (desarrollo) + correo SMTP configurado en entorno local.
-
-Apoyo técnico adicional: Django admin + revisión de campos en base de datos (`correo_cancelacion_enviado`, `fecha_envio_cancelacion`, `error_envio_cancelacion`) + validación del destinatario mediante `cita.local.correo_admin`.
+**Apoyo técnico adicional:** Django admin + revisión de campos en base de datos (`correo_cancelacion_enviado`, `fecha_envio_cancelacion`, `error_envio_cancelacion`) + validación del destinatario mediante `cita.local.correo_admin`.
 
 La validación de HU-06 se realizó sobre la lógica de backend, ya que la HU-02 de cancelación aún no estaba integrada completamente en interfaz web al momento de la ejecución. Por esta razón, la cancelación fue simulada controladamente mediante Django shell y verificada además con pruebas automatizadas, asegurando el cumplimiento de los criterios de aceptación definidos para la notificación al administrador.
 
@@ -1428,9 +1413,9 @@ La validación de HU-06 se realizó sobre la lógica de backend, ya que la HU-02
 
 Informe de ejecución — HU-06
 
-Fecha de ejecución: Marzo 2026  
-Responsable QA: Sofía Acosta Pareja  
-Entorno: Django shell · SQLite (desarrollo) · Python 3.14.2 · backend SMTP configurado · pruebas automatizadas con Django TestCase
+**Fecha de ejecución:** Marzo 2026  
+**Responsable QA:** Sofía Acosta Pareja  
+**Entorno:** Django shell · SQLite (desarrollo) · Python 3.14.2 · backend SMTP configurado · pruebas automatizadas con Django TestCase
 
 | Métrica | Valor |
 |--------|-------|
@@ -1440,7 +1425,7 @@ Entorno: Django shell · SQLite (desarrollo) · Python 3.14.2 · backend SMTP co
 | CPs fallidos (FAIL) | 0 |
 | Defectos encontrados | 0 |
 
-Hallazgos:
+**Hallazgos:**
 
 - La notificación de cancelación se envía correctamente cuando la cita se encuentra en estado `CANCELADA`.
 - El sistema toma como destinatario el campo `correo_admin` del local asociado a la cita, garantizando que la notificación llegue únicamente al administrador correspondiente.
@@ -1450,9 +1435,9 @@ Hallazgos:
 - Se agregó una validación defensiva para evitar error cuando la función recibe una cita nula (`None`), retornando `False` en lugar de lanzar excepción.
 - La funcionalidad quedó desacoplada del flujo de cancelación en interfaz, permitiendo que la HU-02 se integre posteriormente llamando el servicio `enviar_correo_cancelacion_admin(cita)` después de actualizar el estado a `CANCELADA`.
 
-Defectos: Ninguno.
+**Defectos:** Ninguno.
 
-Conclusión: HU-06 cumple todos los casos de prueba diseñados para el sprint. La funcionalidad de notificación de cancelación quedó implementada en backend mediante el servicio `enviar_correo_cancelacion_admin(cita)`, utilizando como disparador el estado `CANCELADA` y enviando el correo al administrador del local correspondiente. Al cierre, todos los criterios de aceptación quedan cubiertos a nivel de lógica de negocio, persistencia y validación automatizada.
+**Conclusión:** HU-06 cumple todos los casos de prueba diseñados para el sprint. La funcionalidad de notificación de cancelación quedó implementada en backend mediante el servicio `enviar_correo_cancelacion_admin(cita)`, utilizando como disparador el estado `CANCELADA` y enviando el correo al administrador del local correspondiente. Al cierre, todos los criterios de aceptación quedan cubiertos a nivel de lógica de negocio, persistencia y validación automatizada.
 
 ---
  
