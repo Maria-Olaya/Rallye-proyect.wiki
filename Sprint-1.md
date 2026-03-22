@@ -1383,21 +1383,6 @@ Las pruebas funcionales manuales de este sprint siguen el protocolo del equipo R
 - **CA-01:** El correo se envía automáticamente con el radicado en formato PDF que incluye el diagnóstico.
 - **CA-02:** El envío queda registrado como exitoso en el sistema.
 
-| CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
-|---|---|---|---|---|---|---|---|
-| CP-HU05-01 | Caja negra — flujo feliz | Radicado enviado automáticamente tras diagnóstico | Diagnóstico registrado con correo cliente válido | Correo recibido con PDF adjunto que incluye diagnóstico y radicado | CA-01 | ⬜ | |
-| CP-HU05-02 | Caja negra — validación | No se envía si correo del cliente es inválido | correo_cliente = `""` | Sistema registra error · No lanza excepción no controlada | CA-01 | ⬜ | |
-| CP-HU05-03 | Integración | Estado de envío registrado en sistema | Envío exitoso | Sistema marca confirmación de envío en BD | CA-02 | ⬜ | |
-
-
-### HU-05 · Enviar radicado por correo `#20` `RF-05`
-
-> **Como** administrador, **quiero** enviar el radicado al correo, **para** que el usuario tenga soporte del servicio.
-
-**Criterios de aceptación:**
-- **CA-01:** El correo se envía automáticamente con el radicado en formato PDF que incluye el diagnóstico.
-- **CA-02:** El envío queda registrado como exitoso en el sistema.
-
 **Método de ejecución**: Django shell (`python manage.py shell`) + pruebas automatizadas (`python manage.py test diagnostics.tests.EnviarRadicadoCorreoTest`) + SQLite (desarrollo) + correo SMTP configurado en entorno local.
 
 **Apoyo técnico adicional:** Validación del correo recibido en bandeja real del cliente + revisión en base de datos de los campos `correo_radicado_enviado` y `fecha_envio_radicado` + verificación del PDF adjunto generado por el sistema.
@@ -1407,8 +1392,8 @@ La validación de HU-05 se realizó sobre la lógica de backend, ya que el flujo
 | CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
 |----|----------------|-----------|------------------|--------------------|----|-----------|-----------|
 | CP-HU05-01 | Caja negra — flujo feliz | Radicado enviado automáticamente tras diagnóstico | Diagnóstico registrado con correo cliente válido | Correo recibido con PDF adjunto que incluye diagnóstico y radicado | CA-01 | ✅ PASS | [<img width="200" src="https://github.com/user-attachments/assets/df48f629-b9f3-4621-803a-bcf1c9e566fb" />](https://github.com/user-attachments/assets/df48f629-b9f3-4621-803a-bcf1c9e566fb) [<img width="200" src="https://github.com/user-attachments/assets/d3aad019-ee92-4bbc-8c59-741a4e8d9179" />](https://github.com/user-attachments/assets/d3aad019-ee92-4bbc-8c59-741a4e8d9179) [<img width="200" src="https://github.com/user-attachments/assets/1ce7bad8-c0b2-4184-b7c2-82f6bcac603a" />](https://github.com/user-attachments/assets/1ce7bad8-c0b2-4184-b7c2-82f6bcac603a)|
-| CP-HU05-02 | Caja negra — validación | No se envía si correo del cliente es inválido o vacío | `cliente_correo = ""` | Sistema no lanza excepción no controlada · no envía correo | CA-01 | ✅ PASS | Evidencia 2 |
-| CP-HU05-03 | Integración | Estado de envío registrado en sistema | Envío exitoso | Sistema marca confirmación de envío en BD | CA-02 | ✅ PASS | Evidencia 3 |
+| CP-HU05-02 | Caja negra — validación | No se envía si correo del cliente es inválido o vacío | `cliente_correo = ""` | Sistema no lanza excepción no controlada · no envía correo | CA-01 | ✅ PASS | [<img width="200" src="https://github.com/user-attachments/assets/ed930d26-ab1d-428d-b5b2-fe7b1efd3cfc" />](https://github.com/user-attachments/assets/ed930d26-ab1d-428d-b5b2-fe7b1efd3cfc)|
+| CP-HU05-03 | Integración | Estado de envío registrado en sistema | Envío exitoso | Sistema marca confirmación de envío en BD | CA-02 | ✅ PASS | [<img width="200" src="https://github.com/user-attachments/assets/15f42979-8a78-482b-94a0-583a02ccb8a8" />](https://github.com/user-attachments/assets/15f42979-8a78-482b-94a0-583a02ccb8a8)|
 
 Informe de ejecución — HU-05
 
