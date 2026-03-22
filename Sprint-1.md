@@ -1406,7 +1406,7 @@ La validación de HU-05 se realizó sobre la lógica de backend, ya que el flujo
 
 | CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
 |----|----------------|-----------|------------------|--------------------|----|-----------|-----------|
-| CP-HU05-01 | Caja negra — flujo feliz | Radicado enviado automáticamente tras diagnóstico | Diagnóstico registrado con correo cliente válido | Correo recibido con PDF adjunto que incluye diagnóstico y radicado | CA-01 | ✅ PASS | Evidencia 1A · Evidencia 1B |
+| CP-HU05-01 | Caja negra — flujo feliz | Radicado enviado automáticamente tras diagnóstico | Diagnóstico registrado con correo cliente válido | Correo recibido con PDF adjunto que incluye diagnóstico y radicado | CA-01 | ✅ PASS | [<img width="200" src="https://github.com/user-attachments/assets/df48f629-b9f3-4621-803a-bcf1c9e566fb" />](https://github.com/user-attachments/assets/df48f629-b9f3-4621-803a-bcf1c9e566fb) [<img width="200" src="https://github.com/user-attachments/assets/d3aad019-ee92-4bbc-8c59-741a4e8d9179" />](https://github.com/user-attachments/assets/d3aad019-ee92-4bbc-8c59-741a4e8d9179) [<img width="200" src="https://github.com/user-attachments/assets/1ce7bad8-c0b2-4184-b7c2-82f6bcac603a" />](https://github.com/user-attachments/assets/1ce7bad8-c0b2-4184-b7c2-82f6bcac603a)|
 | CP-HU05-02 | Caja negra — validación | No se envía si correo del cliente es inválido o vacío | `cliente_correo = ""` | Sistema no lanza excepción no controlada · no envía correo | CA-01 | ✅ PASS | Evidencia 2 |
 | CP-HU05-03 | Integración | Estado de envío registrado en sistema | Envío exitoso | Sistema marca confirmación de envío en BD | CA-02 | ✅ PASS | Evidencia 3 |
 
