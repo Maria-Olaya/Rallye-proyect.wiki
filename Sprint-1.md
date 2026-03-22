@@ -1388,6 +1388,56 @@ Las pruebas funcionales manuales de este sprint siguen el protocolo del equipo R
 | CP-HU05-01 | Caja negra — flujo feliz | Radicado enviado automáticamente tras diagnóstico | Diagnóstico registrado con correo cliente válido | Correo recibido con PDF adjunto que incluye diagnóstico y radicado | CA-01 | ⬜ | |
 | CP-HU05-02 | Caja negra — validación | No se envía si correo del cliente es inválido | correo_cliente = `""` | Sistema registra error · No lanza excepción no controlada | CA-01 | ⬜ | |
 | CP-HU05-03 | Integración | Estado de envío registrado en sistema | Envío exitoso | Sistema marca confirmación de envío en BD | CA-02 | ⬜ | |
+
+
+### HU-05 · Enviar radicado por correo `#20` `RF-05`
+
+> **Como** administrador, **quiero** enviar el radicado al correo, **para** que el usuario tenga soporte del servicio.
+
+**Criterios de aceptación:**
+- **CA-01:** El correo se envía automáticamente con el radicado en formato PDF que incluye el diagnóstico.
+- **CA-02:** El envío queda registrado como exitoso en el sistema.
+
+**Método de ejecución**: Django shell (`python manage.py shell`) + pruebas automatizadas (`python manage.py test diagnostics.tests.EnviarRadicadoCorreoTest`) + SQLite (desarrollo) + correo SMTP configurado en entorno local.
+
+**Apoyo técnico adicional:** Validación del correo recibido en bandeja real del cliente + revisión en base de datos de los campos `correo_radicado_enviado` y `fecha_envio_radicado` + verificación del PDF adjunto generado por el sistema.
+
+La validación de HU-05 se realizó sobre la lógica de backend, ya que el flujo completo de HU-04 aún no estaba completamente integrado al momento de la ejecución. Por esta razón, el diagnóstico fue creado de manera controlada desde Django shell, reutilizando un radicado ya almacenado en el modelo `Diagnostico`, para verificar de forma aislada la generación del PDF, el envío del correo y el registro del envío exitoso.
+
+| CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
+|----|----------------|-----------|------------------|--------------------|----|-----------|-----------|
+| CP-HU05-01 | Caja negra — flujo feliz | Radicado enviado automáticamente tras diagnóstico | Diagnóstico registrado con correo cliente válido | Correo recibido con PDF adjunto que incluye diagnóstico y radicado | CA-01 | ✅ PASS | Evidencia 1A · Evidencia 1B |
+| CP-HU05-02 | Caja negra — validación | No se envía si correo del cliente es inválido o vacío | `cliente_correo = ""` | Sistema no lanza excepción no controlada · no envía correo | CA-01 | ✅ PASS | Evidencia 2 |
+| CP-HU05-03 | Integración | Estado de envío registrado en sistema | Envío exitoso | Sistema marca confirmación de envío en BD | CA-02 | ✅ PASS | Evidencia 3 |
+
+Informe de ejecución — HU-05
+
+**Fecha de ejecución:** Marzo 2026  
+**Responsable QA:** Sofía Acosta Pareja  
+**Entorno:** Django shell · SQLite (desarrollo) · Python 3.14.2 · backend SMTP configurado · pruebas automatizadas con Django TestCase
+
+| Métrica | Valor |
+|--------|-------|
+| Total CPs diseñados | 3 |
+| CPs ejecutados | 3 |
+| CPs aprobados (PASS) | 3 |
+| CPs fallidos (FAIL) | 0 |
+| Defectos encontrados | 0 |
+
+**Hallazgos:**
+
+- El sistema envía correctamente el radicado al correo del cliente cuando el diagnóstico ya está registrado y la cita asociada tiene un correo válido.
+- El correo se envía con un tono formal y empresarial, mientras que el detalle completo del servicio queda contenido en el PDF adjunto.
+- El documento PDF se genera correctamente en memoria e incluye radicado, fecha de registro, datos del cliente, datos de la motocicleta, datos del servicio y el diagnóstico técnico realizado.
+- El sistema reutiliza el mismo radicado ya existente en el diagnóstico; HU-05 no genera un radicado nuevo.
+- Cuando el cliente no tiene correo registrado, la función retorna `False`, no envía correo y no lanza excepción no controlada.
+- El envío exitoso queda registrado en base de datos mediante los campos `correo_radicado_enviado = True` y `fecha_envio_radicado` con valor.
+- La integración futura con HU-04 queda desacoplada: una vez el diagnóstico sea registrado y persistido, HU-04 solo debe invocar la función `enviar_radicado_por_correo(diagnostico)` para activar el envío del radicado.
+
+**Defectos:** Ninguno.
+
+**Conclusión:** HU-05 cumple todos los casos de prueba diseñados para el sprint. La funcionalidad de envío del radicado por correo quedó implementada en backend mediante la generación automática de un PDF adjunto y el registro del envío exitoso en el modelo `Diagnostico`. Al cierre, todos los criterios de aceptación quedan cubiertos a nivel de lógica de negocio, persistencia y validación automatizada.
+
 ---
  
 ### HU-06 · Recibir notificación de cancelación #13 RF-06  
