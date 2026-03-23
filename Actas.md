@@ -203,8 +203,8 @@ Cualquier funcionalidad adicional quedará sujeta a evaluación posterior.
 ## Reunión con cliente 3 - Acta de Reunión  
 **Validación de la solución propuesta y ajustes al prototipo**
 
-**Proyecto:** Digitalización Rallye Motor's 
-**Sprint:** 1  
+**Proyecto:** Digitalización Rallye Motor's                                                                                                                  
+**Sprint:** 0 
 **Fecha:** 05/02/2026  
 **Modalidad:** Virtual
 
@@ -282,8 +282,8 @@ Se considera que la solución propuesta cumple con las expectativas para esta fa
 ## Reunión con cliente 4 - Acta de Reunión  
 **Aclaraciones funcionales del sistema web**
 
-**Proyecto:** Digitalización Rallye Motor's
-**Sprint:** 1  
+**Proyecto:** Digitalización Rallye Motor's                                                                                                                           
+**Sprint:** 0 
 **Fecha:** 06/02/2026  
 **Modalidad:** Virtual  
 
