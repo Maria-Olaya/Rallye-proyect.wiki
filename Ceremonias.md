@@ -44,10 +44,10 @@ https://github.com/user-attachments/assets/fb7837f8-342f-4771-81c8-7bf96085d83c
 
 | # | Fecha | Tema tratado | Participantes |
 |---|-------|-------------|---------------|
-| 1 | 16-02-2026 | Definición de estándares de calidad y estrategia de pruebas | Integrantes del equipo del proyecto |
-| 2 | 23-02-2026 | Aclaración de especificaciones y alcance del Sprint 1 | Integrantes del equipo del proyecto |
+| 1 | 09-02-2026 | Definición de estándares de calidad y estrategia de pruebas | Integrantes del equipo del proyecto |
+| 2 | 16-02-2026 | Aclaración de especificaciones y alcance del Sprint 1 | Integrantes del equipo del proyecto |
 | 3 | 02-03-2026 | Primera visualización de la aplicación con el Product Owner | Integrantes del equipo del proyecto · Product Owner |
-| 4 | 16-03-2026 | Presentación final e interacción con la plataforma | Integrantes del equipo del proyecto · Product Owner |
+| 4 | 09-03-2026 | Presentación final e interacción con la plataforma | Integrantes del equipo del proyecto · Product Owner |
 
 ---
 
