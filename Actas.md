@@ -31,11 +31,11 @@ Todas las empresas del grupo se dedican a:
 
 La diferencia principal entre las empresas radica en la **marca de motocicletas** que comercializan.
 
-Para el desarrollo del proyecto se define como empresa foco **Rallye Motor**, debido a que es la organización en la que el cliente tiene mayor involucramiento operativo.
+Para el desarrollo del proyecto se define como empresa foco **Rallye Motor's**, debido a que es la organización en la que el cliente tiene mayor involucramiento operativo.
 
 ---
 
-### 2. Descripción de Rallye Motor
+### 2. Descripción de Rallye Motor's
 
 Rallye Motor's opera en la región de **Urabá y la Costa Atlántica**, con presencia en los siguientes municipios:
 
@@ -76,7 +76,7 @@ No realizan venta de motocicletas ni servicio técnico.
 
 ### 3. Enfoque inicial del proyecto
 
-Se acuerda que el **alcance inicial del sistema** se centrará en los **locales rojos de Rallye Motor**, priorizando la venta de motocicletas Yamaha.
+Se acuerda que el **alcance inicial del sistema** se centrará en los **locales rojos de Rallye Motor's**, priorizando la venta de motocicletas Yamaha.
 
 Las funcionalidades consideradas inicialmente para el MVP incluyen:
 - Visualización del catálogo de motocicletas Yamaha  
@@ -103,7 +103,7 @@ Esta necesidad será considerada en la definición del producto y la priorizaci�
 
 ### 5. Acuerdos y conclusiones
 
-- Rallye Motor será la empresa foco del proyecto.  
+- Rallye Motor's será la empresa foco del proyecto.  
 - El MVP se enfocará en los locales rojos.  
 - El sistema deberá incluir funcionalidades adicionales al catálogo informativo.  
 - El alcance definitivo del MVP se ajustará en las siguientes reuniones.
@@ -153,7 +153,7 @@ Revisar el borrador inicial de requisitos del sistema, realizar ajustes de alcan
 
 Durante la reunión se revisó el borrador de requisitos levantado a partir de la primera sesión con el cliente. A partir de esta revisión se realizaron los siguientes ajustes y aclaraciones:
 
-- Se ratifica que el proyecto se enfocará **exclusivamente en los locales rojos de Rallye Motor**.  
+- Se ratifica que el proyecto se enfocará **exclusivamente en los locales rojos de Rallye Motor's**.  
 - No se contempla, bajo ningún escenario del MVP, funcionalidad para locales amarillos.  
 - El sistema estará orientado únicamente a los procesos asociados a la venta de motocicletas Yamaha y servicios relacionados.
 
@@ -240,7 +240,7 @@ El cliente revisó el prototipo y brindó retroalimentación principalmente a ni
 
 A partir de la validación se acordaron los siguientes ajustes:
 
-- Ajustes en el logo, alineándolo mejor con la identidad visual de Rallye Motor.  
+- Ajustes en el logo, alineándolo mejor con la identidad visual de Rallye Motor's.  
 - Reorganización de la disposición de las motocicletas en el catálogo, buscando:
   - Mejor legibilidad  
   - Navegación más intuitiva  
@@ -461,7 +461,7 @@ Para cada historia de usuario se discutieron:
 **Proyecto:** Digitalización Rallye Motor's                                                                                                                                                                                                                                    
 **Sprint:** 1  
 **Fecha:** 02/03/2026  
-**Modalidad:** Virtual  
+**Modalidad:** Presencial
 
 ### Participantes
 Integrantes del equipo del proyecto · Product Owner (Alexandra Caro)
@@ -496,7 +496,7 @@ El Product Owner manifestó conformidad con lo presentado y expresó que continu
 **Proyecto:** Digitalización Rallye Motor's                                                                                                                    
 **Sprint:** 1  
 **Fecha:** 09/03/2026  
-**Modalidad:** Virtual  
+**Modalidad:** Presencial 
 
 ### Participantes
 Integrantes del equipo del proyecto · Product Owner (Alexandra Caro)
