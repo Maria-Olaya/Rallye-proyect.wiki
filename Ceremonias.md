@@ -14,7 +14,7 @@ https://eafit-my.sharepoint.com/:w:/g/personal/iacostap_eafit_edu_co/IQBr7Lw-SMD
 
 ### Evidencias
 #### Evidencia 1
-##### video/capturas:
+##### Vídeo/capturas:
 https://github.com/user-attachments/assets/fb7837f8-342f-4771-81c8-7bf96085d83c
 ![WhatsApp Image 2026-02-03 at 12 36 46 PM](https://github.com/user-attachments/assets/3d7acf74-594a-4ebd-8c49-3447359f032a)
 
@@ -36,7 +36,7 @@ https://github.com/user-attachments/assets/fb7837f8-342f-4771-81c8-7bf96085d83c
 
 
 #### 4
-##### captura: ![Imagen](https://raw.githubusercontent.com/SoFia1023/experimentado-flujos/main/WhatsApp%20Image%202026-02-09%20at%204.26.55%20PM.jpeg)
+##### Captura: ![Imagen](https://raw.githubusercontent.com/SoFia1023/experimentado-flujos/main/WhatsApp%20Image%202026-02-09%20at%204.26.55%20PM.jpeg)
 
 # Ceremonias – Sprint 1
 
