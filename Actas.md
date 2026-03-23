@@ -1,9 +1,9 @@
-# sprint 0
+# Sprint 0
 
-## reunión con cliente 1 - Acta de Reunión  
+## Reunión con cliente 1 - Acta de Reunión  
 **Levantamiento de contexto y definición de alcance inicial**
 
-**Proyecto:** Digitalización Rallye Motor  
+**Proyecto:** Digitalización Rallye Motor's  
 **Sprint:** 0  
 **Fecha:** 24/01/2026  
 **Modalidad:** Presencial  
@@ -20,7 +20,7 @@
 
 El cliente pertenece al **Grupo Liscano**, un grupo empresarial de carácter familiar conformado por siete empresas. Durante la reunión se presentaron inicialmente tres de ellas:
 
-- Rallye Motor 
+- Rallye Motor's 
 - Más Motos  
 - Van a Motos  
 
@@ -37,7 +37,7 @@ Para el desarrollo del proyecto se define como empresa foco **Rallye Motor**, de
 
 ### 2. Descripción de Rallye Motor
 
-Rallye Motor opera en la región de **Urabá y la Costa Atlántica**, con presencia en los siguientes municipios:
+Rallye Motor's opera en la región de **Urabá y la Costa Atlántica**, con presencia en los siguientes municipios:
 
 - Chigorodó  
 - Carepa  
@@ -128,7 +128,7 @@ La información levantada en esta reunión servirá como base para la definició
 ## Reunión con cliente 2 - Acta de Reunión  
 **Levantamiento de necesidades y ajuste de alcance del MVP**
 
-**Proyecto:** Digitalización Rallye Motor  
+**Proyecto:** Digitalización Rallye Motor's  
 **Sprint:** 0  
 **Fecha:** 30/01/2026  
 **Modalidad:** Virtual
@@ -203,7 +203,7 @@ Cualquier funcionalidad adicional quedará sujeta a evaluación posterior.
 ## Reunión con cliente 3 - Acta de Reunión  
 **Validación de la solución propuesta y ajustes al prototipo**
 
-**Proyecto:** Digitalización Rallye Motor  
+**Proyecto:** Digitalización Rallye Motor's 
 **Sprint:** 1  
 **Fecha:** 05/02/2026  
 **Modalidad:** Virtual
@@ -282,7 +282,7 @@ Se considera que la solución propuesta cumple con las expectativas para esta fa
 ## Reunión con cliente 4 - Acta de Reunión  
 **Aclaraciones funcionales del sistema web**
 
-**Proyecto:** Digitalización Rallye Motor  
+**Proyecto:** Digitalización Rallye Motor's
 **Sprint:** 1  
 **Fecha:** 06/02/2026  
 **Modalidad:** Virtual  
@@ -363,4 +363,166 @@ Se aclara que:
 |-----------|-------------|
 | Ajustar documentación de flujos funcionales | Equipo del proyecto |
 | Actualizar prototipo según aclaraciones | Equipo del proyecto |
+
+--- 
+
+# Sprint 1
+
+# Reunión de equipo 1 – Acta de Reunión
+## Definición de estándares de calidad y estrategia de pruebas
+
+**Proyecto:** Digitalización Rallye Motor's 
+**Sprint:** 1  
+**Fecha:** 09/02/2026  
+**Modalidad:** Virtual  
+
+### Participantes
+Integrantes del equipo del proyecto
+
+### 1. Objetivo de la reunión
+Definir los lineamientos de calidad del software que guiarán el desarrollo del Sprint 1, incluyendo estándares de codificación, análisis de código y distribución de responsabilidades de prueba.
+
+### 2. Temas tratados
+
+- Definición de estándares de nombramiento de variables, funciones, archivos y ramas de trabajo.
+- Establecimiento de criterios de análisis estático de código y herramientas a utilizar.
+- Definición de la estrategia de pruebas funcionales manuales y asignación de responsables.
+- Acuerdos sobre buenas prácticas de desarrollo a seguir durante el sprint.
+
+### 3. Acuerdos y conclusiones
+
+- Se unificaron los estándares de calidad que aplicarán durante todo el sprint.
+- Se definió quién se encargaría de ejecutar las pruebas funcionales manuales.
+- Los criterios acordados quedan como referencia para revisiones de código y entregas.
+
+### 4. Compromisos
+
+| Compromiso | Responsable |
+|-----------|-------------|
+| Aplicar estándares definidos durante el desarrollo | Equipo del proyecto |
+| Ejecutar pruebas funcionales según lo acordado | Equipo del proyecto |
+
+---
+
+# Reunión de equipo 2 – Acta de Reunión
+## Aclaración de especificaciones y alcance del Sprint 1
+
+**Proyecto:** Digitalización Rallye Motor's  
+**Sprint:** 1  
+**Fecha:** 16/02/2026  
+**Modalidad:** Virtual  
+
+### Participantes
+Integrantes del equipo del proyecto
+
+### 1. Objetivo de la reunión
+Aclarar las especificaciones técnicas y funcionales de las historias de usuario seleccionadas para el Sprint 1, definir responsables y estimar tiempos de desarrollo.
+
+### 2. Historias de usuario del Sprint
+
+El equipo revisó y discutió el alcance de las siguientes historias de usuario e issues asignados al sprint:
+
+- HU-01 · Agendar servicio técnico
+- HU-02 · Cancelar cita de servicio técnico
+- HU-03 · Recibir confirmación del servicio técnico
+- HU-04 · Registrar diagnóstico del servicio
+- HU-05 · Enviar radicado por correo
+- HU-06 · Recibir notificación de cancelación
+- HU-07 · Iniciar sesión
+
+### 3. Temas tratados
+
+Para cada historia de usuario se discutieron:
+
+- Criterios de aceptación y límites del alcance funcional
+- Flujos esperados y casos borde a considerar
+- Estimación de tiempos de desarrollo
+- Dependencias entre historias y orden de implementación
+- Distribución de tareas entre los integrantes del equipo
+
+### 4. Acuerdos y conclusiones
+
+- Se unificaron criterios sobre el comportamiento esperado de cada funcionalidad.
+- Se establecieron responsables por historia de usuario.
+- Se acordaron tiempos estimados de entrega para hacer seguimiento interno.
+
+### 5. Compromisos
+
+| Compromiso | Responsable |
+|-----------|-------------|
+| Iniciar desarrollo según distribución acordada | Equipo del proyecto |
+| Hacer seguimiento al avance en las fechas definidas | Equipo del proyecto |
+
+---
+
+# Reunión de equipo 3 – Acta de Reunión
+## Primera visualización de la aplicación con el Product Owner
+
+**Proyecto:** Digitalización Rallye Motor's  
+**Sprint:** 1  
+**Fecha:** 02/03/2026  
+**Modalidad:** Virtual  
+
+### Participantes
+Integrantes del equipo del proyecto · Product Owner (Alexandra Caro)
+
+### 1. Objetivo de la reunión
+Presentar al Product Owner una primera visualización de la aplicación base, para que pudiera ver cómo estaba quedando la plataforma en su estado inicial de desarrollo.
+
+### 2. Visualización presentada
+
+Se mostró al Product Owner el estado temprano de la aplicación, enfocándose en la estructura visual y los flujos principales. La sesión tuvo un carácter informativo, dado que la plataforma se encontraba aún en construcción.
+
+### 3. Resultado de la sesión
+
+El Product Owner manifestó conformidad con lo presentado y expresó que continuaba a la espera del avance del desarrollo. No se generaron observaciones ni cambios en esta instancia.
+
+### 4. Acuerdos y conclusiones
+
+- Se acordó una nueva reunión una vez la plataforma contara con mayor avance.
+
+### 5. Compromisos
+
+| Compromiso | Responsable |
+|-----------|-------------|
+| Continuar el desarrollo según lo planeado | Equipo del proyecto |
+| Agendar reunión de seguimiento con el Product Owner | Equipo del proyecto |
+
+---
+
+# Reunión de equipo 4 – Acta de Reunión
+## Seguimiento de avances con el Product Owner
+
+**Proyecto:** Digitalización Rallye Motor's
+**Sprint:** 1  
+**Fecha:** 09/03/2026  
+**Modalidad:** Virtual  
+
+### Participantes
+Integrantes del equipo del proyecto · Product Owner (Alexandra Caro)
+
+### 1. Objetivo de la reunión
+Presentar al Product Owner los avances del sprint y recoger su retroalimentación sobre las funcionalidades desarrolladas hasta la fecha.
+
+### 2. Avances presentados
+
+Se mostró al Product Owner el estado de la plataforma con las funcionalidades implementadas durante el sprint. La sesión permitió que el Product Owner revisara el progreso y brindara observaciones puntuales.
+
+### 3. Retroalimentación recibida
+
+El Product Owner compartió recomendaciones sobre aspectos específicos de la plataforma, entre ellos el contenido y presentación del mensaje enviado al usuario por correo electrónico.
+
+### 4. Acuerdos y conclusiones
+
+- Se recogieron las observaciones como insumo para ajustes dentro del sprint.
+- El desarrollo continúa en curso con base en el feedback recibido.
+
+### 5. Compromisos
+
+| Compromiso | Responsable |
+|-----------|-------------|
+| Incorporar las observaciones del Product Owner | Equipo del proyecto |
+| Continuar con el desarrollo restante del sprint | Equipo del proyecto |
+
+
 
