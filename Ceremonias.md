@@ -35,7 +35,7 @@ https://github.com/user-attachments/assets/fb7837f8-342f-4771-81c8-7bf96085d83c
 ##### [Acta](https://github.com/Maria-Olaya/Rallye-proyect/wiki/Actas#reuni%C3%B3n-con-cliente-3---acta-de-reuni%C3%B3n)
 
 
-#### 4
+#### Evidencia 4
 ##### Captura: ![Imagen](https://raw.githubusercontent.com/SoFia1023/experimentado-flujos/main/WhatsApp%20Image%202026-02-09%20at%204.26.55%20PM.jpeg)
 
 # Ceremonias – Sprint 1
