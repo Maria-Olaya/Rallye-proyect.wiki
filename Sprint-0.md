@@ -41,7 +41,7 @@ La solución busca **mejorar la experiencia del cliente**, **agilizar la atenci�
 | William Andrés Henao López |wahenaol@eafit.edu.co|  Desarrollador   |
 |María Mercedes Olaya López|mmolayal@eafit.edu.co|   Desarrolladora  |
 |David Alejandro Ramírez |daramirez9@eafit.edu.co|  Desarrollador   |
-|DAlexandra Caro| sistemas@rallyemotors.com.co|Product Owner|
+|Alexandra Caro| sistemas@rallyemotors.com.co|Product Owner|
 
 #### 1.3 Público objetivo y contexto
 - Descripción de los tipos de usuarios que interactuarán con el sistema.
