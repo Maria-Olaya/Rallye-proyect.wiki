@@ -57,4 +57,4 @@ https://github.com/user-attachments/assets/fb7837f8-342f-4771-81c8-7bf96085d83c
 ##### Captura:
 
 
-#####  [Acta](https://github.com/Maria-Olaya/Rallye-proyect/wiki/Actas#reuni%C3%B3n-con-cliente-1---acta-de-reuni%C3%B3n)
+#####  [Acta]()
