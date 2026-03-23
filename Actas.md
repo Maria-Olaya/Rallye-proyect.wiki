@@ -371,7 +371,7 @@ Se aclara que:
 # Reunión de equipo 1 – Acta de Reunión
 ## Definición de estándares de calidad y estrategia de pruebas
 
-**Proyecto:** Digitalización Rallye Motor's  
+**Proyecto:** Digitalización Rallye Motor's                                                                                                                  
 **Sprint:** 1  
 **Fecha:** 09/02/2026  
 **Modalidad:** Virtual  
@@ -407,7 +407,7 @@ Definir los lineamientos de calidad del software que guiarán el desarrollo del 
 # Reunión de equipo 2 – Acta de Reunión
 ## Aclaración de especificaciones y alcance del Sprint 1
 
-**Proyecto:** Digitalización Rallye Motor's  
+**Proyecto:** Digitalización Rallye Motor's                                                                                                                       
 **Sprint:** 1  
 **Fecha:** 16/02/2026  
 **Modalidad:** Virtual  
@@ -458,7 +458,7 @@ Para cada historia de usuario se discutieron:
 # Reunión de equipo 3 – Acta de Reunión
 ## Primera visualización de la aplicación con el Product Owner
 
-**Proyecto:** Digitalización Rallye Motor's  
+**Proyecto:** Digitalización Rallye Motor's                                                                                                                                                                                                                                    
 **Sprint:** 1  
 **Fecha:** 02/03/2026  
 **Modalidad:** Virtual  
@@ -493,7 +493,7 @@ El Product Owner manifestó conformidad con lo presentado y expresó que continu
 # Reunión de equipo 4 – Acta de Reunión
 ## Seguimiento de avances con el Product Owner
 
-**Proyecto:** Digitalización Rallye Motor's
+**Proyecto:** Digitalización Rallye Motor's                                                                                                                    
 **Sprint:** 1  
 **Fecha:** 09/03/2026  
 **Modalidad:** Virtual  
