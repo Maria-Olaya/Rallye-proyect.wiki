@@ -371,7 +371,7 @@ Se aclara que:
 # Reunión de equipo 1 – Acta de Reunión
 ## Definición de estándares de calidad y estrategia de pruebas
 
-**Proyecto:** Digitalización Rallye Motor's 
+**Proyecto:** Digitalización Rallye Motor's  
 **Sprint:** 1  
 **Fecha:** 09/02/2026  
 **Modalidad:** Virtual  
