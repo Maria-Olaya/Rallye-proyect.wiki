@@ -53,35 +53,21 @@ https://github.com/user-attachments/assets/fb7837f8-342f-4771-81c8-7bf96085d83c
 
 
 ### Evidencias
+
 #### Evidencia 1
 ##### Captura:
-
-
-#####  [Acta](https://github.com/Maria-Olaya/Rallye-proyect/wiki/Actas#reuni%C3%B3n-de-equipo-1--acta-de-reuni%C3%B3n)
-
-### Evidencias
-#### Evidencia 1
-##### Captura:
-
-
 #####  [Acta](https://github.com/Maria-Olaya/Rallye-proyect/wiki/Actas#reuni%C3%B3n-de-equipo-1--acta-de-reuni%C3%B3n)
 
 #### Evidencia 2
 ##### Captura:
-
-
 #####  [Acta](https://github.com/Maria-Olaya/Rallye-proyect/wiki/Actas#reuni%C3%B3n-de-equipo-2--acta-de-reuni%C3%B3n)
 
 
 #### Evidencia 3
 ##### Captura:
-
-
 #####  [Acta](https://github.com/Maria-Olaya/Rallye-proyect/wiki/Actas#reuni%C3%B3n-de-equipo-3--acta-de-reuni%C3%B3n)
 
 
 #### Evidencia 4
 ##### Captura:
-
-
 #####  [Acta](https://github.com/Maria-Olaya/Rallye-proyect/wiki/Actas#reuni%C3%B3n-de-equipo-4--acta-de-reuni%C3%B3n)
