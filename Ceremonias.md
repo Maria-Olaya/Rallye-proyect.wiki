@@ -1,5 +1,5 @@
 # Ceremonias – Sprint 0
-acuerdo con el cliente
+Acuerdo con el cliente
 https://eafit-my.sharepoint.com/:w:/g/personal/iacostap_eafit_edu_co/IQBr7Lw-SMDbSb0u33qdS8IcAU9s5UOaw4Zfc3cwQGhEayU?e=zaeyrT
 ---
 
@@ -12,27 +12,27 @@ https://eafit-my.sharepoint.com/:w:/g/personal/iacostap_eafit_edu_co/IQBr7Lw-SMD
 
 ---
 
-### evidencias
-#### 1
+### Evidencias
+#### Evidencia 1
 ##### video/capturas:
 https://github.com/user-attachments/assets/fb7837f8-342f-4771-81c8-7bf96085d83c
 ![WhatsApp Image 2026-02-03 at 12 36 46 PM](https://github.com/user-attachments/assets/3d7acf74-594a-4ebd-8c49-3447359f032a)
 
 
-#####  [acta](https://github.com/Maria-Olaya/Rallye-proyect/wiki/Actas#reuni%C3%B3n-con-cliente-1---acta-de-reuni%C3%B3n)
+#####  [Acta](https://github.com/Maria-Olaya/Rallye-proyect/wiki/Actas#reuni%C3%B3n-con-cliente-1---acta-de-reuni%C3%B3n)
 
-#### 2
-##### captura:
+#### Evidencia 2
+##### Captura:
 ![WhatsApp Image 2026-02-06 at 9 40 37 PM (1)](https://github.com/user-attachments/assets/b5b9d191-24ee-4ce3-b136-5e6afacea329)
 
-##### [acta](https://github.com/Maria-Olaya/Rallye-proyect/wiki/Actas#reuni%C3%B3n-con-cliente-2---acta-de-reuni%C3%B3n)
+##### [Acta](https://github.com/Maria-Olaya/Rallye-proyect/wiki/Actas#reuni%C3%B3n-con-cliente-2---acta-de-reuni%C3%B3n)
 
-#### 3
-##### captura:
+#### Evidencia 3
+##### Captura:
 
 ![WhatsApp Image 2026-02-06 at 9 45 53 PM (1)](https://github.com/user-attachments/assets/caa22374-214c-4bfb-b4d3-1feac2cfb2c0)
 
-##### [acta](https://github.com/Maria-Olaya/Rallye-proyect/wiki/Actas#reuni%C3%B3n-con-cliente-3---acta-de-reuni%C3%B3n)
+##### [Acta](https://github.com/Maria-Olaya/Rallye-proyect/wiki/Actas#reuni%C3%B3n-con-cliente-3---acta-de-reuni%C3%B3n)
 
 
 #### 4
@@ -53,8 +53,35 @@ https://github.com/user-attachments/assets/fb7837f8-342f-4771-81c8-7bf96085d83c
 
 
 ### Evidencias
-#### 1
+#### Evidencia 1
 ##### Captura:
 
 
-#####  [Acta]()
+#####  [Acta](https://github.com/Maria-Olaya/Rallye-proyect/wiki/Actas#reuni%C3%B3n-de-equipo-1--acta-de-reuni%C3%B3n)
+
+### Evidencias
+#### Evidencia 1
+##### Captura:
+
+
+#####  [Acta](https://github.com/Maria-Olaya/Rallye-proyect/wiki/Actas#reuni%C3%B3n-de-equipo-1--acta-de-reuni%C3%B3n)
+
+#### Evidencia 2
+##### Captura:
+
+
+#####  [Acta](https://github.com/Maria-Olaya/Rallye-proyect/wiki/Actas#reuni%C3%B3n-de-equipo-2--acta-de-reuni%C3%B3n)
+
+
+#### Evidencia 3
+##### Captura:
+
+
+#####  [Acta](https://github.com/Maria-Olaya/Rallye-proyect/wiki/Actas#reuni%C3%B3n-de-equipo-3--acta-de-reuni%C3%B3n)
+
+
+#### Evidencia 4
+##### Captura:
+
+
+#####  [Acta](https://github.com/Maria-Olaya/Rallye-proyect/wiki/Actas#reuni%C3%B3n-de-equipo-4--acta-de-reuni%C3%B3n)
