@@ -1304,7 +1304,7 @@ Las pruebas funcionales manuales de este sprint siguen el protocolo del equipo R
 | CP-HU02-03 | Caja negra — validación | Placa no registrada en el sistema | Placa = `"XYZ999"` inexistente | 404 Not Found · Cita no encontrada | CA-01 | ⬜ | |
 | CP-HU02-04 | Integración | Estado de cita se actualiza en BD tras cancelación | Cancelación válida | Cita refleja estado CANCELADA en base de datos | CA-01 | ⬜ | |
 ---
- 
+  [<img width="200" src="" />]()
 
 ### HU-03 · Recibir confirmación del servicio técnico `#18` `RF-03`
 
@@ -1356,23 +1356,57 @@ Las pruebas funcionales manuales de este sprint siguen el protocolo del equipo R
 **Conclusión:** HU-03 cumple 2 de 3 casos de prueba en la primera ejecución. El defecto DEF-003 fue identificado, documentado y resuelto dentro del mismo sprint agregando validaciones de formato en frontend y reforzando las del backend. Al cierre, todos los criterios de aceptación están cubiertos.
 
 ---
- 
-### HU-04 · Registrar diagnóstico del servicio `#19` `RF-04`
+### HU-04 · Registrar diagnóstico del servicio #19 RF-04
+Como administrador, quiero registrar el diagnóstico del servicio realizado, para generar un radicado.
 
-> **Como** administrador, **quiero** registrar el diagnóstico del servicio realizado, **para** generar un radicado.
+Criterios de aceptación:
 
-**Criterios de aceptación:**
-- **CA-01:** El diagnóstico solo puede registrarse si el servicio fue realizado · El administrador recupera los datos del cliente seleccionando la placa de la moto.
-- **CA-02:** Al guardar el diagnóstico se genera un radicado único asociado al servicio técnico.
-- **CA-03:** La información queda almacenada correctamente en la base de datos.
+CA-01: El diagnóstico solo puede registrarse si el servicio fue realizado · El administrador recupera los datos del cliente seleccionando la placa de la moto.
+CA-02: Al guardar el diagnóstico se genera un radicado único asociado al servicio técnico.
+CA-03: La información queda almacenada correctamente en la base de datos.
+
+Método de ejecución: Interfaz web · http://127.0.0.1:8000/panel/diagnostico/ · Navegador Chrome · Entorno de desarrollo local.
 
 | CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
-|---|---|---|---|---|---|---|---|
-| CP-HU04-01 | Caja negra — flujo feliz | Diagnóstico registrado y radicado generado | Placa válida con cita ASIGNADA · Texto diagnóstico completo | 200 OK · Radicado único generado · Datos almacenados | CA-01 · CA-02 · CA-03 | ⬜ | |
-| CP-HU04-02 | Caja negra — validación | Diagnóstico vacío no se guarda | Texto diagnóstico = `""` | 400 Bad Request · El diagnóstico es obligatorio | CA-01 | ⬜ | |
-| CP-HU04-03 | Control de acceso | Solo admin autenticado puede registrar | Request sin token JWT | 401 Unauthorized | CA-01 | ⬜ | |
-| CP-HU04-04 | Caja negra — restricción de negocio | Radicado único por servicio | Dos diagnósticos distintos registrados | Cada uno tiene radicado diferente | CA-02 | ⬜ | |
- 
+|----|----------------|-----------|------------------|-------------------|----|-----------|-|
+| CP-HU04-01 | Caja negra — flujo feliz | Diagnóstico registrado y radicado generado | Placa AXA39C con cita ATENDIDO · Texto "necesita mantenimiento rutinario" | 200 OK · Radicado único generado (RAD-20260324-065308-01) · Datos almacenados | CA-01 · CA-02 · CA-03 | ✅ PASS |  [<img width="200" src="https://github.com/user-attachments/assets/e9d2fca0-ed15-4de9-85c1-3587fe8746bf" />](https://github.com/user-attachments/assets/e9d2fca0-ed15-4de9-85c1-3587fe8746bf)|
+| CP-HU04-02 | Caja negra — validación | Diagnóstico vacío no se guarda | Texto diagnóstico = "" | 400 Bad Request · "La descripción debe tener al menos 10 caracteres." | CA-01 | ✅ PASS |[<img width="200" src="https://github.com/user-attachments/assets/424bb79c-add3-4720-bdf5-08714e91e003" />](https://github.com/user-attachments/assets/424bb79c-add3-4720-bdf5-08714e91e003)|
+| CP-HU04-03 | Control de acceso | Solo admin autenticado puede registrar | Request sin sesión activa | Redirección al login · Acceso denegado | CA-01 | ✅ PASS | [<img width="200" src="https://github.com/user-attachments/assets/ff227a50-847b-42bd-b43a-2075ba769005" />](https://github.com/user-attachments/assets/ff227a50-847b-42bd-b43a-2075ba769005)|
+| CP-HU04-04 | Caja negra — restricción de negocio | Radicado único por servicio | Dos diagnósticos distintos registrados (AXA39C y AXA35C) | Cada uno tiene radicado diferente · RAD-20260324-065308-01 y RAD-20260324-071555-01 | CA-02 | ✅ PASS |  [<img width="200" src="https://github.com/user-attachments/assets/eca4c808-6c82-4f04-871b-2c7e5d051a2f" />](https://github.com/user-attachments/assets/eca4c808-6c82-4f04-871b-2c7e5d051a2f) |
+
+
+
+---
+
+### Informe de ejecución — HU-04
+
+Fecha de ejecución: Marzo 2026
+Responsable QA: María Mercedes Olaya López
+Entorno: Interfaz web · Django 5.2 · SQLite (desarrollo) · Chrome · Python 3.13.1
+
+**Resumen:**
+
+| Métrica | Valor |
+|---------|-------|
+| Total CPs diseñados | 4 |
+| CPs ejecutados | 4 |
+| CPs aprobados (PASS) | 4 |
+| CPs fallidos (FAIL) | 0 |
+| Defectos encontrados | 0 |
+| Defectos solucionados | 0 |
+
+**Hallazgos:**
+
+- La búsqueda por placa funciona correctamente — el sistema recupera los datos del cliente y la cita únicamente cuando el estado es ATENDIDO, mostrando cliente, documento, teléfono, correo, moto, servicio, fecha y hora.
+- El sistema valida que la descripción del diagnóstico tenga al menos 10 caracteres antes de permitir el guardado — muestra el mensaje "La descripción debe tener al menos 10 caracteres." cuando el campo está vacío o es insuficiente.
+- Al guardar un diagnóstico válido, el sistema genera automáticamente un radicado único con formato RAD-YYYYMMDD-HHMMSS-XX y lo muestra en pantalla como confirmación.
+- El acceso a la ruta /panel/diagnostico/ sin sesión activa redirige correctamente al login, protegiendo el registro de diagnósticos.
+- Se probaron dos registros distintos (placas AXA39C y AXA35C) y cada uno generó su propio radicado único, confirmando que no hay colisión ni reutilización de radicados.
+- La información queda almacenada correctamente en base de datos y es recuperable por placa en consultas posteriores.
+
+**Defectos:** Ninguno.
+
+**Conclusión:** HU-04 cumple todos los casos de prueba diseñados para el sprint. El flujo de registro de diagnóstico funciona correctamente desde la búsqueda por placa hasta la generación del radicado único. Al cierre, todos los criterios de aceptación están cubiertos.
 ---
  
 ### HU-05 · Enviar radicado por correo `#20` `RF-05`
