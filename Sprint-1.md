@@ -1,3 +1,4 @@
+
 # SECCIÓN 1. DESCRIPCIÓN DEL NEGOCIO
 
 ## 1.1 Naturaleza del negocio
@@ -1289,22 +1290,52 @@ Las pruebas funcionales manuales de este sprint siguen el protocolo del equipo R
  
 ---
  
-### HU-02 · Cancelar cita de servicio técnico `#16` `RF-02`
+### HU-02 · Cancelar cita de servicio técnico #16 RF-02
+Como usuario, quiero cancelar una cita, para desistir del proceso antes de la atención presencial.
 
-> **Como** usuario, **quiero** cancelar una cita, **para** desistir del proceso antes de la atención presencial.
+Criterios de aceptación:
 
-**Criterios de aceptación:**
-- **CA-01:** El usuario cancela la cita usando la placa de la motocicleta y se muestran los datos de la cita (categoría, fecha, hora, sede).
-- **CA-02:** La cancelación solo es posible hasta un día antes de la cita.
+CA-01: El usuario cancela la cita usando la placa de la motocicleta y se muestran los datos de la cita (categoría, fecha, hora, sede).
+CA-02: La cancelación solo es posible hasta un día antes de la cita.
+
+Método de ejecución: Interfaz web · http://127.0.0.1:8000/agendamientos/ · Navegador Chrome · Entorno de desarrollo local.
 
 | CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
-|---|---|---|---|---|---|---|---|
-| CP-HU02-01 | Caja negra — flujo feliz | Cancelación exitosa con más de 1 día de anticipación | Placa válida · Fecha cita > hoy + 1 | 200 OK · Estado actualizado · Datos de cita visibles (categoría, fecha, hora, sede) | CA-01 | ⬜ | |
-| CP-HU02-02 | Caja negra — restricción de negocio | Intentar cancelar el mismo día de la cita | Placa válida · Fecha cita = hoy | 400 Bad Request · No se puede cancelar con menos de 1 día de anticipación | CA-02 | ⬜ | |
-| CP-HU02-03 | Caja negra — validación | Placa no registrada en el sistema | Placa = `"XYZ999"` inexistente | 404 Not Found · Cita no encontrada | CA-01 | ⬜ | |
-| CP-HU02-04 | Integración | Estado de cita se actualiza en BD tras cancelación | Cancelación válida | Cita refleja estado CANCELADA en base de datos | CA-01 | ⬜ | |
+|----|----------------|-----------|------------------|-------------------|----|-----------|-|
+| CP-HU02-01 | Caja negra — flujo feliz | Cancelación exitosa con más de 1 día de anticipación | Placa AXA35C · Fecha cita > hoy + 1 | 200 OK · Estado actualizado · Datos de cita visibles (categoría, fecha, hora, sede) | CA-01 | ✅ PASS | [![cp1](https://github.com/user-attachments/assets/601d16d7-d4ed-417c-a680-3ee995130582)](https://github.com/user-attachments/assets/601d16d7-d4ed-417c-a680-3ee995130582) |
+| CP-HU02-02 | Caja negra — restricción de negocio | Intentar cancelar el mismo día de la cita | Placa válida · Fecha cita = hoy | 400 Bad Request · No se puede cancelar con menos de 1 día de anticipación | CA-02 | ✅ PASS | [![cp2](https://github.com/user-attachments/assets/d283281f-46cc-4144-82dc-4b3d18456081)](https://github.com/user-attachments/assets/d283281f-46cc-4144-82dc-4b3d18456081) |
+| CP-HU02-03 | Caja negra — validación | Placa no registrada en el sistema | Placa = "XYZ999" inexistente | 404 Not Found · Cita no encontrada | CA-01 | ✅ PASS | [![cp3](https://github.com/user-attachments/assets/19bcefb4-ff1a-4680-874d-db903e05248e)](https://github.com/user-attachments/assets/19bcefb4-ff1a-4680-874d-db903e05248e) |
+| CP-HU02-04 | Integración | Estado de cita se actualiza en BD tras cancelación | Cancelación válida | Cita refleja estado CANCELADA en base de datos | CA-01 | ✅ PASS | [![cp4](https://github.com/user-attachments/assets/4c227ebb-b793-4781-97b3-c4f4b1b9e55f)](https://github.com/user-attachments/assets/4c227ebb-b793-4781-97b3-c4f4b1b9e55f) |
+
 ---
-  [<img width="200" src="" />]()
+
+### Informe de ejecución — HU-02
+
+Fecha de ejecución: Marzo 2026
+Responsable QA: Sofía Acosta Pareja
+Entorno: Interfaz web · Django 5.2 · SQLite (desarrollo) · Chrome · Python 3.13.1
+
+**Resumen:**
+
+| Métrica | Valor |
+|---------|-------|
+| Total CPs diseñados | 4 |
+| CPs ejecutados | 4 |
+| CPs aprobados (PASS) | 4 |
+| CPs fallidos (FAIL) | 0 |
+| Defectos encontrados | 0 |
+| Defectos solucionados | 0 |
+
+**Hallazgos:**
+
+- La cancelación por placa funciona correctamente — el sistema recupera y muestra los datos de la cita (categoría, fecha, hora y sede) antes de confirmar la cancelación.
+- La restricción de negocio de 1 día de anticipación se aplica correctamente — el sistema rechaza la cancelación cuando la fecha de la cita es igual al día actual, retornando el mensaje correspondiente.
+- La validación de placa inexistente funciona correctamente — al ingresar una placa no registrada como "XYZ999", el sistema retorna 404 Not Found sin exponer información interna.
+- El estado de la cita se actualiza correctamente en base de datos a CANCELADA tras una cancelación válida, garantizando trazabilidad del proceso.
+
+**Defectos:** Ninguno.
+
+**Conclusión:** HU-02 cumple todos los casos de prueba diseñados para el sprint. El flujo de cancelación por placa funciona correctamente, incluyendo validaciones de negocio, manejo de errores y persistencia en base de datos. Al cierre, todos los criterios de aceptación están cubiertos.
 
 ### HU-03 · Recibir confirmación del servicio técnico `#18` `RF-03`
 
