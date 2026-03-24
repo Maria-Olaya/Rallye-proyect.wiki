@@ -1337,6 +1337,8 @@ Entorno: Interfaz web · Django 5.2 · SQLite (desarrollo) · Chrome · Python 3
 
 **Conclusión:** HU-02 cumple todos los casos de prueba diseñados para el sprint. El flujo de cancelación por placa funciona correctamente, incluyendo validaciones de negocio, manejo de errores y persistencia en base de datos. Al cierre, todos los criterios de aceptación están cubiertos.
 
+---
+
 ### HU-03 · Recibir confirmación del servicio técnico `#18` `RF-03`
 
 > **Como** usuario, **quiero** recibir un correo de confirmación, **para** tener constancia de mi cita agendada.
@@ -1436,8 +1438,8 @@ Entorno: Interfaz web · Django 5.2 · SQLite (desarrollo) · Chrome · Python 3
 - La información queda almacenada correctamente en base de datos y es recuperable por placa en consultas posteriores.
 
 **Defectos:** Ninguno.
-
 **Conclusión:** HU-04 cumple todos los casos de prueba diseñados para el sprint. El flujo de registro de diagnóstico funciona correctamente desde la búsqueda por placa hasta la generación del radicado único. Al cierre, todos los criterios de aceptación están cubiertos.
+
 ---
  
 ### HU-05 · Enviar radicado por correo `#20` `RF-05`
