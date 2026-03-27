@@ -7,7 +7,7 @@
 
 ## Contexto del problema
 
-**Rallye Motor's**, empresa del **Grupo Liscano** dedicada a la venta de motocicletas **Yamaha** y a la prestación de servicio técnico, opera actualmente con procesos de atención al cliente mayoritariamente **manuales y fragmentados**, apoyados en canales informales como **WhatsApp** y la **atención presencial directa**.
+**Rallye Motor's**, empresa del **Grupo Lizcano** dedicada a la venta de motocicletas **Yamaha** y a la prestación de servicio técnico, opera actualmente con procesos de atención al cliente mayoritariamente **manuales y fragmentados**, apoyados en canales informales como **WhatsApp** y la **atención presencial directa**.
 
 Esta situación genera:
 
