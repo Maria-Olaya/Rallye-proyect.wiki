@@ -348,7 +348,7 @@ $28.000 + $173.750 + $95.000 + $139.900 = **$436.650 COP/mes**
 
 ##### Justificación detallada de costos fijos
 
-###### 1.1.7.1 Hosting corporativo — Render, plan Starter
+##### 1.1.7.1 Hosting corporativo — Render, plan Starter
 
 En la etapa operacional, el hosting no cubre las plataformas entregadas a los clientes. Una vez que una solución entra en producción, cada cliente asume el costo de su propio hosting en su entorno, ya que la plataforma desarrollada pasa a ser un activo operativo del negocio del cliente. Lo que Software Solutions necesita alojar de forma permanente en esta etapa es su **propio sitio web corporativo**, que es el canal digital desde el cual la empresa presenta su propuesta de valor, recibe contactos comerciales y construye credibilidad ante potenciales clientes.
 
