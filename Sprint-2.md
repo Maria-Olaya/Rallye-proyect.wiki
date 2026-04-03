@@ -317,9 +317,7 @@ El hecho de que las licencias de herramientas de desarrollo representen un costo
 ---
 #### 1.1.7 Presupuesto de la Operación
 
-Una vez concluida la etapa pre-operacional y con el MVP desarrollado y validado, el presupuesto operacional recoge los costos necesarios para que Software Solutions funcione mes a mes como empresa activa, atendiendo clientes y sosteniendo su operación de manera continua. A diferencia del presupuesto pre-operacional, que corresponde a una inversión única concentrada en un periodo de tres meses orientada a construir el producto inicial, este presupuesto refleja la estructura de costos recurrentes que la empresa debe sostener indefinidamente mientras opera.
-
-Software Solutions mantiene su modelo híbrido con predominio remoto, sin oficina fija, apoyándose en espacios de coworking para reuniones presenciales periódicas. Esa configuración define directamente qué rubros son necesarios y cuáles no aplican en esta etapa.
+Una vez concluida la etapa pre-operacional y con el MVP desarrollado y validado, el presupuesto operacional recoge los costos necesarios para que Software Solutions funcione mes a mes como empresa activa, atendiendo clientes y sosteniendo su operación de manera continua. 
 
 Los costos se dividen en dos categorías: **costos fijos**, que se mantienen con independencia del número de clientes activos, y **costos variables**, que escalan directamente con cada cliente que la empresa incorpora.
 
@@ -350,7 +348,7 @@ $28.000 + $173.750 + $95.000 + $139.900 = **$436.650 COP/mes**
 
 ##### 1.1.7.1 Hosting corporativo — Render, plan Starter
 
-En la etapa operacional, el hosting no cubre las plataformas entregadas a los clientes. Una vez que una solución entra en producción, cada cliente asume el costo de su propio hosting en su entorno, ya que la plataforma desarrollada pasa a ser un activo operativo del negocio del cliente. Lo que Software Solutions necesita alojar de forma permanente en esta etapa es su **propio sitio web corporativo**, que es el canal digital desde el cual la empresa presenta su propuesta de valor, recibe contactos comerciales y construye credibilidad ante potenciales clientes.
+Lo que Software Solutions necesita alojar de forma permanente en esta etapa es su **propio sitio web corporativo**, que es el canal digital desde el cual la empresa presenta su propuesta de valor, recibe contactos comerciales y construye credibilidad ante potenciales clientes.
 
 Sin un sitio corporativo activo y disponible en internet, la empresa no tiene presencia digital propia ni un punto de referencia al que puedan dirigirse las personas que ven sus campañas de publicidad, reciben una recomendación o buscan información sobre el negocio. En una empresa de servicios tecnológicos, carecer de presencia web propia genera una contradicción evidente con su propuesta de valor.
 
@@ -368,9 +366,7 @@ Este costo es fijo porque el sitio corporativo debe permanecer activo con indepe
 
 ###### 1.1.7.2 Dominio web — Namecheap, extensión .com
 
-El dominio registrado durante la etapa pre-operacional debe renovarse cada año para mantener la presencia digital de la empresa. Al igual que en el caso del hosting, este dominio corresponde al sitio corporativo de Software Solutions, no a las plataformas de los clientes, que gestionan sus propios dominios de forma independiente una vez que la solución entra en producción.
-
-El registro y renovación de dominios no se comercializa por mes en ningún registrador del mercado; plataformas como Namecheap, GoDaddy, Hostinger y DonWeb operan exclusivamente bajo un modelo de pago anual. Por esa razón este rubro se presenta con su valor y periodicidad reales: un pago único de $45.120 COP que se realiza una vez al año para mantener el dominio activo.
+Al igual que en el caso del hosting, este dominio corresponde al sitio corporativo de Software Solutions. El registro y renovación de dominios no se comercializa por mes en ningún registrador del mercado; plataformas como Namecheap, GoDaddy, Hostinger y DonWeb operan exclusivamente bajo un modelo de pago anual. Por esa razón este rubro se presenta con su valor y periodicidad reales: un pago único de $45.120 COP que se realiza una vez al año para mantener el dominio activo.
 
 Fuente: [namecheap.com/domains/registration/gtld/com/](https://www.namecheap.com/domains/registration/gtld/com/)
 
@@ -384,11 +380,11 @@ Software Solutions opera bajo un modelo predominantemente remoto, lo que convier
 
 Dado que cada integrante contrata y paga su propio servicio de internet desde su hogar, la empresa no puede verificar ni controlar qué plan tiene cada persona. Por esa razón el enfoque correcto es definir un auxilio de conectividad fijo por persona, calculado a partir del costo mínimo de un plan que garantice las condiciones técnicas necesarias para el teletrabajo en desarrollo de software.
 
-Se toma como base el plan de menor precio disponible en Medellín que garantiza condiciones mínimas para teletrabajo: **500 megas de fibra óptica simétrica de LIWA**, publicado a $69.500/mes para estratos 1, 2 y 3. La velocidad simétrica es un requisito técnico justificado para el perfil de trabajo del equipo: las videollamadas, el uso de herramientas como GitHub y Figma, y el despliegue de aplicaciones demandan tanto velocidad de descarga como de carga de forma simultánea. Un plan asimétrico estándar no garantiza esas condiciones de manera confiable, especialmente durante sesiones de trabajo colaborativo en tiempo real.
+Se toma como base el plan de menor precio disponible en Medellín que garantiza condiciones mínimas para teletrabajo: **500 megas de fibra óptica simétrica de LIWA**, publicado a $69.500/mes para estratos 1, 2 y 3. La velocidad simétrica es un requisito técnico justificado para el perfil de trabajo del equipo: las videollamadas, el uso de herramientas como GitHub y Figma, y el despliegue de aplicaciones demandan tanto velocidad de descarga como de carga de forma simultánea. 
 
 Fuente: [liwa.co/internet-fibra-hogar/](https://liwa.co/internet-fibra-hogar/)
 
-La empresa reconoce el **50% del valor del plan por persona**, asumiendo que el uso del servicio se divide en partes aproximadamente iguales entre actividad laboral y uso personal del hogar. Esta proporción es más honesta y defendible que un porcentaje calculado sobre las horas del día, porque en la práctica la conexión está activa de forma continua y el uso laboral y personal se alternan a lo largo de la jornada sin una separación nítida.
+La empresa reconoce el **50% del valor del plan por persona**, asumiendo que el uso del servicio se divide en partes aproximadamente iguales entre actividad laboral y uso personal del hogar.
 
 **Operación por persona:** $69.500 ÷ 2 = **$34.750 COP/mes**
 
@@ -494,7 +490,7 @@ Este costo escala con el número de clientes porque cada cliente activo consume 
 **Operación de verificación costos fijos mensuales:**
 $28.000 + $173.750 + $95.000 + $139.900 = **$436.650 COP/mes**
 
-Los costos fijos mensuales de **$436.650** representan la base mínima que Software Solutions debe sostener cada mes para mantenerse operativa y disponible comercialmente, con independencia de cuántos clientes tenga. A estos se suma el pago anual del dominio de **$45.120**, que ocurre una sola vez al año. Esta cifra mensual es el piso financiero de la empresa: mientras no se supere con ingresos, la operación genera déficit.
+Los costos fijos mensuales de **$436.650** representan la base mínima que Software Solutions debe sostener cada mes para mantenerse operativa y disponible comercialmente, con independencia de cuántos clientes tenga. A estos se suma el pago anual del dominio de **$45.120**, que ocurre una sola vez al año. 
 
 Los costos variables de **$95.141 por cliente activo** reflejan el costo real de atender a cada cliente adicional una vez que la estructura fija está cubierta. Esta distinción entre fijo y variable es estratégicamente importante porque permite calcular con precisión el punto de equilibrio de la empresa: el número mínimo de clientes activos que se necesita para que los ingresos cubran los costos totales y la operación comience a generar margen positivo, análisis que se desarrolla en la sección siguiente.
 
