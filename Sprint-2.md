@@ -1,40 +1,322 @@
-
 ## 1. Caso de Negocio
 
 ### 1.1 Finanzas
 
 #### Presupuesto Pre-Operación
 
-| Rubro | Unidad | Costo Unitario | Cantidad | Subtotal |
-|------|--------|---------------|----------|----------|
-| Personal | | | | |
-| Equipos | | | | |
-| Licencias | | | | |
-| Activos Digitales | | | | |
-| Transporte | | | | |
-| Propiedad Intelectual | | | | |
-| Publicidad | | | | |
-| TOTAL | | | | |
+---
+
+##### Contexto operativo del proyecto
+
+Software Solutions opera bajo un modelo de trabajo **híbrido**, con predominio remoto. Los integrantes del equipo desarrollan sus actividades cotidianas desde sus ubicaciones habituales, haciendo uso de herramientas digitales de comunicación, gestión de código y diseño colaborativo que no requieren presencia física continua. 
+
+Para las reuniones que requieren mayor profundidad, validación funcional con el cliente o toma de decisiones colectivas, el equipo contempla sesiones presenciales periódicas apoyadas en el uso de un **espacio de coworking en la ciudad de Medellín**. Este tipo de espacio ofrece infraestructura profesional de forma flexible y sin el costo fijo de un arrendamiento mensual permanente. Las sesiones virtuales, por su parte, cubren el seguimiento continuo del avance, la sincronización del equipo entre sprints y las reuniones de retroalimentación de menor complejidad, que no requieren coincidir físicamente.
+
+Esta configuración define directamente la estructura de costos del presupuesto: los rubros no contemplan arrendamiento de oficina fija ni desplazamientos diarios, sino los recursos mínimos necesarios para sostener una operación remota profesional durante la etapa pre-operacional, complementada con los desplazamientos puntuales que sí se justifican por su impacto en la calidad del trabajo colaborativo y la relación con el cliente.
 
 ---
 
-#### Presupuesto de Operación
+##### Presupuesto Pre-Operación
 
-##### Costos Fijos
+El presupuesto pre-operacional de Software Solutions se proyecta sobre un horizonte de **tres meses**, porque en ese periodo se concentran las actividades mínimas necesarias para poner en marcha una capacidad real de desarrollo: análisis de necesidades, levantamiento de requerimientos, definición funcional, desarrollo iterativo, pruebas e implementación inicial del MVP. En otras palabras, no se trata solo de "programar", sino de cubrir el ciclo básico que necesita una empresa emergente para transformar una necesidad del cliente en una primera solución funcional. 
 
-| Rubro | Valor mensual |
-|------|--------------|
-| | |
-| | |
-
-##### Costos Variables
-
-| Rubro | Valor por unidad |
-|------|-----------------|
-| | |
-| | |
+**Nota sobre la expresión "No aplica" en la columna de costo unitario:** esta expresión se utiliza cuando un rubro agrupa varios ítems con costos unitarios distintos entre sí, por lo que no existe un único valor que los represente a todos. En esos casos, el costo unitario de cada ítem se detalla en la tabla de desglose correspondiente al rubro.
 
 ---
+
+##### Cuadro resumen
+
+| **RUBROS** | **UNIDAD** | **COSTO UNITARIO** | **CANTIDAD** | **SUBTOTAL** |
+|---|---|---|---|---|
+| **PERSONAL** | Mes | No aplica* | 5 cargos × 3 meses | $41.818.779 |
+| **EQUIPOS** | Unidad | No aplica* | 15 ítems | $14.969.000 |
+| **LICENCIAS / ACTIVOS DIG.** | Serv./Registro | Ver detalle | 5 ítems | $129.120 |
+| **TRANSPORTE** | Viaje | $7.640 | 15 trayectos | $114.600 |
+| **PROPIEDAD INTELECTUAL** | Trámite | No aplica* | 2 trámites | $1.348.500 |
+| **PUBLICIDAD** | Campaña | $100.000 | 3 campañas | $300.000 |
+| **TOTAL** | | | | **$58.679.999** |
+
+**Operación matemática del total general:**
+
+$41.818.779 + $14.969.000 + $129.120 + $114.600 + $1.348.500 + $300.000 = **$58.679.999**
+
+---
+
+#### 1.1.1 Personal
+
+El rubro de personal es el más alto del presupuesto porque, en una empresa de software, el principal factor de producción no es la maquinaria sino el talento humano. Software Solutions no vende un producto físico; vende capacidad de análisis, diseño, construcción y validación de soluciones digitales. Por esa razón, el costo más importante es el del equipo de trabajo.
+
+Para representar de manera realista la estructura mínima de una empresa emergente de desarrollo de software, se proyectan cinco cargos principales: líder de proyecto, desarrollador backend, desarrollador frontend, ingeniero de software con apoyo fullstack y QA analyst. 
+Los valores salariales fueron consultados en la plataforma **Computrabajo** (co.computrabajo.com), que publica salarios medios por cargo en Colombia con base en ofertas laborales activas y datos reportados por trabajadores del sector. 
+
+| **Ítem** | **Fuente** | **Costo unit./mes** | **Meses** | **Subtotal** |
+|---|---|---|---|---|
+| Líder de proyecto | Computrabajo — [co.computrabajo.com/salarios/lider-de-proyecto](https://co.computrabajo.com/salarios/lider-de-proyecto) | $2.967.028 | 3 | $8.901.084 |
+| Desarrollador backend | Computrabajo — [co.computrabajo.com/salarios/desarrollador-backend](https://co.computrabajo.com/salarios/desarrollador-backend) | $2.700.000 | 3 | $8.100.000 |
+| Desarrollador frontend | Computrabajo — [co.computrabajo.com/salarios/desarrolladora-web](https://co.computrabajo.com/salarios/desarrolladora-web) | $2.517.615 | 3 | $7.552.845 |
+| Ingeniero de software / fullstack | Computrabajo — [co.computrabajo.com/salarios/desarrollador-software](https://co.computrabajo.com/salarios/desarrollador-software) | $3.172.366 | 3 | $9.517.098 |
+| QA analyst | Computrabajo — [co.computrabajo.com/salarios/qa-analyst](https://co.computrabajo.com/salarios/qa-analyst) | $2.582.584 | 3 | $7.747.752 |
+| **Total personal** | | | | **$41.818.779** |
+
+##### Cálculo y sustento detallado por cargo
+
+**Líder de proyecto:**
+Computrabajo reporta un salario medio de $2.967.028 por mes para este cargo en Colombia. El líder de proyecto asume la coordinación general del equipo, la gestión de sprints bajo metodología Scrum, la comunicación con el Product Owner y la toma de decisiones estratégicas sobre el alcance funcional del producto. Es el cargo con mayor responsabilidad transversal dentro de la estructura del equipo, ya que debe articular los frentes técnico, funcional y de relación con el cliente de manera simultánea.
+Fuente: [co.computrabajo.com/salarios/lider-de-proyecto](https://co.computrabajo.com/salarios/lider-de-proyecto)
+Operación: $2.967.028 × 3 meses = **$8.901.084**
+
+**Desarrollador backend:**
+El salario medio visible en ofertas laborales de Computrabajo para perfil backend junior-intermedio en Colombia se sitúa en torno a $2.700.000 por mes. El desarrollador backend es responsable de la construcción de la lógica del servidor, los modelos de datos, las APIs que alimentan la plataforma y la conexión con la base de datos.
+Fuente: [co.computrabajo.com/salarios/desarrollador-backend](https://co.computrabajo.com/salarios/desarrollador-backend)
+Operación: $2.700.000 × 3 meses = **$8.100.000**
+
+**Desarrollador frontend:**
+Computrabajo reporta un salario medio de $2.517.615 por mes para desarrollador web. El desarrollador frontend construye las interfaces que interactúan directamente con el usuario final. La calidad de este trabajo determina en gran medida la experiencia del usuario con la plataforma, por lo que no es un perfil prescindible ni reemplazable fácilmente por el resto del equipo.
+Fuente: [co.computrabajo.com/salarios/desarrolladora-web](https://co.computrabajo.com/salarios/desarrolladora-web)
+Operación: $2.517.615 × 3 meses = **$7.552.845**
+
+**Ingeniero de software / fullstack:**
+Computrabajo reporta un salario medio de $3.172.366 por mes para desarrollador de software. Este es el cargo con el salario más alto del equipo, justificado por la amplitud de su responsabilidad: apoya tanto en backend como en frontend, se encarga de la integración entre módulos, vela por la arquitectura general del sistema y actúa como soporte técnico para resolver bloqueos que surjan durante el desarrollo iterativo. En un equipo pequeño, contar con un perfil fullstack es especialmente valioso porque reduce la dependencia de un único especialista por capa tecnológica y hace posible absorber fluctuaciones en la carga de trabajo entre sprints.
+Fuente: [co.computrabajo.com/salarios/desarrollador-software](https://co.computrabajo.com/salarios/desarrollador-software)
+Operación: $3.172.366 × 3 meses = **$9.517.098**
+
+**QA analyst:**
+Computrabajo reporta un salario medio de $2.582.584 por mes para este rol. El analista de calidad es responsable de diseñar y ejecutar pruebas funcionales sobre cada sprint entregado, documentar los errores encontrados y verificar que las funcionalidades desarrolladas responden a los requerimientos definidos durante el levantamiento inicial. Su presencia es indispensable para garantizar que el MVP entregado sea funcional y coherente con lo acordado con el cliente: sin un perfil dedicado a la calidad, los errores se acumulan entre iteraciones y el costo de corregirlos crece exponencialmente a medida que avanza el proyecto.
+Fuente: [co.computrabajo.com/salarios/qa-analyst](https://co.computrabajo.com/salarios/qa-analyst)
+Operación: $2.582.584 × 3 meses = **$7.747.752**
+
+**Verificación de la suma total del rubro:**
+$8.901.084 + $8.100.000 + $7.552.845 + $9.517.098 + $7.747.752 = **$41.818.779**
+
+---
+
+#### 1.1.2 Equipos
+
+El rubro de equipos contempla la dotación de cinco puestos de trabajo completos. No basta con registrar "computadores" como ítem genérico; es necesario justificar qué equipo se selecciona, por qué ese equipo específico y por qué sus características técnicas son suficientes y adecuadas para una empresa de desarrollo de software. 
+
+Se selecciona como equipo principal el **Lenovo IdeaPad Slim 3 con procesador AMD Ryzen 5, 16 GB de RAM y 512 GB de almacenamiento SSD**, publicado en el portal de Éxito a un precio de $2.899.000. Esta configuración es adecuada para desarrollo web profesional sin incurrir en costos de gama alta que no se justifican en esta etapa. La selección de 16 GB de RAM no es caprichosa: el equipo de desarrollo debe ejecutar simultáneamente un editor de código como Visual Studio Code, un navegador web con múltiples pestañas abiertas para documentación técnica y pruebas en el entorno de desarrollo, terminales de sistema, cliente Git para control de versiones, servidor de desarrollo local que simule el entorno de producción y herramientas de diseño colaborativo como Figma. Con 8 GB de RAM esa carga genera cuellos de botella visibles que se traducen en lentitud, cierres inesperados de aplicaciones y pérdida de tiempo en cada sesión de trabajo. La elección de 16 GB garantiza que el equipo pueda operar con fluidez en todas esas condiciones concurrentes.
+
+El procesador AMD Ryzen 5 ofrece rendimiento sólido para tareas de compilación, ejecución de servidores locales y procesamiento paralelo de procesos, con una relación costo-rendimiento superior a opciones equivalentes de otras marcas en el mismo rango de precio. El almacenamiento SSD de 512 GB asegura tiempos de carga y respuesta rápidos tanto del sistema operativo como de los entornos de desarrollo, reduciendo los tiempos muertos entre tareas.
+
+El mouse y la diadema con micrófono no son accesorios opcionales en este contexto. Dado que el modelo de operación es predominantemente remoto, la **diadema con micrófono** es un elemento de trabajo esencial para reuniones virtuales con el equipo y con el Product Owner, sesiones de levantamiento de requerimientos por videollamada, revisiones de sprint en formato digital y cualquier comunicación síncrona que reemplace el encuentro presencial. Operar sin diadema en un equipo técnico remoto implica depender del micrófono ambiente del portátil, lo que degrada significativamente la calidad del audio en reuniones y genera fricciones que afectan la comunicación. El **mouse** mejora la precisión y la ergonomía en jornadas prolongadas de desarrollo, especialmente en tareas de diseño de interfaces, revisión de código y navegación entre múltiples ventanas, reduciendo la fatiga acumulada y los errores derivados de la imprecisión del touchpad en sesiones extendidas.
+
+| **Ítem** | **Fuente** | **Costo unitario** | **Cant.** | **Subtotal** |
+|---|---|---|---|---|
+| Lenovo IdeaPad Slim 3, Ryzen 5, 16 GB RAM, 512 GB SSD | Éxito — [exito.com](https://www.exito.com/portatil-lenovo-ip-slim-3-15abr8-amd-r7-7730u-ram-16gb-ddr4-512gb-ssd-grey-104179127-mp/p) | $2.899.000 | 5 | $14.495.000 |
+| Mouse Logitech M90 | Logitech Store Colombia — [logitechstore.com.co](https://www.logitechstore.com.co/products/mco-2425760826-mouse-usb-con-cable-logitech-m90-comodo-diseno-ambidiestro-jm?_pos=1&_psq=Mouse+Logitech+M90&_ss=e&_v=1.0) | $24.900 | 5 | $124.500 |
+| Diadema con micrófono Logitech H111 | Logitech Store Colombia — [logitechstore.com.co](https://www.logitechstore.com.co/products/mco-1436125447-auriculares-multidispositivo-logitech-h111-con-microfono-jm?srsltid=AfmBOor-80sfTQKWX4Yz_Wx1u3BPw3W6MC1XFBGY9Kt_lPR_PzYsS9ki) | $69.900 | 5 | $349.500 |
+| **Total equipos** | | | | **$14.969.000** |
+
+##### Cálculo detallado por ítem
+
+**Portátiles Lenovo IdeaPad Slim 3:**
+$2.899.000 × 5 unidades = **$14.495.000**
+Fuente: portal de Éxito Colombia — exito.com. Precio publicado en la sección de computadores portátiles para el modelo referenciado.
+
+**Mouse Logitech M90:**
+$24.900 × 5 unidades = **$124.500**
+Fuente: logitechstore.com.co — precio publicado en la tienda oficial de Logitech Colombia para el modelo M90, mouse con cable de uso general apto para jornadas de trabajo continuo.
+
+**Diadema con micrófono Logitech H111:**
+$69.900 × 5 unidades = **$349.500**
+Fuente: logitechstore.com.co — precio publicado en la tienda oficial de Logitech Colombia para el modelo H111, diadema estéreo con micrófono plegable diseñada para trabajo y comunicación en entornos de oficina y remoto.
+
+**Verificación de la suma total del rubro:**
+$14.495.000 + $124.500 + $349.500 = **$14.969.000**
+
+---
+
+#### 1.1.3 Licencias y Activos Digitales
+
+Este rubro agrupa dos categorías con naturalezas distintas pero complementarias: las herramientas de software necesarias para el proceso de desarrollo (licencias) y los recursos de infraestructura digital que permiten que la solución desarrollada opere y sea accesible en internet (activos digitales). Ambas se presentan en el mismo rubro porque comparten el carácter de recursos intangibles indispensables para la operación tecnológica de la empresa.
+
+##### Licencias de software
+
+En la etapa inicial, varias herramientas estratégicas para el desarrollo de software pueden utilizarse en su versión gratuita sin comprometer la calidad ni la capacidad operativa básica del equipo. Esto no significa que estas herramientas sean de segunda categoría; significa que sus planes gratuitos están diseñados precisamente para equipos pequeños y proyectos en etapa inicial, y cubren con amplitud las necesidades de una empresa emergente como Software Solutions. Cada cero en la columna de costo está sustentado en la política de precios oficial de cada plataforma, no asumido sin verificación.
+
+| **Herramienta** | **Justificación y fuente** | **Costo unit.** | **Cant.** | **Subtotal** |
+|---|---|---|---|---|
+| GitHub Free | Plan Free publicado en $0 USD/mes — [github.com/pricing](https://github.com/pricing) | $0 | 1 | $0 |
+| Figma Starter / Free | Plan gratuito disponible sin restricciones para equipos pequeños — [figma.com/pricing](https://www.figma.com/pricing) | $0 | 1 | $0 |
+| Visual Studio Code | Editor de código abierto y gratuito de Microsoft — [code.visualstudio.com](https://code.visualstudio.com) | $0 | 1 | $0 |
+| **Total licencias** | | | | **$0** |
+
+**Sustento detallado por herramienta:**
+
+**GitHub Free:**
+La plataforma GitHub ofrece un plan gratuito que incluye repositorios públicos y privados ilimitados, colaboración entre integrantes del equipo, historial completo de versiones del código, integración con herramientas de despliegue y funcionalidades básicas de GitHub Actions para automatización de flujos de trabajo. Para una empresa en etapa pre-operacional con un equipo de cinco personas trabajando en un proyecto inicial, este plan cubre completamente las necesidades de control de versiones, revisión de código entre pares y colaboración distribuida. El plan de pago (GitHub Team, a $4 USD por usuario al mes) agrega funcionalidades avanzadas de administración que no son necesarias en esta fase, por lo que el plan gratuito es la elección correcta.
+Fuente verificada: [github.com/pricing](https://github.com/pricing)
+
+**Figma Starter (Free):**
+Figma ofrece un plan gratuito denominado Starter que permite a equipos pequeños crear, compartir, editar y colaborar en tiempo real sobre prototipos, flujos de usuario, wireframes y componentes visuales. En la etapa pre-operacional, donde el diseño de interfaces y la definición funcional de los módulos de la plataforma representan una actividad central, este plan cubre todas las necesidades del equipo sin requerir inversión en licencia. El plan de pago (Figma Professional) añade funcionalidades de organización avanzada de proyectos que no resultan necesarias para el alcance actual.
+Fuente verificada: [figma.com/pricing](https://www.figma.com/pricing)
+
+**Visual Studio Code:**
+VS Code es un editor de código fuente de código abierto desarrollado y distribuido gratuitamente por Microsoft bajo licencia MIT. No genera ningún costo de licencia bajo ninguna condición de uso, incluyendo uso comercial y empresarial. Es el editor más utilizado en la industria del desarrollo de software a nivel global, cuenta con un ecosistema extenso de extensiones gratuitas para múltiples lenguajes y frameworks, y es ampliamente compatible con los flujos de trabajo de equipos que usan Git, Node.js, Python, bases de datos y herramientas de despliegue en la nube.
+Fuente verificada: [code.visualstudio.com](https://code.visualstudio.com)
+
+##### Activos digitales
+
+Aquí se incluyen los recursos que sí tienen costo directo y que son indispensables para que la plataforma desarrollada pueda existir, probarse y ser validada en un entorno real de internet. Sin dominio y sin hosting, la solución permanece únicamente en el entorno local de desarrollo y no puede ser evaluada por el cliente ni accedida por usuarios reales, lo que impediría cualquier proceso de validación funcional del MVP.
+
+| **Ítem** | **Fuente y cálculo** | **Costo unit.** | **Meses/Cant.** | **Subtotal** |
+|---|---|---|---|---|
+| Dominio .com (1 año) | Namecheap: $11,28 USD/año × $4.000 COP/USD — [namecheap.com](https://www.namecheap.com) | $45.120 | 1 | $45.120 |
+| Hosting Render Starter (3 meses) | Render.com: $7 USD/mes × $4.000 COP/USD — [render.com/pricing](https://render.com/pricing) | $28.000/mes | 3 | $84.000 |
+| **Total activos digitales** | | | | **$129.120** |
+
+**Sustento detallado por ítem:**
+
+**Dominio .com — 1 año:**
+El dominio es la dirección web bajo la cual operará la plataforma de Software Solutions en internet. Un dominio .com registrado en Namecheap tiene un costo anual de $11,28 USD según los precios publicados en su portal oficial. Namecheap es uno de los registradores de dominios más reconocidos a nivel global, con precios competitivos y una interfaz de administración clara. La tasa de conversión utilizada para este presupuesto es de $4.000 COP por dólar estadounidense, valor adoptado como referencia interna para estandarizar todas las conversiones del presupuesto y declarado explícitamente para que sea verificable y auditable.
+Fuente: [namecheap.com](https://www.namecheap.com)
+Operación: $11,28 USD × $4.000 COP/USD = **$45.120 COP**
+
+**Hosting en Render — Plan Starter (3 meses):**
+Render es una plataforma de hosting en la nube que ofrece un plan Starter con precio publicado de $7 USD por mes. Este plan permite desplegar aplicaciones web, conectar bases de datos básicas y operar con una disponibilidad suficiente para la etapa de validación del MVP. Render fue seleccionado sobre otras alternativas porque combina facilidad de despliegue, soporte para múltiples lenguajes y frameworks, y un precio mensual razonable para una empresa en etapa inicial. Aplicando la tasa de conversión interna de $4.000 COP/USD: $7 USD × $4.000 = $28.000 COP por mes. Para los tres meses del periodo pre-operacional: $28.000 × 3 = $84.000 COP.
+Fuente: [render.com/pricing](https://render.com/pricing)
+Operación: $7 USD/mes × $4.000 COP/USD = $28.000 COP/mes × 3 meses = **$84.000 COP**
+
+**Verificación de la suma total del rubro:**
+Licencias ($0) + Dominio ($45.120) + Hosting 3 meses ($84.000) = **$129.120**
+
+---
+
+#### 1.1.4 Transporte
+
+Dado que Software Solutions opera bajo un modelo híbrido con predominio remoto, no se presupuestan desplazamientos diarios ni arrendamiento de espacio de oficina fijo. Sin embargo, la etapa pre-operacional contempla reuniones periódicas de coordinación, seguimiento y validación con el cliente, algunas de las cuales se realizan de manera presencial para aprovechar la riqueza del encuentro físico en momentos clave del proceso de desarrollo.
+
+##### Estructura de reuniones durante los tres meses
+
+A lo largo de los tres meses del periodo pre-operacional, el equipo realiza un total de **seis reuniones**, distribuidas de la siguiente manera:
+
+**Tres reuniones virtuales:** se realizan a través de plataformas de videollamada y no generan costo de desplazamiento. Estas cubren seguimientos intermedios de sprint, sincronización de avances, retroalimentación de entregables parciales y ajustes menores de requerimientos que no exigen presencia física.
+
+**Tres reuniones presenciales:** se realizan en un espacio de coworking en la ciudad de Medellín, con asistencia de los cinco integrantes del equipo. Estas sesiones se destinan a los momentos de mayor densidad de trabajo colaborativo: la reunión de inicio del proyecto y levantamiento de requerimientos con el Product Owner, la revisión de la arquitectura funcional y prototipo del sistema, y la validación final del MVP antes de la entrega. En estos momentos, la presencialidad reduce drásticamente el riesgo de malentendidos, agiliza la toma de decisiones conjuntas y fortalece la relación de trabajo entre el equipo y el cliente.
+
+##### Cálculo del costo de transporte
+
+Como referencia tarifaria se adopta la **tarifa Frecuente del Metro de Medellín para 2026**, publicada en $3.820 por trayecto. Esta tarifa es la más representativa para desplazamientos dentro del área metropolitana de Medellín, ciudad donde se ubica el equipo de trabajo. El viaje de ida y vuelta por persona equivale a dos trayectos: $3.820 × 2 = **$7.640 por persona por reunión**.
+Fuente: [metrodemedellin.gov.co](https://www.metrodemedellin.gov.co)
+
+Cada reunión presencial involucra a los **cinco integrantes** del equipo. Por lo tanto, el costo de desplazamiento por reunión presencial es: $7.640 × 5 personas = **$38.200 por reunión presencial**.
+
+Con tres reuniones presenciales durante los tres meses: $38.200 × 3 reuniones = **$114.600**.
+
+##### Cálculo consolidado
+
+Trayecto ida y vuelta por persona: $3.820 × 2 = $7.640
+Personas por reunión: 5
+Costo por reunión presencial: $7.640 × 5 = $38.200
+Número de reuniones presenciales: 3
+Total: $38.200 × 3 = **$114.600**
+
+Las tres reuniones virtuales no generan costo de desplazamiento y por tanto no se registran en este rubro.
+
+---
+
+#### 1.1.5 Registro de Propiedad Intelectual
+
+Este rubro protege los activos intangibles de la empresa desde su etapa inicial. En el caso de Software Solutions hay dos elementos que requieren protección jurídica diferenciada: el software desarrollado como producto tecnológico y la marca de la empresa como identidad comercial. Cada uno tiene un tratamiento legal distinto y, en consecuencia, un costo distinto. Presupuestar la protección de estos activos desde la fase pre-operacional no es un gasto superfluo ni un trámite meramente formal: es una inversión que garantiza que tanto el producto construido como el nombre comercial de la empresa queden amparados legalmente antes de salir al mercado, previniendo conflictos de propiedad que podrían resultar costosos de resolver en una etapa posterior.
+
+| **Ítem** | **Fuente y justificación** | **Costo unit.** | **Cant.** | **Subtotal** |
+|---|---|---|---|---|
+| Registro de software (DNDA) | Trámite totalmente gratuito — [derechodeautor.gov.co](https://derechodeautor.gov.co/es/otros/software) | $0 | 1 | $0 |
+| Registro de marca 'Software Solutions' (SIC) | Tasa oficial SIC 2026, una clase — [signa.com.co/precios](https://signa.com.co/precios) | $1.348.500 | 1 | $1.348.500 |
+| **Total propiedad intelectual** | | | | **$1.348.500** |
+
+##### Sustento detallado por trámite
+
+**Registro de software ante la DNDA:**
+La Dirección Nacional de Derecho de Autor (DNDA) indica expresamente en su portal oficial que el trámite de registro de obras de software es **totalmente gratuito**. El registro otorga al titular una prueba jurídica de la fecha de creación del software y protege los derechos patrimoniales y morales sobre el producto desarrollado, sin costo de tasa ni de trámite. Dado que la plataforma construida para Rallye Motor's constituye un activo original creado por el equipo de Software Solutions, su registro es una medida básica y cero-costo de protección que toda empresa de desarrollo debería contemplar desde su primera entrega. El trámite se realiza directamente en el portal de la DNDA con los archivos del código fuente y la documentación técnica del sistema.
+Fuente: [derechodeautor.gov.co/es/otros/software](https://derechodeautor.gov.co/es/otros/software)
+Operación: $0
+
+**Registro de marca 'Software Solutions' ante la SIC:**
+Para 2026, la tasa oficial de la Superintendencia de Industria y Comercio (SIC) por solicitud de registro de una marca en una clase del nomenclátor de Niza asciende a $1.348.500. El registro de marca protege el nombre comercial de la empresa ante usos no autorizados por parte de terceros, y es una condición necesaria para que Software Solutions pueda operar con identidad comercial protegida en el mercado colombiano. Sin registro de marca, cualquier tercero podría adoptar el mismo nombre comercial o uno similar sin que la empresa cuente con herramientas jurídicas suficientes para oponerse. El valor de la tasa es verificable a través de plataformas especializadas en propiedad industrial que publican y actualizan las tarifas vigentes de la SIC.
+Fuente: [signa.com.co/precios](https://signa.com.co/precios)
+Operación: $1.348.500 × 1 trámite = **$1.348.500**
+
+**Verificación de la suma total del rubro:**
+$0 + $1.348.500 = **$1.348.500**
+
+---
+
+#### 1.1.6 Publicidad
+
+Meta Ads (Facebook e Instagram) no establece una tarifa fija obligatoria para los anunciantes, sino que funciona mediante un modelo de subasta en el que el anunciante define si trabajará con presupuesto diario o con presupuesto total de campaña, y la plataforma distribuye ese presupuesto de acuerdo con los objetivos de optimización configurados. Por tanto, no existe un precio oficial de catálogo equivalente al de un dominio o un portátil. Lo que sí es posible es estructurar un plan de pauta con presupuesto interno definido por la empresa, seleccionando los formatos, canales y objetivos más pertinentes para su etapa inicial.
+Fuente de referencia sobre el modelo de precios de Meta Ads: [facebook.com/business/help/214319341922580](https://www.facebook.com/business/help/214319341922580)
+
+Software Solutions define una estrategia de publicidad digital inicial orientada al reconocimiento de marca y a la generación de primeros contactos comerciales con el segmento de pequeñas y medianas empresas regionales. La estrategia se ejecuta mediante **tres campañas mensuales de $100.000 cada una**, una por mes durante el periodo pre-operacional, distribuidas de manera progresiva para acompañar el avance del proyecto y la madurez comunicacional de la empresa.
+
+##### Campaña 1 — Reconocimiento de marca (mes 1)
+
+**Canal:** Redes sociales
+**Formato:** imagen estática acompañada de texto corto que presenta al equipo, la propuesta de valor de Software Solutions y el tipo de clientes al que se dirige la empresa.
+**Objetivo de campaña:** visibilidad inicial entre empresas, gerentes y administradores del área metropolitana de Medellín que gestionan operaciones con procesos manuales o fragmentados.
+**Segmentación propuesta:** por cargo (gerente, administrador, coordinador de operaciones), sector (servicios, comercio, distribución) e intereses relacionados con gestión empresarial, productividad y tecnología.
+**Presupuesto:** $100.000.
+**Justificación:** Este es el primer punto de contacto del negocio con su audiencia potencial. Una pauta de bajo presupuesto pero correctamente segmentada es suficiente para generar primeras impresiones cualificadas entre tomadores de decisión en pymes regionales. 
+
+##### Campaña 2 — Demostración del caso de uso (mes 2)
+
+**Canal:** Instagram y Facebook Ads.
+**Formato:** carrusel de imágenes o video corto mostrando cómo funciona la plataforma desarrollada para Rallye Motor's como ejemplo de una solución real, concreta y funcional.
+**Objetivo de campaña:** generar interés entre potenciales clientes que reconocen en el caso de Rallye Motor's un problema similar al que enfrentan en su propia empresa.
+**Segmentación propuesta:** similar a la campaña anterior, con refinamiento basado en los datos de interacción generados en el mes 1.
+**Presupuesto:** $100.000.
+**Justificación:** Mostrar un caso concreto resuelto tiene mayor poder de persuasión que una descripción abstracta del servicio. Esta campaña aprovecha el MVP entregado al primer cliente como evidencia de la capacidad real del equipo, convirtiendo el resultado del proyecto en una herramienta de comunicación comercial. En la etapa inicial de una empresa de servicios tecnológicos, la demostración de un caso real es el argumento más sólido disponible para generar confianza en potenciales clientes.
+
+##### Campaña 3 — Generación de contactos (mes 3)
+
+**Canal:** Redes sociales con formulario de contacto integrado mediante el formato Lead Ads de Meta.
+**Formato:** anuncio con llamado a la acción directo orientado a capturar interés específico: "¿Tu empresa necesita ordenar sus procesos digitalmente? Hablemos."
+**Objetivo de campaña:** capturar datos de contacto de tomadores de decisión interesados en conocer la propuesta de Software Solutions para iniciar una conversación comercial.
+**Segmentación propuesta:** audiencia similar (Lookalike Audience) construida a partir de los perfiles que interactuaron con las campañas anteriores, combinada con una segmentación directa por cargo e intereses.
+**Presupuesto:** $100.000.
+**Justificación:** Los Lead Ads de Meta permiten que el usuario complete un formulario de contacto sin salir de la aplicación, lo que reduce la fricción del proceso y aumenta significativamente la tasa de respuesta frente a anuncios que redirigen a un sitio web externo. 
+
+
+| **Ítem** | **Plataforma** | **Costo unit.** | **Cant.** | **Subtotal** |
+|---|---|---|---|---|
+| Campaña 1 — Reconocimiento de marca (mes 1) | Redes sociales  | $100.000 | 1 | $100.000 |
+| Campaña 2 — Demostración caso de uso (mes 2) | Redes sociales  | $100.000 | 1 | $100.000 |
+| Campaña 3 — Generación de contactos (mes 3) | Redes sociales| $100.000 | 1 | $100.000 |
+| **Total publicidad** | | | | **$300.000** |
+
+##### Nota sobre el valor de las campañas
+
+El valor de $100.000 por campaña no proviene de una tarifa fija publicada por Meta, sino de una **decisión presupuestal interna** de Software Solutions, coherente con el alcance inicial de una empresa emergente y con las posibilidades reales del mercado de pauta digital en Colombia. Meta Ads permite comenzar con presupuestos muy bajos —incluso desde $5.000 COP diarios—, y en el mercado colombiano $100.000 por campaña correctamente segmentada es suficiente para alcanzar un volumen de impresiones cualificadas que justifica la inversión en esta etapa. Esta cifra queda declarada explícitamente para que no se interprete como una tarifa de mercado impuesta externamente, sino como una decisión de asignación presupuestal interna que la empresa puede ajustar en fases posteriores según los resultados obtenidos.
+
+**Verificación de la suma total del rubro:**
+$100.000 + $100.000 + $100.000 = **$300.000**
+
+---
+
+#### Conclusión del presupuesto pre-operacional
+
+El presupuesto pre-operacional de Software Solutions asciende a **$58.679.999**, resultado de sumar los seis rubros que componen la estructura de costos de la etapa inicial:
+
+| **Rubro** | **Subtotal** |
+|---|---|
+| Personal | $41.818.779 |
+| Equipos | $14.969.000 |
+| Licencias y activos digitales | $129.120 |
+| Transporte | $114.600 |
+| Propiedad intelectual | $1.348.500 |
+| Publicidad | $300.000 |
+| **TOTAL** | **$58.679.999** |
+
+**Operación final de verificación:**
+$41.818.779 + $14.969.000 + $129.120 + $114.600 + $1.348.500 + $300.000 = **$58.679.999**
+
+La cifra más alta corresponde al rubro de **personal**, lo que es coherente con la naturaleza de una empresa de servicios tecnológicos cuyo principal activo es el talento humano. Le siguen los **equipos**, como infraestructura material mínima e indispensable para producir software de calidad. Los **activos digitales** y la **propiedad intelectual** representan las bases de formalización tecnológica y legal que permiten que la empresa opere y proteja lo que construye. La **publicidad** cierra el ciclo con una estrategia progresiva de tres campañas orientadas a construir visibilidad y generar los primeros contactos comerciales.
+
+El hecho de que las licencias de herramientas de desarrollo representen un costo de $0 no reduce la solidez del presupuesto; por el contrario, refleja una decisión estratégica informada: apoyarse en herramientas de alta calidad y uso extendido en la industria que están disponibles en versiones gratuitas completamente funcionales para equipos pequeños en etapa inicial. Esta decisión libera recursos que se concentran donde realmente se genera valor: el personal técnico y la infraestructura de trabajo.
+
+
+---
+
 
 ## 1.2 Riesgos
 
