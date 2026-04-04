@@ -523,6 +523,7 @@ Los costos variables de **$95.141 por cliente activo** reflejan el costo real de
 | R13 | Baja trazabilidad de eventos en producción | La ausencia de logs estructurados en el backend dificulta la identificación y diagnóstico de errores en producción. Sin un sistema de registro adecuado, los fallos en flujos críticos como el agendamiento, la autenticación o el envío de correos pueden pasar desapercibidos o requerir tiempos de resolución elevados. |
 
 ---
+<img width="1440" height="1312" alt="image" src="https://github.com/user-attachments/assets/bad4a13a-861a-47e7-9e09-6fa97a0cdd64" />
 
 ### 1.2.2 Matriz Probabilidad vs Impacto
 
