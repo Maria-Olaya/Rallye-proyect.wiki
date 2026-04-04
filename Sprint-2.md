@@ -1296,3 +1296,156 @@ tenga al menos el 80% de sus líneas cubiertas por pruebas automáticas.
 ---
 
 
+## Casos de Prueba — Sprint 2
+
+### HU-08 · Registrar interés en repuestos `RF-08`
+
+> **Como** sistema, **quiero** registrar las consultas de repuestos realizadas,
+> **para** generar información comercial y estadística.
+
+**Criterios de aceptación:**
+- **CA-01:** Cada consulta queda registrada.
+- **CA-02:** El registro incluye modelo de repuesto y de la sede.
+- **CA-03:** El usuario es redirigido al WhatsApp del local para continuar la atención.
+
+| CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
+|---|---|---|---|---|---|---|---|
+| CP-HU08-01 | Caja negra — flujo feliz | Consulta válida queda registrada en el sistema | Repuesto existente · Sede válida | Registro creado en BD con repuesto y sede correctos | CA-01 · CA-02 | | |
+| CP-HU08-02 | Integración | El registro incluye el modelo del repuesto y la sede asociada | Repuesto con referencia "FZ150" · Sede "Necoclí" | BD contiene registro con modelo=FZ150 y sede=Necoclí | CA-02 | | |
+| CP-HU08-03 | Caja negra — restricción de negocio | El usuario es redirigido al WhatsApp del local tras consultar | Consulta válida completada | Respuesta incluye URL de WhatsApp del local correspondiente | CA-03 | | |
+| CP-HU08-04 | Caja negra — validación | Repuesto inexistente no genera registro | repuesto_id = 9999 inexistente | 400 Bad Request · No se crea registro en BD | CA-01 | | |
+
+---
+
+### HU-09 · Consultar repuestos `RF-09`
+
+> **Como** usuario, **quiero** consultar repuestos mediante preguntas guiadas,
+> **para** encontrar el repuesto adecuado para mi motocicleta.
+
+**Criterios de aceptación:**
+- **CA-01:** El sistema guía por línea (referencia) y modelo/año de repuesto.
+- **CA-02:** Solo se muestran repuestos originales Yamaha.
+- **CA-03:** Se muestra precio y disponibilidad por sede.
+- **CA-04:** El usuario es redirigido al WhatsApp del local para continuar con la atención.
+
+| CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
+|---|---|---|---|---|---|---|---|
+| CP-HU09-01 | Caja negra — flujo feliz | Consulta completa con referencia y modelo retorna repuesto correcto | Referencia = "FZ150" · Modelo/año = "FZ 2022" | Repuesto encontrado con precio y disponibilidad por sede | CA-01 · CA-02 · CA-03 | | |
+| CP-HU09-02 | Caja negra — restricción de negocio | Solo se muestran repuestos activos Yamaha | BD con repuesto activo Yamaha y repuesto inactivo | Solo aparece el repuesto activo en los resultados | CA-02 | | |
+| CP-HU09-03 | Caja negra — validación | Referencia sin coincidencias retorna lista vacía | Referencia = "XXXX99" inexistente | 200 OK · Lista vacía · Sin error | CA-01 | | |
+| CP-HU09-04 | Integración | Resultado muestra precio y disponibilidad por sede correctamente | Repuesto con precio=45000 · stock en sede Necoclí = 3 | Respuesta incluye precio=45000 y disponibilidad de la sede | CA-03 | | |
+| CP-HU09-05 | Caja negra — restricción de negocio | Usuario es redirigido al WhatsApp del local tras consultar | Consulta válida completada | Respuesta incluye URL de WhatsApp del local correspondiente | CA-04 | | |
+
+---
+
+### HU-10 · Cotizar motocicleta `RF-10`
+
+> **Como** usuario, **quiero** cotizar una motocicleta,
+> **para** conocer su valor total estimado.
+
+**Criterios de aceptación:**
+- **CA-01:** El usuario selecciona una motocicleta del catálogo.
+- **CA-02:** El sistema muestra el desglose de costos (precio venta y trámites incluidos).
+- **CA-03:** Se genera un radicado de cotización.
+- **CA-04:** El usuario es redirigido al WhatsApp del local para continuar la atención.
+
+| CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
+|---|---|---|---|---|---|---|---|
+| CP-HU10-01 | Caja negra — flujo feliz | Cotización completa con moto activa y datos válidos | motocicleta_id válido · moto activa en catálogo | 201 Created · Desglose de costos · Radicado generado | CA-01 · CA-02 · CA-03 | | |
+| CP-HU10-02 | Integración | Cotización queda registrada en BD con datos correctos | motocicleta_id válido | Registro en BD con motocicleta y usuario correctos | CA-01 · CA-03 | | |
+| CP-HU10-03 | Caja negra — restricción de negocio | No se puede cotizar una motocicleta inactiva | motocicleta_id de moto con activa=False | 400 Bad Request · No se genera cotización | CA-01 | | |
+| CP-HU10-04 | Caja negra — validación | Motocicleta inexistente retorna error | motocicleta_id = 9999 inexistente | 400 Bad Request · No se crea registro en BD | CA-01 | | |
+| CP-HU10-05 | Caja negra — restricción de negocio | Respuesta incluye redirección al WhatsApp del local | Cotización válida completada | Respuesta incluye URL de WhatsApp del local correspondiente | CA-04 | | |
+
+---
+
+### HU-11 · Visualizar catálogo de motocicletas `RF-11`
+
+> **Como** usuario, **quiero** visualizar el catálogo de motocicletas,
+> **para** conocer las motocicletas que maneja Rallye Motor's.
+
+**Criterios de aceptación:**
+- **CA-01:** Se muestran únicamente motocicletas activas.
+- **CA-02:** Se visualiza información general de cada motocicleta (especificaciones técnicas, manual de uso).
+- **CA-03:** El catálogo se carga dinámicamente desde la base de datos.
+
+| CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
+|---|---|---|---|---|---|---|---|
+| CP-HU11-01 | Caja negra — flujo feliz | Catálogo retorna correctamente las motos activas | BD con 2 motos activas y 1 inactiva | 200 OK · Solo se retornan las 2 motos activas | CA-01 · CA-03 | | |
+| CP-HU11-02 | Caja negra — restricción de negocio | Motos inactivas no aparecen en el catálogo público | BD con 1 moto con activa=False | 200 OK · Lista vacía · La moto inactiva no aparece | CA-01 | | |
+| CP-HU11-03 | Caja negra — validación | Catálogo sin motos retorna lista vacía sin error | BD sin motocicletas | 200 OK · Lista vacía · Sin error 500 | CA-01 · CA-03 | | |
+| CP-HU11-04 | Integración | Cada moto retorna los campos necesarios para el catálogo | Moto con marca, modelo, anio, precio, especificaciones | Respuesta incluye todos los campos definidos para el catálogo | CA-02 · CA-03 | | |
+
+---
+
+### HU-12 · Filtrar catálogo de motocicletas `RF-12`
+
+> **Como** usuario, **quiero** filtrar el catálogo de motocicletas,
+> **para** encontrar modelos según mis intereses.
+
+**Criterios de aceptación:**
+- **CA-01:** Se puede filtrar por referencia.
+- **CA-02:** Se puede filtrar por cilindraje y tipo de motocicleta.
+- **CA-03:** Los resultados se actualizan dinámicamente.
+
+| CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
+|---|---|---|---|---|---|---|---|
+| CP-HU12-01 | Caja negra — flujo feliz | Filtro por referencia retorna solo las motos que coinciden | modelo = "FZ 150" · BD con FZ 150 y MT 03 | 200 OK · Solo retorna FZ 150 | CA-01 · CA-03 | | |
+| CP-HU12-02 | Caja negra — flujo feliz | Filtro por cilindraje retorna motos del cilindraje indicado | cilindraje = 150 · BD con motos de 150 y 300 cc | 200 OK · Solo retorna motos de 150 cc | CA-02 · CA-03 | | |
+| CP-HU12-03 | Caja negra — validación | Filtro sin coincidencias retorna lista vacía sin error | modelo = "NINJAX999" inexistente | 200 OK · Lista vacía · Sin error | CA-01 | | |
+| CP-HU12-04 | Caja negra — restricción de negocio | Filtros combinados aplican ambas condiciones simultáneamente | cilindraje = 150 · tipo = "sport" | 200 OK · Solo motos que cumplen ambas condiciones | CA-02 · CA-03 | | |
+
+---
+
+### HU-13 · Agregar motocicleta al catálogo `RF-13`
+
+> **Como** administrador del local, **quiero** agregar una motocicleta al catálogo,
+> **para** ampliar las ofertas.
+
+**Criterios de aceptación:**
+- **CA-01:** El administrador puede ingresar la información completa (tipo de motocicleta, cilindraje, referencia, modelo, precio, características).
+- **CA-02:** La motocicleta queda visible en el catálogo.
+- **CA-03:** La información se almacena correctamente.
+
+| CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
+|---|---|---|---|---|---|---|---|
+| CP-HU13-01 | Caja negra — flujo feliz | Admin autenticado agrega moto con todos los campos válidos | tipo, cilindraje, referencia, modelo, precio, características completos | 201 Created · Moto visible en catálogo público | CA-01 · CA-02 · CA-03 | | |
+| CP-HU13-02 | Integración | Moto creada queda persistida correctamente en BD | Datos completos válidos | Registro en BD con todos los campos correctos · activa=True | CA-02 · CA-03 | | |
+| CP-HU13-03 | Control de acceso | Sin autenticación no se puede agregar una moto | Request sin token JWT | 401 Unauthorized · No se crea registro en BD | CA-01 | | |
+| CP-HU13-04 | Caja negra — validación | Campo obligatorio vacío retorna error | modelo = "" · demás datos válidos | 400 Bad Request · Mensaje de error en campo modelo | CA-01 | | |
+
+---
+
+### HU-14 · Editar motocicleta del catálogo `RF-14`
+
+> **Como** administrador del local, **quiero** editar una motocicleta del catálogo,
+> **para** actualizar su información.
+
+**Criterios de aceptación:**
+- **CA-01:** El administrador puede modificar los datos de la motocicleta (tipo, cilindraje, referencia, modelo, precio, características).
+- **CA-02:** Los cambios se reflejan en el catálogo.
+- **CA-03:** La información actualizada se guarda en la base de datos.
+
+| CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
+|---|---|---|---|---|---|---|---|
+| CP-HU14-01 | Caja negra — flujo feliz | Admin autenticado actualiza el precio de una moto existente | motocicleta_id válido · precio = 10500000 | 200 OK · Precio actualizado en BD y en catálogo público | CA-01 · CA-02 · CA-03 | | |
+| CP-HU14-02 | Integración | Cambio se refleja inmediatamente en el catálogo público | Precio actualizado a 10500000 | Catálogo público retorna el nuevo precio sin necesidad de recarga manual | CA-02 · CA-03 | | |
+| CP-HU14-03 | Control de acceso | Sin autenticación no se puede editar una moto | Request sin token JWT · precio = 10500000 | 401 Unauthorized · Precio no cambia en BD | CA-01 | | |
+| CP-HU14-04 | Caja negra — validación | Editar una moto que no existe retorna error | motocicleta_id = 9999 inexistente | 404 Not Found · Sin cambios en BD | CA-01 | | |
+
+---
+
+### HU-15 · Desactivar motocicleta del catálogo `RF-15`
+
+> **Como** administrador del local, **quiero** desactivar una motocicleta del catálogo,
+> **para** controlar su visibilidad.
+
+**Criterios de aceptación:**
+- **CA-01:** La motocicleta desactivada no se muestra al cliente.
+
+| CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
+|---|---|---|---|---|---|---|---|
+| CP-HU15-01 | Caja negra — flujo feliz | Admin autenticado desactiva una moto correctamente | motocicleta_id válido · activa=False | 200 OK · activa=False en BD · Moto no aparece en catálogo público | CA-01 | | |
+| CP-HU15-02 | Integración | Moto desactivada no aparece en catálogo pero sigue en BD | Moto con activa=False | Catálogo público retorna lista sin la moto · Registro existe en BD con activa=False | CA-01 | | |
+| CP-HU15-03 | Control de acceso | Sin autenticación no se puede desactivar una moto | Request sin token JWT | 401 Unauthorized · activa permanece True en BD | CA-01 | | |
+| CP-HU15-04 | Caja negra — restricción de negocio | Desactivar no elimina el registro de la BD | motocicleta_id válido desactivado | Motocicleta.objects.filter(id=X).exists() retorna True · activa=False | CA-01 | | |
