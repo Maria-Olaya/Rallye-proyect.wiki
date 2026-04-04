@@ -1148,7 +1148,7 @@ afirmaciones en una escala de 1 (Totalmente en desacuerdo) a 5
 | # | Afirmación |
 |---|---|
 | 1 | Me gustaría usar esta plataforma con frecuencia. |
-| 2 | Encontré la plataforma innecesariamente compleja. *(Inversa)* |
+| 2 | La plataforma me pareció más compleja de lo necesario. *(Inversa)* |
 | 3 | Consideré que la plataforma era fácil de usar. |
 | 4 | Necesité ayuda de alguien para poder usar la plataforma. *(Inversa)* |
 | 5 | Las funciones de la plataforma estaban bien integradas entre sí. |
