@@ -31,7 +31,7 @@ El presupuesto pre-operacional de Software Solutions se proyecta sobre un horizo
 | **PERSONAL** | Mes | No aplica* | 5 cargos × 3 meses | $41.818.779 |
 | **EQUIPOS** | Unidad | No aplica* | 15 ítems | $14.969.000 |
 | **LICENCIAS / ACTIVOS DIG.** | Serv./Registro | Ver detalle | 5 ítems | $129.120 |
-| **TRANSPORTE** | Viaje | $7.640 | 15 trayectos | $114.600 |
+| **TRANSPORTE** | Viaje | $7.640 | 15 viajes | $114.600 |
 | **PROPIEDAD INTELECTUAL** | Trámite | No aplica* | 2 trámites | $1.348.500 |
 | **PUBLICIDAD** | Campaña | $100.000 | 3 campañas | $300.000 |
 | **TOTAL** | | | | **$58.679.999** |
