@@ -1183,18 +1183,116 @@ de las pruebas en el Sprint 3.
 
 ---
 
-## 3. Pruebas Automáticas
+## 3. Pruebas Automáticas de Software
 
-| Funcionalidad | Tipo de Prueba | Justificación |
-|--------------|---------------|--------------|
-| | | |
-| | | |
+### 3.1 Estrategia general
 
-### Reglas
-- Cada funcionalidad debe tener:
-  - 1 prueba happy path
-  - 1 prueba alternativa
+El proyecto utiliza **Django TestCase** junto con **Django REST Framework APIClient**
+para las pruebas automáticas del backend. Esta combinación permite ejecutar pruebas
+unitarias, de integración y de API sobre una base de datos en memoria sin depender
+de servicios externos. Las pruebas del sprint 1 ya cubren los módulos `scheduling`,
+`diagnostics` y `users`. Las pruebas del sprint 2 deben cubrir el módulo `catalog`,
+que actualmente tiene el archivo `tests.py` vacío.
 
+Todas las funcionalidades entregadas deben estar cubiertas por al menos dos pruebas
+automáticas: una para el happy path y una para un flujo alternativo o de error.
+
+---
+
+### 3.2 Tabla de estrategia de pruebas automáticas — Sprint 2
+
+| Funcionalidad | Tipo de prueba | Justificación |
+|---|---|---|
+| **HU-11 — Visualizar catálogo** | Unitaria + Integración | Se prueba unitariamente que el endpoint retorna solo motocicletas con `activa=True` y excluye las inactivas. La prueba de integración verifica que los datos se consultan correctamente desde la base de datos y que la respuesta incluye imagen, referencia y precio. |
+| **HU-12 — Filtrar catálogo** | Unitaria | Se prueba que los filtros por referencia, cilindraje y tipo de motocicleta retornan únicamente los registros que cumplen la condición. El flujo alternativo verifica que un filtro sin coincidencias retorna lista vacía y no un error. |
+| **HU-13 — Agregar motocicleta** | Unitaria + Control de acceso | El happy path verifica que un administrador autenticado puede crear una motocicleta con todos los campos obligatorios y que queda visible en el catálogo. El flujo alternativo verifica que una petición sin token JWT retorna 401, garantizando que solo administradores autenticados pueden agregar registros. |
+| **HU-14 — Editar motocicleta** | Unitaria + Control de acceso | Se prueba que los cambios realizados por un administrador autenticado se reflejan correctamente en la base de datos y en el catálogo público. El flujo alternativo verifica que intentar editar sin autenticación retorna 401. |
+| **HU-15 — Desactivar motocicleta** | Unitaria + Integración | El happy path verifica que al desactivar una motocicleta su campo `activa` cambia a `False` y deja de aparecer en el catálogo público. La prueba de integración verifica que el registro sigue existiendo en la base de datos con estado inactivo, es decir, que no se elimina. |
+| **HU-09 — Consultar repuestos** | Unitaria | Se prueba que el flujo de preguntas guiadas por referencia y modelo retorna únicamente repuestos originales Yamaha activos con precio y disponibilidad. El flujo alternativo verifica que una consulta sin coincidencias retorna lista vacía sin error. |
+| **HU-08 — Registrar interés en repuestos** | Unitaria + Integración | El happy path verifica que cada consulta de repuesto queda registrada en la tabla estadística con modelo, repuesto, fecha y sede. La prueba de integración verifica la integridad referencial del registro: que el repuesto y la sede existen en la base de datos antes de guardar el interés. |
+| **HU-10 — Cotizar motocicleta** | Unitaria + Integración | Se prueba que el sistema calcula correctamente el desglose de costos (precio base + trámites) y genera un radicado de cotización único. La prueba de integración verifica que la cotización queda almacenada en base de datos con los datos correctos del usuario y la motocicleta seleccionada. |
+
+---
+
+### 3.3 Tipos de prueba utilizados
+
+**Unitarias con Django TestCase:** prueban una sola función, método o endpoint de forma
+aislada, con datos controlados creados directamente en la base de datos de prueba.
+Son el tipo predominante porque permiten verificar comportamientos específicos como
+validaciones de campos, restricciones de negocio y respuestas de error sin depender
+de otros módulos.
+
+**De integración:** verifican que varios componentes del sistema funcionan correctamente
+en conjunto: el endpoint recibe la petición, la lógica de negocio la procesa y la
+base de datos persiste el resultado de forma correcta. Se usan en funcionalidades
+donde el valor está precisamente en la cadena completa, como el registro de interés
+en repuestos o la desactivación de una motocicleta.
+
+**De control de acceso:** verifican que los endpoints protegidos rechazan peticiones
+sin token JWT válido con código 401. Se aplican específicamente a las funcionalidades
+del panel administrativo (HU-13, HU-14, HU-15) donde la autenticación es un
+requisito de seguridad explícito.
+
+---
+
+### 3.4 Coherencia con casos de prueba manuales
+
+Las pruebas automáticas no reemplazan los casos de prueba manuales definidos en las
+historias de usuario, sino que los complementan. Los casos de prueba manuales cubren
+aspectos que requieren juicio humano como la usabilidad, la claridad visual del
+catálogo, el comportamiento de los filtros en pantalla y la experiencia de navegación.
+Las pruebas automáticas se enfocan en la corrección lógica del backend: que los datos
+sean correctos, que las restricciones se cumplan y que los errores retornen los
+códigos HTTP esperados.
+
+---
+
+### 3.5 Ejecución automática en pull requests
+
+El repositorio ya cuenta con un workflow de GitHub Actions (`.github/workflows/quality.yml`)
+que ejecuta análisis estático con Ruff en cada pull request hacia `main`. Para el
+sprint 2 se debe extender ese workflow agregando la ejecución automática de las
+pruebas, de manera que un PR no pueda hacer merge si alguna prueba falla.
+
+El bloque a agregar en `quality.yml` es el siguiente:
+```yaml
+  django-tests:
+    name: Pruebas automáticas Django
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout del código
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalar dependencias
+        run: pip install -r backend/requirements.txt
+
+      - name: Ejecutar pruebas
+        run: python backend/manage.py test backend
+        env:
+          DJANGO_SETTINGS_MODULE: config.settings
+          SECRET_KEY: test-secret-key
+          DEBUG: "True"
+```
+
+---
+
+### 3.6 Control de coverage
+
+Para llevar seguimiento del porcentaje de código cubierto por las pruebas, se debe
+instalar `coverage` como dependencia de desarrollo y ejecutarlo junto con las pruebas:
+```bash
+coverage run --source=backend backend/manage.py test backend
+coverage report
+```
+
+El objetivo mínimo de coverage para el sprint 2 es que cada módulo del catálogo
+tenga al menos el 80% de sus líneas cubiertas por pruebas automáticas.
 ---
 
 
