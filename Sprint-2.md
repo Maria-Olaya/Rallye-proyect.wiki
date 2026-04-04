@@ -532,13 +532,7 @@ Los costos variables de **$95.141 por cliente activo** reflejan el costo real de
 
 ### 1.2.3 Matriz RACI
 
-| Actividad           | PO | SM | TL | Stakeholders |
-|--------------------|----|----|----|--------------|
-| Identificar riesgos | R  | A  | C  | I            |
-| Analizar riesgos    | C  | R  | A  | I            |
-| Mitigar riesgos     | C  | A  | R  | I            |
-
-*R = Responsable, A = Accountable, C = Consulted, I = Informed*
+<img width="597" height="47" alt="image" src="https://github.com/user-attachments/assets/e70978a9-7f00-4bf9-ae86-b20cf681b193" />
 
 ---
 
