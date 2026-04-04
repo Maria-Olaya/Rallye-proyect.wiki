@@ -532,7 +532,7 @@ Los costos variables de **$95.141 por cliente activo** reflejan el costo real de
 
 ### 1.2.3 Matriz RACI
 
-<img width="597" height="47" alt="image" src="https://github.com/user-attachments/assets/e70978a9-7f00-4bf9-ae86-b20cf681b193" />
+<img width="1440" height="1228" alt="image" src="https://github.com/user-attachments/assets/174a838a-cdbc-4419-a39e-4470368e4759" />
 
 ---
 
