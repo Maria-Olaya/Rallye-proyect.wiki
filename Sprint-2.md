@@ -526,15 +526,8 @@ Los costos variables de **$95.141 por cliente activo** reflejan el costo real de
 
 ### 1.2.2 Matriz de Probabilidad e Impacto
 
-|  | **Despreciable** | **Marginal** | **Moderado** | **Crítico** | **Catastrófico** |
-|---|---|---|---|---|---|
-| **Seguro** | 🟦 Bajo | 🟨 Moderado | 🟧 Alto | 🟪 R1 | 🟪 Extremo |
-| **Muy probable** | ⬜ Mínimo | 🟦 Bajo | 🟨 R8, R10 | 🟧 R4, R12 | 🟪 Extremo |
-| **Posible** | ⬜ Mínimo | 🟦 R7, R11 | 🟨 R5, R13 | 🟧 R2, R3 | 🟧 Alto |
-| **Poco probable** | ⬜ Mínimo | 🟦 R9 | 🟦 Bajo | 🟨 R6 | 🟧 Alto |
-| **Raro** | ⬜ Mínimo | ⬜ Mínimo | 🟦 Bajo | 🟨 Moderado | 🟧 Alto |
+<img width="1440" height="2876" alt="image" src="https://github.com/user-attachments/assets/6b58e1ff-a867-4018-b7c2-3ff06e628c0b" />
 
-**Convención:** ⬜ Mínimo · 🟦 Bajo · 🟨 Moderado · 🟧 Alto · 🟪 Extremo
 
 ---
 
