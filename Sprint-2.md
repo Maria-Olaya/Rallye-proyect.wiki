@@ -532,13 +532,9 @@ Los costos variables de **$95.141 por cliente activo** reflejan el costo real de
 
 ### Argumentación por riesgo
 
-**R1 — Baja disponibilidad del Product Owner** `Seguro · Crítico → Extremo`<img width="59" height="54" alt="image" src="https://github.com/user-attachments/assets/92b766c4-310a-4c64-80b6-8ef2765fbeee" /> 
-Alexandra Caro tiene responsabilidades operativas en Rallye Motor's que compiten directamente con su disponibilidad. Es prácticamente seguro que en algún momento del sprint su tiempo será limitado. El impacto es crítico porque sin validación del PO no se puede priorizar el backlog ni tomar decisiones funcionales, bloqueando el avance del equipo.
+**R1 — Baja disponibilidad del Product Owner** `Seguro · Crítico → Extremo` <img width="59" height="54" alt="image" src="https://github.com/user-attachments/assets/92b766c4-310a-4c64-80b6-8ef2765fbeee" /> Alexandra Caro tiene responsabilidades operativas en Rallye Motor's que compiten directamente con su disponibilidad. Es prácticamente seguro que en algún momento del sprint su tiempo será limitado. El impacto es crítico porque sin validación del PO no se puede priorizar el backlog ni tomar decisiones funcionales, bloqueando el avance del equipo.
 
-**R2 — Error en cálculo de disponibilidad de citas** `Posible · Crítico → Alto` 
-<img width="59" height="58" alt="image" src="https://github.com/user-attachments/assets/a8851a8b-5019-4507-b16d-d845dba01362" />
-
-La lógica de `citas_por_dia` y `generar_citas_para_local` involucra múltiples variables (horario, mecánicos, fecha). Es posible porque es una función nueva sin antecedentes en el equipo. El impacto es crítico porque afecta directamente la funcionalidad central del sistema.
+**R2 — Error en cálculo de disponibilidad de citas** `Posible · Crítico → Alto` <img width="59" height="58" alt="image" src="https://github.com/user-attachments/assets/a8851a8b-5019-4507-b16d-d845dba01362" />La lógica de `citas_por_dia` y `generar_citas_para_local` involucra múltiples variables (horario, mecánicos, fecha). Es posible porque es una función nueva sin antecedentes en el equipo. El impacto es crítico porque afecta directamente la funcionalidad central del sistema.
 
 **R3 — Condiciones de carrera en agendamiento** `Posible · Crítico → Alto` 
 <img width="59" height="58" alt="image" src="https://github.com/user-attachments/assets/a8851a8b-5019-4507-b16d-d845dba01362" />
