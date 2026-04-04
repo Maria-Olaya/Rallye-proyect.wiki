@@ -861,18 +861,7 @@ antes de la entrega final del sistema.
 
 ### 2.3 Metodología
 
-Se llevarán a cabo pruebas presenciales con tres usuarios. Si bien el ejemplo
-de referencia contempla cinco participantes, la selección de tres usuarios
-responde a las condiciones reales del proyecto: se cuenta con acceso directo
-al Product Owner como representante del negocio y con dos participantes
-externos que representan el perfil de usuario cliente. Esta cantidad es
-suficiente para identificar los principales patrones de uso y fricciones
-del sistema, dado que la investigación en usabilidad indica que entre tres
-y cinco usuarios bien seleccionados permiten detectar la mayoría de los
-problemas de usabilidad relevantes.
-
-Cada participante realizará tareas específicas dentro de la plataforma
-mientras un moderador observa y registra su comportamiento sin intervenir.
+Se llevarán a cabo pruebas presenciales con tres usuarios. Cada participante realizará tareas específicas dentro de la plataforma mientras un moderador observa y registra su comportamiento sin intervenir.
 Las sesiones serán grabadas en video para análisis posterior en el Sprint 3.
 
 **Distribución de tareas por participante:**
@@ -898,9 +887,7 @@ el panel administrativo simulando el rol de administrador del local.
 **Lugar:** Las pruebas se realizarán en dos entornos presenciales:
 - Usuarios 2 y 3: instalaciones de la universidad, en un espacio
   habilitado para la sesión.
-- Usuario 1 (Product Owner): entorno externo a la universidad, en las
-  instalaciones de Rallye Motor's o en un espacio acordado fuera
-  del campus.
+- Usuario 1 (Product Owner): entorno externo a la universidad, debe ser acordado con el PO, posible lugar en un centro comercial.
 
 **Fecha:** A definir al inicio del Sprint 3.
 
@@ -917,7 +904,7 @@ el panel administrativo simulando el rol de administrador del local.
 | Usuario 3 | Participante externo — Universidad | Recorrido del usuario cliente (H1 a H4) |
 
 **Equipos:**
-- Computador portátil con la plataforma desplegada y lista para usar
+- Computador portátil con la plataforma lista para usar
 - Cámara o celular para grabación de la sesión
 - Cronómetro para medir tiempos de cada tarea
 
@@ -927,10 +914,10 @@ el panel administrativo simulando el rol de administrador del local.
 
 Antes de iniciar cada sesión, el equipo debe verificar:
 
-- La plataforma está desplegada y accesible desde el computador de prueba.
+- Plataforma lista y accesible desde el computador de prueba.
 - La grabación está configurada y funcionando antes de que el usuario
   ingrese al espacio.
-- La base de datos está en estado limpio para que el usuario pueda agendar
+- La base de datos funcionando correctamente para el usuario pueda agendar
   su propia cita en la tarea 1 y cancelarla en la tarea 2, manteniendo
   coherencia en el flujo de las pruebas.
 - Para la tarea de diagnóstico (H5): existe en el sistema una cita con
@@ -943,8 +930,7 @@ Antes de iniciar cada sesión, el equipo debe verificar:
 
 ### 2.6 Flujo de actividades de una sesión
 
-1. Adecuación del equipo: verificar que la plataforma esté desplegada
-   correctamente y que la grabación esté lista antes de que el usuario
+1. Adecuación del equipo: plataforma funcional y que la grabación esté lista antes de que el usuario
    ingrese al espacio.
 2. Contextualización del usuario: explicar el propósito de la prueba,
    aclarar que se evalúa el sistema y no al usuario, e indicar que puede
@@ -965,7 +951,7 @@ Antes de iniciar cada sesión, el equipo debe verificar:
 #### Hipótesis 1 — Agendamiento de servicio técnico
 
 **Hipótesis:** Si el flujo de agendamiento está estructurado en pasos
-claros con selección de sede, categoría, fecha y hora, los usuarios podrán
+claros con selección de local, categoría, fecha y hora, los usuarios podrán
 completar la cita sin errores y sin necesidad de ayuda externa en menos
 de 2 minutos.
 
@@ -977,11 +963,11 @@ de 2 minutos.
 **Tarea 1**
 
 *Escenario:* Su motocicleta necesita un mantenimiento. Desea agendar un
-servicio técnico seleccionando la sede de su preferencia para el próximo
+servicio técnico seleccionando el local de su preferencia para el próximo
 sábado en la mañana.
 
 *Instrucción:* Use la plataforma para agendar el servicio técnico con
-la información que considere adecuada. Recuerde la placa que ingrese
+la información solictada. Recuerde la placa que ingrese
 porque la necesitará en la siguiente tarea.
 
 **Preguntas posteriores:**
