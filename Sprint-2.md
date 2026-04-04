@@ -523,16 +523,62 @@ Los costos variables de **$95.141 por cliente activo** reflejan el costo real de
 | R13 | Baja trazabilidad de eventos en producción | La ausencia de logs estructurados en el backend dificulta la identificación y diagnóstico de errores en producción. Sin un sistema de registro adecuado, los fallos en flujos críticos como el agendamiento, la autenticación o el envío de correos pueden pasar desapercibidos o requerir tiempos de resolución elevados. |
 
 ---
-<img width="1440" height="1312" alt="image" src="https://github.com/user-attachments/assets/bad4a13a-861a-47e7-9e09-6fa97a0cdd64" />
 
-### 1.2.2 Matriz Probabilidad vs Impacto
+### 1.2.2 Matriz de Probabilidad e Impacto
 
-| Probabilidad \ Impacto | Despreciable | Marginal | Moderado | Crítico | Catastrófico |
-|------------------------|-------------|---------|----------|--------|---------------|
-| Muy probable           |             |         | R6, R8   | R2, R3 | R1, R4, R5   |
-| Posible                | R10, R16    | R7      | R9, R14  | R11, R13 | R12, R17     |
-| Poco probable          |             |         | R15, R19 | R18     | R20          |
-| Raro                   |             |         |          |        |               |
+|  | **Despreciable** | **Marginal** | **Moderado** | **Crítico** | **Catastrófico** |
+|---|---|---|---|---|---|
+| **Seguro** | 🟦 Bajo | 🟨 Moderado | 🟧 Alto | 🟪 R1 | 🟪 Extremo |
+| **Muy probable** | ⬜ Mínimo | 🟦 Bajo | 🟨 R8, R10 | 🟧 R4, R12 | 🟪 Extremo |
+| **Posible** | ⬜ Mínimo | 🟦 R7, R11 | 🟨 R5, R13 | 🟧 R2, R3 | 🟧 Alto |
+| **Poco probable** | ⬜ Mínimo | 🟦 R9 | 🟦 Bajo | 🟨 R6 | 🟧 Alto |
+| **Raro** | ⬜ Mínimo | ⬜ Mínimo | 🟦 Bajo | 🟨 Moderado | 🟧 Alto |
+
+**Convención:** ⬜ Mínimo · 🟦 Bajo · 🟨 Moderado · 🟧 Alto · 🟪 Extremo
+
+---
+
+### Argumentación por riesgo
+
+**R1 — Baja disponibilidad del Product Owner** `Seguro · Crítico → Extremo`  
+Alexandra Caro tiene responsabilidades operativas en Rallye Motor's que compiten directamente con su disponibilidad. Es prácticamente seguro que en algún momento del sprint su tiempo será limitado. El impacto es crítico porque sin validación del PO no se puede priorizar el backlog ni tomar decisiones funcionales, bloqueando el avance del equipo.
+
+**R2 — Error en cálculo de disponibilidad de citas** `Posible · Crítico → Alto`  
+La lógica de `citas_por_dia` y `generar_citas_para_local` involucra múltiples variables (horario, mecánicos, fecha). Es posible porque es una función nueva sin antecedentes en el equipo. El impacto es crítico porque afecta directamente la funcionalidad central del sistema.
+
+**R3 — Condiciones de carrera en agendamiento** `Posible · Crítico → Alto`  
+Cuando dos usuarios intentan reservar el mismo slot simultáneamente sin control de concurrencia, la base de datos puede registrar duplicados. El impacto es crítico porque compromete la integridad del flujo más importante del sistema.
+
+**R4 — Fallo en el servicio de correo SMTP** `Muy probable · Crítico → Alto`  
+La configuración SMTP es sensible a credenciales y políticas del proveedor. En desarrollo es muy probable que falle al menos una vez. El impacto es crítico porque RF-03, RF-05 y RF-06 dependen completamente de este servicio.
+
+**R5 — Pérdida de integridad de datos** `Posible · Moderado → Moderado`  
+Con cinco desarrolladores generando migraciones en paralelo sobre SQLite, los conflictos de esquema son posibles. El impacto es moderado porque si se detecta a tiempo y hay un protocolo de revisión de migraciones, no afecta producción.
+
+**R6 — Vulnerabilidades de seguridad** `Poco probable · Crítico → Moderado`  
+La configuración incorrecta de JWT o ausencia de validación de entradas es poco probable dado que el equipo conoce las prácticas del RNF-04. Sin embargo, si ocurre, el impacto es crítico porque expone datos personales y puede comprometer el acceso administrativo.
+
+**R7 — Baja adopción por parte del personal** `Posible · Marginal → Bajo`  
+Los administradores están habituados a WhatsApp y atención presencial. Es posible que haya resistencia inicial. El impacto es marginal porque puede mejorarse con capacitación y ajustes de UX sin comprometer la entrega técnica.
+
+**R8 — Alcance subestimado en el sprint** `Muy probable · Moderado → Moderado`  
+Con módulos complejos como agendamiento y panel administrativo, es muy probable que el equipo sobreestime su velocidad. El impacto es moderado porque Scrum permite renegociar el alcance entre sprints sin comprometer la calidad.
+
+**R9 — Fallo o indisponibilidad de la API de mapas** `Poco probable · Marginal → Bajo`  
+Google Maps y Leaflet son servicios con alta disponibilidad. Es poco probable que fallen durante el desarrollo. El impacto es marginal porque el módulo de mapa no es el núcleo del sistema y puede reemplazarse si es necesario.
+
+**R10 — Conflictos de merge en el repositorio** `Muy probable · Moderado → Moderado`  
+Con cinco desarrolladores en paralelo sobre archivos compartidos, los conflictos son muy probables. El impacto es moderado porque con GitHub Flow y revisión de PRs son manejables y raramente generan regresiones graves.
+
+**R11 — Bajo rendimiento y deuda técnica** `Posible · Marginal → Bajo`  
+Consultas no optimizadas y código fuera de PEP 8 pueden acumularse en sprints de alta presión. El impacto es marginal porque el volumen de datos es bajo y la deuda puede pagarse en sprints posteriores.
+
+**R12 — Configuración incorrecta de entornos** `Muy probable · Crítico → Alto`  
+Las diferencias entre entorno local y producción en Render son muy probables en un equipo de cinco personas con distintos sistemas operativos. El impacto es crítico porque un fallo en el despliegue puede bloquear la validación con el cliente en la revisión del sprint.
+
+**R13 — Baja trazabilidad de eventos en producción** `Posible · Moderado → Moderado`  
+Sin logs estructurados los errores en producción son difíciles de diagnosticar. Es posible porque el logging no es una historia de usuario explícita en el backlog. El impacto es moderado porque afecta el tiempo de resolución pero no impide la operación.
+
 
 ---
 
