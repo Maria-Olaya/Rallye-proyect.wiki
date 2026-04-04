@@ -846,6 +846,7 @@ Responsable de la estrategia: Tech Lead (María Mercedes Olaya) — DEV (todo el
 
 ---
 
+
 ## 2. Protocolo de Pruebas de Usabilidad
 
 ### 2.1 Nombre del proyecto
@@ -861,8 +862,10 @@ antes de la entrega final del sistema.
 
 ### 2.3 Metodología
 
-Se llevarán a cabo pruebas presenciales con tres usuarios. Cada participante realizará tareas específicas dentro de la plataforma mientras un moderador observa y registra su comportamiento sin intervenir.
-Las sesiones serán grabadas en video para análisis posterior en el Sprint 3.
+Se llevarán a cabo pruebas presenciales con tres usuarios. Cada participante
+realizará tareas específicas dentro de la plataforma mientras un moderador
+observa y registra su comportamiento sin intervenir. Las sesiones serán
+grabadas en video para análisis posterior en el Sprint 3.
 
 **Distribución de tareas por participante:**
 
@@ -887,7 +890,9 @@ el panel administrativo simulando el rol de administrador del local.
 **Lugar:** Las pruebas se realizarán en dos entornos presenciales:
 - Usuarios 2 y 3: instalaciones de la universidad, en un espacio
   habilitado para la sesión.
-- Usuario 1 (Product Owner): entorno externo a la universidad, debe ser acordado con el PO, posible lugar en un centro comercial.
+- Usuario 1 (Product Owner): entorno externo a la universidad, en un
+  lugar acordado con el Product Owner, posiblemente un centro comercial
+  o espacio de trabajo cercano.
 
 **Fecha:** A definir al inicio del Sprint 3.
 
@@ -917,21 +922,27 @@ Antes de iniciar cada sesión, el equipo debe verificar:
 - Plataforma lista y accesible desde el computador de prueba.
 - La grabación está configurada y funcionando antes de que el usuario
   ingrese al espacio.
-- La base de datos funcionando correctamente para el usuario pueda agendar
-  su propia cita en la tarea 1 y cancelarla en la tarea 2, manteniendo
-  coherencia en el flujo de las pruebas.
-- Para la tarea de diagnóstico (H5): existe en el sistema una cita con
-  estado **atendida** pre-cargada, sobre la cual el administrador podrá
+- La base de datos está en estado correcto para que el usuario pueda
+  agendar su propia cita en la tarea 1 y cancelarla en la tarea 2,
+  manteniendo coherencia en el flujo de las pruebas.
+- Para la hipótesis 5: existe en el sistema una cita con estado
+  **atendida** pre-cargada, sobre la cual el administrador podrá
   registrar el diagnóstico durante la prueba. Esta condición es necesaria
   porque el sistema solo permite registrar diagnósticos sobre citas cuya
   atención ya fue completada.
+- Para la hipótesis 5: las credenciales del administrador del local
+  (usuario y contraseña) están registradas en la base de datos y deben
+  ser entregadas al Usuario 1 antes de iniciar la tarea, de forma que
+  el participante solo necesite ingresarlas para acceder al panel. El
+  registro de credenciales es responsabilidad del equipo técnico y no
+  hace parte de la prueba.
 
 ---
 
 ### 2.6 Flujo de actividades de una sesión
 
-1. Adecuación del equipo: plataforma funcional y que la grabación esté lista antes de que el usuario
-   ingrese al espacio.
+1. Adecuación del equipo: verificar que la plataforma esté funcional y
+   que la grabación esté lista antes de que el usuario ingrese al espacio.
 2. Contextualización del usuario: explicar el propósito de la prueba,
    aclarar que se evalúa el sistema y no al usuario, e indicar que puede
    hablar en voz alta mientras navega para expresar lo que piensa.
@@ -967,8 +978,8 @@ servicio técnico seleccionando el local de su preferencia para el próximo
 sábado en la mañana.
 
 *Instrucción:* Use la plataforma para agendar el servicio técnico con
-la información solictada. Recuerde la placa que ingrese
-porque la necesitará en la siguiente tarea.
+la información solicitada. Recuerde la placa que ingrese porque la
+necesitará en la siguiente tarea.
 
 **Preguntas posteriores:**
 1. ¿Encontró fácilmente la opción para agendar el servicio?
@@ -1100,12 +1111,18 @@ adicional.
 > Esta hipótesis aplica únicamente al Usuario 1 (Product Owner), quien
 > simulará el rol de administrador del local durante la prueba.
 
-> **Condición previa:** El moderador habrá pre-cargado en el sistema una
-> cita con estado **atendida** antes de iniciar esta tarea. El sistema
-> solo permite registrar diagnósticos sobre citas cuya atención ya fue
-> completada, por lo que esta cita pre-cargada es necesaria para que
-> el usuario pueda practicar el registro de diagnóstico en condiciones
-> reales de uso.
+> **Condición previa — credenciales:** El sistema requiere inicio de
+> sesión para acceder al panel administrativo. Las credenciales del
+> administrador (usuario y contraseña) son registradas en la base de
+> datos por el equipo técnico antes de la prueba y entregadas al
+> Usuario 1 al inicio de esta tarea. El participante solo debe
+> ingresarlas para acceder; el registro de credenciales no hace parte
+> de la evaluación.
+
+> **Condición previa — cita atendida:** El moderador habrá pre-cargado
+> en el sistema una cita con estado **atendida** antes de iniciar esta
+> tarea, dado que el sistema solo permite registrar diagnósticos sobre
+> citas cuya atención ya fue completada.
 
 **Preguntas previas:**
 1. ¿Cómo organizaría la agenda de servicios técnicos de un local si
@@ -1115,13 +1132,15 @@ adicional.
 
 **Tarea 5**
 
-*Escenario:* Es el encargado de gestionar el panel del local. Tiene
-citas agendadas para hoy y necesita revisar la agenda del día. Además,
-hay una cita que ya fue atendida y debe registrar el diagnóstico del
-servicio realizado para generar el radicado del cliente.
+*Escenario:* Es el encargado de gestionar el panel del local. El equipo
+le ha proporcionado sus credenciales de acceso. Tiene citas agendadas
+para hoy y necesita revisar la agenda del día. Además, hay una cita que
+ya fue atendida y debe registrar el diagnóstico del servicio realizado
+para generar el radicado del cliente.
 
-*Instrucción:* Ingrese al panel administrativo, revise las citas del
-día y registre el diagnóstico sobre la cita que ya fue atendida.
+*Instrucción:* Ingrese al panel administrativo con las credenciales
+proporcionadas, revise las citas del día y registre el diagnóstico
+sobre la cita que ya fue atendida.
 
 **Preguntas posteriores:**
 1. ¿La agenda le permitió ver claramente las citas del día y su estado?
@@ -1130,10 +1149,10 @@ día y registre el diagnóstico sobre la cita que ya fue atendida.
    registrar el diagnóstico?
 
 **Criterios de evaluación:**
-- El usuario accede al panel administrativo e identifica las citas del
-  día sin ayuda del moderador.
-- El usuario identifica correctamente la cita con estado atendida y
-  comprende que sobre esa es sobre la que puede registrar el diagnóstico.
+- El usuario accede al panel administrativo con las credenciales
+  proporcionadas sin dificultad.
+- El usuario identifica las citas del día y distingue correctamente
+  cuál tiene estado atendida y sobre cuál puede registrar el diagnóstico.
 - El usuario registra el diagnóstico y verifica la generación del
   radicado en menos de 3 minutos.
 
