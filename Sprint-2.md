@@ -580,28 +580,238 @@ El Scrum Master (Isabela Acosta) es Responsible porque es el canal natural de co
 
 ### 1.2.4 Estrategias de Mitigación
 
-| Riesgo | Estrategia | Responsable |
-|--------|-----------|-------------|
-| R1 | Coordinar agendas y confirmar disponibilidad antes de ceremonias importantes | PO |
-| R2 | Validar lógica con pruebas unitarias exhaustivas sobre generación de slots | Backend |
-| R3 | Implementar bloqueo transaccional o control de concurrencia en base de datos | Backend |
-| R4 | Implementar reintentos y logs en envío de correos | Backend |
-| R5 | Controlar migraciones y backups frecuentes de la base de datos | Backend |
-| R6 | Revisar y aplicar PEP8 en cada merge, usar Ruff | Todo el equipo |
-| R7 | Capacitación al personal y acompañamiento durante adopción | PO + Stakeholders |
-| R8 | Ajustar alcance de historias a la capacidad del sprint | SM + PO |
-| R9 | Monitorear estado de la API y usar manejo de errores | Backend |
-| R10 | Revisiones frecuentes y coordinación de merges | Todo el equipo |
-| R11 | Configurar expiración segura de JWT y validaciones | Tech Lead |
-| R12 | Aplicar cifrado y buenas prácticas de seguridad | Backend |
-| R13 | Contratos API y pruebas de integración continuas | Backend + Frontend |
-| R14 | Optimización de consultas e índices en base de datos | Backend |
-| R15 | Manejo de excepciones centralizado y logging | Backend |
-| R16 | Validar reglas de cancelación con pruebas unitarias | Backend |
-| R17 | Integridad referencial y revisiones de migraciones | Backend |
-| R18 | Pruebas de carga y escalamiento progresivo | Backend |
-| R19 | Documentar entornos y estandarizar configuración | Todo el equipo |
-| R20 | Implementar logging estructurado y monitoreo básico | Todo el equipo |
+Las estrategias definidas a continuación responden directamente al nivel de criticidad
+asignado a cada riesgo en la matriz de probabilidad e impacto. Los riesgos clasificados
+como extremos y altos reciben estrategias de mitigación activa con acciones concretas
+y responsables definidos; los riesgos moderados contemplan controles preventivos
+integrados al flujo de trabajo; y los riesgos bajos se gestionan mediante monitoreo
+y planes de contingencia de activación condicional.
+
+---
+
+#### 🟪 Riesgos extremos
+
+---
+
+**R1 — Baja disponibilidad del Product Owner** `Seguro · Crítico`
+
+Responsable de la estrategia: Scrum Master (Isabela Acosta)
+
+Dado que la materialización de este riesgo es prácticamente segura y su impacto es
+crítico para la toma de decisiones funcionales, la estrategia principal es **reducir
+la dependencia de disponibilidad espontánea** mediante una estructura de comunicación
+formal y anticipada.
+
+- Acordar con Alexandra Caro, desde el inicio del proyecto, una agenda fija de
+  participación: una sesión de validación por sprint con fecha y hora definidas
+  con al menos una semana de anticipación.
+- Preparar para cada sesión un documento de decisiones pendientes priorizado, de
+  manera que el tiempo disponible del Product Owner se use de forma eficiente y
+  sin improvisación.
+- Ante bloqueos funcionales que no puedan esperar a la sesión agendada, establecer
+  un canal de consulta asíncrona (correo o mensaje estructurado) con un plazo de
+  respuesta acordado de máximo 48 horas.
+- Documentar todas las decisiones tomadas en cada sesión para evitar retrabajo por
+  falta de trazabilidad.
+
+---
+
+#### 🟧 Riesgos altos
+
+---
+
+**R2 — Error en cálculo de disponibilidad de citas** `Posible · Crítico`
+
+Responsable de la estrategia: Tech Lead (María Mercedes Olaya) — DEV
+
+Por tratarse de la funcionalidad central del sistema, cualquier fallo en la lógica
+de `citas_por_dia` y `generar_citas_para_local` tiene impacto directo sobre la
+confiabilidad del producto entregado. La estrategia es **validación exhaustiva
+antes de integrar al sprint**.
+
+- Diseñar casos de prueba específicos que cubran los escenarios límite del módulo:
+  día sin citas disponibles, último slot del día, coincidencia de horarios entre
+  mecánicos y locales, y fechas fuera del rango permitido.
+- El Tech Lead debe revisar la lógica de generación de slots antes de que el código
+  ingrese a revisión de PR, verificando que los cálculos de disponibilidad no
+  permitan sobreasignación ni bloqueos de horarios válidos.
+- El QA analyst debe ejecutar pruebas funcionales sobre este módulo en cada sprint
+  en que sea modificado, sin excepción.
+
+---
+
+**R3 — Condiciones de carrera en agendamiento** `Posible · Crítico`
+
+Responsable de la estrategia: Tech Lead (María Mercedes Olaya) — DEV
+
+La ausencia de control de concurrencia en el módulo de reserva de citas puede
+producir duplicados en la base de datos cuando múltiples usuarios acceden al mismo
+slot simultáneamente. La estrategia es **implementar control de concurrencia desde
+el diseño del módulo**.
+
+- Implementar bloqueo optimista o pesimista sobre la operación de reserva de cita,
+  garantizando que dos solicitudes simultáneas sobre el mismo slot no puedan
+  completarse en paralelo.
+- Agregar una restricción de unicidad a nivel de base de datos sobre la combinación
+  local + fecha + franja horaria, de manera que incluso si la lógica de aplicación
+  falla, la base de datos rechace el duplicado.
+- Incluir pruebas de concurrencia simulada dentro del plan de QA del módulo de
+  agendamiento antes de la entrega del sprint correspondiente.
+
+---
+
+**R4 — Fallo en el servicio de correo SMTP** `Muy probable · Crítico`
+
+Responsable de la estrategia: Tech Lead (María Mercedes Olaya) — DEV
+
+Dado que este riesgo es muy probable y los flujos de confirmación de citas,
+radicados de diagnóstico y notificaciones al administrador dependen del servicio
+de correo, la estrategia es **desacoplar el flujo principal del envío de correo**.
+
+- El sistema debe completar el registro de la cita o el diagnóstico en la base de
+  datos independientemente del resultado del envío de correo: si el correo falla,
+  la operación no debe revertirse.
+- Implementar un mecanismo de reintentos automáticos para el envío de correos
+  fallidos, con un máximo de tres intentos y registro del error en el log del
+  sistema.
+- Configurar y probar las credenciales SMTP en el entorno de desarrollo desde el
+  primer sprint en que se implemente este servicio, sin postergar la validación
+  al momento del despliegue.
+
+---
+
+**R12 — Configuración incorrecta de entornos** `Muy probable · Crítico`
+
+Responsable de la estrategia: Tech Lead (María Mercedes Olaya) — DEV
+
+Con cinco desarrolladores trabajando desde sistemas operativos distintos, las
+diferencias entre el entorno local y el entorno de producción en Render son muy
+probables. La estrategia es **estandarizar el entorno de desarrollo desde el inicio
+del proyecto**.
+
+- Definir y documentar en el repositorio un archivo `.env.example` con todas las
+  variables de entorno requeridas, sus tipos y valores de ejemplo, de manera que
+  ningún integrante configure su entorno de forma diferente.
+- Establecer como práctica obligatoria que cada integrante pruebe su entorno local
+  siguiendo el README del proyecto antes de iniciar el desarrollo de cualquier
+  funcionalidad nueva.
+- El Tech Lead debe realizar al menos un despliegue de prueba en Render antes de
+  la revisión del primer sprint, para detectar discrepancias entre entornos con
+  tiempo suficiente para resolverlas.
+
+---
+
+**R6 — Vulnerabilidades de seguridad** `Poco probable · Crítico`
+
+Responsable de la estrategia: Tech Lead (María Mercedes Olaya) — DEV
+
+Aunque la probabilidad es baja, el impacto de una vulnerabilidad en autenticación
+o manejo de datos personales es crítico e irreversible una vez expuesto. La
+estrategia es **aplicar prácticas de seguridad básicas como estándar del proyecto,
+no como tarea opcional**.
+
+- Configurar correctamente la expiración y renovación de tokens JWT desde la
+  primera implementación del módulo de autenticación, sin dejar valores por defecto
+  inseguros.
+- Validar todas las entradas del usuario en el backend antes de procesarlas,
+  independientemente de las validaciones que existan en el frontend.
+- Asegurar que el despliegue en Render utilice HTTPS de forma obligatoria y que
+  ninguna credencial ni variable sensible quede expuesta en el repositorio.
+
+---
+
+#### 🟨 Riesgos moderados
+
+---
+
+**R5 — Pérdida de integridad de datos** `Posible · Moderado`
+
+Responsable de la estrategia: Tech Lead (María Mercedes Olaya) — DEV
+
+- Establecer como norma del equipo que las migraciones de Django solo se generan
+  desde la rama principal y nunca desde ramas de funcionalidad, para evitar
+  conflictos de esquema entre ramas paralelas.
+- Antes de hacer merge de cualquier rama que modifique modelos, el desarrollador
+  responsable debe verificar que las migraciones no generen conflictos con las
+  existentes en la rama principal.
+
+---
+
+**R8 — Alcance subestimado en el sprint** `Muy probable · Moderado`
+
+Responsable de la estrategia: Scrum Master (Isabela Acosta)
+
+- Al inicio de cada sprint, el Scrum Master debe facilitar una estimación realista
+  del esfuerzo requerido por cada historia de usuario, considerando la complejidad
+  técnica de módulos como el agendamiento y el panel administrativo.
+- Si al cierre del sprint una historia no está completada, debe trasladarse al
+  siguiente sprint con su estimación revisada, sin forzar entregas incompletas que
+  comprometan la calidad del producto.
+
+---
+
+**R10 — Conflictos de merge en el repositorio** `Muy probable · Moderado`
+
+Responsable de la estrategia: Tech Lead (María Mercedes Olaya) — DEV
+
+- Adoptar GitHub Flow como estrategia de ramas: cada funcionalidad se desarrolla
+  en una rama propia, los PRs se revisan antes de hacer merge a la rama principal
+  y ningún integrante hace push directo a main.
+- Acordar como práctica diaria que cada desarrollador sincronice su rama con main
+  al inicio de su jornada, reduciendo la acumulación de divergencias.
+
+---
+
+**R13 — Baja trazabilidad de eventos en producción** `Posible · Moderado`
+
+Responsable de la estrategia: Tech Lead (María Mercedes Olaya) — DEV
+
+- Implementar logging estructurado en los flujos críticos del backend desde el
+  primer sprint: agendamiento, autenticación y envío de correos deben registrar
+  tanto los eventos exitosos como los errores, con suficiente contexto para
+  diagnosticar fallos sin acceso al entorno de producción.
+
+---
+
+#### 🟩 Riesgos bajos
+
+---
+
+**R7 — Baja adopción del sistema por parte del personal** `Posible · Marginal`
+
+Responsable de la estrategia: Scrum Master (Isabela Acosta) — PO
+
+- Incluir al menos una sesión de demostración del sistema con los administradores
+  de local antes de la entrega final, de manera que el usuario real tenga contacto
+  con la plataforma antes de que sea su herramienta de trabajo.
+- Recoger retroalimentación de usabilidad en esa sesión y priorizar ajustes de
+  interfaz que reduzcan la fricción de adopción, en coordinación con el Product
+  Owner.
+
+---
+
+**R9 — Fallo o indisponibilidad de la API de mapas** `Poco probable · Marginal`
+
+Responsable de la estrategia: DEV
+
+- Diseñar el módulo de mapa de sedes de manera que, ante una falla del servicio
+  externo, el sistema muestre la información de contacto y dirección de cada local
+  en formato de texto como alternativa funcional, sin que la experiencia del usuario
+  quede completamente bloqueada.
+
+---
+
+**R11 — Bajo rendimiento y deuda técnica acumulada** `Posible · Marginal`
+
+Responsable de la estrategia: Tech Lead (María Mercedes Olaya) — DEV
+
+- Ejecutar Ruff como paso obligatorio antes de cada PR para mantener el estándar
+  PEP 8 de forma automatizada, sin depender del criterio individual de cada
+  desarrollador.
+- Reservar al menos una historia técnica por sprint para atender deuda acumulada
+  identificada durante la retrospectiva, evitando que se postergue indefinidamente.
+
+
 ---
 
 ## 2. Pruebas de Usabilidad
