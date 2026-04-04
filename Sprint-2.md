@@ -611,9 +611,6 @@ formal y anticipada.
 - Preparar para cada sesión un documento de decisiones pendientes priorizado, de
   manera que el tiempo disponible del Product Owner se use de forma eficiente y
   sin improvisación.
-- Ante bloqueos funcionales que no puedan esperar a la sesión agendada, establecer
-  un canal de consulta asíncrona con un plazo de respuesta acordado de máximo
-  48 horas.
 - Documentar todas las decisiones tomadas en cada sesión para evitar retrabajo por
   falta de trazabilidad entre sprints.
 
@@ -709,9 +706,6 @@ mismas condiciones.
 - Establecer como práctica obligatoria que cada integrante configure su entorno
   local siguiendo el README del proyecto antes de iniciar el desarrollo de
   cualquier funcionalidad nueva.
-- El Tech Lead debe realizar al menos un despliegue de prueba completo en Render
-  antes de la revisión del primer sprint, para detectar discrepancias entre
-  entornos con tiempo suficiente para resolverlas antes de la entrega.
 - Documentar cualquier diferencia de comportamiento detectada entre entornos en
   un registro compartido del repositorio, para que todo el equipo tenga visibilidad
   sobre las configuraciones especiales que apliquen.
@@ -733,9 +727,7 @@ proyecto desde la primera implementación.
 - Validar todas las entradas del usuario en el backend antes de procesarlas,
   independientemente de las validaciones que existan en el frontend, para prevenir
   inyecciones y manipulación de datos.
-- Asegurar que el despliegue en Render utilice HTTPS de forma obligatoria y que
-  ninguna credencial, token ni variable sensible quede expuesta en el repositorio
-  ni en los logs del sistema.
+
 
 ---
 
@@ -851,11 +843,6 @@ Responsable de la estrategia: Tech Lead (María Mercedes Olaya) — DEV (todo el
 - Ejecutar Ruff como paso obligatorio antes de cada PR para mantener el estándar
   PEP 8 de forma automatizada, sin depender del criterio individual de cada
   desarrollador ni acumular inconsistencias entre sprints.
-- Reservar al menos una historia técnica por sprint para atender deuda acumulada
-  identificada durante la retrospectiva, especialmente optimización de consultas
-  e índices en base de datos sobre los módulos de agenda, catálogo y dashboard
-  estadístico, evitando que el rendimiento del sistema se degrade progresivamente
-  a medida que crece el volumen de datos de prueba.
 
 ---
 
