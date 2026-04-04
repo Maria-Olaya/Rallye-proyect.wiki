@@ -355,8 +355,6 @@ Lo que Software Solutions necesita alojar de forma permanente en esta etapa es s
 
 Sin un sitio corporativo activo y disponible en internet, la empresa no tiene presencia digital propia ni un punto de referencia al que puedan dirigirse las personas que ven sus campañas de publicidad, reciben una recomendación o buscan información sobre el negocio. En una empresa de servicios tecnológicos, carecer de presencia web propia genera una contradicción evidente con su propuesta de valor.
 
-Este hosting es distinto al que se presupuestó en la etapa pre-operacional. Allí el hosting cubría el despliegue del MVP del cliente durante el desarrollo y la validación. Aquí cubre el sitio institucional de Software Solutions como empresa.
-
 Se mantiene el plan Starter de Render, publicado a $7 USD por mes, aplicando la tasa de conversión interna de $4.000 COP/USD establecida desde el presupuesto pre-operacional y mantenida de forma consistente en todos los cálculos que involucran valores en dólares.
 
 Fuente: [render.com/pricing](https://render.com/pricing)
@@ -459,9 +457,18 @@ Fuente: [sendgrid.com/pricing](https://sendgrid.com/pricing)
 
 ###### 1.1.7.7 Soporte técnico
 
-Para efectos del cálculo de costos, se estima una carga promedio de soporte de **una hora mensual por cliente activo**. Esta estimación refleja el tiempo que el equipo puede destinar a atender consultas, ajustes menores o errores reportados después de la entrega de cada plataforma. Si en un mes determinado un cliente no requiere soporte, ese costo no se ejecuta. Si requiere más de una hora, el excedente se negocia como servicio adicional. La decisión sobre si ese soporte se incluye sin costo dentro del precio del proyecto o se cobra como servicio independiente forma parte de la política comercial de la empresa y se define en cada contrato.
+El soporte técnico corresponde a la atención post-entrega que Software Solutions
+brinda a cada cliente activo para resolver dudas, ajustes menores o errores
+reportados sobre la plataforma entregada.
 
-El costo de esa hora se calcula con base en el **salario del desarrollador backend**, perfil que asume las tareas de soporte técnico dentro del equipo. Se utiliza el mismo valor salarial definido en el presupuesto pre-operacional para mantener consistencia entre los dos documentos financieros del proyecto.
+Para calcular este costo variable se toma como referencia una hora de soporte
+por cliente, que multiplicada por el costo hora del desarrollador backend arroja
+el valor unitario del rubro.
+
+El costo de esa hora se calcula con base en el **salario del desarrollador
+backend**, perfil que asume las tareas de soporte técnico dentro del equipo.
+Se utiliza el mismo valor salarial definido en el presupuesto pre-operacional
+para mantener consistencia entre los dos documentos financieros del proyecto.
 
 Salario mensual de referencia: $2.700.000 COP
 Fuente: [co.computrabajo.com/salarios/desarrollador-backend](https://co.computrabajo.com/salarios/desarrollador-backend)
@@ -470,7 +477,8 @@ Fuente: [co.computrabajo.com/salarios/desarrollador-backend](https://co.computra
 
 **Operación costo por hora:** $2.700.000 ÷ 176 horas = **$15.341 COP por hora**
 
-Este costo escala con el número de clientes porque cada cliente activo representa una carga de soporte estimada de una hora mensual.
+Este costo es variable porque escala directamente con el número de clientes
+activos: a más clientes, más horas de soporte requeridas mensualmente.
 
 ---
 
