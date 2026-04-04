@@ -530,9 +530,51 @@ Los costos variables de **$95.141 por cliente activo** reflejan el costo real de
 
 ---
 
-### 1.2.3 Matriz RACI
+### 1.2.3 Matriz RACI de Gestión de Riesgos
 
-<img width="1440" height="1228" alt="image" src="https://github.com/user-attachments/assets/174a838a-cdbc-4419-a39e-4470368e4759" />
+La matriz RACI establece el nivel de involucramiento de cada rol en las actividades de gestión de riesgos del proyecto.
+
+🔴 **R** (Responsible): ejecuta la actividad.
+🟣 **A** (Accountable): rinde cuentas por el resultado.
+🟢 **C** (Consulted): aporta criterio o información.
+🟡 **I** (Informed): se mantiene al tanto.
+
+**Roles:** Product Owner (PO): Alexandra Caro — Scrum Master (SM): Isabela Acosta Pareja — Tech Lead (TL): María Mercedes Olaya López — Desarrolladores (DEV): Sofía Acosta Pareja, William Andrés Henao López y David Alejandro Ramírez.
+
+| **Actividad** | **PO** | **SM** | **TL** | **DEV** |
+|---|:---:|:---:|:---:|:---:|
+| 1. Identificar riesgos | 🟣 A | 🔴 R | 🟢 C | 🟡 I |
+| 2. Evaluar probabilidad e impacto | 🟡 I | 🟣 A | 🔴 R | 🟢 C |
+| 3. Priorizar riesgos | 🟢 C | 🟣 A | 🔴 R | 🟡 I |
+| 4. Planificar estrategias de mitigación | 🟢 C | 🟣 A | 🔴 R | 🟢 C |
+| 5. Ejecutar acciones de mitigación | 🟡 I | 🟣 A | 🟢 C | 🔴 R |
+| 6. Monitorear riesgos en cada sprint | 🟡 I | 🔴 R | 🟣 A | 🟢 C |
+| 7. Comunicar estado al Product Owner | 🟣 A | 🔴 R | 🟢 C | 🟡 I |
+
+---
+
+### Argumentación por actividad
+
+**1. Identificar riesgos**
+El Scrum Master (Isabela Acosta) es Responsible porque es quien facilita las sesiones de identificación dentro del equipo, organiza el inventario y estructura el proceso de levantamiento. El Product Owner (Alexandra Caro) es Accountable porque, como representante del cliente y voz del negocio, es quien debe responder si un riesgo relevante no fue detectado a tiempo y termina afectando el producto entregado. El Tech Lead (María Mercedes Olaya) es Consulted porque su conocimiento técnico es indispensable para detectar amenazas relacionadas con arquitectura, seguridad, concurrencia y servicios externos, dimensiones que el Scrum Master no puede evaluar en solitario. Los desarrolladores (Sofía Acosta, William Henao, David Ramírez) se mantienen Informed porque conocer los riesgos identificados les permite anticipar decisiones en su trabajo diario y actuar con mayor criterio frente a situaciones críticas.
+
+**2. Evaluar probabilidad e impacto**
+El Tech Lead (María Mercedes Olaya) es Responsible porque la mayoría de los riesgos del proyecto tienen naturaleza técnica —concurrencia, migraciones, seguridad, servicios externos, deuda técnica— y su criterio es el más calificado para estimar con precisión qué tan probable es que ocurran y qué tan grave sería su impacto sobre el sistema. El Scrum Master (Isabela Acosta) es Accountable porque debe garantizar que esta evaluación se realice correctamente, en el momento adecuado dentro del ciclo del sprint y con base en criterios claros. Los desarrolladores son Consulted porque trabajan directamente sobre el código y pueden aportar información concreta sobre la complejidad real de cada módulo, lo que enriquece la estimación técnica del Tech Lead. El Product Owner se mantiene Informed para tener contexto sobre el nivel de exposición del proyecto sin necesidad de participar en la evaluación técnica detallada.
+
+**3. Priorizar riesgos**
+El Tech Lead (María Mercedes Olaya) es Responsible porque la priorización requiere combinar el criterio técnico de la evaluación anterior con una visión clara de qué riesgos representan mayor amenaza para la estabilidad y funcionalidad del sistema. El Scrum Master (Isabela Acosta) es Accountable porque la priorización debe traducirse en decisiones concretas sobre el backlog y la planificación de los sprints, articulación que recae directamente sobre su rol. El Product Owner (Alexandra Caro) es Consulted porque algunos riesgos tienen impacto directo sobre funcionalidades prioritarias del negocio, y su criterio permite orientar la priorización desde la perspectiva del valor entregado al cliente. Los desarrolladores se mantienen Informed para comprender qué riesgos están en el radar del equipo y por qué, de manera que puedan alinear sus decisiones técnicas cotidianas con esa jerarquía de prioridades.
+
+**4. Planificar estrategias de mitigación**
+El Tech Lead (María Mercedes Olaya) es Responsible porque diseñar una respuesta efectiva ante los riesgos técnicos del proyecto requiere conocimiento profundo de la arquitectura del sistema, las dependencias entre módulos y las opciones de solución disponibles dentro del stack tecnológico del equipo. El Scrum Master (Isabela Acosta) es Accountable porque debe asegurar que las estrategias definidas sean viables dentro del marco de trabajo del proyecto, que queden registradas de forma clara y que se integren en la planificación de los sprints correspondientes. Tanto el Product Owner como los desarrolladores son Consulted: el primero porque algunas estrategias pueden implicar ajustes de alcance o prioridad funcional que requieren su validación, y los segundos porque son quienes ejecutarán las acciones de mitigación y deben confirmar que las estrategias propuestas sean técnicamente realizables dentro de los tiempos del sprint.
+
+**5. Ejecutar acciones de mitigación**
+Los desarrolladores (Sofía Acosta, William Henao, David Ramírez) son Responsible porque la ejecución concreta de las acciones de mitigación ocurre en el código: implementar control de concurrencia para el agendamiento, corregir configuraciones de seguridad y tokens JWT, gestionar migraciones de base de datos, optimizar consultas sobre módulos de alta carga, resolver conflictos de merge y aplicar estándares de calidad como PEP 8 son tareas que pertenecen al trabajo directo del equipo de desarrollo. El Scrum Master (Isabela Acosta) es Accountable porque debe verificar que las acciones comprometidas en el sprint se ejecuten dentro del tiempo disponible y que su resultado sea coherente con la estrategia de mitigación definida. El Tech Lead (María Mercedes Olaya) es Consulted porque su criterio técnico es necesario para validar que las soluciones implementadas resuelven el riesgo de forma adecuada y no introducen nuevos problemas en el sistema. El Product Owner se mantiene Informed para conocer el estado de resolución de los riesgos que pueden afectar directamente las funcionalidades del producto.
+
+**6. Monitorear riesgos en cada sprint**
+El Tech Lead (María Mercedes Olaya) es Accountable porque el seguimiento técnico de los riesgos activos requiere una visión continua del estado del sistema, y es quien puede detectar señales tempranas de materialización de un riesgo antes de que se convierta en un problema que afecte la entrega del sprint. El Scrum Master (Isabela Acosta) es Responsible porque el monitoreo debe integrarse como práctica regular dentro de las ceremonias del sprint —especialmente en la retrospectiva y la revisión— y su facilitación es responsabilidad directa de este rol. Los desarrolladores son Consulted porque son la fuente de información más inmediata sobre lo que ocurre en el código y pueden alertar con anticipación sobre comportamientos inesperados o situaciones que indiquen que un riesgo está próximo a materializarse. El Product Owner se mantiene Informed para tener visibilidad sobre la evolución de los riesgos sin necesidad de participar en el seguimiento técnico diario.
+
+**7. Comunicar estado de riesgos al Product Owner**
+El Scrum Master (Isabela Acosta) es Responsible porque es el canal natural de comunicación entre el equipo y el Product Owner, y es quien sintetiza el estado de los riesgos en un formato comprensible y accionable para el cliente, sin tecnicismos innecesarios que dificulten la toma de decisiones. El Product Owner (Alexandra Caro) es Accountable porque esta actividad existe precisamente para que pueda tomar decisiones informadas sobre el producto: si la comunicación no llega o llega de forma incorrecta, es el resultado del proyecto el que se ve comprometido, y esa responsabilidad recae sobre quien representa al cliente y tiene la última palabra sobre las prioridades del sistema. El Tech Lead (María Mercedes Olaya) es Consulted para asegurar que la información comunicada sea técnicamente precisa y no genere malentendidos sobre el estado real del sistema o sobre la gravedad de los riesgos activos. Los desarrolladores se mantienen Informed para conocer qué fue comunicado al Product Owner y mantener alineación entre lo que el equipo está construyendo y lo que el cliente espera recibir.
 
 ---
 
