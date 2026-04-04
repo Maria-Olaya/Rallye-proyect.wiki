@@ -846,7 +846,7 @@ Responsable de la estrategia: Tech Lead (María Mercedes Olaya) — DEV (todo el
 
 ---
 
-## Protocolo de Pruebas de Usabilidad
+## 2. Protocolo de Pruebas de Usabilidad
 
 ### Nombre del proyecto
 Rallye Motor's — Plataforma web de atención y gestión de servicios
