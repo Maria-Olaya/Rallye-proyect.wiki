@@ -848,10 +848,10 @@ Responsable de la estrategia: Tech Lead (María Mercedes Olaya) — DEV (todo el
 
 ## 2. Protocolo de Pruebas de Usabilidad
 
-### Nombre del proyecto
+### 2.1 Nombre del proyecto
 Rallye Motor's — Plataforma web de atención y gestión de servicios
 
-### Objetivo principal
+### 2.2 Objetivo principal
 Evaluar la usabilidad de la plataforma web de Rallye Motor's para garantizar
 una experiencia eficaz, eficiente y satisfactoria para los usuarios finales,
 identificando fricciones, errores de navegación y oportunidades de mejora
@@ -859,23 +859,48 @@ antes de la entrega final del sistema.
 
 ---
 
-### Metodología
+### 2.3 Metodología
 
-Se llevarán a cabo pruebas presenciales con tres usuarios. Cada participante
-realizará tareas específicas dentro de la plataforma mientras un moderador
-observa y registra su comportamiento. Las sesiones serán grabadas en video
-para análisis posterior.
+Se llevarán a cabo pruebas presenciales con tres usuarios. Si bien el ejemplo
+de referencia contempla cinco participantes, la selección de tres usuarios
+responde a las condiciones reales del proyecto: se cuenta con acceso directo
+al Product Owner como representante del negocio y con dos participantes
+externos que representan el perfil de usuario cliente. Esta cantidad es
+suficiente para identificar los principales patrones de uso y fricciones
+del sistema, dado que la investigación en usabilidad indica que entre tres
+y cinco usuarios bien seleccionados permiten detectar la mayoría de los
+problemas de usabilidad relevantes.
+
+Cada participante realizará tareas específicas dentro de la plataforma
+mientras un moderador observa y registra su comportamiento sin intervenir.
+Las sesiones serán grabadas en video para análisis posterior en el Sprint 3.
+
+**Distribución de tareas por participante:**
+
+| Hipótesis | Usuario 1 — PO (administrador) | Usuario 2 — Cliente | Usuario 3 — Cliente |
+|---|:---:|:---:|:---:|
+| H1 — Agendamiento de servicio técnico | ✓ | ✓ | ✓ |
+| H2 — Cancelación de cita | ✓ | ✓ | ✓ |
+| H3 — Consulta de repuestos | ✓ | ✓ | ✓ |
+| H4 — Catálogo y cotización | ✓ | ✓ | ✓ |
+| H5 — Panel administrativo | ✓ | — | — |
+
+Los usuarios 2 y 3 realizan las hipótesis 1 a 4, que corresponden al
+recorrido completo del usuario cliente. El Usuario 1 (Product Owner)
+realiza las cinco hipótesis: primero el recorrido del cliente para evaluar
+la experiencia desde esa perspectiva, y luego la hipótesis 5 para evaluar
+el panel administrativo simulando el rol de administrador del local.
 
 ---
 
-### Logística de la prueba
+### 2.4 Logística de la prueba
 
 **Lugar:** Las pruebas se realizarán en dos entornos presenciales:
-- Dos participantes: instalaciones de la universidad, en un espacio
+- Usuarios 2 y 3: instalaciones de la universidad, en un espacio
   habilitado para la sesión.
-- Un participante (Product Owner): entorno externo a la universidad,
-  en las instalaciones de Rallye Motor's o en un espacio acordado
-  fuera del campus.
+- Usuario 1 (Product Owner): entorno externo a la universidad, en las
+  instalaciones de Rallye Motor's o en un espacio acordado fuera
+  del campus.
 
 **Fecha:** A definir al inicio del Sprint 3.
 
@@ -887,15 +912,9 @@ para análisis posterior.
 |---|---|---|
 | Moderador principal | Integrante del equipo | Guiar la sesión, dar instrucciones y registrar observaciones |
 | Moderador de apoyo | Integrante del equipo | Operar la grabación y tomar notas adicionales |
-| Usuario 1 | Product Owner (Alexandra Caro) | Simula el rol de administrador del local durante la prueba |
-| Usuario 2 | Participante externo — Universidad | Simula el rol de usuario cliente |
-| Usuario 3 | Participante externo — Universidad | Simula el rol de usuario cliente |
-
-> **Nota:** El Product Owner (Alexandra Caro) no cumple el rol de
-> administrador de local dentro de la estructura real de Rallye Motor's,
-> pero para efectos de la prueba de usabilidad simulará ese rol con el
-> fin de evaluar la experiencia del panel administrativo desde la
-> perspectiva de quien lo usaría en la operación real.
+| Usuario 1 | Product Owner (Alexandra Caro) | Recorrido completo: rol cliente + rol administrador del local |
+| Usuario 2 | Participante externo — Universidad | Recorrido del usuario cliente (H1 a H4) |
+| Usuario 3 | Participante externo — Universidad | Recorrido del usuario cliente (H1 a H4) |
 
 **Equipos:**
 - Computador portátil con la plataforma desplegada y lista para usar
@@ -904,23 +923,25 @@ para análisis posterior.
 
 ---
 
-### Preparación previa a la sesión
+### 2.5 Preparación previa a la sesión
 
 Antes de iniciar cada sesión, el equipo debe verificar:
 
 - La plataforma está desplegada y accesible desde el computador de prueba.
-- Para la tarea de cancelación de cita: existe en el sistema una cita
-  activa con la placa **IGK80F** lista para ser cancelada.
-- Para la tarea de diagnóstico: existe en el sistema una cita con estado
-  **atendida** pre-cargada, sobre la cual el administrador podrá registrar
-  el diagnóstico durante la prueba. Esto es necesario porque el sistema
-  solo permite registrar diagnósticos sobre citas que ya fueron realizadas.
 - La grabación está configurada y funcionando antes de que el usuario
   ingrese al espacio.
+- La base de datos está en estado limpio para que el usuario pueda agendar
+  su propia cita en la tarea 1 y cancelarla en la tarea 2, manteniendo
+  coherencia en el flujo de las pruebas.
+- Para la tarea de diagnóstico (H5): existe en el sistema una cita con
+  estado **atendida** pre-cargada, sobre la cual el administrador podrá
+  registrar el diagnóstico durante la prueba. Esta condición es necesaria
+  porque el sistema solo permite registrar diagnósticos sobre citas cuya
+  atención ya fue completada.
 
 ---
 
-### Flujo de actividades de una sesión
+### 2.6 Flujo de actividades de una sesión
 
 1. Adecuación del equipo: verificar que la plataforma esté desplegada
    correctamente y que la grabación esté lista antes de que el usuario
@@ -937,7 +958,7 @@ Antes de iniciar cada sesión, el equipo debe verificar:
 
 ---
 
-### Hipótesis, tareas y preguntas
+### 2.7 Hipótesis, tareas y preguntas
 
 ---
 
@@ -960,7 +981,8 @@ servicio técnico seleccionando la sede de su preferencia para el próximo
 sábado en la mañana.
 
 *Instrucción:* Use la plataforma para agendar el servicio técnico con
-la información que considere adecuada.
+la información que considere adecuada. Recuerde la placa que ingrese
+porque la necesitará en la siguiente tarea.
 
 **Preguntas posteriores:**
 1. ¿Encontró fácilmente la opción para agendar el servicio?
@@ -988,10 +1010,11 @@ completar la cancelación de forma autónoma en menos de 90 segundos.
 
 **Tarea 2**
 
-*Escenario:* Agendó un servicio técnico pero surgió un imprevisto y
-necesita cancelarlo. La placa de su motocicleta es **IGK80F**.
+*Escenario:* Agendó un servicio técnico en la tarea anterior pero surgió
+un imprevisto y necesita cancelarlo.
 
-*Instrucción:* Use la plataforma para encontrar su cita y cancelarla.
+*Instrucción:* Use la plataforma para encontrar la cita que acaba de
+agendar usando la placa que ingresó, y cancélela.
 
 **Preguntas posteriores:**
 1. ¿Le resultó fácil encontrar su cita ingresando la placa?
@@ -1021,8 +1044,8 @@ el flujo a mitad del proceso.
 
 **Tarea 3**
 
-*Escenario:* Necesita un repuesto para su motocicleta Yamaha. Sabe
-qué repuesto necesita, conoce la referencia y el modelo o año de su moto.
+*Escenario:* Necesita un repuesto para su motocicleta Yamaha y quiere
+consultar si está disponible en Rallye Motor's.
 
 *Instrucción:* Use la plataforma para consultar el repuesto disponible
 para su motocicleta respondiendo las preguntas que le hace el sistema:
@@ -1066,7 +1089,7 @@ cilindraje y desea saber cuánto le costaría aproximadamente.
 interese usando los filtros disponibles y genere una cotización.
 
 **Preguntas posteriores:**
-1. ¿La información de cada motocicleta fue suficiente para tomar
+1. ¿La información de cada motocicleta fue suficiente para orientar
    una decisión?
 2. ¿Le resultó fácil encontrar el botón para cotizar?
 3. ¿El resumen de la cotización fue claro y comprensible?
@@ -1088,15 +1111,15 @@ desde una interfaz simple, el usuario con rol de administrador podrá
 gestionar la operación diaria del taller sin necesidad de capacitación
 adicional.
 
-> Esta tarea aplica únicamente al Usuario 1 (Product Owner), quien
+> Esta hipótesis aplica únicamente al Usuario 1 (Product Owner), quien
 > simulará el rol de administrador del local durante la prueba.
 
-> **Condición previa:** Para esta tarea el moderador habrá pre-cargado
-> en el sistema una cita con estado **atendida**, dado que el sistema
+> **Condición previa:** El moderador habrá pre-cargado en el sistema una
+> cita con estado **atendida** antes de iniciar esta tarea. El sistema
 > solo permite registrar diagnósticos sobre citas cuya atención ya fue
-> completada. El usuario no agendará la cita durante la prueba; la cita
-> pre-cargada existe únicamente para hacer posible la práctica del
-> registro de diagnóstico.
+> completada, por lo que esta cita pre-cargada es necesaria para que
+> el usuario pueda practicar el registro de diagnóstico en condiciones
+> reales de uso.
 
 **Preguntas previas:**
 1. ¿Cómo organizaría la agenda de servicios técnicos de un local si
@@ -1117,20 +1140,20 @@ día y registre el diagnóstico sobre la cita que ya fue atendida.
 **Preguntas posteriores:**
 1. ¿La agenda le permitió ver claramente las citas del día y su estado?
 2. ¿El formulario de diagnóstico fue fácil de completar?
-3. ¿Quedó claro que el radicado fue generado correctamente tras registrar
-   el diagnóstico?
+3. ¿Quedó claro que el radicado fue generado correctamente tras
+   registrar el diagnóstico?
 
 **Criterios de evaluación:**
 - El usuario accede al panel administrativo e identifica las citas del
   día sin ayuda del moderador.
-- El usuario identifica correctamente cuál cita tiene estado atendida
-  y sobre cuál puede registrar el diagnóstico.
+- El usuario identifica correctamente la cita con estado atendida y
+  comprende que sobre esa es sobre la que puede registrar el diagnóstico.
 - El usuario registra el diagnóstico y verifica la generación del
   radicado en menos de 3 minutos.
 
 ---
 
-### Cuestionario SUS — System Usability Scale
+### 2.8 Cuestionario SUS — System Usability Scale
 
 Al finalizar todas las tareas, cada participante calificará las siguientes
 afirmaciones en una escala de 1 (Totalmente en desacuerdo) a 5
