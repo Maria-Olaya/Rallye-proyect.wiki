@@ -314,10 +314,12 @@ La cifra más alta corresponde al rubro de **personal**, lo que es coherente con
 
 El hecho de que las licencias de herramientas de desarrollo representen un costo de $0 no reduce la solidez del presupuesto; por el contrario, refleja una decisión estratégica informada: apoyarse en herramientas de alta calidad y uso extendido en la industria que están disponibles en versiones gratuitas completamente funcionales para equipos pequeños en etapa inicial. Esta decisión libera recursos que se concentran donde realmente se genera valor: el personal técnico y la infraestructura de trabajo.
 
+
 ---
+
 #### 1.1.7 Presupuesto de la Operación
 
-Una vez concluida la etapa pre-operacional y con el MVP desarrollado y validado, el presupuesto operacional recoge los costos necesarios para que Software Solutions funcione mes a mes como empresa activa, atendiendo clientes y sosteniendo su operación de manera continua. 
+Una vez concluida la etapa pre-operacional y con el MVP desarrollado y validado, el presupuesto operacional recoge los costos necesarios para que Software Solutions funcione mes a mes como empresa activa, atendiendo clientes y sosteniendo su operación de manera continua.
 
 Los costos se dividen en dos categorías: **costos fijos**, que se mantienen con independencia del número de clientes activos, y **costos variables**, que escalan directamente con cada cliente que la empresa incorpora.
 
@@ -325,28 +327,29 @@ Los costos se dividen en dos categorías: **costos fijos**, que se mantienen con
 
 ##### Costos Fijos
 
-Los costos fijos son aquellos que Software Solutions debe asumir con independencia de cuántos proyectos estén en curso o cuántos clientes tenga activos. Representan la base mínima de operación que la empresa necesita sostener para existir y estar disponible comercialmente. Algunos de estos costos se pagan mensualmente y otros anualmente, según la naturaleza del servicio contratado; en cada caso se indica la periodicidad real del pago.
+Los costos fijos son aquellos que Software Solutions debe asumir con independencia de cuántos proyectos estén en curso o cuántos clientes tenga activos. Representan la base mínima de operación que la empresa necesita sostener para existir y estar disponible comercialmente.
 
-| **Rubro** | **Periodicidad** | **Valor** |
-|---|---|---|
-| Hosting corporativo (Render — Starter) | Mensual | $28.000/mes |
-| Dominio web (.com — Namecheap) | Anual | $45.120/año |
-| Auxilio de conectividad (internet) | Mensual | $173.750/mes |
-| Coworking (Regus Medellín) | Mensual | $95.000/mes |
-| Contabilidad (Grupcont) | Mensual | $139.900/mes |
-| **Total costos fijos mensuales*** | **Mensual** | **$436.650/mes** |
-| **Dominio web** | **Anual** | **$45.120/año** |
+| **Rubro** | **Valor mensual** |
+|---|---|
+| Hosting corporativo (Render — Starter) | $28.000 |
+| Auxilio de conectividad (internet) | $173.750 |
+| Coworking (Regus Medellín) | $95.000 |
+| Contabilidad (Grupcont) | $139.900 |
+| **Total costos fijos mensuales** | **$436.650** |
 
-*El total de costos fijos mensuales excluye el dominio porque su pago real es anual, no mensual.
-
-**Operación de verificación costos fijos mensuales:**
+**Operación de verificación:**
 $28.000 + $173.750 + $95.000 + $139.900 = **$436.650 COP/mes**
+
+Adicionalmente, la empresa asume un **pago anual de $45.120 COP** por la renovación del dominio web (.com — Namecheap). Este costo no se incluye en el total mensual porque su naturaleza es anual: ningún registrador de dominios del mercado ofrece planes de pago mensual, por lo que registrarlo como valor mensual representaría una periodicidad que no existe en la realidad. Se declara de forma separada para reflejar con precisión cuándo y cómo ocurre este desembolso.
+
+**Operación:** $11,28 USD × $4.000 COP/USD = **$45.120 COP/año**
+Fuente: [namecheap.com/domains/registration/gtld/com/](https://www.namecheap.com/domains/registration/gtld/com/)
 
 ---
 
 ##### Justificación detallada de costos fijos
 
-##### 1.1.7.1 Hosting corporativo — Render, plan Starter
+###### 1.1.7.1 Hosting corporativo — Render, plan Starter
 
 Lo que Software Solutions necesita alojar de forma permanente en esta etapa es su **propio sitio web corporativo**, que es el canal digital desde el cual la empresa presenta su propuesta de valor, recibe contactos comerciales y construye credibilidad ante potenciales clientes.
 
@@ -366,7 +369,7 @@ Este costo es fijo porque el sitio corporativo debe permanecer activo con indepe
 
 ###### 1.1.7.2 Dominio web — Namecheap, extensión .com
 
-Al igual que en el caso del hosting, este dominio corresponde al sitio corporativo de Software Solutions. El registro y renovación de dominios no se comercializa por mes en ningún registrador del mercado; plataformas como Namecheap, GoDaddy, Hostinger y DonWeb operan exclusivamente bajo un modelo de pago anual. Por esa razón este rubro se presenta con su valor y periodicidad reales: un pago único de $45.120 COP que se realiza una vez al año para mantener el dominio activo.
+El dominio corresponde al sitio corporativo de Software Solutions y debe renovarse cada año para mantener la presencia digital de la empresa activa. El registro y renovación de dominios no se comercializa por mes en ningún registrador del mercado; plataformas como Namecheap, GoDaddy, Hostinger y DonWeb operan exclusivamente bajo un modelo de pago anual. Por esa razón este costo se declara con su periodicidad real: un pago único de $45.120 COP una vez al año.
 
 Fuente: [namecheap.com/domains/registration/gtld/com/](https://www.namecheap.com/domains/registration/gtld/com/)
 
@@ -380,7 +383,7 @@ Software Solutions opera bajo un modelo predominantemente remoto, lo que convier
 
 Dado que cada integrante contrata y paga su propio servicio de internet desde su hogar, la empresa no puede verificar ni controlar qué plan tiene cada persona. Por esa razón el enfoque correcto es definir un auxilio de conectividad fijo por persona, calculado a partir del costo mínimo de un plan que garantice las condiciones técnicas necesarias para el teletrabajo en desarrollo de software.
 
-Se toma como base el plan de menor precio disponible en Medellín que garantiza condiciones mínimas para teletrabajo: **500 megas de fibra óptica simétrica de LIWA**, publicado a $69.500/mes para estratos 1, 2 y 3. La velocidad simétrica es un requisito técnico justificado para el perfil de trabajo del equipo: las videollamadas, el uso de herramientas como GitHub y Figma, y el despliegue de aplicaciones demandan tanto velocidad de descarga como de carga de forma simultánea. 
+Se toma como base el plan de menor precio disponible en Medellín que garantiza condiciones mínimas para teletrabajo: **500 megas de fibra óptica simétrica de LIWA**, publicado a $69.500/mes para estratos 1, 2 y 3. La velocidad simétrica es un requisito técnico justificado para el perfil de trabajo del equipo: las videollamadas, el uso de herramientas como GitHub y Figma, y el despliegue de aplicaciones demandan tanto velocidad de descarga como de carga de forma simultánea.
 
 Fuente: [liwa.co/internet-fibra-hogar/](https://liwa.co/internet-fibra-hogar/)
 
@@ -398,11 +401,11 @@ Este costo es fijo porque la conectividad debe garantizarse para los cinco integ
 
 Aunque Software Solutions opera bajo un modelo predominantemente remoto, el trabajo en equipo de alta densidad y la relación cercana con clientes activos requieren encuentros presenciales periódicos. Reuniones como revisiones de arquitectura, sesiones de retroalimentación con clientes o espacios de coordinación interna tienen mayor calidad y eficiencia cuando se realizan en persona: la comunicación no verbal, la posibilidad de trabajar sobre materiales físicos o pantallas compartidas en el mismo espacio y la dinámica de grupo que se genera presencialmente no tienen equivalente completo en formato virtual.
 
-Se establece **una reunión presencial mensual** como práctica estándar de la empresa. Esta frecuencia responde a una lógica de balance entre el modelo remoto predominante y la necesidad de mantener cohesión de equipo y relación directa con los clientes activos. Una reunión mensual es suficiente para sostener esa calidad de comunicación sin incurrir en costos de presencialidad diaria ni en la rigidez de una oficina fija.
+Se establece **una reunión presencial mensual** como práctica estándar de la empresa. Esta frecuencia responde a una lógica de balance entre el modelo remoto predominante y la necesidad de mantener cohesión de equipo y relación directa con los clientes activos.
 
 Para este propósito se utiliza un espacio de coworking en lugar de una oficina permanente porque el modelo de trabajo de la empresa no justifica presencia física diaria, y arrendar una oficina fija generaría un costo mensual significativamente mayor que no se corresponde con el nivel de uso real que tendría el espacio.
 
-Regus Medellín publica una tarifa de **$95.000 por día** para uso de sala de coworking, con infraestructura de internet, mobiliario y energía incluidos. Regus fue seleccionado por ser una de las redes de espacios de trabajo compartido más consolidadas a nivel global, con presencia en Medellín y condiciones de infraestructura profesional adecuadas para reuniones de trabajo técnico y reuniones con clientes.
+Regus Medellín publica una tarifa de **$95.000 por día** para uso de sala de coworking, con infraestructura de internet, mobiliario y energía incluidos.
 
 Fuente: [regus.com/en-gb/colombia/medellin/coworking](https://www.regus.com/en-gb/colombia/medellin/coworking)
 
@@ -416,7 +419,7 @@ Este costo se clasifica como fijo porque la reunión presencial mensual se plani
 
 Toda empresa legalmente constituida en Colombia debe cumplir con obligaciones contables y tributarias periódicas, incluyendo la presentación de declaraciones de renta, IVA y retención en la fuente según corresponda. Gestionar estas obligaciones sin un contador profesional expone a la empresa a errores de registro, sanciones por incumplimiento y sobrecostos futuros que superarían con creces el valor del servicio contable mensual.
 
-Se contrata un servicio contable externo básico orientado a microempresas con Grupcont. Este tipo de servicio permite que la empresa cumpla sus obligaciones legales sin necesidad de vincular un contador de planta, lo que es coherente con el tamaño y la etapa actual del negocio. El plan publicado por Grupcont para este perfil de empresa inicia en **$139.900/mes**.
+Se contrata un servicio contable externo básico orientado a microempresas con Grupcont. El plan publicado por Grupcont para este perfil de empresa inicia en **$139.900/mes**.
 
 Fuente: [grupcont.com](https://grupcont.com)
 
@@ -428,7 +431,7 @@ Este costo es fijo porque las obligaciones contables y tributarias son periódic
 
 ##### Costos Variables
 
-Los costos variables son aquellos que escalan directamente con el número de clientes activos que Software Solutions atiende. A mayor número de clientes incorporados, mayor es el desembolso mensual total por estos conceptos. Su estructura permite proyectar con precisión cuánto cuesta atender a cada cliente adicional, información directamente útil para el análisis del punto de equilibrio de la empresa.
+Los costos variables son aquellos que escalan directamente con el número de clientes activos que Software Solutions atiende. A mayor número de clientes incorporados, mayor es el desembolso mensual total por estos conceptos.
 
 | **Rubro** | **Valor por cliente** |
 |---|---|
@@ -446,9 +449,7 @@ Los costos variables son aquellos que escalan directamente con el número de cli
 
 SendGrid es una plataforma de envío de correo electrónico transaccional que permite enviar notificaciones automáticas, confirmaciones de procesos, alertas del sistema y comunicaciones con los usuarios finales de las plataformas desarrolladas. Cualquier solución digital que Software Solutions construya para un cliente puede requerir este tipo de comunicaciones como parte del flujo operativo de la plataforma entregada: confirmaciones de registros, notificaciones de estado de solicitudes, alertas al panel administrativo del cliente o mensajes automáticos disparados por eventos dentro del sistema.
 
-Este costo es variable porque el volumen de correos enviados y la cantidad de plataformas activas escalan directamente con el número de clientes que la empresa tiene en producción. A más clientes activos, más plataformas generando transacciones y, por tanto, mayor uso del servicio de correo transaccional.
-
-SendGrid publica su plan Essentials a **$19,95 USD por mes**, aplicando la tasa de conversión interna de $4.000 COP/USD establecida en el presupuesto pre-operacional y mantenida de forma consistente en todos los cálculos.
+Este costo es variable porque el volumen de correos enviados y la cantidad de plataformas activas escalan directamente con el número de clientes que la empresa tiene en producción.
 
 Fuente: [sendgrid.com/pricing](https://sendgrid.com/pricing)
 
@@ -458,9 +459,9 @@ Fuente: [sendgrid.com/pricing](https://sendgrid.com/pricing)
 
 ###### 1.1.7.7 Soporte técnico
 
-Se define una capacidad mínima de soporte de **una hora mensual por cliente activo** como garantía básica de atención post-entrega. Esta hora cubre ajustes menores, resolución de errores reportados por el cliente y acompañamiento en el uso cotidiano de la plataforma entregada. Ofrecer soporte post-entrega diferencia a Software Solutions de proveedores que entregan un producto y no tienen continuidad en la relación con el cliente, y genera confianza y fidelización que puede traducirse en proyectos adicionales o en referencias comerciales.
+Para efectos del cálculo de costos, se estima una carga promedio de soporte de **una hora mensual por cliente activo**. Esta estimación refleja el tiempo que el equipo puede destinar a atender consultas, ajustes menores o errores reportados después de la entrega de cada plataforma. Si en un mes determinado un cliente no requiere soporte, ese costo no se ejecuta. Si requiere más de una hora, el excedente se negocia como servicio adicional. La decisión sobre si ese soporte se incluye sin costo dentro del precio del proyecto o se cobra como servicio independiente forma parte de la política comercial de la empresa y se define en cada contrato.
 
-El costo de esa hora se calcula con base en el **salario del desarrollador backend**, que es el perfil que asume las tareas de soporte técnico dentro del equipo por ser quien tiene mayor conocimiento de la lógica del servidor, los modelos de datos y las integraciones de la plataforma. Se utiliza el mismo valor salarial definido en el presupuesto pre-operacional para mantener consistencia entre los dos documentos financieros del proyecto.
+El costo de esa hora se calcula con base en el **salario del desarrollador backend**, perfil que asume las tareas de soporte técnico dentro del equipo. Se utiliza el mismo valor salarial definido en el presupuesto pre-operacional para mantener consistencia entre los dos documentos financieros del proyecto.
 
 Salario mensual de referencia: $2.700.000 COP
 Fuente: [co.computrabajo.com/salarios/desarrollador-backend](https://co.computrabajo.com/salarios/desarrollador-backend)
@@ -469,30 +470,25 @@ Fuente: [co.computrabajo.com/salarios/desarrollador-backend](https://co.computra
 
 **Operación costo por hora:** $2.700.000 ÷ 176 horas = **$15.341 COP por hora**
 
-Este costo escala con el número de clientes porque cada cliente activo consume como mínimo una hora de soporte mensual garantizado.
+Este costo escala con el número de clientes porque cada cliente activo representa una carga de soporte estimada de una hora mensual.
 
 ---
 
 ##### Conclusión del presupuesto operacional
 
-| **Concepto** | **Periodicidad** | **Valor** |
-|---|---|---|
-| Hosting corporativo | Mensual | $28.000 |
-| Dominio web | Anual | $45.120 |
-| Auxilio de conectividad | Mensual | $173.750 |
-| Coworking | Mensual | $95.000 |
-| Contabilidad | Mensual | $139.900 |
-| **Total costos fijos mensuales*** | **Mensual** | **$436.650** |
-| Costo variable por cliente activo | Mensual | $95.141 |
+| **Concepto** | **Valor** |
+|---|---|
+| Hosting corporativo | $28.000/mes |
+| Auxilio de conectividad | $173.750/mes |
+| Coworking | $95.000/mes |
+| Contabilidad | $139.900/mes |
+| **Total costos fijos mensuales** | **$436.650/mes** |
+| Dominio web (pago anual) | $45.120/año |
+| Costo variable por cliente activo | $95.141/mes |
 
-*Excluye el dominio porque su pago real es anual.
+Los costos fijos mensuales de **$436.650** representan la base mínima que Software Solutions debe sostener cada mes para mantenerse operativa y disponible comercialmente. A estos se suma el pago anual del dominio de **$45.120**, que ocurre una sola vez al año y se gestiona de forma separada por su naturaleza de pago anual.
 
-**Operación de verificación costos fijos mensuales:**
-$28.000 + $173.750 + $95.000 + $139.900 = **$436.650 COP/mes**
-
-Los costos fijos mensuales de **$436.650** representan la base mínima que Software Solutions debe sostener cada mes para mantenerse operativa y disponible comercialmente, con independencia de cuántos clientes tenga. A estos se suma el pago anual del dominio de **$45.120**, que ocurre una sola vez al año. 
-
-Los costos variables de **$95.141 por cliente activo** reflejan el costo real de atender a cada cliente adicional una vez que la estructura fija está cubierta. Esta distinción entre fijo y variable es estratégicamente importante porque permite calcular con precisión el punto de equilibrio de la empresa: el número mínimo de clientes activos que se necesita para que los ingresos cubran los costos totales y la operación comience a generar margen positivo, análisis que se desarrolla en la sección siguiente.
+Los costos variables de **$95.141 por cliente activo** reflejan el costo real de atender a cada cliente adicional una vez que la estructura fija está cubierta. Esta distinción entre fijo y variable permite calcular con precisión el punto de equilibrio de la empresa: el número mínimo de clientes activos que se necesita para que los ingresos cubran los costos totales y la operación comience a generar margen positivo, análisis que se desarrolla en la sección siguiente.
 
 ---
 
