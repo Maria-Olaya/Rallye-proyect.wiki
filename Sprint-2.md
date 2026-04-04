@@ -595,24 +595,27 @@ y planes de contingencia de activación condicional.
 
 **R1 — Baja disponibilidad del Product Owner** `Seguro · Crítico`
 
-Responsable de la estrategia: Scrum Master (Isabela Acosta)
+Responsable de la estrategia: Scrum Master (Isabela Acosta) — PO (Alexandra Caro)
 
 Dado que la materialización de este riesgo es prácticamente segura y su impacto es
-crítico para la toma de decisiones funcionales, la estrategia principal es **reducir
-la dependencia de disponibilidad espontánea** mediante una estructura de comunicación
+crítico para la toma de decisiones funcionales, la estrategia principal es reducir
+la dependencia de disponibilidad espontánea mediante una estructura de comunicación
 formal y anticipada.
 
 - Acordar con Alexandra Caro, desde el inicio del proyecto, una agenda fija de
   participación: una sesión de validación por sprint con fecha y hora definidas
   con al menos una semana de anticipación.
+- Coordinar agendas y confirmar disponibilidad antes de cada ceremonia importante,
+  especialmente la revisión de sprint y la sesión de refinamiento del backlog, para
+  evitar cancelaciones de último momento que bloqueen decisiones funcionales.
 - Preparar para cada sesión un documento de decisiones pendientes priorizado, de
   manera que el tiempo disponible del Product Owner se use de forma eficiente y
   sin improvisación.
 - Ante bloqueos funcionales que no puedan esperar a la sesión agendada, establecer
-  un canal de consulta asíncrona (correo o mensaje estructurado) con un plazo de
-  respuesta acordado de máximo 48 horas.
+  un canal de consulta asíncrona con un plazo de respuesta acordado de máximo
+  48 horas.
 - Documentar todas las decisiones tomadas en cada sesión para evitar retrabajo por
-  falta de trazabilidad.
+  falta de trazabilidad entre sprints.
 
 ---
 
@@ -626,17 +629,18 @@ Responsable de la estrategia: Tech Lead (María Mercedes Olaya) — DEV
 
 Por tratarse de la funcionalidad central del sistema, cualquier fallo en la lógica
 de `citas_por_dia` y `generar_citas_para_local` tiene impacto directo sobre la
-confiabilidad del producto entregado. La estrategia es **validación exhaustiva
-antes de integrar al sprint**.
+confiabilidad del producto entregado. La estrategia es validación exhaustiva antes
+de integrar al sprint mediante pruebas unitarias sobre la lógica de generación
+de slots.
 
-- Diseñar casos de prueba específicos que cubran los escenarios límite del módulo:
+- Diseñar casos de prueba unitarios que cubran los escenarios límite del módulo:
   día sin citas disponibles, último slot del día, coincidencia de horarios entre
   mecánicos y locales, y fechas fuera del rango permitido.
 - El Tech Lead debe revisar la lógica de generación de slots antes de que el código
   ingrese a revisión de PR, verificando que los cálculos de disponibilidad no
   permitan sobreasignación ni bloqueos de horarios válidos.
-- El QA analyst debe ejecutar pruebas funcionales sobre este módulo en cada sprint
-  en que sea modificado, sin excepción.
+- Ejecutar pruebas unitarias exhaustivas sobre este módulo en cada sprint en que
+  sea modificado, sin excepción, como condición de aceptación del PR correspondiente.
 
 ---
 
@@ -646,17 +650,25 @@ Responsable de la estrategia: Tech Lead (María Mercedes Olaya) — DEV
 
 La ausencia de control de concurrencia en el módulo de reserva de citas puede
 producir duplicados en la base de datos cuando múltiples usuarios acceden al mismo
-slot simultáneamente. La estrategia es **implementar control de concurrencia desde
-el diseño del módulo**.
+slot simultáneamente. La estrategia es implementar bloqueo transaccional o control
+de concurrencia en base de datos desde el diseño del módulo, combinado con la
+garantía de que el registro de la cita y el envío del correo de confirmación se
+traten como una unidad atómica: ambos deben completarse para que el sistema
+confirme la operación al usuario, porque los dos son igualmente obligatorios para
+que el flujo esté completo.
 
-- Implementar bloqueo optimista o pesimista sobre la operación de reserva de cita,
+- Implementar bloqueo transaccional sobre la operación de reserva de cita,
   garantizando que dos solicitudes simultáneas sobre el mismo slot no puedan
-  completarse en paralelo.
-- Agregar una restricción de unicidad a nivel de base de datos sobre la combinación
-  local + fecha + franja horaria, de manera que incluso si la lógica de aplicación
-  falla, la base de datos rechace el duplicado.
-- Incluir pruebas de concurrencia simulada dentro del plan de QA del módulo de
-  agendamiento antes de la entrega del sprint correspondiente.
+  completarse en paralelo y que la base de datos rechace cualquier duplicado
+  mediante una restricción de unicidad sobre la combinación local + fecha +
+  franja horaria.
+- El flujo de agendamiento debe registrar la cita y encolar el correo de
+  confirmación de forma atómica dentro de la misma transacción: si el correo
+  no puede enviarse después de los reintentos definidos, el sistema debe informar
+  al usuario que la confirmación está pendiente, sin silenciar el fallo ni
+  asumir que la operación quedó completa.
+- Incluir pruebas de concurrencia simulada dentro del plan de pruebas del módulo
+  de agendamiento antes de la entrega del sprint correspondiente.
 
 ---
 
@@ -664,40 +676,45 @@ el diseño del módulo**.
 
 Responsable de la estrategia: Tech Lead (María Mercedes Olaya) — DEV
 
-Dado que este riesgo es muy probable y los flujos de confirmación de citas,
-radicados de diagnóstico y notificaciones al administrador dependen del servicio
-de correo, la estrategia es **desacoplar el flujo principal del envío de correo**.
+Dado que este riesgo es muy probable y el correo de confirmación es parte
+obligatoria del flujo de agendamiento, la estrategia es implementar reintentos
+automáticos y logging del estado del envío, de manera que el sistema tenga
+visibilidad completa sobre si el correo fue entregado o no.
 
-- El sistema debe completar el registro de la cita o el diagnóstico en la base de
-  datos independientemente del resultado del envío de correo: si el correo falla,
-  la operación no debe revertirse.
 - Implementar un mecanismo de reintentos automáticos para el envío de correos
-  fallidos, con un máximo de tres intentos y registro del error en el log del
-  sistema.
+  fallidos, con un máximo de tres intentos y un intervalo de espera entre cada
+  uno, antes de registrar el fallo como definitivo.
+- Registrar en el log del sistema el resultado de cada intento de envío, con
+  suficiente contexto para diagnosticar si el fallo fue por credenciales,
+  disponibilidad del proveedor o error de configuración.
 - Configurar y probar las credenciales SMTP en el entorno de desarrollo desde el
   primer sprint en que se implemente este servicio, sin postergar la validación
-  al momento del despliegue.
+  al momento del despliegue en producción.
 
 ---
 
 **R12 — Configuración incorrecta de entornos** `Muy probable · Crítico`
 
-Responsable de la estrategia: Tech Lead (María Mercedes Olaya) — DEV
+Responsable de la estrategia: Tech Lead (María Mercedes Olaya) — DEV (todo el equipo)
 
 Con cinco desarrolladores trabajando desde sistemas operativos distintos, las
 diferencias entre el entorno local y el entorno de producción en Render son muy
-probables. La estrategia es **estandarizar el entorno de desarrollo desde el inicio
-del proyecto**.
+probables. La estrategia es documentar entornos y estandarizar la configuración
+desde el inicio del proyecto para que todos los integrantes trabajen bajo las
+mismas condiciones.
 
 - Definir y documentar en el repositorio un archivo `.env.example` con todas las
   variables de entorno requeridas, sus tipos y valores de ejemplo, de manera que
-  ningún integrante configure su entorno de forma diferente.
-- Establecer como práctica obligatoria que cada integrante pruebe su entorno local
-  siguiendo el README del proyecto antes de iniciar el desarrollo de cualquier
-  funcionalidad nueva.
-- El Tech Lead debe realizar al menos un despliegue de prueba en Render antes de
-  la revisión del primer sprint, para detectar discrepancias entre entornos con
-  tiempo suficiente para resolverlas.
+  ningún integrante configure su entorno de forma diferente al resto del equipo.
+- Establecer como práctica obligatoria que cada integrante configure su entorno
+  local siguiendo el README del proyecto antes de iniciar el desarrollo de
+  cualquier funcionalidad nueva.
+- El Tech Lead debe realizar al menos un despliegue de prueba completo en Render
+  antes de la revisión del primer sprint, para detectar discrepancias entre
+  entornos con tiempo suficiente para resolverlas antes de la entrega.
+- Documentar cualquier diferencia de comportamiento detectada entre entornos en
+  un registro compartido del repositorio, para que todo el equipo tenga visibilidad
+  sobre las configuraciones especiales que apliquen.
 
 ---
 
@@ -706,17 +723,19 @@ del proyecto**.
 Responsable de la estrategia: Tech Lead (María Mercedes Olaya) — DEV
 
 Aunque la probabilidad es baja, el impacto de una vulnerabilidad en autenticación
-o manejo de datos personales es crítico e irreversible una vez expuesto. La
-estrategia es **aplicar prácticas de seguridad básicas como estándar del proyecto,
-no como tarea opcional**.
+o manejo de datos personales es crítico. La estrategia es aplicar cifrado,
+configuración segura de JWT y buenas prácticas de validación como estándar del
+proyecto desde la primera implementación.
 
 - Configurar correctamente la expiración y renovación de tokens JWT desde la
-  primera implementación del módulo de autenticación, sin dejar valores por defecto
-  inseguros.
+  primera implementación del módulo de autenticación, aplicando los valores de
+  expiración recomendados sin dejar configuraciones por defecto inseguras.
 - Validar todas las entradas del usuario en el backend antes de procesarlas,
-  independientemente de las validaciones que existan en el frontend.
+  independientemente de las validaciones que existan en el frontend, para prevenir
+  inyecciones y manipulación de datos.
 - Asegurar que el despliegue en Render utilice HTTPS de forma obligatoria y que
-  ninguna credencial ni variable sensible quede expuesta en el repositorio.
+  ninguna credencial, token ni variable sensible quede expuesta en el repositorio
+  ni en los logs del sistema.
 
 ---
 
@@ -733,43 +752,60 @@ Responsable de la estrategia: Tech Lead (María Mercedes Olaya) — DEV
   conflictos de esquema entre ramas paralelas.
 - Antes de hacer merge de cualquier rama que modifique modelos, el desarrollador
   responsable debe verificar que las migraciones no generen conflictos con las
-  existentes en la rama principal.
+  existentes en la rama principal y que la integridad referencial entre citas,
+  clientes, diagnósticos y locales se mantenga.
+- Realizar backups frecuentes de la base de datos durante el desarrollo iterativo,
+  especialmente antes de ejecutar migraciones que modifiquen tablas con datos
+  de prueba ya cargados.
 
 ---
 
 **R8 — Alcance subestimado en el sprint** `Muy probable · Moderado`
 
-Responsable de la estrategia: Scrum Master (Isabela Acosta)
+Responsable de la estrategia: Scrum Master (Isabela Acosta) — PO (Alexandra Caro)
 
 - Al inicio de cada sprint, el Scrum Master debe facilitar una estimación realista
-  del esfuerzo requerido por cada historia de usuario, considerando la complejidad
-  técnica de módulos como el agendamiento y el panel administrativo.
+  del esfuerzo requerido por cada historia de usuario, ajustando el alcance de
+  las historias a la capacidad real del equipo en ese periodo, especialmente en
+  módulos de alta complejidad como el agendamiento y el panel administrativo.
 - Si al cierre del sprint una historia no está completada, debe trasladarse al
-  siguiente sprint con su estimación revisada, sin forzar entregas incompletas que
-  comprometan la calidad del producto.
+  siguiente sprint con su estimación revisada, sin forzar entregas parciales que
+  comprometan la calidad del producto ni generen deuda técnica innecesaria.
+- El Product Owner debe participar activamente en la priorización del backlog para
+  garantizar que las historias comprometidas en cada sprint sean las de mayor valor
+  y estén correctamente dimensionadas antes de iniciar el desarrollo.
 
 ---
 
 **R10 — Conflictos de merge en el repositorio** `Muy probable · Moderado`
 
-Responsable de la estrategia: Tech Lead (María Mercedes Olaya) — DEV
+Responsable de la estrategia: Tech Lead (María Mercedes Olaya) — DEV (todo el equipo)
 
 - Adoptar GitHub Flow como estrategia de ramas: cada funcionalidad se desarrolla
-  en una rama propia, los PRs se revisan antes de hacer merge a la rama principal
-  y ningún integrante hace push directo a main.
+  en una rama propia, los PRs se revisan por al menos un integrante diferente al
+  autor antes de hacer merge a la rama principal, y ningún integrante hace push
+  directo a main.
 - Acordar como práctica diaria que cada desarrollador sincronice su rama con main
-  al inicio de su jornada, reduciendo la acumulación de divergencias.
+  al inicio de su jornada de trabajo, reduciendo la acumulación de divergencias
+  que generan conflictos de difícil resolución.
+- El Tech Lead coordina las ventanas de merge en momentos de alta actividad
+  paralela para evitar que varios integrantes integren cambios sobre los mismos
+  archivos al mismo tiempo.
 
 ---
 
 **R13 — Baja trazabilidad de eventos en producción** `Posible · Moderado`
 
-Responsable de la estrategia: Tech Lead (María Mercedes Olaya) — DEV
+Responsable de la estrategia: Tech Lead (María Mercedes Olaya) — DEV (todo el equipo)
 
-- Implementar logging estructurado en los flujos críticos del backend desde el
-  primer sprint: agendamiento, autenticación y envío de correos deben registrar
-  tanto los eventos exitosos como los errores, con suficiente contexto para
-  diagnosticar fallos sin acceso al entorno de producción.
+- Implementar logging estructurado y monitoreo básico en los flujos críticos del
+  backend desde el primer sprint: agendamiento, autenticación y envío de correos
+  deben registrar tanto los eventos exitosos como los errores, con suficiente
+  contexto para diagnosticar fallos sin necesidad de acceso directo al entorno
+  de producción.
+- Estandarizar el formato de los logs entre todos los módulos del sistema para
+  facilitar la búsqueda y correlación de eventos, especialmente en flujos que
+  involucran múltiples componentes como el agendamiento con notificación por correo.
 
 ---
 
@@ -779,14 +815,18 @@ Responsable de la estrategia: Tech Lead (María Mercedes Olaya) — DEV
 
 **R7 — Baja adopción del sistema por parte del personal** `Posible · Marginal`
 
-Responsable de la estrategia: Scrum Master (Isabela Acosta) — PO
+Responsable de la estrategia: Scrum Master (Isabela Acosta) — PO (Alexandra Caro)
 
 - Incluir al menos una sesión de demostración del sistema con los administradores
-  de local antes de la entrega final, de manera que el usuario real tenga contacto
-  con la plataforma antes de que sea su herramienta de trabajo.
+  de local antes de la entrega final, con acompañamiento durante la adopción
+  inicial, de manera que el usuario real tenga contacto con la plataforma antes
+  de que sea su herramienta de trabajo cotidiana.
 - Recoger retroalimentación de usabilidad en esa sesión y priorizar ajustes de
   interfaz que reduzcan la fricción de adopción, en coordinación con el Product
-  Owner.
+  Owner y los stakeholders del negocio.
+- El Product Owner actúa como enlace con el personal de Rallye Motor's para
+  comunicar el valor de la herramienta y gestionar la resistencia al cambio desde
+  adentro de la organización.
 
 ---
 
@@ -798,19 +838,24 @@ Responsable de la estrategia: DEV
   externo, el sistema muestre la información de contacto y dirección de cada local
   en formato de texto como alternativa funcional, sin que la experiencia del usuario
   quede completamente bloqueada.
+- Monitorear el estado de la API utilizada e implementar manejo de errores explícito
+  que informe al usuario cuando el mapa no esté disponible, en lugar de mostrar
+  una pantalla en blanco o un error sin contexto.
 
 ---
 
 **R11 — Bajo rendimiento y deuda técnica acumulada** `Posible · Marginal`
 
-Responsable de la estrategia: Tech Lead (María Mercedes Olaya) — DEV
+Responsable de la estrategia: Tech Lead (María Mercedes Olaya) — DEV (todo el equipo)
 
 - Ejecutar Ruff como paso obligatorio antes de cada PR para mantener el estándar
   PEP 8 de forma automatizada, sin depender del criterio individual de cada
-  desarrollador.
+  desarrollador ni acumular inconsistencias entre sprints.
 - Reservar al menos una historia técnica por sprint para atender deuda acumulada
-  identificada durante la retrospectiva, evitando que se postergue indefinidamente.
-
+  identificada durante la retrospectiva, especialmente optimización de consultas
+  e índices en base de datos sobre los módulos de agenda, catálogo y dashboard
+  estadístico, evitando que el rendimiento del sistema se degrade progresivamente
+  a medida que crece el volumen de datos de prueba.
 
 ---
 
