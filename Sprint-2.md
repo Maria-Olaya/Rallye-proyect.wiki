@@ -846,16 +846,312 @@ Responsable de la estrategia: Tech Lead (María Mercedes Olaya) — DEV (todo el
 
 ---
 
-## 2. Pruebas de Usabilidad
+## Protocolo de Pruebas de Usabilidad
 
-### Tareas
-- Verificar claridad de las tareas
-- Validar que representen objetivos reales
+### Nombre del proyecto
+Rallye Motor's — Plataforma web de atención y gestión de servicios
 
-### Hipótesis y Preguntas
-- Definir hipótesis
-- Formular preguntas de investigación
-- Definir métricas (tiempo, éxito, errores, satisfacción)
+### Objetivo principal
+Evaluar la usabilidad de la plataforma web de Rallye Motor's para garantizar
+una experiencia eficaz, eficiente y satisfactoria para los usuarios finales,
+identificando fricciones, errores de navegación y oportunidades de mejora
+antes de la entrega final del sistema.
+
+---
+
+### Metodología
+
+Se llevarán a cabo pruebas presenciales con tres usuarios. Cada participante
+realizará tareas específicas dentro de la plataforma mientras un moderador
+observa y registra su comportamiento. Las sesiones serán grabadas en video
+para análisis posterior.
+
+---
+
+### Logística de la prueba
+
+**Lugar:** Las pruebas se realizarán en dos entornos presenciales:
+- Dos participantes: instalaciones de la universidad, en un espacio
+  habilitado para la sesión.
+- Un participante (Product Owner): entorno externo a la universidad,
+  en las instalaciones de Rallye Motor's o en un espacio acordado
+  fuera del campus.
+
+**Fecha:** A definir al inicio del Sprint 3.
+
+**Duración estimada por sesión:** 30 a 45 minutos.
+
+**Personas:**
+
+| Rol | Participante | Responsabilidad |
+|---|---|---|
+| Moderador principal | Integrante del equipo | Guiar la sesión, dar instrucciones y registrar observaciones |
+| Moderador de apoyo | Integrante del equipo | Operar la grabación y tomar notas adicionales |
+| Usuario 1 | Product Owner (Alexandra Caro) | Simula el rol de administrador del local durante la prueba |
+| Usuario 2 | Participante externo — Universidad | Simula el rol de usuario cliente |
+| Usuario 3 | Participante externo — Universidad | Simula el rol de usuario cliente |
+
+> **Nota:** El Product Owner (Alexandra Caro) no cumple el rol de
+> administrador de local dentro de la estructura real de Rallye Motor's,
+> pero para efectos de la prueba de usabilidad simulará ese rol con el
+> fin de evaluar la experiencia del panel administrativo desde la
+> perspectiva de quien lo usaría en la operación real.
+
+**Equipos:**
+- Computador portátil con la plataforma desplegada y lista para usar
+- Cámara o celular para grabación de la sesión
+- Cronómetro para medir tiempos de cada tarea
+
+---
+
+### Preparación previa a la sesión
+
+Antes de iniciar cada sesión, el equipo debe verificar:
+
+- La plataforma está desplegada y accesible desde el computador de prueba.
+- Para la tarea de cancelación de cita: existe en el sistema una cita
+  activa con la placa **IGK80F** lista para ser cancelada.
+- Para la tarea de diagnóstico: existe en el sistema una cita con estado
+  **atendida** pre-cargada, sobre la cual el administrador podrá registrar
+  el diagnóstico durante la prueba. Esto es necesario porque el sistema
+  solo permite registrar diagnósticos sobre citas que ya fueron realizadas.
+- La grabación está configurada y funcionando antes de que el usuario
+  ingrese al espacio.
+
+---
+
+### Flujo de actividades de una sesión
+
+1. Adecuación del equipo: verificar que la plataforma esté desplegada
+   correctamente y que la grabación esté lista antes de que el usuario
+   ingrese al espacio.
+2. Contextualización del usuario: explicar el propósito de la prueba,
+   aclarar que se evalúa el sistema y no al usuario, e indicar que puede
+   hablar en voz alta mientras navega para expresar lo que piensa.
+3. Ejecución de la sesión: el usuario realiza las tareas asignadas mientras
+   el moderador observa sin intervenir, salvo que el usuario quede
+   completamente bloqueado sin posibilidad de continuar.
+4. Aplicación de preguntas: antes y después de cada tarea según corresponda.
+5. Aplicación del cuestionario SUS al finalizar todas las tareas.
+6. Agradecimiento al usuario por su participación en la investigación.
+
+---
+
+### Hipótesis, tareas y preguntas
+
+---
+
+#### Hipótesis 1 — Agendamiento de servicio técnico
+
+**Hipótesis:** Si el flujo de agendamiento está estructurado en pasos
+claros con selección de sede, categoría, fecha y hora, los usuarios podrán
+completar la cita sin errores y sin necesidad de ayuda externa en menos
+de 2 minutos.
+
+**Preguntas previas:**
+1. ¿Cómo agenda actualmente un servicio técnico para su motocicleta?
+2. ¿Qué información esperaría que le pidiera una plataforma para agendar
+   una cita de servicio?
+
+**Tarea 1**
+
+*Escenario:* Su motocicleta necesita un mantenimiento. Desea agendar un
+servicio técnico seleccionando la sede de su preferencia para el próximo
+sábado en la mañana.
+
+*Instrucción:* Use la plataforma para agendar el servicio técnico con
+la información que considere adecuada.
+
+**Preguntas posteriores:**
+1. ¿Encontró fácilmente la opción para agendar el servicio?
+2. ¿Hubo algún paso que le resultara confuso o poco claro?
+3. ¿La información que le pidió el formulario le pareció suficiente
+   y comprensible?
+
+**Criterios de evaluación:**
+- Al menos 2 de 3 usuarios completan la tarea sin ayuda del moderador.
+- Al menos 2 de 3 usuarios completan la tarea en menos de 2 minutos.
+- Ningún usuario comete más de 2 errores de navegación durante el flujo.
+
+---
+
+#### Hipótesis 2 — Cancelación de cita
+
+**Hipótesis:** Si el sistema permite cancelar una cita mediante la búsqueda
+por placa de la motocicleta con un flujo de pocos pasos, los usuarios podrán
+completar la cancelación de forma autónoma en menos de 90 segundos.
+
+**Preguntas previas:**
+1. ¿Qué tan fácil espera que sea cancelar una cita que ya agendó?
+2. ¿Qué información cree que debería pedirle el sistema para encontrar
+   su cita?
+
+**Tarea 2**
+
+*Escenario:* Agendó un servicio técnico pero surgió un imprevisto y
+necesita cancelarlo. La placa de su motocicleta es **IGK80F**.
+
+*Instrucción:* Use la plataforma para encontrar su cita y cancelarla.
+
+**Preguntas posteriores:**
+1. ¿Le resultó fácil encontrar su cita ingresando la placa?
+2. ¿El proceso de cancelación fue claro y directo?
+3. ¿Quedó claro que la cita fue cancelada exitosamente?
+
+**Criterios de evaluación:**
+- Al menos 2 de 3 usuarios completan la cancelación sin ayuda.
+- Al menos 2 de 3 usuarios completan la tarea en menos de 90 segundos.
+- El mensaje de confirmación de cancelación es comprendido por todos
+  los usuarios sin necesidad de explicación adicional.
+
+---
+
+#### Hipótesis 3 — Consulta de repuestos
+
+**Hipótesis:** Si el flujo de consulta de repuestos guía al usuario
+mediante tres preguntas secuenciales sobre el repuesto, la referencia y
+el modelo o año de la motocicleta, los usuarios podrán encontrar el
+repuesto que necesitan sin conocimientos técnicos previos y sin abandonar
+el flujo a mitad del proceso.
+
+**Preguntas previas:**
+1. ¿Alguna vez ha buscado un repuesto para su motocicleta? ¿Cómo lo hizo?
+2. ¿Qué información sobre su moto tiene disponible normalmente cuando
+   necesita un repuesto?
+
+**Tarea 3**
+
+*Escenario:* Necesita un repuesto para su motocicleta Yamaha. Sabe
+qué repuesto necesita, conoce la referencia y el modelo o año de su moto.
+
+*Instrucción:* Use la plataforma para consultar el repuesto disponible
+para su motocicleta respondiendo las preguntas que le hace el sistema:
+¿Qué repuesto necesitas para tu motocicleta Yamaha?, ¿Cuál es la
+referencia?, ¿Cuál es el modelo o año?
+
+**Preguntas posteriores:**
+1. ¿Las preguntas que le hizo el sistema fueron fáciles de responder?
+2. ¿Los resultados que obtuvo correspondían a lo que buscaba?
+3. ¿Sintió en algún momento que el flujo era confuso o que no sabía
+   cómo continuar?
+
+**Criterios de evaluación:**
+- Al menos 2 de 3 usuarios completan el flujo sin abandonarlo.
+- Al menos 2 de 3 usuarios identifican el repuesto buscado en menos
+  de 2 minutos.
+- Ningún usuario requiere más de una intervención del moderador para
+  completar la tarea.
+
+---
+
+#### Hipótesis 4 — Visualización del catálogo y cotización
+
+**Hipótesis:** Si el catálogo presenta las motocicletas con imagen,
+referencia y precio de forma organizada y permite filtrar por categoría
+o precio, los usuarios podrán explorar las opciones disponibles y generar
+una cotización de forma intuitiva en menos de 3 minutos.
+
+**Preguntas previas:**
+1. ¿Cómo buscaría normalmente información sobre una motocicleta antes
+   de comprarla?
+2. ¿Qué información esperaría ver en un catálogo de motos en línea?
+
+**Tarea 4**
+
+*Escenario:* Está interesado en comprar una motocicleta y quiere explorar
+las opciones disponibles en Rallye Motor's. Le interesa una moto de bajo
+cilindraje y desea saber cuánto le costaría aproximadamente.
+
+*Instrucción:* Explore el catálogo, encuentre una motocicleta que le
+interese usando los filtros disponibles y genere una cotización.
+
+**Preguntas posteriores:**
+1. ¿La información de cada motocicleta fue suficiente para tomar
+   una decisión?
+2. ¿Le resultó fácil encontrar el botón para cotizar?
+3. ¿El resumen de la cotización fue claro y comprensible?
+
+**Criterios de evaluación:**
+- Al menos 2 de 3 usuarios encuentran una moto de su interés usando
+  los filtros sin ayuda del moderador.
+- Al menos 2 de 3 usuarios generan una cotización en menos de 3 minutos.
+- Al menos 2 de 3 usuarios consideran que la información del catálogo
+  es suficiente para orientar una decisión de compra.
+
+---
+
+#### Hipótesis 5 — Panel administrativo: agenda y diagnóstico
+
+**Hipótesis:** Si el panel administrativo presenta la agenda del día de
+forma clara y permite registrar diagnósticos sobre citas ya atendidas
+desde una interfaz simple, el usuario con rol de administrador podrá
+gestionar la operación diaria del taller sin necesidad de capacitación
+adicional.
+
+> Esta tarea aplica únicamente al Usuario 1 (Product Owner), quien
+> simulará el rol de administrador del local durante la prueba.
+
+> **Condición previa:** Para esta tarea el moderador habrá pre-cargado
+> en el sistema una cita con estado **atendida**, dado que el sistema
+> solo permite registrar diagnósticos sobre citas cuya atención ya fue
+> completada. El usuario no agendará la cita durante la prueba; la cita
+> pre-cargada existe únicamente para hacer posible la práctica del
+> registro de diagnóstico.
+
+**Preguntas previas:**
+1. ¿Cómo organizaría la agenda de servicios técnicos de un local si
+   tuviera que gestionarla?
+2. ¿Qué información necesitaría ver de cada cita para organizar bien
+   el día de trabajo?
+
+**Tarea 5**
+
+*Escenario:* Es el encargado de gestionar el panel del local. Tiene
+citas agendadas para hoy y necesita revisar la agenda del día. Además,
+hay una cita que ya fue atendida y debe registrar el diagnóstico del
+servicio realizado para generar el radicado del cliente.
+
+*Instrucción:* Ingrese al panel administrativo, revise las citas del
+día y registre el diagnóstico sobre la cita que ya fue atendida.
+
+**Preguntas posteriores:**
+1. ¿La agenda le permitió ver claramente las citas del día y su estado?
+2. ¿El formulario de diagnóstico fue fácil de completar?
+3. ¿Quedó claro que el radicado fue generado correctamente tras registrar
+   el diagnóstico?
+
+**Criterios de evaluación:**
+- El usuario accede al panel administrativo e identifica las citas del
+  día sin ayuda del moderador.
+- El usuario identifica correctamente cuál cita tiene estado atendida
+  y sobre cuál puede registrar el diagnóstico.
+- El usuario registra el diagnóstico y verifica la generación del
+  radicado en menos de 3 minutos.
+
+---
+
+### Cuestionario SUS — System Usability Scale
+
+Al finalizar todas las tareas, cada participante calificará las siguientes
+afirmaciones en una escala de 1 (Totalmente en desacuerdo) a 5
+(Totalmente de acuerdo):
+
+| # | Afirmación |
+|---|---|
+| 1 | Me gustaría usar esta plataforma con frecuencia. |
+| 2 | Encontré la plataforma innecesariamente compleja. *(Inversa)* |
+| 3 | Consideré que la plataforma era fácil de usar. |
+| 4 | Necesité ayuda de alguien para poder usar la plataforma. *(Inversa)* |
+| 5 | Las funciones de la plataforma estaban bien integradas entre sí. |
+| 6 | Me pareció que la plataforma tenía demasiadas inconsistencias. *(Inversa)* |
+| 7 | Aprendí a usar la plataforma con rapidez. |
+| 8 | Encontré la plataforma difícil de usar. *(Inversa)* |
+| 9 | Me sentí seguro navegando en la plataforma. |
+| 10 | Necesité aprender muchas cosas nuevas antes de poder usarla. *(Inversa)* |
+
+Un puntaje SUS ≥ 68 puntos indica una experiencia de usuario positiva
+y aceptable. Este resultado se calculará y analizará durante la ejecución
+de las pruebas en el Sprint 3.
 
 ---
 
