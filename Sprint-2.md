@@ -1204,7 +1204,7 @@ automáticas: una para el happy path y una para un flujo alternativo o de error.
 | **Funcionalidad** | **Tipo de prueba** | **Justificación** | **Estado** |
 |---|---|---|---|
 | HU-13 — Agregar motocicleta | Unitaria + Control de acceso + Integración | Se prueba que un administrador autenticado puede crear una motocicleta con todos los campos obligatorios y que queda visible en el catálogo. Se verifica que sin token JWT el endpoint retorna 401. La prueba de integración confirma que la marca queda como Yamaha y los datos se persisten correctamente en BD. | ✅ Implementada |
-| HU-11 — Visualizar catálogo | Unitaria + Integración | Se prueba unitariamente que el endpoint retorna solo motocicletas con `activa=True` y excluye las inactivas. La prueba de integración verifica que los datos se consultan correctamente desde la base de datos. | 🔄 Pendiente |
+| HU-11 — Visualizar catálogo | Unitaria + Integración | Se prueba unitariamente que el endpoint retorna solo motocicletas con `activa=True` y excluye las inactivas. La prueba de integración verifica que los datos se consultan correctamente desde la base de datos, incluyendo campos como marca, año, cilindraje y tipo. | ✅ Implementada |
 | HU-12 — Filtrar catálogo | Unitaria | Se prueba que los filtros por referencia y cilindraje retornan únicamente los registros que cumplen la condición. El flujo alternativo verifica que un filtro sin coincidencias retorna lista vacía y no un error. | 🔄 Pendiente |
 | HU-14 — Editar motocicleta | Unitaria + Control de acceso | Se prueba que los cambios realizados por un administrador autenticado se reflejan correctamente en la base de datos y en el catálogo público. El flujo alternativo verifica que intentar editar sin autenticación retorna 401. | 🔄 Pendiente |
 | HU-15 — Desactivar motocicleta | Unitaria + Integración | El happy path verifica que al desactivar una motocicleta su campo `activa` cambia a `False` y deja de aparecer en el catálogo público. La prueba de integración verifica que el registro sigue existiendo en la base de datos con estado inactivo. | 🔄 Pendiente |
@@ -1230,7 +1230,23 @@ automáticas: una para el happy path y una para un flujo alternativo o de error.
 
 ---
 
-### 3.4 Tipos de prueba utilizados
+### 3.4 Pruebas implementadas — HU-11
+
+| **CP** | **Tipo** | **Escenario** | **Resultado** |
+|---|---|---|---|
+| CP-HU11-01 | Unitaria — flujo feliz | Catálogo retorna solo motos activas y excluye las inactivas | ✅ PASS |
+| CP-HU11-02 | Unitaria — campos | Respuesta incluye todos los campos requeridos por el frontend | ✅ PASS |
+| CP-HU11-03 | Unitaria — flujo alternativo | Sin motos activas el endpoint retorna lista vacía y HTTP 200 | ✅ PASS |
+| CP-HU11-04 | Control de acceso | Endpoint es público y no requiere autenticación | ✅ PASS |
+| CP-HU11-05 | Integración | Datos consultados desde BD son correctos: marca, año, cilindraje, tipo | ✅ PASS |
+| CP-HU11-06 | Unitaria — flujo feliz | Con múltiples motos activas el catálogo las retorna todas | ✅ PASS |
+| CP-HU11-07 | Unitaria — flujo alternativo | Motos activas de distintos tipos coexisten correctamente en el catálogo | ✅ PASS |
+
+**Resultado:** 7 tests · OK · sin fallos.
+
+---
+
+### 3.5 Tipos de prueba utilizados
 
 **Unitarias con Django TestCase:** prueban una sola función, método o endpoint de forma
 aislada, con datos controlados creados directamente en la base de datos de prueba.
@@ -1248,7 +1264,7 @@ administrativo donde la autenticación es un requisito de seguridad explícito.
 
 ---
 
-### 3.5 Coherencia con casos de prueba manuales
+### 3.6 Coherencia con casos de prueba manuales
 
 Las pruebas automáticas no reemplazan los casos de prueba manuales definidos en las
 historias de usuario, sino que los complementan. Los casos de prueba manuales cubren
@@ -1259,7 +1275,7 @@ se cumplan y que los errores retornen los códigos HTTP esperados.
 
 ---
 
-### 3.6 Ejecución automática en pull requests
+### 3.7 Ejecución automática en pull requests
 
 El repositorio cuenta con un workflow de GitHub Actions
 (`.github/workflows/quality.yml`) que ejecuta Ruff y las pruebas automáticas
@@ -1290,7 +1306,7 @@ en cada pull request hacia `main`. Un PR no puede hacer merge si alguna prueba f
 
 ---
 
-### 3.7 Control de coverage
+### 3.8 Control de coverage
 ```bash
 coverage run --source=. manage.py test
 coverage report
