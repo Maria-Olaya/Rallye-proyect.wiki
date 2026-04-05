@@ -1183,6 +1183,7 @@ de las pruebas en el Sprint 3.
 
 ---
 
+
 ## 3. Pruebas Automáticas de Software
 
 ### 3.1 Estrategia general
@@ -1191,30 +1192,45 @@ El proyecto utiliza **Django TestCase** junto con **Django REST Framework APICli
 para las pruebas automáticas del backend. Esta combinación permite ejecutar pruebas
 unitarias, de integración y de API sobre una base de datos en memoria sin depender
 de servicios externos. Las pruebas del sprint 1 ya cubren los módulos `scheduling`,
-`diagnostics` y `users`. Las pruebas del sprint 2 deben cubrir el módulo `catalog`,
-que actualmente tiene el archivo `tests.py` vacío.
+`diagnostics` y `users`. Las pruebas del sprint 2 cubren el módulo `catalog`.
 
-Todas las funcionalidades entregadas deben estar cubiertas por al menos dos pruebas
+Todas las funcionalidades entregadas están cubiertas por al menos dos pruebas
 automáticas: una para el happy path y una para un flujo alternativo o de error.
 
 ---
 
 ### 3.2 Tabla de estrategia de pruebas automáticas — Sprint 2
 
-| Funcionalidad | Tipo de prueba | Justificación |
-|---|---|---|
-| **HU-11 — Visualizar catálogo** | Unitaria + Integración | Se prueba unitariamente que el endpoint retorna solo motocicletas con `activa=True` y excluye las inactivas. La prueba de integración verifica que los datos se consultan correctamente desde la base de datos y que la respuesta incluye imagen, referencia y precio. |
-| **HU-12 — Filtrar catálogo** | Unitaria | Se prueba que los filtros por referencia, cilindraje y tipo de motocicleta retornan únicamente los registros que cumplen la condición. El flujo alternativo verifica que un filtro sin coincidencias retorna lista vacía y no un error. |
-| **HU-13 — Agregar motocicleta** | Unitaria + Control de acceso | El happy path verifica que un administrador autenticado puede crear una motocicleta con todos los campos obligatorios y que queda visible en el catálogo. El flujo alternativo verifica que una petición sin token JWT retorna 401, garantizando que solo administradores autenticados pueden agregar registros. |
-| **HU-14 — Editar motocicleta** | Unitaria + Control de acceso | Se prueba que los cambios realizados por un administrador autenticado se reflejan correctamente en la base de datos y en el catálogo público. El flujo alternativo verifica que intentar editar sin autenticación retorna 401. |
-| **HU-15 — Desactivar motocicleta** | Unitaria + Integración | El happy path verifica que al desactivar una motocicleta su campo `activa` cambia a `False` y deja de aparecer en el catálogo público. La prueba de integración verifica que el registro sigue existiendo en la base de datos con estado inactivo, es decir, que no se elimina. |
-| **HU-09 — Consultar repuestos** | Unitaria | Se prueba que el flujo de preguntas guiadas por referencia y modelo retorna únicamente repuestos originales Yamaha activos con precio y disponibilidad. El flujo alternativo verifica que una consulta sin coincidencias retorna lista vacía sin error. |
-| **HU-08 — Registrar interés en repuestos** | Unitaria + Integración | El happy path verifica que cada consulta de repuesto queda registrada en la tabla estadística con modelo, repuesto, fecha y sede. La prueba de integración verifica la integridad referencial del registro: que el repuesto y la sede existen en la base de datos antes de guardar el interés. |
-| **HU-10 — Cotizar motocicleta** | Unitaria + Integración | Se prueba que el sistema calcula correctamente el desglose de costos (precio base + trámites) y genera un radicado de cotización único. La prueba de integración verifica que la cotización queda almacenada en base de datos con los datos correctos del usuario y la motocicleta seleccionada. |
+| **Funcionalidad** | **Tipo de prueba** | **Justificación** | **Estado** |
+|---|---|---|---|
+| HU-13 — Agregar motocicleta | Unitaria + Control de acceso + Integración | Se prueba que un administrador autenticado puede crear una motocicleta con todos los campos obligatorios y que queda visible en el catálogo. Se verifica que sin token JWT el endpoint retorna 401. La prueba de integración confirma que la marca queda como Yamaha y los datos se persisten correctamente en BD. | ✅ Implementada |
+| HU-11 — Visualizar catálogo | Unitaria + Integración | Se prueba unitariamente que el endpoint retorna solo motocicletas con `activa=True` y excluye las inactivas. La prueba de integración verifica que los datos se consultan correctamente desde la base de datos. | 🔄 Pendiente |
+| HU-12 — Filtrar catálogo | Unitaria | Se prueba que los filtros por referencia y cilindraje retornan únicamente los registros que cumplen la condición. El flujo alternativo verifica que un filtro sin coincidencias retorna lista vacía y no un error. | 🔄 Pendiente |
+| HU-14 — Editar motocicleta | Unitaria + Control de acceso | Se prueba que los cambios realizados por un administrador autenticado se reflejan correctamente en la base de datos y en el catálogo público. El flujo alternativo verifica que intentar editar sin autenticación retorna 401. | 🔄 Pendiente |
+| HU-15 — Desactivar motocicleta | Unitaria + Integración | El happy path verifica que al desactivar una motocicleta su campo `activa` cambia a `False` y deja de aparecer en el catálogo público. La prueba de integración verifica que el registro sigue existiendo en la base de datos con estado inactivo. | 🔄 Pendiente |
+| HU-09 — Consultar repuestos | Unitaria | Se prueba que el flujo por referencia y modelo retorna únicamente repuestos activos con precio y disponibilidad. El flujo alternativo verifica que una consulta sin coincidencias retorna lista vacía sin error. | 🔄 Pendiente |
+| HU-08 — Registrar interés en repuestos | Unitaria + Integración | El happy path verifica que cada consulta queda registrada en la tabla estadística. La prueba de integración verifica la integridad referencial del registro. | 🔄 Pendiente |
+| HU-10 — Cotizar motocicleta | Unitaria + Integración | Se prueba que el sistema genera el desglose de costos y un radicado de cotización. La prueba de integración verifica que la cotización queda almacenada con los datos correctos del usuario y la motocicleta. | 🔄 Pendiente |
 
 ---
 
-### 3.3 Tipos de prueba utilizados
+### 3.3 Pruebas implementadas — HU-13
+
+| **CP** | **Tipo** | **Escenario** | **Resultado** |
+|---|---|---|---|
+| CP-HU13-01 | Caja negra — flujo feliz | Admin autenticado agrega moto con todos los campos válidos | ✅ PASS |
+| CP-HU13-02 | Control de acceso | Sin token JWT retorna 401 y no se crea registro en BD | ✅ PASS |
+| CP-HU13-03 | Caja negra — validación | Campo referencia vacío retorna 400 Bad Request | ✅ PASS |
+| CP-HU13-04 | Integración | Moto creada queda en BD con marca Yamaha y datos correctos | ✅ PASS |
+| CP-HU13-05 | Caja negra — validación | Cilindraje = 0 retorna 400 Bad Request | ✅ PASS |
+| CP-HU13-06 | Caja negra — validación | Año = 1800 retorna 400 Bad Request | ✅ PASS |
+| CP-HU13-07 | Caja negra — validación | Precio negativo retorna 400 Bad Request | ✅ PASS |
+
+**Resultado:** 7 tests · OK · sin fallos.
+
+---
+
+### 3.4 Tipos de prueba utilizados
 
 **Unitarias con Django TestCase:** prueban una sola función, método o endpoint de forma
 aislada, con datos controlados creados directamente en la base de datos de prueba.
@@ -1224,44 +1240,37 @@ de otros módulos.
 
 **De integración:** verifican que varios componentes del sistema funcionan correctamente
 en conjunto: el endpoint recibe la petición, la lógica de negocio la procesa y la
-base de datos persiste el resultado de forma correcta. Se usan en funcionalidades
-donde el valor está precisamente en la cadena completa, como el registro de interés
-en repuestos o la desactivación de una motocicleta.
+base de datos persiste el resultado de forma correcta.
 
 **De control de acceso:** verifican que los endpoints protegidos rechazan peticiones
-sin token JWT válido con código 401. Se aplican específicamente a las funcionalidades
-del panel administrativo (HU-13, HU-14, HU-15) donde la autenticación es un
-requisito de seguridad explícito.
+sin token JWT válido con código 401. Se aplican a las funcionalidades del panel
+administrativo donde la autenticación es un requisito de seguridad explícito.
 
 ---
 
-### 3.4 Coherencia con casos de prueba manuales
+### 3.5 Coherencia con casos de prueba manuales
 
 Las pruebas automáticas no reemplazan los casos de prueba manuales definidos en las
 historias de usuario, sino que los complementan. Los casos de prueba manuales cubren
 aspectos que requieren juicio humano como la usabilidad, la claridad visual del
-catálogo, el comportamiento de los filtros en pantalla y la experiencia de navegación.
-Las pruebas automáticas se enfocan en la corrección lógica del backend: que los datos
-sean correctos, que las restricciones se cumplan y que los errores retornen los
-códigos HTTP esperados.
+catálogo y la experiencia de navegación. Las pruebas automáticas se enfocan en la
+corrección lógica del backend: que los datos sean correctos, que las restricciones
+se cumplan y que los errores retornen los códigos HTTP esperados.
 
 ---
 
-### 3.5 Ejecución automática en pull requests
+### 3.6 Ejecución automática en pull requests
 
-El repositorio ya cuenta con un workflow de GitHub Actions (`.github/workflows/quality.yml`)
-que ejecuta análisis estático con Ruff en cada pull request hacia `main`. Para el
-sprint 2 se debe extender ese workflow agregando la ejecución automática de las
-pruebas, de manera que un PR no pueda hacer merge si alguna prueba falla.
-
-El bloque a agregar en `quality.yml` es el siguiente:
+El repositorio cuenta con un workflow de GitHub Actions
+(`.github/workflows/quality.yml`) que ejecuta Ruff y las pruebas automáticas
+en cada pull request hacia `main`. Un PR no puede hacer merge si alguna prueba falla.
 ```yaml
   django-tests:
-    name: Pruebas automáticas Django
+    name: Pruebas automaticas Django
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout del código
+      - name: Checkout del codigo
         uses: actions/checkout@v4
 
       - name: Configurar Python
@@ -1273,175 +1282,29 @@ El bloque a agregar en `quality.yml` es el siguiente:
         run: pip install -r backend/requirements.txt
 
       - name: Ejecutar pruebas
-        run: python backend/manage.py test backend
+        run: cd backend && python manage.py test
         env:
-          DJANGO_SETTINGS_MODULE: config.settings
           SECRET_KEY: test-secret-key
           DEBUG: "True"
 ```
 
 ---
 
-### 3.6 Control de coverage
-
-Para llevar seguimiento del porcentaje de código cubierto por las pruebas, se debe
-instalar `coverage` como dependencia de desarrollo y ejecutarlo junto con las pruebas:
+### 3.7 Control de coverage
 ```bash
-coverage run --source=backend backend/manage.py test backend
+coverage run --source=. manage.py test
 coverage report
 ```
 
+**Coverage total del proyecto: 92%**
+
+| **Módulo** | **Coverage** |
+|---|---|
+| catalog/serializers.py | 100% |
+| catalog/views.py | 100% |
+| catalog/tests.py | 100% |
+| catalog/models.py | 90% |
+| **Total proyecto** | **92%** |
+
 El objetivo mínimo de coverage para el sprint 2 es que cada módulo del catálogo
 tenga al menos el 80% de sus líneas cubiertas por pruebas automáticas.
----
-
-
-## Casos de Prueba — Sprint 2
-
-### HU-08 · Registrar interés en repuestos `RF-08`
-
-> **Como** sistema, **quiero** registrar las consultas de repuestos realizadas,
-> **para** generar información comercial y estadística.
-
-**Criterios de aceptación:**
-- **CA-01:** Cada consulta queda registrada.
-- **CA-02:** El registro incluye modelo de repuesto y de la sede.
-- **CA-03:** El usuario es redirigido al WhatsApp del local para continuar la atención.
-
-| CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
-|---|---|---|---|---|---|---|---|
-| CP-HU08-01 | Caja negra — flujo feliz | Consulta válida queda registrada en el sistema | Repuesto existente · Sede válida | Registro creado en BD con repuesto y sede correctos | CA-01 · CA-02 | | |
-| CP-HU08-02 | Integración | El registro incluye repuesto y sede asociada correctamente | Repuesto "FZ150" · Sede "Necoclí" | BD contiene registro con modelo y sede correctos | CA-02 | | |
-| CP-HU08-03 | Caja negra — restricción de negocio | Usuario es redirigido al WhatsApp del local tras consultar | Consulta válida completada | Respuesta incluye URL de WhatsApp del local correspondiente | CA-03 | | |
-| CP-HU08-04 | Caja negra — validación | Repuesto inexistente no genera registro | repuesto_id = 9999 | 400 Bad Request · No se crea registro en BD | CA-01 | | |
-
----
-
-### HU-09 · Consultar repuestos `RF-09`
-
-> **Como** usuario, **quiero** consultar repuestos mediante preguntas guiadas,
-> **para** encontrar el repuesto adecuado para mi motocicleta.
-
-**Criterios de aceptación:**
-- **CA-01:** El sistema guía por línea (referencia) y modelo/año de repuesto.
-- **CA-02:** Solo se muestran repuestos originales Yamaha activos.
-- **CA-03:** Se muestra precio y disponibilidad por sede.
-- **CA-04:** El usuario es redirigido al WhatsApp del local para continuar la atención.
-
-| CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
-|---|---|---|---|---|---|---|---|
-| CP-HU09-01 | Caja negra — flujo feliz | Consulta con referencia y modelo retorna repuesto correcto | Referencia = "FZ150" · Modelo = "FZ 2022" | Repuesto encontrado con precio y disponibilidad por sede | CA-01 · CA-02 · CA-03 | | |
-| CP-HU09-02 | Caja negra — restricción de negocio | Repuestos inactivos no aparecen en resultados | BD con repuesto activo y uno inactivo misma referencia | Solo aparece el repuesto activo | CA-02 | | |
-| CP-HU09-03 | Caja negra — validación | Referencia sin coincidencias retorna lista vacía | Referencia = "XXXX99" inexistente | 200 OK · Lista vacía · Sin error | CA-01 | | |
-| CP-HU09-04 | Caja negra — restricción de negocio | Usuario es redirigido al WhatsApp tras consultar | Consulta válida completada | Respuesta incluye URL de WhatsApp del local correspondiente | CA-04 | | |
-
----
-
-### HU-10 · Cotizar motocicleta `RF-10`
-
-> **Como** usuario, **quiero** cotizar una motocicleta,
-> **para** conocer su valor total estimado.
-
-**Criterios de aceptación:**
-- **CA-01:** El usuario selecciona una motocicleta del catálogo.
-- **CA-02:** El sistema muestra el desglose de costos (precio venta y trámites incluidos).
-- **CA-03:** Se genera un radicado de cotización.
-- **CA-04:** El usuario es redirigido al WhatsApp del local para continuar la atención.
-
-| CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
-|---|---|---|---|---|---|---|---|
-| CP-HU10-01 | Caja negra — flujo feliz | Cotización completa con moto activa y datos válidos | motocicleta_id válido · moto activa | 201 Created · Desglose de costos · Radicado generado | CA-01 · CA-02 · CA-03 | | |
-| CP-HU10-02 | Integración | Cotización queda registrada en BD con datos correctos | motocicleta_id válido | Registro en BD con motocicleta y usuario correctos | CA-01 · CA-03 | | |
-| CP-HU10-03 | Caja negra — validación | Motocicleta inexistente retorna error | motocicleta_id = 9999 | 400 Bad Request · No se crea registro en BD | CA-01 | | |
-| CP-HU10-04 | Caja negra — restricción de negocio | Usuario es redirigido al WhatsApp tras cotizar | Cotización válida completada | Respuesta incluye URL de WhatsApp del local correspondiente | CA-04 | | |
-
----
-
-### HU-11 · Visualizar catálogo de motocicletas `RF-11`
-
-> **Como** usuario, **quiero** visualizar el catálogo de motocicletas,
-> **para** conocer las motocicletas que maneja Rallye Motor's.
-
-**Criterios de aceptación:**
-- **CA-01:** Se muestran únicamente motocicletas activas.
-- **CA-02:** Se visualiza información general de cada motocicleta.
-- **CA-03:** El catálogo se carga dinámicamente desde la base de datos.
-
-| CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
-|---|---|---|---|---|---|---|---|
-| CP-HU11-01 | Caja negra — flujo feliz | Catálogo retorna correctamente las motos activas | BD con 2 motos activas y 1 inactiva | 200 OK · Solo retorna las 2 motos activas | CA-01 · CA-03 | | |
-| CP-HU11-02 | Caja negra — restricción de negocio | Motos inactivas no aparecen en el catálogo público | BD con 1 moto con activa=False | 200 OK · Lista vacía · La moto inactiva no aparece | CA-01 | | |
-| CP-HU11-03 | Caja negra — validación | Catálogo sin motos retorna lista vacía sin error | BD sin motocicletas | 200 OK · Lista vacía · Sin error 500 | CA-01 · CA-03 | | |
-| CP-HU11-04 | Integración | Cada moto retorna los campos necesarios para el catálogo | Moto con todos sus campos completos | Respuesta incluye marca, modelo, año, precio y especificaciones | CA-02 · CA-03 | | |
-
----
-
-### HU-12 · Filtrar catálogo de motocicletas `RF-12`
-
-> **Como** usuario, **quiero** filtrar el catálogo de motocicletas,
-> **para** encontrar modelos según mis intereses.
-
-**Criterios de aceptación:**
-- **CA-01:** Se puede filtrar por referencia.
-- **CA-02:** Se puede filtrar por cilindraje y tipo de motocicleta.
-- **CA-03:** Los resultados se actualizan dinámicamente.
-
-| CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
-|---|---|---|---|---|---|---|---|
-| CP-HU12-01 | Caja negra — flujo feliz | Filtro por referencia retorna solo las motos que coinciden | modelo = "FZ 150" · BD con FZ 150 y MT 03 | 200 OK · Solo retorna FZ 150 | CA-01 · CA-03 | | |
-| CP-HU12-02 | Caja negra — flujo feliz | Filtro por cilindraje retorna motos correctas | cilindraje = 150 · BD con motos de 150 y 300 cc | 200 OK · Solo retorna motos de 150 cc | CA-02 · CA-03 | | |
-| CP-HU12-03 | Caja negra — validación | Filtro sin coincidencias retorna lista vacía sin error | modelo = "NINJAX999" inexistente | 200 OK · Lista vacía · Sin error | CA-01 | | |
-
----
-
-### HU-13 · Agregar motocicleta al catálogo `RF-13`
-
-> **Como** administrador del local, **quiero** agregar una motocicleta al catálogo,
-> **para** ampliar las ofertas.
-
-**Criterios de aceptación:**
-- **CA-01:** El administrador puede ingresar la información completa.
-- **CA-02:** La motocicleta queda visible en el catálogo.
-- **CA-03:** La información se almacena correctamente.
-
-| CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
-|---|---|---|---|---|---|---|---|
-| CP-HU13-01 | Caja negra — flujo feliz | Admin autenticado agrega moto con todos los campos válidos | tipo, cilindraje, referencia, modelo, precio, características | 201 Created · Moto visible en catálogo público | CA-01 · CA-02 · CA-03 | | |
-| CP-HU13-02 | Integración | Moto creada queda persistida correctamente en BD | Datos completos válidos | Registro en BD con todos los campos · activa=True | CA-02 · CA-03 | | |
-| CP-HU13-03 | Control de acceso | Sin autenticación no se puede agregar una moto | Request sin token JWT | 401 Unauthorized · No se crea registro en BD | CA-01 | | |
-| CP-HU13-04 | Caja negra — validación | Campo obligatorio vacío retorna error | modelo = "" · demás datos válidos | 400 Bad Request · Mensaje de error en campo modelo | CA-01 | | |
-
----
-
-### HU-14 · Editar motocicleta del catálogo `RF-14`
-
-> **Como** administrador del local, **quiero** editar una motocicleta del catálogo,
-> **para** actualizar su información.
-
-**Criterios de aceptación:**
-- **CA-01:** El administrador puede modificar los datos de la motocicleta.
-- **CA-02:** Los cambios se reflejan en el catálogo.
-- **CA-03:** La información actualizada se guarda en la base de datos.
-
-| CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
-|---|---|---|---|---|---|---|---|
-| CP-HU14-01 | Caja negra — flujo feliz | Admin autenticado actualiza el precio de una moto existente | motocicleta_id válido · precio = 10500000 | 200 OK · Precio actualizado en BD y en catálogo público | CA-01 · CA-02 · CA-03 | | |
-| CP-HU14-02 | Integración | Cambio se refleja en el catálogo público tras la edición | Precio actualizado a 10500000 | Catálogo retorna el nuevo precio correctamente | CA-02 · CA-03 | | |
-| CP-HU14-03 | Control de acceso | Sin autenticación no se puede editar una moto | Request sin token JWT | 401 Unauthorized · Precio no cambia en BD | CA-01 | | |
-| CP-HU14-04 | Caja negra — validación | Editar moto inexistente retorna error | motocicleta_id = 9999 | 404 Not Found · Sin cambios en BD | CA-01 | | |
-
----
-
-### HU-15 · Desactivar motocicleta del catálogo `RF-15`
-
-> **Como** administrador del local, **quiero** desactivar una motocicleta del catálogo,
-> **para** controlar su visibilidad.
-
-**Criterios de aceptación:**
-- **CA-01:** La motocicleta desactivada no se muestra al cliente.
-
-| CP | Tipo de prueba | Escenario | Datos de entrada | Resultado esperado | CA | Resultado | Evidencia |
-|---|---|---|---|---|---|---|---|
-| CP-HU15-01 | Caja negra — flujo feliz | Admin autenticado desactiva una moto correctamente | motocicleta_id válido | 200 OK · activa=False en BD · Moto no aparece en catálogo | CA-01 | | |
-| CP-HU15-02 | Integración | Moto desactivada no aparece en catálogo pero sigue en BD | motocicleta_id desactivado | Catálogo no retorna la moto · Registro existe en BD con activa=False | CA-01 | | |
-| CP-HU15-03 | Control de acceso | Sin autenticación no se puede desactivar una moto | Request sin token JWT | 401 Unauthorized · activa permanece True | CA-01 | | |
