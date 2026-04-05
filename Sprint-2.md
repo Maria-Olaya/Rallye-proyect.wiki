@@ -1183,7 +1183,6 @@ de las pruebas en el Sprint 3.
 
 ---
 
-
 ## 3. Pruebas Automáticas de Software
 
 ### 3.1 Estrategia general
@@ -1191,7 +1190,7 @@ de las pruebas en el Sprint 3.
 El proyecto utiliza **Django TestCase** junto con **Django REST Framework APIClient**
 para las pruebas automáticas del backend. Esta combinación permite ejecutar pruebas
 unitarias, de integración y de API sobre una base de datos en memoria sin depender
-de servicios externos. Las pruebas del sprint 1 ya cubren los módulos `scheduling`,
+de servicios externos. Las pruebas del sprint 1 cubren los módulos `scheduling`,
 `diagnostics` y `users`. Las pruebas del sprint 2 cubren el módulo `catalog`.
 
 Todas las funcionalidades entregadas están cubiertas por al menos dos pruebas
@@ -1205,7 +1204,7 @@ automáticas: una para el happy path y una para un flujo alternativo o de error.
 |---|---|---|---|
 | HU-13 — Agregar motocicleta | Unitaria + Control de acceso + Integración | Se prueba que un administrador autenticado puede crear una motocicleta con todos los campos obligatorios y que queda visible en el catálogo. Se verifica que sin token JWT el endpoint retorna 401. La prueba de integración confirma que la marca queda como Yamaha y los datos se persisten correctamente en BD. | ✅ Implementada |
 | HU-11 — Visualizar catálogo | Unitaria + Integración | Se prueba unitariamente que el endpoint retorna solo motocicletas con `activa=True` y excluye las inactivas. La prueba de integración verifica que los datos se consultan correctamente desde la base de datos, incluyendo campos como marca, año, cilindraje y tipo. | ✅ Implementada |
-| HU-12 — Filtrar catálogo | Unitaria | Se prueba que los filtros por referencia y cilindraje retornan únicamente los registros que cumplen la condición. El flujo alternativo verifica que un filtro sin coincidencias retorna lista vacía y no un error. | 🔄 Pendiente |
+| HU-12 — Filtrar catálogo | Unitaria + Integración | Se prueba que los filtros por referencia (búsqueda parcial insensible a mayúsculas), cilindraje (mínimo, máximo y rango) y tipo retornan únicamente los registros que cumplen la condición. Las pruebas de integración verifican la combinación simultánea de múltiples filtros. Los flujos alternativos verifican que filtros sin coincidencias retornan lista vacía y que motos inactivas nunca aparecen en los resultados. | ✅ Implementada |
 | HU-14 — Editar motocicleta | Unitaria + Control de acceso | Se prueba que los cambios realizados por un administrador autenticado se reflejan correctamente en la base de datos y en el catálogo público. El flujo alternativo verifica que intentar editar sin autenticación retorna 401. | 🔄 Pendiente |
 | HU-15 — Desactivar motocicleta | Unitaria + Integración | El happy path verifica que al desactivar una motocicleta su campo `activa` cambia a `False` y deja de aparecer en el catálogo público. La prueba de integración verifica que el registro sigue existiendo en la base de datos con estado inactivo. | 🔄 Pendiente |
 | HU-09 — Consultar repuestos | Unitaria | Se prueba que el flujo por referencia y modelo retorna únicamente repuestos activos con precio y disponibilidad. El flujo alternativo verifica que una consulta sin coincidencias retorna lista vacía sin error. | 🔄 Pendiente |
@@ -1246,7 +1245,30 @@ automáticas: una para el happy path y una para un flujo alternativo o de error.
 
 ---
 
-### 3.5 Tipos de prueba utilizados
+### 3.5 Pruebas implementadas — HU-12
+
+| **CP** | **Tipo** | **Escenario** | **Resultado** |
+|---|---|---|---|
+| CP-HU12-01 | Unitaria — flujo feliz | Filtro por referencia retorna solo motos cuya referencia contiene la cadena buscada | ✅ PASS |
+| CP-HU12-02 | Unitaria — flujo alternativo | Filtro por referencia es insensible a mayúsculas (icontains) | ✅ PASS |
+| CP-HU12-03 | Unitaria — flujo alternativo | Filtro por referencia sin coincidencias retorna lista vacía y HTTP 200 | ✅ PASS |
+| CP-HU12-04 | Integración | Filtro por referencia excluye motos inactivas aunque coincida la cadena buscada | ✅ PASS |
+| CP-HU12-05 | Unitaria — flujo feliz | cilindraje_min retorna solo motos con cilindraje igual o mayor al valor indicado | ✅ PASS |
+| CP-HU12-06 | Unitaria — flujo feliz | cilindraje_max retorna solo motos con cilindraje igual o menor al valor indicado | ✅ PASS |
+| CP-HU12-07 | Unitaria — flujo feliz | Combinación cilindraje_min y cilindraje_max retorna motos dentro del rango | ✅ PASS |
+| CP-HU12-08 | Unitaria — flujo alternativo | Rango de cilindraje sin coincidencias retorna lista vacía y HTTP 200 | ✅ PASS |
+| CP-HU12-09 | Unitaria — flujo feliz | Filtro por tipo retorna solo motos del tipo indicado | ✅ PASS |
+| CP-HU12-10 | Unitaria — flujo alternativo | Tipo inválido no genera error y retorna lista vacía | ✅ PASS |
+| CP-HU12-11 | Integración — flujo feliz | Combinación de referencia y tipo aplica ambos filtros simultáneamente | ✅ PASS |
+| CP-HU12-12 | Integración — flujo feliz | Combinación de tipo y cilindraje_min filtra correctamente | ✅ PASS |
+| CP-HU12-13 | Integración — flujo alternativo | Combinación de tres filtros sin resultado retorna lista vacía | ✅ PASS |
+| CP-HU12-14 | Unitaria — flujo feliz | Sin filtros el endpoint retorna todo el catálogo activo | ✅ PASS |
+
+**Resultado:** 14 tests · OK · sin fallos.
+
+---
+
+### 3.6 Tipos de prueba utilizados
 
 **Unitarias con Django TestCase:** prueban una sola función, método o endpoint de forma
 aislada, con datos controlados creados directamente en la base de datos de prueba.
@@ -1264,7 +1286,7 @@ administrativo donde la autenticación es un requisito de seguridad explícito.
 
 ---
 
-### 3.6 Coherencia con casos de prueba manuales
+### 3.7 Coherencia con casos de prueba manuales
 
 Las pruebas automáticas no reemplazan los casos de prueba manuales definidos en las
 historias de usuario, sino que los complementan. Los casos de prueba manuales cubren
@@ -1275,7 +1297,7 @@ se cumplan y que los errores retornen los códigos HTTP esperados.
 
 ---
 
-### 3.7 Ejecución automática en pull requests
+### 3.8 Ejecución automática en pull requests
 
 El repositorio cuenta con un workflow de GitHub Actions
 (`.github/workflows/quality.yml`) que ejecuta Ruff y las pruebas automáticas
@@ -1306,7 +1328,7 @@ en cada pull request hacia `main`. Un PR no puede hacer merge si alguna prueba f
 
 ---
 
-### 3.8 Control de coverage
+### 3.9 Control de coverage
 ```bash
 coverage run --source=. manage.py test
 coverage report
