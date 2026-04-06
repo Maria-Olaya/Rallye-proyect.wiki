@@ -1183,38 +1183,39 @@ de las pruebas en el Sprint 3.
 
 ---
 
+
 ## 3. Pruebas Automáticas de Software
-
+ 
 ### 3.1 Estrategia general
-
+ 
 El proyecto utiliza **Django TestCase** junto con **Django REST Framework APIClient**
 para las pruebas automáticas del backend. Esta combinación permite ejecutar pruebas
 unitarias, de integración y de API sobre una base de datos en memoria sin depender
 de servicios externos. Las pruebas del sprint 1 cubren los módulos `scheduling`,
 `diagnostics` y `users`. Las pruebas del sprint 2 cubren el módulo `catalog`.
-
+ 
 Todas las funcionalidades entregadas están cubiertas por al menos dos pruebas
 automáticas: una para el happy path y una para un flujo alternativo o de error.
-
+ 
 ---
-
+ 
 ### 3.2 Tabla de estrategia de pruebas automáticas — Sprint 2
-
+ 
 | **Funcionalidad** | **Tipo de prueba** | **Justificación** | **Estado** |
 |---|---|---|---|
 | HU-13 — Agregar motocicleta | Unitaria + Control de acceso + Integración | Se prueba que un administrador autenticado puede crear una motocicleta con todos los campos obligatorios y que queda visible en el catálogo. Se verifica que sin token JWT el endpoint retorna 401. La prueba de integración confirma que la marca queda como Yamaha y los datos se persisten correctamente en BD. | ✅ Implementada |
 | HU-11 — Visualizar catálogo | Unitaria + Integración | Se prueba unitariamente que el endpoint retorna solo motocicletas con `activa=True` y excluye las inactivas. La prueba de integración verifica que los datos se consultan correctamente desde la base de datos, incluyendo campos como marca, año, cilindraje y tipo. | ✅ Implementada |
 | HU-12 — Filtrar catálogo | Unitaria + Integración | Se prueba que los filtros por referencia (búsqueda parcial insensible a mayúsculas), cilindraje (mínimo, máximo y rango) y tipo retornan únicamente los registros que cumplen la condición. Las pruebas de integración verifican la combinación simultánea de múltiples filtros. Los flujos alternativos verifican que filtros sin coincidencias retornan lista vacía y que motos inactivas nunca aparecen en los resultados. | ✅ Implementada |
-| HU-14 — Editar motocicleta | Unitaria + Control de acceso | Se prueba que los cambios realizados por un administrador autenticado se reflejan correctamente en la base de datos y en el catálogo público. El flujo alternativo verifica que intentar editar sin autenticación retorna 401. | 🔄 Pendiente |
+| HU-14 — Editar motocicleta | Unitaria + Control de acceso + Integración | Se prueba que un administrador autenticado puede modificar todos los campos de una motocicleta vía PUT (actualización completa) y PATCH (actualización parcial), y que los cambios se reflejan inmediatamente en el catálogo público. Se verifica que sin token JWT el endpoint retorna 401 y los datos originales permanecen intactos. Las pruebas de integración confirman que todos los campos persisten correctamente en BD y que el campo `marca` no editable se mantiene como Yamaha. | ✅ Implementada |
 | HU-15 — Desactivar motocicleta | Unitaria + Integración | El happy path verifica que al desactivar una motocicleta su campo `activa` cambia a `False` y deja de aparecer en el catálogo público. La prueba de integración verifica que el registro sigue existiendo en la base de datos con estado inactivo. | 🔄 Pendiente |
 | HU-09 — Consultar repuestos | Unitaria | Se prueba que el flujo por referencia y modelo retorna únicamente repuestos activos con precio y disponibilidad. El flujo alternativo verifica que una consulta sin coincidencias retorna lista vacía sin error. | 🔄 Pendiente |
 | HU-08 — Registrar interés en repuestos | Unitaria + Integración | El happy path verifica que cada consulta queda registrada en la tabla estadística. La prueba de integración verifica la integridad referencial del registro. | 🔄 Pendiente |
 | HU-10 — Cotizar motocicleta | Unitaria + Integración | Se prueba que el sistema genera el desglose de costos y un radicado de cotización. La prueba de integración verifica que la cotización queda almacenada con los datos correctos del usuario y la motocicleta. | 🔄 Pendiente |
-
+ 
 ---
-
+ 
 ### 3.3 Pruebas implementadas — HU-13
-
+ 
 | **CP** | **Tipo** | **Escenario** | **Resultado** |
 |---|---|---|---|
 | CP-HU13-01 | Caja negra — flujo feliz | Admin autenticado agrega moto con todos los campos válidos | ✅ PASS |
@@ -1224,13 +1225,13 @@ automáticas: una para el happy path y una para un flujo alternativo o de error.
 | CP-HU13-05 | Caja negra — validación | Cilindraje = 0 retorna 400 Bad Request | ✅ PASS |
 | CP-HU13-06 | Caja negra — validación | Año = 1800 retorna 400 Bad Request | ✅ PASS |
 | CP-HU13-07 | Caja negra — validación | Precio negativo retorna 400 Bad Request | ✅ PASS |
-
+ 
 **Resultado:** 7 tests · OK · sin fallos.
-
+ 
 ---
-
+ 
 ### 3.4 Pruebas implementadas — HU-11
-
+ 
 | **CP** | **Tipo** | **Escenario** | **Resultado** |
 |---|---|---|---|
 | CP-HU11-01 | Unitaria — flujo feliz | Catálogo retorna solo motos activas y excluye las inactivas | ✅ PASS |
@@ -1240,13 +1241,13 @@ automáticas: una para el happy path y una para un flujo alternativo o de error.
 | CP-HU11-05 | Integración | Datos consultados desde BD son correctos: marca, año, cilindraje, tipo | ✅ PASS |
 | CP-HU11-06 | Unitaria — flujo feliz | Con múltiples motos activas el catálogo las retorna todas | ✅ PASS |
 | CP-HU11-07 | Unitaria — flujo alternativo | Motos activas de distintos tipos coexisten correctamente en el catálogo | ✅ PASS |
-
+ 
 **Resultado:** 7 tests · OK · sin fallos.
-
+ 
 ---
-
+ 
 ### 3.5 Pruebas implementadas — HU-12
-
+ 
 | **CP** | **Tipo** | **Escenario** | **Resultado** |
 |---|---|---|---|
 | CP-HU12-01 | Unitaria — flujo feliz | Filtro por referencia retorna solo motos cuya referencia contiene la cadena buscada | ✅ PASS |
@@ -1263,42 +1264,63 @@ automáticas: una para el happy path y una para un flujo alternativo o de error.
 | CP-HU12-12 | Integración — flujo feliz | Combinación de tipo y cilindraje_min filtra correctamente | ✅ PASS |
 | CP-HU12-13 | Integración — flujo alternativo | Combinación de tres filtros sin resultado retorna lista vacía | ✅ PASS |
 | CP-HU12-14 | Unitaria — flujo feliz | Sin filtros el endpoint retorna todo el catálogo activo | ✅ PASS |
-
+ 
 **Resultado:** 14 tests · OK · sin fallos.
-
+ 
 ---
-
-### 3.6 Tipos de prueba utilizados
-
+ 
+### 3.6 Pruebas implementadas — HU-14
+ 
+| **CP** | **Tipo** | **Escenario** | **Resultado** |
+|---|---|---|---|
+| CP-HU14-01 | Unitaria — flujo feliz | GET retorna los datos actuales de la moto para precargar el formulario | ✅ PASS |
+| CP-HU14-02 | Unitaria — flujo alternativo | GET con pk inexistente retorna 404 | ✅ PASS |
+| CP-HU14-03 | Unitaria — flujo feliz | PUT con datos válidos actualiza los campos correctamente en BD | ✅ PASS |
+| CP-HU14-04 | Integración — flujo feliz | Tras PUT exitoso el catálogo público refleja los datos actualizados | ✅ PASS |
+| CP-HU14-05 | Unitaria — flujo alternativo | PUT con pk inexistente retorna 404 | ✅ PASS |
+| CP-HU14-06 | Control de acceso | PUT sin token JWT retorna 401 y los datos originales permanecen intactos | ✅ PASS |
+| CP-HU14-07 | Caja negra — validación | PUT con cilindraje = 0 retorna 400 y no modifica la moto | ✅ PASS |
+| CP-HU14-08 | Caja negra — validación | PUT con precio negativo retorna 400 y no modifica la moto | ✅ PASS |
+| CP-HU14-09 | Caja negra — validación | PUT con año fuera del rango válido retorna 400 | ✅ PASS |
+| CP-HU14-10 | Unitaria — flujo feliz | PATCH actualiza solo el campo enviado y deja los demás intactos | ✅ PASS |
+| CP-HU14-11 | Control de acceso | PATCH sin token JWT retorna 401 y los datos originales permanecen intactos | ✅ PASS |
+| CP-HU14-12 | Integración | Todos los campos modificados via PUT persisten correctamente en BD | ✅ PASS |
+ 
+**Resultado:** 12 tests · OK · sin fallos.
+ 
+---
+ 
+### 3.7 Tipos de prueba utilizados
+ 
 **Unitarias con Django TestCase:** prueban una sola función, método o endpoint de forma
 aislada, con datos controlados creados directamente en la base de datos de prueba.
 Son el tipo predominante porque permiten verificar comportamientos específicos como
 validaciones de campos, restricciones de negocio y respuestas de error sin depender
 de otros módulos.
-
+ 
 **De integración:** verifican que varios componentes del sistema funcionan correctamente
 en conjunto: el endpoint recibe la petición, la lógica de negocio la procesa y la
 base de datos persiste el resultado de forma correcta.
-
+ 
 **De control de acceso:** verifican que los endpoints protegidos rechazan peticiones
 sin token JWT válido con código 401. Se aplican a las funcionalidades del panel
 administrativo donde la autenticación es un requisito de seguridad explícito.
-
+ 
 ---
-
-### 3.7 Coherencia con casos de prueba manuales
-
+ 
+### 3.8 Coherencia con casos de prueba manuales
+ 
 Las pruebas automáticas no reemplazan los casos de prueba manuales definidos en las
 historias de usuario, sino que los complementan. Los casos de prueba manuales cubren
 aspectos que requieren juicio humano como la usabilidad, la claridad visual del
 catálogo y la experiencia de navegación. Las pruebas automáticas se enfocan en la
 corrección lógica del backend: que los datos sean correctos, que las restricciones
 se cumplan y que los errores retornen los códigos HTTP esperados.
-
+ 
 ---
-
-### 3.8 Ejecución automática en pull requests
-
+ 
+### 3.9 Ejecución automática en pull requests
+ 
 El repositorio cuenta con un workflow de GitHub Actions
 (`.github/workflows/quality.yml`) que ejecuta Ruff y las pruebas automáticas
 en cada pull request hacia `main`. Un PR no puede hacer merge si alguna prueba falla.
@@ -1306,36 +1328,36 @@ en cada pull request hacia `main`. Un PR no puede hacer merge si alguna prueba f
   django-tests:
     name: Pruebas automaticas Django
     runs-on: ubuntu-latest
-
+ 
     steps:
       - name: Checkout del codigo
         uses: actions/checkout@v4
-
+ 
       - name: Configurar Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-
+ 
       - name: Instalar dependencias
         run: pip install -r backend/requirements.txt
-
+ 
       - name: Ejecutar pruebas
         run: cd backend && python manage.py test
         env:
           SECRET_KEY: test-secret-key
           DEBUG: "True"
 ```
-
+ 
 ---
-
-### 3.9 Control de coverage
+ 
+### 3.10 Control de coverage
 ```bash
 coverage run --source=. manage.py test
 coverage report
 ```
-
+ 
 **Coverage total del proyecto: 92%**
-
+ 
 | **Módulo** | **Coverage** |
 |---|---|
 | catalog/serializers.py | 100% |
@@ -1343,6 +1365,6 @@ coverage report
 | catalog/tests.py | 100% |
 | catalog/models.py | 90% |
 | **Total proyecto** | **92%** |
-
+ 
 El objetivo mínimo de coverage para el sprint 2 es que cada módulo del catálogo
 tenga al menos el 80% de sus líneas cubiertas por pruebas automáticas.
