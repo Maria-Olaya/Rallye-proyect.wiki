@@ -1191,8 +1191,7 @@ de las pruebas en el Sprint 3.
 El proyecto utiliza **Django TestCase** junto con **Django REST Framework APIClient**
 para las pruebas automáticas del backend. Esta combinación permite ejecutar pruebas
 unitarias, de integración y de API sobre una base de datos en memoria sin depender
-de servicios externos. Las pruebas del sprint 1 cubren los módulos `scheduling`,
-`diagnostics` y `users`. Las pruebas del sprint 2 cubren el módulo `catalog`.
+de servicios externos. 
  
 Todas las funcionalidades entregadas están cubiertas por al menos dos pruebas
 automáticas: una para el happy path y una para un flujo alternativo o de error.
