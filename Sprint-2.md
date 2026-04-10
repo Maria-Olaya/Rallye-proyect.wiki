@@ -1206,7 +1206,7 @@ automáticas: una para el happy path y una para un flujo alternativo o de error.
 | HU-11 — Visualizar catálogo | Unitaria + Integración | Se prueba unitariamente que el endpoint retorna solo motocicletas con `activa=True` y excluye las inactivas. La prueba de integración verifica que los datos se consultan correctamente desde la base de datos, incluyendo campos como marca, año, cilindraje y tipo. | ✅ Implementada |
 | HU-12 — Filtrar catálogo | Unitaria + Integración | Se prueba que los filtros por referencia (búsqueda parcial insensible a mayúsculas), cilindraje (mínimo, máximo y rango) y tipo retornan únicamente los registros que cumplen la condición. Las pruebas de integración verifican la combinación simultánea de múltiples filtros. Los flujos alternativos verifican que filtros sin coincidencias retornan lista vacía y que motos inactivas nunca aparecen en los resultados. | ✅ Implementada |
 | HU-14 — Editar motocicleta | Unitaria + Control de acceso + Integración | Se prueba que un administrador autenticado puede modificar todos los campos de una motocicleta vía PUT (actualización completa) y PATCH (actualización parcial), y que los cambios se reflejan inmediatamente en el catálogo público. Se verifica que sin token JWT el endpoint retorna 401 y los datos originales permanecen intactos. Las pruebas de integración confirman que todos los campos persisten correctamente en BD y que el campo `marca` no editable se mantiene como Yamaha. | ✅ Implementada |
-| HU-15 — Desactivar motocicleta | Unitaria + Integración | El happy path verifica que al desactivar una motocicleta su campo `activa` cambia a `False` y deja de aparecer en el catálogo público. La prueba de integración verifica que el registro sigue existiendo en la base de datos con estado inactivo. | 🔄 Pendiente |
+| HU-15 — Desactivar motocicleta | Unitaria + Integración | El happy path verifica que al desactivar una motocicleta su campo `activa` cambia a `False` y deja de aparecer en el catálogo público. La prueba de integración verifica que el registro sigue existiendo en la base de datos con estado inactivo. | ✅ Implementada |
 | HU-09 — Consultar repuestos | Unitaria | Se prueba que el flujo por referencia y modelo retorna únicamente repuestos activos con precio y disponibilidad. El flujo alternativo verifica que una consulta sin coincidencias retorna lista vacía sin error. | 🔄 Pendiente |
 | HU-08 — Registrar interés en repuestos | Unitaria + Integración | El happy path verifica que cada consulta queda registrada en la tabla estadística. La prueba de integración verifica la integridad referencial del registro. | 🔄 Pendiente |
 | HU-10 — Cotizar motocicleta | Unitaria + Integración | Se prueba que el sistema genera el desglose de costos y un radicado de cotización. La prueba de integración verifica que la cotización queda almacenada con los datos correctos del usuario y la motocicleta. | 🔄 Pendiente |
@@ -1288,8 +1288,38 @@ automáticas: una para el happy path y una para un flujo alternativo o de error.
 **Resultado:** 12 tests · OK · sin fallos.
  
 ---
- 
-### 3.7 Tipos de prueba utilizados
+
+### 3.7 Pruebas implementadas — HU-15
+
+| CP | Tipo | Escenario | Resultado |
+|---|---|---|---|
+| CP-HU15-01 | Caja negra — flujo feliz | Admin autenticado desactiva moto activa: `activa=False` en BD, respuesta contiene `"mensaje"` | ✅ PASS |
+| CP-HU15-02 | Integración — visibilidad | Moto desactivada deja de aparecer en el catálogo público (`/api/catalog/motocicletas/`) | ✅ PASS |
+| CP-HU15-03 | Base de datos — registro | Moto desactivada permanece en BD con `activa=False` tras el PATCH | ✅ PASS |
+| CP-HU15-04 | Control de acceso | PATCH sin token JWT a `/desactivar/` retorna 401 · `activa=True` intacto en BD | ✅ PASS |
+| CP-HU15-05 | Caja negra — ID inválido | PATCH a `/motocicletas/99999/desactivar/` retorna 404 | ✅ PASS |
+| CP-HU15-06 | Caja negra — estado duplicado | Desactivar moto ya inactiva retorna 400 · respuesta contiene `"error"` | ✅ PASS |
+| CP-HU15-07 | Integración — aislamiento | Al desactivar una moto, las demás motos activas siguen visibles en el catálogo público | ✅ PASS |
+| CP-HU15-08 | Caja negra — flujo feliz | Admin autenticado activa moto inactiva: `activa=True` en BD, respuesta contiene `"mensaje"` | ✅ PASS |
+| CP-HU15-09 | Integración — visibilidad | Moto activada aparece en el catálogo público tras el PATCH | ✅ PASS |
+| CP-HU15-10 | Caja negra — estado duplicado | Activar moto ya activa retorna 400 · respuesta contiene `"error"` | ✅ PASS |
+| CP-HU15-11 | Control de acceso | PATCH sin token JWT a `/activar/` retorna 401 · `activa=False` intacto en BD | ✅ PASS |
+| CP-HU15-12 | Caja negra — ID inválido | PATCH a `/motocicletas/99999/activar/` retorna 404 | ✅ PASS |
+| CP-HU15-13 | Listado admin | GET autenticado a `/api/catalog/motocicletas/admin/` retorna activas e inactivas | ✅ PASS |
+| CP-HU15-14 | Control de acceso | GET sin token a `/admin/` retorna 401 | ✅ PASS |
+| CP-HU15-15 | Serializer | Cada objeto en el listado admin incluye el campo `"activa"` | ✅ PASS |
+
+Resultado: 15 tests · OK · sin fallos.
+
+
+---
+### 3.8
+---
+### 3.9
+---
+### 3.10
+---
+### 3.11 Tipos de prueba utilizados
  
 **Unitarias con Django TestCase:** prueban una sola función, método o endpoint de forma
 aislada, con datos controlados creados directamente en la base de datos de prueba.
@@ -1307,7 +1337,7 @@ administrativo donde la autenticación es un requisito de seguridad explícito.
  
 ---
  
-### 3.8 Coherencia con casos de prueba manuales
+### 3.12 Coherencia con casos de prueba manuales
  
 Las pruebas automáticas no reemplazan los casos de prueba manuales definidos en las
 historias de usuario, sino que los complementan. Los casos de prueba manuales cubren
@@ -1318,7 +1348,7 @@ se cumplan y que los errores retornen los códigos HTTP esperados.
  
 ---
  
-### 3.9 Ejecución automática en pull requests
+### 3.13 Ejecución automática en pull requests
  
 El repositorio cuenta con un workflow de GitHub Actions
 (`.github/workflows/quality.yml`) que ejecuta Ruff y las pruebas automáticas
@@ -1349,7 +1379,7 @@ en cada pull request hacia `main`. Un PR no puede hacer merge si alguna prueba f
  
 ---
  
-### 3.10 Control de coverage
+### 3.14 Control de coverage
 ```bash
 coverage run --source=. manage.py test
 coverage report
