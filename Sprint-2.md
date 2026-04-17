@@ -1382,6 +1382,17 @@ en cada pull request hacia `main`. Un PR no puede hacer merge si alguna prueba f
           DEBUG: "True"
 ```
  
+<img src="https://github.com/user-attachments/assets/488f8a95-9c76-4632-9c8f-39375f1eb669" />
+
+<img src="https://github.com/user-attachments/assets/251b4849-9dd8-499d-8a5f-0fe2de1798d7" />
+
+<img src="https://github.com/user-attachments/assets/3d358d14-8a2f-4e2b-b66b-b7ffbbf69cd6" />
+
+<img src="https://github.com/user-attachments/assets/08e3fb3e-c63a-418e-8da2-0f5e7d90263b" />
+
+<img src="https://github.com/user-attachments/assets/5faa8764-4e2f-47f1-9213-436b864a9464" />
+
+
 ---
  
 ### 3.14 Control de coverage
