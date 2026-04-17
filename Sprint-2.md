@@ -1214,7 +1214,8 @@ automáticas: una para el happy path y una para un flujo alternativo o de error.
 ---
  
 ### 3.3 Pruebas implementadas — HU-13
- 
+ https://github.com/Maria-Olaya/Rallye-proyect/issues/57
+
 | **CP** | **Tipo** | **Escenario** | **Resultado** |
 |---|---|---|---|
 | CP-HU13-01 | Caja negra — flujo feliz | Admin autenticado agrega moto con todos los campos válidos | ✅ PASS |
@@ -1226,11 +1227,12 @@ automáticas: una para el happy path y una para un flujo alternativo o de error.
 | CP-HU13-07 | Caja negra — validación | Precio negativo retorna 400 Bad Request | ✅ PASS |
  
 **Resultado:** 7 tests · OK · sin fallos.
- 
+ EVIDENCIAS: https://github.com/Maria-Olaya/Rallye-proyect/issues/57#issuecomment-4267540171
 ---
  
 ### 3.4 Pruebas implementadas — HU-11
- 
+ https://github.com/Maria-Olaya/Rallye-proyect/issues/58
+
 | **CP** | **Tipo** | **Escenario** | **Resultado** |
 |---|---|---|---|
 | CP-HU11-01 | Unitaria — flujo feliz | Catálogo retorna solo motos activas y excluye las inactivas | ✅ PASS |
@@ -1242,10 +1244,11 @@ automáticas: una para el happy path y una para un flujo alternativo o de error.
 | CP-HU11-07 | Unitaria — flujo alternativo | Motos activas de distintos tipos coexisten correctamente en el catálogo | ✅ PASS |
  
 **Resultado:** 7 tests · OK · sin fallos.
- 
+ EVIDENCIAS: https://github.com/Maria-Olaya/Rallye-proyect/issues/58#issuecomment-4267533080
 ---
  
 ### 3.5 Pruebas implementadas — HU-12
+https://github.com/Maria-Olaya/Rallye-proyect/issues/59
  
 | **CP** | **Tipo** | **Escenario** | **Resultado** |
 |---|---|---|---|
@@ -1265,10 +1268,11 @@ automáticas: una para el happy path y una para un flujo alternativo o de error.
 | CP-HU12-14 | Unitaria — flujo feliz | Sin filtros el endpoint retorna todo el catálogo activo | ✅ PASS |
  
 **Resultado:** 14 tests · OK · sin fallos.
- 
+ EVIDENCIAS: https://github.com/Maria-Olaya/Rallye-proyect/issues/59#issuecomment-4267538238
 ---
  
 ### 3.6 Pruebas implementadas — HU-14
+https://github.com/Maria-Olaya/Rallye-proyect/issues/60
  
 | **CP** | **Tipo** | **Escenario** | **Resultado** |
 |---|---|---|---|
@@ -1286,10 +1290,11 @@ automáticas: una para el happy path y una para un flujo alternativo o de error.
 | CP-HU14-12 | Integración | Todos los campos modificados via PUT persisten correctamente en BD | ✅ PASS |
  
 **Resultado:** 12 tests · OK · sin fallos.
- 
+ EVIDENCIAS: https://github.com/Maria-Olaya/Rallye-proyect/issues/60#issuecomment-4267542272
 ---
 
 ### 3.7 Pruebas implementadas — HU-15
+https://github.com/Maria-Olaya/Rallye-proyect/issues/61
 
 | CP | Tipo | Escenario | Resultado |
 |---|---|---|---|
@@ -1310,7 +1315,7 @@ automáticas: una para el happy path y una para un flujo alternativo o de error.
 | CP-HU15-15 | Serializer | Cada objeto en el listado admin incluye el campo `"activa"` | ✅ PASS |
 
 Resultado: 15 tests · OK · sin fallos.
-
+EVIDENCIAS: https://github.com/Maria-Olaya/Rallye-proyect/issues/61#issuecomment-4267525288
 
 ---
 ### 3.8
@@ -1394,6 +1399,27 @@ coverage report
 | catalog/tests.py | 100% |
 | catalog/models.py | 90% |
 | **Total proyecto** | **92%** |
+
+----- actualizacion (borrar anterior luego de revision final con los chicos
+**Coverage total del proyecto: 93%**
+
+| **Módulo** | **Coverage** |
+|---|---|
+| catalog/models.py | 90% |
+| catalog/serializers.py | 86% |
+| catalog/views.py | 97% |
+| core/models.py | 89% |
+| diagnostics/services.py | 89% |
+| scheduling/services.py | 78% |
+| scheduling/views.py | 49% |
+| users/models.py | 93% |
+| users/views.py | 94% |
+| **Total proyecto** | **93%** |
+
+<img width="1913" height="975" alt="image" src="https://github.com/user-attachments/assets/d83654ca-b3c4-4b51-a521-2a4da31eeda0" />
+
+<img width="1711" height="490" alt="image" src="https://github.com/user-attachments/assets/f5306a56-dc38-466c-a77e-dfd3471c06a8" />
+
  
 El objetivo mínimo de coverage para el sprint 2 es que cada módulo del catálogo
 tenga al menos el 80% de sus líneas cubiertas por pruebas automáticas.
