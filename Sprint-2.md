@@ -1209,7 +1209,7 @@ automáticas: una para el happy path y una para un flujo alternativo o de error.
 | HU-15 — Desactivar motocicleta | Unitaria + Integración | El happy path verifica que al desactivar una motocicleta su campo `activa` cambia a `False` y deja de aparecer en el catálogo público. La prueba de integración verifica que el registro sigue existiendo en la base de datos con estado inactivo. | ✅ Implementada |
 | HU-09 — Consultar repuestos | Unitaria | Se prueba que el flujo por referencia y modelo retorna únicamente repuestos activos con precio y disponibilidad. El flujo alternativo verifica que una consulta sin coincidencias retorna lista vacía sin error. | 🔄 Pendiente |
 | HU-08 — Registrar interés en repuestos | Unitaria + Integración | El happy path verifica que cada consulta queda registrada en la tabla estadística. La prueba de integración verifica la integridad referencial del registro. | 🔄 Pendiente |
-| HU-10 — Cotizar motocicleta | Unitaria + Integración | Se prueba que el sistema genera el desglose de costos y un radicado de cotización. La prueba de integración verifica que la cotización queda almacenada con los datos correctos del usuario y la motocicleta. | 🔄 Pendiente |
+| HU-10 — Cotizar motocicleta | Unitaria + Integración | Se prueba que el sistema genera el desglose de costos y un radicado de cotización. La prueba de integración verifica que la cotización queda almacenada con los datos correctos del usuario y la motocicleta. | ✅ Implementada |
  
 ---
  
@@ -1322,7 +1322,26 @@ EVIDENCIAS: https://github.com/Maria-Olaya/Rallye-proyect/issues/61#issuecomment
 ---
 ### 3.9
 ---
-### 3.10
+### 3.10 Pruebas implementadas — HU-10
+https://github.com/Maria-Olaya/Rallye-proyect/issues/72
+
+| **CP** | **Tipo** | **Escenario** | **Resultado** |
+|---|---|---|---|
+| CP-HU10-01 | Unitaria — flujo feliz | Cotización sin local genera desglose completo, radicado con prefijo `COT-` y WhatsApp genérico de la empresa | ✅ PASS |
+| CP-HU10-02 | Base de datos | Los datos del cliente y el desglose calculado se guardan correctamente en BD | ✅ PASS |
+| CP-HU10-03 | Integración | Si el cliente proporciona email, se envía exactamente un correo con el radicado en el asunto | ✅ PASS |
+| CP-HU10-04 | Flujo alternativo | Sin email del cliente no se envía correo y `correo_cotizacion_enviado` queda en `False` | ✅ PASS |
+| CP-HU10-05 | Caja negra — validación | `motocicleta_id` inexistente retorna 400 y no se crea ninguna cotización en BD | ✅ PASS |
+| CP-HU10-06 | Caja negra — validación | Motocicleta inactiva retorna 400 con error en `motocicleta_id` | ✅ PASS |
+| CP-HU10-07 | Caja negra — validación | Local inactivo retorna 400 con error en `local_id` | ✅ PASS |
+| CP-HU10-08 | Unitaria — flujo feliz | Cotización con local genera WhatsApp apuntando al teléfono del local e incluye el radicado | ✅ PASS |
+| CP-HU10-09 | Integración | Usuario autenticado queda asociado a la cotización en BD | ✅ PASS |
+| CP-HU10-10 | Control de acceso | Usuario anónimo puede cotizar; `cotizacion.usuario` queda en `None` | ✅ PASS |
+| CP-HU10-11 | Normalización | Campos nombre, teléfono y comentario se guardan sin espacios al inicio ni al final | ✅ PASS |
+| CP-HU10-12 | Unicidad | Dos cotizaciones creadas en la misma sesión obtienen radicados distintos | ✅ PASS |
+
+**Resultado:** 12 tests · OK · sin fallos.  
+EVIDENCIAS: https://github.com/Maria-Olaya/Rallye-proyect/issues/72#issuecomment-4288012397
 ---
 ### 3.11 Tipos de prueba utilizados
  
