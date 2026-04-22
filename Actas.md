@@ -533,7 +533,7 @@ El Product Owner compartió recomendaciones sobre aspectos específicos de la pl
 
 **Proyecto:** Digitalización Rallye Motor's  
 **Sprint:** 2  
-**Fecha:** 16/03/2026  
+**Fecha:** 17/03/2026  
 **Modalidad:** Virtual  
 
 ### Participantes
@@ -587,7 +587,7 @@ Adicionalmente, se tomó como referencia el backlog del Sprint 2 para revisar la
 
 **Proyecto:** Digitalización Rallye Motor's  
 **Sprint:** 2  
-**Fecha:** 23/03/2026  
+**Fecha:** 24/03/2026  
 **Modalidad:** Virtual  
 
 ### Participantes
@@ -640,57 +640,43 @@ Dado que este componente tenía un peso importante dentro de la entrega, se cons
 
 **Proyecto:** Digitalización Rallye Motor's  
 **Sprint:** 2  
-**Fecha:** 30/03/2026  
+**Fecha:** 31/03/2026  
 **Modalidad:** Virtual  
 
 ### Participantes
 Integrantes del equipo del proyecto
 
 ### 1. Objetivo de la reunión
-Definir la estrategia de pruebas automáticas del Sprint 2 y estructurar el protocolo de pruebas de usabilidad, alineando ambos entregables con las funcionalidades desarrolladas y con su documentación en la Wiki.
+Definir la estrategia de pruebas automáticas de software del Sprint 2 y estructurar el protocolo de pruebas de usabilidad que debía quedar planeado para ejecutarse posteriormente en el Sprint 3.
 
 ### 2. Contexto de la reunión
-Además del desarrollo funcional, el Sprint 2 exigía dejar documentada una estrategia de pruebas automáticas de software, asegurando coherencia entre funcionalidades, tipo de prueba y justificación, y también requería planear el protocolo de pruebas de usabilidad para su ejecución posterior en el Sprint 3. 
+Dentro del Sprint 2 no solo se esperaba el desarrollo funcional del producto, sino también la consolidación de una estrategia de calidad que incluyera pruebas automáticas por funcionalidad y la planeación del protocolo de pruebas de usabilidad.
 
-Se tomó como base el avance de las funcionalidades del sprint para revisar cuáles ya contaban con pruebas implementadas, cuáles seguían pendientes y cómo debía documentarse el protocolo de usabilidad de manera suficientemente detallada.
+Se tomó como base el conjunto de historias desarrolladas y el contenido de la Wiki para revisar cuáles funcionalidades ya estaban cubiertas, cuáles seguían pendientes y cómo debía documentarse esta parte de la entrega de forma coherente con el backlog y los criterios de aceptación.
 
 ### 3. Temas tratados
 - Revisión de las funcionalidades del Sprint 2 que debían quedar cubiertas por pruebas automáticas.
-- Identificación de las funcionalidades que ya contaban con pruebas implementadas:
-  - HU-10 Cotizar motocicleta
-  - HU-11 Visualizar catálogo
-  - HU-12 Filtrar catálogo
-  - HU-13 Agregar motocicleta
-  - HU-14 Editar motocicleta
-  - HU-15 Activar/Desactivar motocicleta
-- Revisión de funcionalidades con pruebas pendientes:
-  - HU-08 Registrar interés en repuestos
-  - HU-09 Consultar repuestos
-- Discusión sobre tipos de prueba a documentar: unitarias, integración y control de acceso.
-- Necesidad de cubrir por funcionalidad al menos un happy path y un flujo alternativo o de error.
-- Revisión del uso de Ruff, ejecución en pull requests y control de coverage.
-- Definición del protocolo de usabilidad:
-  - usuarios participantes
-  - hipótesis
-  - tareas
-  - preguntas previas y posteriores
-  - criterios de evaluación
-  - logística de la prueba
+- Discusión sobre los tipos de prueba a utilizar: unitarias, integración y control de acceso.
+- Necesidad de documentar al menos un happy path y un flujo alternativo por funcionalidad.
+- Revisión de funcionalidades que ya contaban con pruebas automáticas implementadas.
+- Identificación de funcionalidades que aún tenían pruebas pendientes, especialmente en repuestos.
+- Revisión de la exigencia de ejecutar análisis estático y pruebas automáticas en los pull requests.
+- Definición de la estructura del protocolo de pruebas de usabilidad.
+- Discusión sobre hipótesis, tareas, preguntas, criterios de evaluación, participantes y logística de la prueba.
 
 ### 4. Acuerdos y conclusiones
-- Se acordó documentar la estrategia de pruebas automáticas por funcionalidad, indicando claramente el tipo de prueba y la justificación de su uso.
-- Se definió que las funcionalidades implementadas debían quedar relacionadas con sus pruebas correspondientes y con los casos de prueba manuales del proyecto.
-- Se dejó establecido que las funcionalidades de repuestos podían quedar señaladas como pendientes dentro de la estrategia, sin presentarlas como completamente cerradas si aún no lo estaban.
-- Se acordó que el protocolo de usabilidad debía quedar completamente planeado en este sprint, incluyendo hipótesis, tareas, preguntas y criterios de evaluación, aunque su ejecución se realizara en el Sprint 3.
-- Se definió consolidar esta información directamente en la Wiki para mantener coherencia entre desarrollo, pruebas y documentación.
+- Se acordó documentar la estrategia de pruebas automáticas por funcionalidad, relacionando historia, tipo de prueba y justificación.
+- Se definió que las pruebas debían ser coherentes con los criterios de aceptación y con los casos de prueba asociados a las funcionalidades del sprint.
+- Se dejó establecido que las funcionalidades principales del catálogo y la gestión de motocicletas debían quedar claramente cubiertas por pruebas automáticas dentro de la documentación del sprint.
+- Se organizaron responsables para consolidar en la Wiki tanto la estrategia de pruebas como el protocolo de usabilidad.
 
 ### 5. Compromisos
 | Compromiso | Responsable |
 |---|---|
 | Documentar la estrategia de pruebas automáticas por funcionalidad | Equipo del proyecto |
-| Consolidar resultados y evidencias de las pruebas ya implementadas | Equipo del proyecto |
-| Señalar claramente las funcionalidades con pruebas pendientes | Equipo del proyecto |
-| Estructurar el protocolo de pruebas de usabilidad en la Wiki | Equipo del proyecto |
+| Consolidar resultados y evidencias de pruebas ya implementadas | Equipo del proyecto |
+| Estructurar el protocolo de pruebas de usabilidad | Equipo del proyecto |
+| Verificar coherencia entre historias, pruebas automáticas y criterios de aceptación | Equipo del proyecto |
 
 ---
 
@@ -699,39 +685,30 @@ Se tomó como base el avance de las funcionalidades del sprint para revisar cuá
 
 **Proyecto:** Digitalización Rallye Motor's  
 **Sprint:** 2  
-**Fecha:** 06/04/2026  
+**Fecha:** 07/04/2026  
 **Modalidad:** Presencial  
 
 ### Participantes
 Integrantes del equipo del proyecto · Product Owner (Alexandra Caro)
 
 ### 1. Objetivo de la reunión
-Presentar al Product Owner los avances relacionados con la gestión de motocicletas en el panel administrativo, especialmente en las funcionalidades de agregar, editar y activar/desactivar motocicletas, con la finalidad de recoger retroalimentación y validar el comportamiento desarrollado.
+Presentar al Product Owner los avances relacionados con la gestión de motocicletas en el panel administrativo, especialmente en las funcionalidades de agregar y editar motocicletas, con la finalidad de recoger retroalimentación y validar el comportamiento desarrollado.
 
 ### 2. Avances presentados
 Durante la reunión se mostraron avances sobre:
 - formulario de agregar motocicleta al catálogo
 - edición de motocicletas existentes
-- activación y desactivación de motocicletas desde el panel
 - validaciones del formulario
 - relación entre la gestión interna y la visibilidad del catálogo público
-
-También se explicó cómo estas funcionalidades estaban asociadas a las historias HU-13, HU-14 y HU-15, y cómo se estaban acompañando de pruebas automáticas dentro del sprint. :contentReference[oaicite:5]{index=5}
 
 ### 3. Retroalimentación recibida
 Durante la revisión se compartieron observaciones sobre:
 - claridad de la información visible en formularios administrativos
-- organización de campos dentro de las pantallas
-- consistencia entre los cambios realizados desde el panel y lo que posteriormente visualiza el usuario en el catálogo
 - facilidad de uso del módulo para la administración cotidiana de las motocicletas
-
-Se valoró positivamente que el sistema permitiera administrar el catálogo desde el panel y que las acciones de activación, desactivación, edición y creación estuvieran conectadas con lo que el usuario ve en el entorno público.
 
 ### 4. Acuerdos y conclusiones
 - Se consideró que las funcionalidades presentadas respondían adecuadamente al objetivo del sprint y aportaban valor operativo.
 - Se acordó ajustar detalles de interfaz y presentación a partir de la retroalimentación recibida.
-- Se definió continuar fortaleciendo la coherencia entre el panel administrativo y el catálogo visible para el usuario final.
-- Se validó de manera positiva el rumbo general del desarrollo de esta parte del sistema.
 
 ### 5. Compromisos
 | Compromiso | Responsable |
@@ -743,48 +720,39 @@ Se valoró positivamente que el sistema permitiera administrar el catálogo desd
 ---
 
 ## Reunión con Product Owner 2 – Acta de Reunión
-**Retroalimentación sobre avances del catálogo, filtros y cotización**
+**Retroalimentación sobre avances del catálogo y filtros **
 
 **Proyecto:** Digitalización Rallye Motor's  
 **Sprint:** 2  
-**Fecha:** 12/04/2026  
+**Fecha:** 14/04/2026  
 **Modalidad:** Presencial  
 
 ### Participantes
 Integrantes del equipo del proyecto · Product Owner (Alexandra Caro)
 
 ### 1. Objetivo de la reunión
-Presentar al Product Owner los avances del catálogo público, las funcionalidades de filtrado y el flujo de cotización de motocicleta, con la finalidad de validar la experiencia general del usuario y recoger retroalimentación previa al cierre del sprint.
+Presentar al Product Owner los avances del catálogo público y las funcionalidades de filtrado, con la finalidad de validar la experiencia general del usuario y recoger retroalimentación previa al sprint.
 
 ### 2. Avances presentados
 Durante la reunión se mostraron avances sobre:
 - visualización del catálogo público
 - filtrado por distintos criterios
 - navegación entre catálogo y detalle de motocicleta
-- flujo de cotización de motocicleta
-- relación entre catálogo, selección de producto y generación de cotización
-
-Se explicó además que estas funcionalidades correspondían principalmente a HU-10, HU-11 y HU-12, y que dentro del sprint se venían acompañando con su estrategia de pruebas automáticas. :contentReference[oaicite:6]{index=6}
 
 ### 3. Retroalimentación recibida
 Durante la revisión se compartieron observaciones sobre:
-- claridad y utilidad de los filtros disponibles
 - comprensión general del flujo de navegación del usuario
 - suficiencia de la información presentada en cada motocicleta
-- facilidad para identificar la opción de cotización
-- percepción general del catálogo como una funcionalidad útil, clara y orientada al usuario final
-
-Se valoró positivamente que el catálogo integrara acciones útiles más allá de la simple visualización, especialmente el filtrado y la cotización como apoyo a la decisión del usuario.
 
 ### 4. Acuerdos y conclusiones
 - Se concluyó que el catálogo avanzaba de forma consistente con el objetivo funcional del Sprint 2.
-- Se acordó realizar ajustes puntuales derivados de la retroalimentación recibida, especialmente en claridad visual, navegación y comprensión del flujo de cotización.
-- Se validó positivamente el avance del flujo de cotización como funcionalidad complementaria del catálogo.
 - La reunión permitió cerrar observaciones finales para consolidar la entrega y la sustentación del sprint.
 
 ### 5. Compromisos
 | Compromiso | Responsable |
 |---|---|
-| Ajustar observaciones del catálogo, filtros y cotización | Equipo del proyecto |
+| Ajustar observaciones del catálogo y filtros| Equipo del proyecto |
 | Verificar coherencia entre funcionalidad visible y documentación en la Wiki | Equipo del proyecto |
 | Preparar la consolidación final del Sprint 2 para entrega y sustentación | Equipo del proyecto |
+
+
