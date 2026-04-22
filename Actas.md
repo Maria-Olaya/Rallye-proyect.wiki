@@ -543,9 +543,9 @@ Integrantes del equipo del proyecto
 Revisar los ajustes que quedaron pendientes del Sprint 1, precisar los criterios de aceptación y requisitos funcionales que se tendrían en cuenta para el Sprint 2, y organizar la distribución inicial de responsabilidades y tiempos de trabajo del equipo.
 
 ### 2. Contexto de la reunión
-Antes de avanzar completamente sobre las nuevas historias del Sprint 2, se revisó que todavía existían ajustes menores pendientes del Sprint 1 relacionados con claridad de mensajes, validaciones visuales y comportamiento de algunos formularios. Se consideró importante resolver estos puntos desde el inicio para evitar que inconsistencias pequeñas afectaran la percepción general de calidad del sistema en la nueva entrega. :contentReference[oaicite:1]{index=1}
+Antes de avanzar completamente sobre las nuevas historias del Sprint 2, se revisó que todavía existían ajustes menores pendientes del Sprint 1 relacionados con claridad de mensajes, validaciones visuales y comportamiento de algunos formularios. Se consideró importante resolver estos puntos desde el inicio para evitar que inconsistencias pequeñas afectaran la percepción general de calidad del sistema en la nueva entrega. 
 
-Adicionalmente, se tomó como referencia el backlog del Sprint 2 para revisar las historias contempladas y los requisitos que debían cumplirse en esta fase. Entre las funcionalidades identificadas para este sprint se encontraban: registrar interés en repuestos, consultar repuestos, cotizar motocicleta, visualizar catálogo, filtrar catálogo, agregar motocicleta, editar motocicleta y gestionar el estado de una motocicleta. :contentReference[oaicite:2]{index=2}
+Adicionalmente, se tomó como referencia el backlog del Sprint 2 para revisar las historias contempladas y los requisitos que debían cumplirse en esta fase. Entre las funcionalidades identificadas para este sprint se encontraban: registrar interés en repuestos, consultar repuestos, cotizar motocicleta, visualizar catálogo, filtrar catálogo, agregar motocicleta, editar motocicleta y gestionar el estado de una motocicleta. 
 
 ### 3. Temas tratados
 - Revisión de observaciones y pendientes del Sprint 1 que todavía impactaban formularios y experiencia del usuario.
