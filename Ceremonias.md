@@ -98,23 +98,28 @@ https://github.com/user-attachments/assets/fb7837f8-342f-4771-81c8-7bf96085d83c
 
 #### Evidencia 1
 ##### Captura:
+![Reunión1](https://github.com/user-attachments/assets/98cfae02-1a0c-459a-b975-82a31eb6d04a)
 #####  [Acta](https://github.com/Maria-Olaya/Rallye-proyect/wiki/Actas#reuni%C3%B3n-de-equipo-1--acta-de-reuni%C3%B3n-1)
 
 
 #### Evidencia 2
 ##### Captura: 
+![Reunión2](https://github.com/user-attachments/assets/6f08223e-569e-4894-baa8-213ee60ff87f)
 #####  [Acta](https://github.com/Maria-Olaya/Rallye-proyect/wiki/Actas#reuni%C3%B3n-de-equipo-2--acta-de-reuni%C3%B3n-1)
 
 
 #### Evidencia 3
 ##### Captura:
+![Reunión3](https://github.com/user-attachments/assets/c8b75009-29cc-4b5c-bcbd-8e65e66b26d3)
 #####  [Acta](https://github.com/Maria-Olaya/Rallye-proyect/wiki/Actas#reuni%C3%B3n-de-equipo-3--acta-de-reuni%C3%B3n-1)
 
 
 #### Evidencia 4
 ##### Captura:
+![Reunión4](https://github.com/user-attachments/assets/a0b55aeb-54b5-40d0-9676-79de0df72b13)
 #####  [Acta](https://github.com/Maria-Olaya/Rallye-proyect/wiki/Actas#reuni%C3%B3n-con-product-owner-1--acta-de-reuni%C3%B3n)
 
 #### Evidencia 5
 ##### Captura:
+![Reunión5](https://github.com/user-attachments/assets/cc080dce-9711-4fa7-b079-48060a577eaf)
 #####  [Acta](https://github.com/Maria-Olaya/Rallye-proyect/wiki/Actas#reuni%C3%B3n-con-product-owner-2--acta-de-reuni%C3%B3n)
