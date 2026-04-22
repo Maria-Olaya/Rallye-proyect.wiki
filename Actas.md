@@ -686,7 +686,7 @@ Se tomó como base el conjunto de historias desarrolladas y el contenido de la W
 **Proyecto:** Digitalización Rallye Motor's  
 **Sprint:** 2  
 **Fecha:** 07/04/2026  
-**Modalidad:** Presencial  
+**Modalidad:** Virtual
 
 ### Participantes
 Integrantes del equipo del proyecto · Product Owner (Alexandra Caro)
@@ -725,7 +725,7 @@ Durante la revisión se compartieron observaciones sobre:
 **Proyecto:** Digitalización Rallye Motor's  
 **Sprint:** 2  
 **Fecha:** 14/04/2026  
-**Modalidad:** Presencial  
+**Modalidad:** Virtual
 
 ### Participantes
 Integrantes del equipo del proyecto · Product Owner (Alexandra Caro)
