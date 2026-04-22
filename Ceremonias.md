@@ -80,20 +80,19 @@ https://github.com/user-attachments/assets/fb7837f8-342f-4771-81c8-7bf96085d83c
 #####  [Acta](https://github.com/Maria-Olaya/Rallye-proyect/wiki/Actas#reuni%C3%B3n-de-equipo-4--acta-de-reuni%C3%B3n)
 
 ---
-
 # Ceremonias – Sprint 2
 
 ## Tabla resumen
 
 | # | Fecha | Tema tratado | Participantes |
-|---|-------|-------------|---------------|
-| 1 | 09-02-2026 | Definición de estándares de calidad y estrategia de pruebas | - Integrantes del equipo del proyecto |
-| 2 | 16-02-2026 | Aclaración de especificaciones y alcance del Sprint 1 | - Integrantes del equipo del proyecto |
-| 3 | 02-03-2026 | Primera visualización de la aplicación con el Product Owner | - Integrantes del equipo del proyecto <br> - Product Owner |
-| 4 | 09-03-2026 | Presentación final e interacción con la plataforma | - Integrantes del equipo del proyecto <br> - Product Owner |
+|---|---|---|---|
+| 1 | 17-03-2026 | Revisión de ajustes del Sprint 1, criterios de aceptación y organización del Sprint 2 | - Integrantes del equipo del proyecto |
+| 2 | 24-03-2026 | Definición del Caso de Negocio del Sprint 2: finanzas y riesgos | - Integrantes del equipo del proyecto |
+| 3 | 31-03-2026 | Definición de pruebas automáticas de software y protocolo de pruebas de usabilidad | - Integrantes del equipo del proyecto |
+| 4 | 07-04-2026 | Retroalimentación sobre avances del módulo de gestión de motocicletas | - Integrantes del equipo del proyecto<br>- Product Owner |
+| 5 | 14-04-2026 | Retroalimentación sobre avances del catálogo y filtros | - Integrantes del equipo del proyecto<br>- Product Owner |
 
 ---
-
 
 ### Evidencias
 
