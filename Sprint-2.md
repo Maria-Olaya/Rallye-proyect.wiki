@@ -1207,8 +1207,8 @@ automáticas: una para el happy path y una para un flujo alternativo o de error.
 | HU-12 — Filtrar catálogo | Unitaria + Integración | Se prueba que los filtros por referencia (búsqueda parcial insensible a mayúsculas), cilindraje (mínimo, máximo y rango) y tipo retornan únicamente los registros que cumplen la condición. Las pruebas de integración verifican la combinación simultánea de múltiples filtros. Los flujos alternativos verifican que filtros sin coincidencias retornan lista vacía y que motos inactivas nunca aparecen en los resultados. | ✅ Implementada |
 | HU-14 — Editar motocicleta | Unitaria + Control de acceso + Integración | Se prueba que un administrador autenticado puede modificar todos los campos de una motocicleta vía PUT (actualización completa) y PATCH (actualización parcial), y que los cambios se reflejan inmediatamente en el catálogo público. Se verifica que sin token JWT el endpoint retorna 401 y los datos originales permanecen intactos. Las pruebas de integración confirman que todos los campos persisten correctamente en BD y que el campo `marca` no editable se mantiene como Yamaha. | ✅ Implementada |
 | HU-15 — Desactivar motocicleta | Unitaria + Integración | El happy path verifica que al desactivar una motocicleta su campo `activa` cambia a `False` y deja de aparecer en el catálogo público. La prueba de integración verifica que el registro sigue existiendo en la base de datos con estado inactivo. | ✅ Implementada |
-| HU-09 — Consultar repuestos | Unitaria | Se prueba que el flujo por referencia y modelo retorna únicamente repuestos activos con precio y disponibilidad. El flujo alternativo verifica que una consulta sin coincidencias retorna lista vacía sin error. | 🔄 Pendiente |
-| HU-08 — Registrar interés en repuestos | Unitaria + Integración | El happy path verifica que cada consulta queda registrada en la tabla estadística. La prueba de integración verifica la integridad referencial del registro. | 🔄 Pendiente |
+| HU-09 — Consultar repuestos | Unitaria | Se prueba que el flujo por referencia y modelo retorna únicamente repuestos activos con precio y disponibilidad. El flujo alternativo verifica que una consulta sin coincidencias retorna lista vacía sin error. | ✅ Implementada |
+| HU-08 — Registrar interés en repuestos | Unitaria + Integración | El happy path verifica que cada consulta queda registrada en la tabla estadística. La prueba de integración verifica la integridad referencial del registro. | ✅ Implementada |
 | HU-10 — Cotizar motocicleta | Unitaria + Integración | Se prueba que el sistema genera el desglose de costos y un radicado de cotización. La prueba de integración verifica que la cotización queda almacenada con los datos correctos del usuario y la motocicleta. | ✅ Implementada |
  
 ---
@@ -1318,9 +1318,37 @@ Resultado: 15 tests · OK · sin fallos.
 EVIDENCIAS: https://github.com/Maria-Olaya/Rallye-proyect/issues/61#issuecomment-4267525288
 
 ---
-### 3.8
+
+### 3.8 Pruebas implementadas — HU-08
+https://github.com/Maria-Olaya/Rallye-proyect/issues/78
+
+| **CP** | **Tipo** | **Escenario** | **Resultado** |
+|---|---|---|---|
+| CP-HU08-01 | Unitaria — flujo feliz | Endpoint retorna lista de modelos únicos sin duplicados | ✅ PASS |
+| CP-HU08-02 | Control de acceso | Endpoint de modelos no requiere autenticación | ✅ PASS |
+| CP-HU08-03 | Unitaria — flujo feliz | Endpoint retorna los años asociados a un modelo existente | ✅ PASS |
+| CP-HU08-04 | Caja negra — flujo alternativo | Modelo inexistente retorna HTTP 404 | ✅ PASS |
+
+**Resultado:** 4 tests · OK · sin fallos.  
+EVIDENCIAS: https://github.com/Maria-Olaya/Rallye-proyect/issues/78#issuecomment-4293318862
 ---
-### 3.9
+
+### 3.9 Pruebas implementadas — HU-09
+https://github.com/Maria-Olaya/Rallye-proyect/issues/79
+
+| **CP** | **Tipo** | **Escenario** | **Resultado** |
+|---|---|---|---|
+| CP-HU09-01 | Unitaria — flujo feliz | Se registra correctamente una consulta de repuesto | ✅ PASS |
+| CP-HU09-02 | Base de datos | Los datos de la consulta se guardan correctamente en BD | ✅ PASS |
+| CP-HU09-03 | Caja negra — validación | Campo `repuesto_nombre` vacío retorna 400 | ✅ PASS |
+| CP-HU09-04 | Caja negra — validación | Local inexistente retorna 400 | ✅ PASS |
+| CP-HU09-05 | Unitaria — flujo feliz | Se genera URL de WhatsApp cuando se envía un local válido | ✅ PASS |
+| CP-HU09-06 | Unitaria — flujo alternativo | Sin local el campo `whatsapp_url` es `null` | ✅ PASS |
+| CP-HU09-07 | Control de acceso | Endpoint no requiere autenticación | ✅ PASS |
+
+**Resultado:** 7 tests · OK · sin fallos.  
+EVIDENCIAS: https://github.com/Maria-Olaya/Rallye-proyect/issues/79#issuecomment-4293322426
+
 ---
 ### 3.10 Pruebas implementadas — HU-10
 https://github.com/Maria-Olaya/Rallye-proyect/issues/72
