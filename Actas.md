@@ -529,7 +529,7 @@ El Product Owner compartió recomendaciones sobre aspectos específicos de la pl
 # Sprint 2
 
 ## Reunión de equipo 1 – Acta de Reunión
-**Revisión de pendientes del Sprint 1 y organización del Sprint 2**
+**Revisión de ajustes del Sprint 1, criterios de aceptación y organización del Sprint 2**
 
 **Proyecto:** Digitalización Rallye Motor's  
 **Sprint:** 2  
@@ -540,35 +540,50 @@ El Product Owner compartió recomendaciones sobre aspectos específicos de la pl
 Integrantes del equipo del proyecto
 
 ### 1. Objetivo de la reunión
-Revisar los ajustes que quedaron pendientes del Sprint 1 y organizar el trabajo correspondiente al Sprint 2, distribuyendo responsabilidades iniciales para el desarrollo funcional, la documentación y los entregables asociados.
+Revisar los ajustes que quedaron pendientes del Sprint 1, precisar los criterios de aceptación y requisitos funcionales que se tendrían en cuenta para el Sprint 2, y organizar la distribución inicial de responsabilidades y tiempos de trabajo del equipo.
 
 ### 2. Contexto de la reunión
-Al iniciar el Sprint 2 se hizo necesario revisar primero varios aspectos que habían quedado pendientes del sprint anterior, especialmente algunos ajustes funcionales y observaciones derivadas de la retroalimentación recibida. También se tuvo en cuenta que esta nueva entrega no solo implicaba continuar con el desarrollo del producto, sino avanzar de forma paralela en backlog, segunda versión del caso de negocio, pruebas automáticas y protocolo de pruebas de usabilidad. :contentReference[oaicite:0]{index=0}
+Antes de avanzar completamente sobre las nuevas historias del Sprint 2, se revisó que todavía existían ajustes menores pendientes del Sprint 1 relacionados con claridad de mensajes, validaciones visuales y comportamiento de algunos formularios. Se consideró importante resolver estos puntos desde el inicio para evitar que inconsistencias pequeñas afectaran la percepción general de calidad del sistema en la nueva entrega. :contentReference[oaicite:1]{index=1}
+
+Adicionalmente, se tomó como referencia el backlog del Sprint 2 para revisar las historias contempladas y los requisitos que debían cumplirse en esta fase. Entre las funcionalidades identificadas para este sprint se encontraban: registrar interés en repuestos, consultar repuestos, cotizar motocicleta, visualizar catálogo, filtrar catálogo, agregar motocicleta, editar motocicleta y gestionar el estado de una motocicleta. :contentReference[oaicite:2]{index=2}
 
 ### 3. Temas tratados
-- Revisión de pendientes técnicos y funcionales que venían del Sprint 1.
-- Revisión general del alcance esperado para el sprint actual.
-- Necesidad de mantener la wiki actualizada y cerrar correctamente el backlog del sprint.
-- Importancia de consolidar evidencias de ceremonias durante el desarrollo del sprint y no únicamente al final.
+- Revisión de observaciones y pendientes del Sprint 1 que todavía impactaban formularios y experiencia del usuario.
+- Identificación de mejoras puntuales relacionadas con mensajes, campos obligatorios, claridad de validaciones y ayudas visuales dentro de los formularios.
+- Revisión detallada de las historias de usuario contempladas para el Sprint 2:
+  - HU-08 Registrar interés en repuestos
+  - HU-09 Consultar repuestos
+  - HU-10 Cotizar motocicleta
+  - HU-11 Visualizar catálogo
+  - HU-12 Filtrar catálogo
+  - HU-13 Agregar motocicleta
+  - HU-14 Editar motocicleta
+  - HU-15 Gestionar estado de moto
+- Revisión de criterios de aceptación y comportamiento esperado de cada funcionalidad priorizada.
+- Organización inicial del trabajo entre desarrollo frontend, desarrollo backend, validaciones funcionales y documentación.
+- Definición de responsables iniciales y tiempos estimados de avance para hacer seguimiento durante el sprint.
+- Alineación sobre la necesidad de dejar trazabilidad del trabajo realizado en backlog y la Wiki.
 
 ### 4. Acuerdos y conclusiones
-- Se acordó iniciar el Sprint 2 atendiendo primero los pendientes más visibles del Sprint 1, con el fin de evitar acumulación de deuda funcional.
-- Se realizó una distribución inicial del trabajo por frentes, separando desarrollo, documentación y calidad para facilitar el seguimiento.
-- Se definió que la actualización del backlog y la consolidación de evidencias debían llevarse de forma progresiva durante el sprint.
-- Se dejó establecido que el Sprint 2 implicaba tanto continuar con el desarrollo como consolidar formalmente entregables adicionales exigidos para la entrega.
+- Se acordó iniciar el Sprint 2 corrigiendo primero los ajustes menores que venían del Sprint 1, especialmente aquellos relacionados con formularios, mensajes y campos obligatorios.
+- Se definió que las funcionalidades del Sprint 2 se trabajarían priorizando primero las que impactaban directamente el catálogo y la interacción del usuario final, y luego las relacionadas con panel administrativo y repuestos.
+- Se revisaron los criterios de aceptación de las historias priorizadas para evitar ambigüedades durante el desarrollo.
+- Se distribuyeron responsabilidades iniciales dentro del equipo, separando tareas de frontend, backend, pruebas y documentación.
+- Se acordó llevar seguimiento del avance por historia y no únicamente por módulo general, con el fin de controlar mejor el cumplimiento del sprint.
+- Se dejó claro que el Sprint 2 debía reflejar tanto avance funcional visible como mayor formalidad en la organización técnica y documental del proyecto.
 
 ### 5. Compromisos
 | Compromiso | Responsable |
 |---|---|
-| Revisar y corregir pendientes funcionales del Sprint 1 | Equipo del proyecto |
-| Distribuir responsabilidades iniciales del Sprint 2 | Equipo del proyecto |
-| Mantener el backlog actualizado durante el sprint | Equipo del proyecto |
-| Consolidar evidencias de ceremonias desde el inicio del sprint | Equipo del proyecto |
+| Ajustar pendientes heredados del Sprint 1 en formularios y validaciones | Equipo del proyecto |
+| Iniciar desarrollo de las historias contempladas para el Sprint 2 | Equipo del proyecto |
+| Dar seguimiento al cumplimiento de criterios de aceptación por historia | Equipo del proyecto |
+| Actualizar backlog y evidencias del sprint de manera progresiva | Equipo del proyecto |
 
 ---
 
 ## Reunión de equipo 2 – Acta de Reunión
-**Aclaración y definición del Caso de Negocio del Sprint 2**
+**Definición del Caso de Negocio del Sprint 2: finanzas y riesgos**
 
 **Proyecto:** Digitalización Rallye Motor's  
 **Sprint:** 2  
@@ -579,32 +594,44 @@ Al iniciar el Sprint 2 se hizo necesario revisar primero varios aspectos que hab
 Integrantes del equipo del proyecto
 
 ### 1. Objetivo de la reunión
-Aclarar dudas sobre la segunda versión del caso de negocio, definir el enfoque de desarrollo de las secciones requeridas para el Sprint 2 y distribuir responsabilidades para su construcción dentro de la Wiki.
+Definir internamente la forma en que se desarrollaría la segunda versión del caso de negocio del Sprint 2, especialmente en las secciones de finanzas y riesgos, aclarando criterios de contenido, nivel de detalle y distribución de responsabilidades.
 
 ### 2. Contexto de la reunión
-Dentro de los entregables del Sprint 2 se debía actualizar el caso de negocio, especialmente en las secciones de finanzas y riesgos. Por esta razón, se consideró necesario realizar una reunión específica para revisar el contenido exigido, alinear criterios internos y definir la forma en que se iba a construir esta parte de la entrega. 
+Dentro de los entregables del Sprint 2, la actualización del caso de negocio requería desarrollar con mayor profundidad las secciones de finanzas y riesgos. En particular, se debía construir el presupuesto pre-operacional, el presupuesto de operación, el inventario de riesgos, la matriz de probabilidad e impacto, la matriz RACI y las estrategias de mitigación. 
+
+Dado que este componente tenía un peso importante dentro de la entrega, se consideró necesario dedicar una reunión específica a revisar con detalle qué se iba a incluir, cómo se iba a justificar cada rubro y cómo se estructuraría la redacción final dentro de la Wiki.
 
 ### 3. Temas tratados
-- Revisión de la estructura exigida para la segunda versión del caso de negocio.
-- Alcance de la sección de finanzas, diferenciando presupuesto pre-operacional y presupuesto de operación.
-- Forma de justificar costos, subtotales y operaciones matemáticas.
-- Enfoque general para la sección de riesgos.
-- Definición de cómo se construirían el inventario de riesgos, la matriz de probabilidad e impacto y la matriz RACI.
-- Organización de responsables para redactar, revisar y consolidar esta parte en la Wiki.
+- Revisión del contenido exigido para la segunda versión del caso de negocio.
+- Definición del enfoque del presupuesto pre-operacional.
+- Revisión de los rubros a incluir:
+  - personal
+  - equipos
+  - licencias y activos digitales
+  - transporte
+  - propiedad intelectual
+  - publicidad
+- Discusión sobre la necesidad de justificar cada rubro con fuente, operación y argumentación.
+- Aclaración sobre el presupuesto de operación y la diferencia entre costos fijos y variables.
+- Discusión sobre riesgos técnicos y operativos relevantes para el proyecto.
+- Revisión del enfoque para el inventario de riesgos, la matriz de probabilidad e impacto, la matriz RACI y las estrategias de mitigación.
+- Definición de responsables para construir cada subsección y luego revisarlas de forma cruzada.
 
 ### 4. Acuerdos y conclusiones
-- Se acordó que la sección financiera debía desarrollarse con argumentación clara y operaciones explícitas, de modo que cada valor tuviera sustento.
-- Se definió que la sección de riesgos debía quedar conectada con la realidad técnica y operativa del proyecto, incluyendo aspectos de desarrollo, pruebas, integración y sostenibilidad del sistema.
-- Se decidió construir esta segunda versión directamente con estructura pensada para Wiki, evitando retrabajo posterior.
-- Se distribuyeron responsabilidades internas para redactar las subsecciones de finanzas y riesgos y posteriormente revisarlas de forma cruzada.
+- Se acordó que la parte de finanzas debía quedar desarrollada con sustento argumentativo suficiente, de forma que cada valor estuviera acompañado de su fuente y de la operación correspondiente.
+- Se definió que el presupuesto pre-operacional debía reflejar el modelo híbrido de trabajo del equipo, sin incluir oficina fija, pero sí recursos tecnológicos, conectividad, transporte y activos digitales.
+- Se acordó que el presupuesto de operación debía separar claramente costos fijos mensuales, dominio anual y costos variables por cliente.
+- Se concluyó que la sección de riesgos no debía quedarse en ejemplos genéricos, sino que debía reflejar riesgos reales del proyecto, como disponibilidad del Product Owner, concurrencia en citas, fallas SMTP, integridad de datos, seguridad, conflictos de merge, deuda técnica y configuración de entornos.
+- Se decidió construir la matriz RACI con roles específicos del proyecto: Product Owner, Scrum Master, Tech Lead y desarrolladores.
+- Se acordó distribuir el trabajo de las subsecciones, pero dejar una revisión conjunta antes de publicarlo en la Wiki.
 
 ### 5. Compromisos
 | Compromiso | Responsable |
 |---|---|
-| Elaborar el presupuesto pre-operacional con desglose y justificación | Equipo del proyecto |
-| Construir el presupuesto de operación con costos fijos y variables | Equipo del proyecto |
-| Redactar el inventario de riesgos y sus estrategias de mitigación | Equipo del proyecto |
-| Revisar y consolidar la versión final del caso de negocio en la Wiki | Equipo del proyecto |
+| Consolidar la sección de finanzas con sustento, fuentes y operaciones | Equipo del proyecto |
+| Redactar el inventario de riesgos y su clasificación | Equipo del proyecto |
+| Construir la matriz RACI y las estrategias de mitigación | Equipo del proyecto |
+| Revisar y unificar la versión final del caso de negocio en la Wiki | Equipo del proyecto |
 
 ---
 
@@ -620,33 +647,50 @@ Dentro de los entregables del Sprint 2 se debía actualizar el caso de negocio, 
 Integrantes del equipo del proyecto
 
 ### 1. Objetivo de la reunión
-Definir la forma en que se estructurarían las pruebas automáticas de software y el protocolo de pruebas de usabilidad requeridos para el Sprint 2, alineando estos entregables con las funcionalidades desarrolladas y con la manera en que serían documentados en la Wiki.
+Definir la estrategia de pruebas automáticas del Sprint 2 y estructurar el protocolo de pruebas de usabilidad, alineando ambos entregables con las funcionalidades desarrolladas y con su documentación en la Wiki.
 
 ### 2. Contexto de la reunión
-En el Sprint 2 se debía documentar una estrategia de pruebas automáticas de software y, además, dejar planeado el protocolo de pruebas de usabilidad para su ejecución posterior en el Sprint 3. Dado que estas dos secciones exigían definición metodológica y organización previa, se realizó esta reunión con el fin de unificar criterios y distribuir el trabajo asociado. 
+Además del desarrollo funcional, el Sprint 2 exigía dejar documentada una estrategia de pruebas automáticas de software, asegurando coherencia entre funcionalidades, tipo de prueba y justificación, y también requería planear el protocolo de pruebas de usabilidad para su ejecución posterior en el Sprint 3. 
+
+Se tomó como base el avance de las funcionalidades del sprint para revisar cuáles ya contaban con pruebas implementadas, cuáles seguían pendientes y cómo debía documentarse el protocolo de usabilidad de manera suficientemente detallada.
 
 ### 3. Temas tratados
-- Revisión de las funcionalidades del sprint que debían quedar cubiertas por pruebas automáticas.
-- Discusión sobre los tipos de prueba a utilizar: unitarias, integración y control de acceso.
-- Necesidad de cubrir happy path y flujo alternativo por funcionalidad.
-- Revisión de la exigencia de ejecutar análisis estático y pruebas automáticas en los pull requests.
-- Definición del enfoque para el protocolo de pruebas de usabilidad.
-- Discusión sobre usuarios participantes, hipótesis, tareas, criterios de evaluación y logística de la prueba.
-- Distribución de responsables para documentar cada una de estas secciones.
+- Revisión de las funcionalidades del Sprint 2 que debían quedar cubiertas por pruebas automáticas.
+- Identificación de las funcionalidades que ya contaban con pruebas implementadas:
+  - HU-10 Cotizar motocicleta
+  - HU-11 Visualizar catálogo
+  - HU-12 Filtrar catálogo
+  - HU-13 Agregar motocicleta
+  - HU-14 Editar motocicleta
+  - HU-15 Activar/Desactivar motocicleta
+- Revisión de funcionalidades con pruebas pendientes:
+  - HU-08 Registrar interés en repuestos
+  - HU-09 Consultar repuestos
+- Discusión sobre tipos de prueba a documentar: unitarias, integración y control de acceso.
+- Necesidad de cubrir por funcionalidad al menos un happy path y un flujo alternativo o de error.
+- Revisión del uso de Ruff, ejecución en pull requests y control de coverage.
+- Definición del protocolo de usabilidad:
+  - usuarios participantes
+  - hipótesis
+  - tareas
+  - preguntas previas y posteriores
+  - criterios de evaluación
+  - logística de la prueba
 
 ### 4. Acuerdos y conclusiones
-- Se acordó documentar las pruebas automáticas por funcionalidad, relacionando cada historia de usuario con el tipo de prueba y su justificación.
-- Se definió que la estrategia de pruebas debía guardar coherencia con los criterios de aceptación y con los casos de prueba asociados a las funcionalidades desarrolladas.
-- Se dejó establecido que el protocolo de usabilidad se enfocaría únicamente en la planeación, sin ejecutar aún las pruebas, ya que esa ejecución correspondía al Sprint 3.
-- Se organizó la construcción de hipótesis, tareas, preguntas, criterios de evaluación y logística de manera que esta parte quedara suficientemente clara para su uso posterior.
+- Se acordó documentar la estrategia de pruebas automáticas por funcionalidad, indicando claramente el tipo de prueba y la justificación de su uso.
+- Se definió que las funcionalidades implementadas debían quedar relacionadas con sus pruebas correspondientes y con los casos de prueba manuales del proyecto.
+- Se dejó establecido que las funcionalidades de repuestos podían quedar señaladas como pendientes dentro de la estrategia, sin presentarlas como completamente cerradas si aún no lo estaban.
+- Se acordó que el protocolo de usabilidad debía quedar completamente planeado en este sprint, incluyendo hipótesis, tareas, preguntas y criterios de evaluación, aunque su ejecución se realizara en el Sprint 3.
+- Se definió consolidar esta información directamente en la Wiki para mantener coherencia entre desarrollo, pruebas y documentación.
 
 ### 5. Compromisos
 | Compromiso | Responsable |
 |---|---|
 | Documentar la estrategia de pruebas automáticas por funcionalidad | Equipo del proyecto |
-| Consolidar evidencias y resultados de las pruebas ya implementadas | Equipo del proyecto |
-| Estructurar el protocolo de pruebas de usabilidad con hipótesis, tareas y criterios | Equipo del proyecto |
-| Verificar coherencia entre pruebas automáticas, historias de usuario y criterios de aceptación | Equipo del proyecto |
+| Consolidar resultados y evidencias de las pruebas ya implementadas | Equipo del proyecto |
+| Señalar claramente las funcionalidades con pruebas pendientes | Equipo del proyecto |
+| Estructurar el protocolo de pruebas de usabilidad en la Wiki | Equipo del proyecto |
 
 ---
 
@@ -662,45 +706,44 @@ En el Sprint 2 se debía documentar una estrategia de pruebas automáticas de so
 Integrantes del equipo del proyecto · Product Owner (Alexandra Caro)
 
 ### 1. Objetivo de la reunión
-Presentar los avances funcionales relacionados con la gestión de motocicletas en el panel administrativo, especialmente las funcionalidades de agregar y editar motocicleta, con la finalidad de recoger retroalimentación y validar que el comportamiento desarrollado fuera consistente con lo esperado para el sprint.
+Presentar al Product Owner los avances relacionados con la gestión de motocicletas en el panel administrativo, especialmente en las funcionalidades de agregar, editar y activar/desactivar motocicletas, con la finalidad de recoger retroalimentación y validar el comportamiento desarrollado.
 
 ### 2. Avances presentados
 Durante la reunión se mostraron avances sobre:
+- formulario de agregar motocicleta al catálogo
+- edición de motocicletas existentes
+- activación y desactivación de motocicletas desde el panel
+- validaciones del formulario
+- relación entre la gestión interna y la visibilidad del catálogo público
 
-- formulario para agregar motocicleta al catálogo
-- edición de datos de motocicletas existentes
-- validaciones básicas del formulario
-- estructura visual del panel administrativo para la gestión del catálogo
-
-También se explicó cómo estas funcionalidades se conectaban con las pruebas automáticas planeadas o implementadas para las historias correspondientes del Sprint 2. :contentReference[oaicite:3]{index=3}
+También se explicó cómo estas funcionalidades estaban asociadas a las historias HU-13, HU-14 y HU-15, y cómo se estaban acompañando de pruebas automáticas dentro del sprint. :contentReference[oaicite:5]{index=5}
 
 ### 3. Retroalimentación recibida
-Durante la revisión se compartieron observaciones relacionadas principalmente con:
+Durante la revisión se compartieron observaciones sobre:
+- claridad de la información visible en formularios administrativos
+- organización de campos dentro de las pantallas
+- consistencia entre los cambios realizados desde el panel y lo que posteriormente visualiza el usuario en el catálogo
+- facilidad de uso del módulo para la administración cotidiana de las motocicletas
 
-- claridad de la información mostrada en los formularios
-- organización de campos en pantalla
-- consistencia entre el catálogo visible al usuario y la gestión interna del panel
-- necesidad de que la operación administrativa resultara más simple y comprensible
-
-También se valoró positivamente que el panel permitiera avanzar hacia una gestión más directa del catálogo de motocicletas.
+Se valoró positivamente que el sistema permitiera administrar el catálogo desde el panel y que las acciones de activación, desactivación, edición y creación estuvieran conectadas con lo que el usuario ve en el entorno público.
 
 ### 4. Acuerdos y conclusiones
-- Se consideró que las funcionalidades presentadas iban alineadas con el objetivo del sprint y aportaban valor operativo al sistema.
-- Se tomaron las observaciones recibidas como insumo para realizar ajustes menores en la interfaz y en la presentación de información.
-- Se acordó continuar con la consolidación del módulo de gestión de motocicletas y dejar listos los ajustes antes del cierre del sprint.
-- Se validó positivamente el rumbo general del desarrollo presentado en esta parte del sistema.
+- Se consideró que las funcionalidades presentadas respondían adecuadamente al objetivo del sprint y aportaban valor operativo.
+- Se acordó ajustar detalles de interfaz y presentación a partir de la retroalimentación recibida.
+- Se definió continuar fortaleciendo la coherencia entre el panel administrativo y el catálogo visible para el usuario final.
+- Se validó de manera positiva el rumbo general del desarrollo de esta parte del sistema.
 
 ### 5. Compromisos
 | Compromiso | Responsable |
 |---|---|
-| Ajustar detalles visuales y de presentación del módulo de motocicletas | Equipo del proyecto |
-| Consolidar la integración entre panel y catálogo público | Equipo del proyecto |
-| Continuar las validaciones funcionales y pruebas asociadas | Equipo del proyecto |
+| Ajustar observaciones visuales y funcionales del módulo de motocicletas | Equipo del proyecto |
+| Verificar coherencia entre panel administrativo y catálogo público | Equipo del proyecto |
+| Continuar con validaciones y pruebas asociadas a HU-13, HU-14 y HU-15 | Equipo del proyecto |
 
 ---
 
 ## Reunión con Product Owner 2 – Acta de Reunión
-**Revisión de avances del catálogo y funcionalidades asociadas**
+**Retroalimentación sobre avances del catálogo, filtros y cotización**
 
 **Proyecto:** Digitalización Rallye Motor's  
 **Sprint:** 2  
@@ -711,37 +754,37 @@ También se valoró positivamente que el panel permitiera avanzar hacia una gest
 Integrantes del equipo del proyecto · Product Owner (Alexandra Caro)
 
 ### 1. Objetivo de la reunión
-Presentar el avance del catálogo y de las funcionalidades relacionadas con visualización, filtrado y cotización, con la finalidad de validar el comportamiento esperado y recoger retroalimentación previa al cierre del sprint.
+Presentar al Product Owner los avances del catálogo público, las funcionalidades de filtrado y el flujo de cotización de motocicleta, con la finalidad de validar la experiencia general del usuario y recoger retroalimentación previa al cierre del sprint.
 
 ### 2. Avances presentados
-Durante la sesión se mostraron avances sobre:
-
+Durante la reunión se mostraron avances sobre:
 - visualización del catálogo público
-- filtrado de motocicletas por distintos criterios
+- filtrado por distintos criterios
+- navegación entre catálogo y detalle de motocicleta
 - flujo de cotización de motocicleta
-- relación entre catálogo, detalle del producto y acciones del usuario final
+- relación entre catálogo, selección de producto y generación de cotización
 
-También se contextualizó que estas funcionalidades hacían parte del conjunto central de entregables del Sprint 2 y que estaban siendo acompañadas por pruebas automáticas documentadas en la Wiki. :contentReference[oaicite:4]{index=4}
+Se explicó además que estas funcionalidades correspondían principalmente a HU-10, HU-11 y HU-12, y que dentro del sprint se venían acompañando con su estrategia de pruebas automáticas. :contentReference[oaicite:6]{index=6}
 
 ### 3. Retroalimentación recibida
 Durante la revisión se compartieron observaciones sobre:
+- claridad y utilidad de los filtros disponibles
+- comprensión general del flujo de navegación del usuario
+- suficiencia de la información presentada en cada motocicleta
+- facilidad para identificar la opción de cotización
+- percepción general del catálogo como una funcionalidad útil, clara y orientada al usuario final
 
-- claridad de los filtros
-- comprensión del flujo de cotización
-- suficiencia de la información mostrada en los productos
-- consistencia del catálogo como elemento visible para el cliente final
-
-Se valoró que el catálogo permitiera una experiencia más cercana a una consulta real del usuario y que el flujo de cotización añadiera valor a la navegación del sistema.
+Se valoró positivamente que el catálogo integrara acciones útiles más allá de la simple visualización, especialmente el filtrado y la cotización como apoyo a la decisión del usuario.
 
 ### 4. Acuerdos y conclusiones
-- Se concluyó que el catálogo avanzaba de manera consistente con el objetivo del sprint y con la visión general del producto.
-- Se acordó incorporar ajustes puntuales derivados de la retroalimentación recibida antes del cierre del sprint.
-- Se validó positivamente la dirección general del desarrollo y el nivel de avance alcanzado.
-- La reunión sirvió para priorizar ajustes finales de presentación y funcionamiento antes de consolidar la entrega y la sustentación del Sprint 2.
+- Se concluyó que el catálogo avanzaba de forma consistente con el objetivo funcional del Sprint 2.
+- Se acordó realizar ajustes puntuales derivados de la retroalimentación recibida, especialmente en claridad visual, navegación y comprensión del flujo de cotización.
+- Se validó positivamente el avance del flujo de cotización como funcionalidad complementaria del catálogo.
+- La reunión permitió cerrar observaciones finales para consolidar la entrega y la sustentación del sprint.
 
 ### 5. Compromisos
 | Compromiso | Responsable |
 |---|---|
-| Ajustar observaciones del catálogo y del flujo de cotización | Equipo del proyecto |
+| Ajustar observaciones del catálogo, filtros y cotización | Equipo del proyecto |
 | Verificar coherencia entre funcionalidad visible y documentación en la Wiki | Equipo del proyecto |
 | Preparar la consolidación final del Sprint 2 para entrega y sustentación | Equipo del proyecto |
