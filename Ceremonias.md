@@ -110,7 +110,7 @@ https://github.com/user-attachments/assets/fb7837f8-342f-4771-81c8-7bf96085d83c
 
 #### Evidencia 3
 ##### Captura:
-![Reunión3](https://github.com/user-attachments/assets/c8b75009-29cc-4b5c-bcbd-8e65e66b26d3)
+![Reunión3](https://github.com/user-attachments/assets/02f5771b-8a72-4ff4-b8fd-a70c6660c261)
 #####  [Acta](https://github.com/Maria-Olaya/Rallye-proyect/wiki/Actas#reuni%C3%B3n-de-equipo-3--acta-de-reuni%C3%B3n-1)
 
 
