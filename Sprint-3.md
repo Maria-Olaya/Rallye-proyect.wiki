@@ -27,58 +27,58 @@
 
 ## Caso de Negocio – Sección 6: Viabilidad del Proyecto
 
+---
+
+## 6. Viabilidad del Proyecto
+
 ### 6.1 Análisis de viabilidad técnica
+**¿El proyecto es viable técnicamente?**
+**Sí**, con base en los siguientes fundamentos:
 
-**¿El proyecto es viable técnicamente?**  
-Sí, con base en los siguientes fundamentos:
+- **Tecnologías maduras y ampliamente adoptadas:** Backend con Django (Python) + Django REST Framework, frontend con HTML/CSS/JS y Bootstrap/Tailwind, base de datos PostgreSQL en producción y SQLite en desarrollo local. Todas son tecnologías estables, con documentación extensa y soporte comunitario activo, lo que garantiza continuidad y disponibilidad de conocimiento.
+- **Arquitectura mantenible y escalable:** El proyecto mantiene una separación clara de capas (modelos, vistas, servicios, serializadores). Se aplican consistentemente los estándares PEP 8 verificados automáticamente con Ruff, y se utiliza GitHub Flow como estrategia de branching para mantener la estabilidad de la rama principal.
+- **Despliegue en nube operativo:** La aplicación está desplegada en Render (plan Starter) con dominio propio y certificado SSL, accesible públicamente desde internet. El despliegue se realiza de forma automática mediante integración continua desde la rama `main`.
+- **Calidad asegurada mediante pruebas:** Se implementaron más de 70 pruebas automáticas (unitarias, de integración, de control de acceso) que cubren todos los endpoints críticos. La cobertura global del proyecto es del 93%, superando el umbral mínimo del 80% definido para el sprint. El pipeline de GitHub Actions ejecuta las pruebas y el análisis estático (Ruff) antes de cada merge, bloqueando automáticamente la integración de código que no cumpla los criterios.
+- **Riesgos técnicos mitigados:** Se identificaron y abordaron los principales riesgos: condiciones de carrera en el agendamiento (implementado bloqueo transaccional y restricción de unicidad), fallos en el envío de correos (mecanismo de reintentos con logging), conflictos de merge (GitHub Flow + revisión obligatoria de PR) y diferencias entre entornos (archivo `.env.example` estandarizado con todas las variables requeridas).
 
-- **Tecnologías maduras y ampliamente adoptadas**: Backend con Django (Python) + DRF, frontend con HTML/CSS/JS y Bootstrap/Tailwind, base de datos PostgreSQL en producción. Todas son tecnologías estables, con documentación extensa y soporte comunitario.
-- **Arquitectura mantenible y escalable**: Separación clara de capas (modelos, vistas, servicios, serializadores). Se aplican estándares PEP 8 verificados automáticamente con Ruff, y se utiliza GitHub Flow para branching.
-- **Despliegue en nube**: La aplicación está desplegada en Render (plan Starter) con una IP elástica y dominio propio, accesible desde internet. El despliegue es automático mediante integración continua.
-- **Calidad asegurada**: Se implementaron pruebas automáticas (unitarias, de integración, de control de acceso) con cobertura superior al 90%. El pipeline de GitHub Actions ejecuta las pruebas y el análisis estático antes de cada merge a `main`.
-- **Riesgos técnicos mitigados**: Concurrencia en agendamiento (bloqueo transaccional), fallos de SMTP (reintentos y logging), conflictos de merge (GitHub Flow + PR obligatorios) y configuración de entornos (archivo `.env.example` estandarizado).
-
-**Conclusión técnica**: El proyecto es **totalmente viable**. El equipo cuenta con las competencias necesarias, las herramientas están bien elegidas y las prácticas de ingeniería garantizan un producto robusto y mantenible.
+**Conclusión técnica:** El proyecto es totalmente viable. El equipo posee las competencias necesarias, las herramientas están correctamente seleccionadas y las prácticas de ingeniería de software aplicadas garantizan un producto robusto, mantenible y preparado para evolucionar.
 
 ### 6.2 Análisis de viabilidad operativa
+**¿El sistema puede ser adoptado y utilizado efectivamente por Rallye Motor's y sus clientes?**
+**Sí**, considerando los siguientes hallazgos y acciones:
 
-**¿El sistema puede ser adoptado y utilizado efectivamente por Rallye Motor's y sus clientes?**  
-Sí, considerando los siguientes aspectos:
+- **Usuarios finales (clientes externos):** Los flujos principales —agendamiento, cancelación, consulta de repuestos, catálogo y cotización— son intuitivos y no requieren autenticación. Las pruebas de usabilidad realizadas en el Sprint 3 con tres participantes (incluyendo al Product Owner) arrojaron un puntaje **SUS promedio de 70**, ligeramente por encima del umbral de aceptabilidad de 68, lo que indica una experiencia de usuario positiva y sin fricciones críticas.
+- **Administradores de local:** El panel administrativo fue diseñado con foco en las tareas reales del día a día: visualizar la agenda, registrar diagnósticos sobre citas atendidas y gestionar el catálogo de motocicletas. La prueba de usabilidad específica (H5) confirmó que un administrador puede completar el flujo de diagnóstico y generar un radicado sin ayuda externa.
+- **Transferencia y capacitación:** Para mitigar la resistencia al cambio (R7) y facilitar la adopción, se entregó un **manual de usuario en formato video** y se realizó una **sesión de capacitación presencial con el Product Owner**, quien actuará como agente de cambio dentro de Rallye Motor's. Este material queda accesible desde la propia plataforma para consulta recurrente.
+- **Infraestructura requerida:** El sistema solo exige un navegador web moderno y conexión a internet. Rallye Motor's ya dispone de los equipos y la conectividad adecuada en sus locales, sin necesidad de inversiones adicionales.
+- **Soporte post-entrega:** Se ha definido un costo variable de soporte técnico equivalente a 1 hora de desarrollador backend por cliente activo al mes, lo que cubre la resolución de dudas, ajustes menores y corrección de incidencias durante la fase inicial de operación real.
 
-- **Usuarios finales (clientes)**: Los flujos principales (agendamiento, cancelación, catálogo, repuestos) son intuitivos y no requieren autenticación. Las pruebas de usabilidad realizadas en Sprint 3 arrojaron un puntaje SUS promedio de 70 (aceptable por encima del umbral de 68), lo que indica buena experiencia de usuario.
-- **Administradores de local**: El panel administrativo requiere inicio de sesión y fue diseñado con tareas reales (ver agenda, registrar diagnóstico, gestionar catálogo). Se entregó un manual de usuario en formato video y se realizó una capacitación presencial al Product Owner.
-- **Resistencia al cambio**: Para mitigar la dependencia de WhatsApp y procesos manuales, se realizaron demostraciones en vivo y se dejó el manual accesible desde la misma plataforma. El Product Owner actúa como agente de cambio dentro de la organización.
-- **Requisitos de infraestructura**: Solo se necesita un navegador web moderno y conexión a internet. El cliente ya dispone de equipos y conectividad adecuada.
-- **Soporte post-entrega**: Se definió un costo variable de soporte técnico de 1 hora por cliente activo (basado en tarifa de desarrollador backend), cubriendo ajustes menores y resolución de dudas.
-
-**Conclusión operativa**: El proyecto es **viable operativamente** siempre que se acompañe la entrega con el manual de usuario y una capacitación inicial. La simplicidad de las tareas diarias y la buena usabilidad facilitan la adopción.
+**Conclusión operativa:** El proyecto es viable operativamente. La simplicidad de los flujos críticos, la validación de usabilidad obtenida y el plan de capacitación y soporte estructurado aseguran que tanto los clientes como el personal administrativo podrán incorporar la plataforma a su rutina sin disrupciones significativas.
 
 ### 6.3 Análisis de viabilidad económica
+**¿El proyecto es financieramente viable para Software Solutions y para el cliente?**
+**Sí**, a partir de la estructura de costos documentada en la Sección 1.1 del presente Caso de Negocio:
 
-**¿El proyecto es financieramente viable para Software Solutions y para el cliente?**  
-A partir de los presupuestos pre-operacional y operacional presentados en la Sección 5:
+- **Inversión inicial pre-operacional:** $58.679.999 COP, que cubre el equipo de trabajo durante 3 meses, los equipos de cómputo, las licencias y activos digitales, el transporte para sesiones presenciales, el registro de propiedad intelectual y la pauta publicitaria inicial.
+- **Costos operativos mensuales fijos:** $436.650 COP (hosting corporativo, auxilio de conectividad para el equipo, espacio de coworking y servicio contable). A esto se suma un costo anual de $45.120 COP por la renovación del dominio.
+- **Costos variables por cliente activo:** $95.141 COP/mes, que incluyen el servicio de correo transaccional (SendGrid) y una hora de soporte técnico mensual.
+- **Punto de equilibrio:** Dado que este primer MVP se financia en el marco del proyecto académico, los costos de desarrollo ya están cubiertos. Para un escenario comercial puro, con un precio de venta estimado de $2.000.000 COP/mes por cliente, el margen de contribución cubre los costos fijos mensuales con **menos de un cliente activo**. La proyección con una cartera modesta de 3 clientes activos en el primer año genera un flujo de caja positivo y un retorno sobre la inversión (ROI) favorable en el mediano plazo.
+- **Valor para Rallye Motor's:** La plataforma reemplaza procesos manuales que generan reprocesos, pérdida de oportunidades comerciales y dependencia de canales informales. La ganancia en eficiencia operativa, trazabilidad de servicios y profesionalización de la atención al cliente justifica la inversión, cuyo costo es significativamente inferior al de soluciones empresariales equivalentes del mercado.
 
-- **Inversión inicial (pre-operacional)**: $58.679.999 COP, que cubre personal (3 meses), equipos, licencias, activos digitales, transporte, propiedad intelectual y publicidad.
-- **Costos operativos mensuales fijos**: $436.650 COP (hosting, conectividad, coworking, contabilidad). Además, costo anual del dominio de $45.120 COP.
-- **Costos variables por cliente activo**: $95.141 COP/mes (SendGrid + soporte técnico).
-- **Punto de equilibrio**: Con un solo cliente (Rallye Motor's), los ingresos del proyecto (contrato) deben cubrir al menos los costos fijos + variables. Dado que es un MVP financiado en el marco del proyecto académico, la viabilidad económica para Software Solutions se demuestra con la proyección de futuros clientes. Para Rallye Motor's, el valor estratégico (orden operativo, trazabilidad, mejora de experiencia) justifica la inversión, que es baja comparada con soluciones empresariales del mercado.
-- **Retorno de inversión (ROI) esperado para Software Solutions**: Con una cartera de 3 clientes activos en el primer año, los ingresos superarían los costos operativos. El ROI es positivo en el mediano plazo.
-
-**Conclusión económica**: El proyecto es **económicamente viable** tanto para el cliente (costo asumible vs. beneficios operativos) como para la empresa de software (modelo de negocio escalable con costos controlados).
+**Conclusión económica:** El proyecto es económicamente viable tanto para el cliente —el costo es asumible frente a los beneficios operativos que obtiene— como para la empresa de software, que opera con un modelo de negocio escalable, de costos fijos ultraligeros y costos variables proporcionales, lo que le permite alcanzar rentabilidad desde una cartera muy reducida de clientes.
 
 ### 6.4 Conclusión de viabilidad
+El proyecto **Rallye Motor's es viable en las dimensiones técnica, operativa y económica**. El producto construido responde a una necesidad real, ha sido validado con usuarios representativos y se soporta en una arquitectura técnica sólida y un modelo financiero sostenible.
 
-**El proyecto es viable técnica, operativa y económicamente.**
+**¿Qué se requiere para hacerlo realidad operativa?**
+1.  **Firmar el contrato** de prestación de servicios entre Software Solutions y Rallye Motor's, definiendo formalmente el alcance del MVP, los tiempos de entrega y las condiciones de soporte post-entrega.
+2.  **Reforzar la capacitación** al personal administrativo de los locales, aprovechando el manual en video ya entregado y realizando una segunda sesión práctica de acompañamiento si se detecta la necesidad.
+3.  **Mantener el monitoreo del entorno de producción**, ya configurado con dominio, SSL y base de datos PostgreSQL en Render, durante el primer mes de uso real para asegurar la estabilidad.
+4.  **Habilitar un canal de soporte ágil** (correo o WhatsApp) para atender las incidencias que reporten los administradores durante la fase inicial de adopción.
+5.  **Planificar un hipotético Sprint 4** para abordar las mejoras de usabilidad identificadas (historias HU-22, HU-23, HU-24) y evolucionar el producto con base en la retroalimentación recogida en las pruebas del Sprint 3.
 
-#### ¿Qué se requiere para hacerlo real?
+Cumplidos estos pasos, la plataforma estará en condiciones óptimas para iniciar su operación real en los locales de Rallye Motor's y empezar a generar el valor esperado.
 
-1. **Firmar el contrato de prestación de servicios** entre Software Solutions y Rallye Motor's, definiendo alcance, tiempos y condiciones de soporte post-entrega.
-2. **Capacitar al personal administrativo** en el uso del panel (ya se realizó una sesión, se recomienda una segunda de refuerzo).
-3. **Configurar el entorno de producción** con las variables de seguridad (ya hecho: dominio, SSL, base de datos PostgreSQL).
-4. **Establecer un canal de soporte** (correo o WhatsApp) para atender incidentes durante el primer mes de operación real.
-5. **Planificar las mejoras pendientes** (HU-22, HU-23, HU-24) identificadas en las pruebas de usabilidad, para un hipotético Sprint 4.
-
-Una vez cubiertos estos puntos, la plataforma puede entrar en operación real en los locales de Rallye Motor's.
 
 ---
 
