@@ -239,7 +239,7 @@ jobs:
 
 ---
 
-## 4. Pruebas Automáticas — Resumen Total por Sprint
+## 4. Pruebas Automáticas o manuales — Resumen Total por Sprint
 
 ### Sprint 1 — Historias de agendamiento y diagnóstico
 
