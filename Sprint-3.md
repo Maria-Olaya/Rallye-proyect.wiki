@@ -210,6 +210,11 @@ Name                                                                            
 ------------------------------------------------------------------------------------------------------------
 TOTAL                                                                                     2800    178    94%
 
+
+
+### 3.12  Cierre del Backlog
+https://github.com/Maria-Olaya/Rallye-proyect/wiki/Informe-Final-de-Cierre-de-Backlog-%E2%80%94-Rallye-Motor's
+
 ## 4 Despliegue de la Aplicación
 
 **La aplicación está desplegada en una nube pública (Render) y es accesible desde internet.**
