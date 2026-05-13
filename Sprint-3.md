@@ -204,7 +204,11 @@ coverage run --source=. manage.py test
 coverage report
 ```
 
+<img width="1802" height="827" alt="image" src="https://github.com/user-attachments/assets/b44407a5-2666-4f02-8eb3-256ea725b637" />
 
+Name                                                                                     Stmts   Miss  Cover
+------------------------------------------------------------------------------------------------------------
+TOTAL                                                                                     2800    178    94%
 
 ## 4 Despliegue de la Aplicación
 
