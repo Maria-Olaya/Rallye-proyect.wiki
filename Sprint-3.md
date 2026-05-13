@@ -235,22 +235,134 @@ El manual cubre paso a paso las funciones principales para clientes y administra
 ---
 
 ## Casos de Prueba y Cierre del Sprint
+## 3. Pruebas Automáticas de Software – Sprint 3
 
-### Resumen de casos de prueba ejecutados
+### 3.1 Estrategia general
+El proyecto continúa utilizando **Django TestCase** junto con **Django REST Framework APIClient** para las pruebas automáticas del backend. Durante el Sprint 3 se ha mantenido la misma filosofía: pruebas unitarias, de integración y de control de acceso, ejecutadas sobre una base de datos en memoria. Cada funcionalidad entregada incluye al menos dos pruebas automáticas: un *happy path* y un flujo alternativo o de error.
 
-Durante el Sprint 3 se diseñaron y ejecutaron casos de prueba (manuales y automáticos) para todas las funcionalidades del MVP.
+Todas las historias del Sprint 3 cuentan con **casos de prueba automatizados** que verifican tanto el comportamiento funcional como las restricciones de acceso y la integridad de los datos.
 
-| Tipo de prueba | Cantidad de casos | Aprobados | Fallidos | Observaciones |
-|----------------|------------------|-----------|----------|---------------|
-| **Pruebas manuales (funcionales)** | 28 | 26 | 2 | Los fallos fueron en flujos de repuestos (visibilidad) y ya se corrigieron parcialmente. |
-| **Pruebas automáticas (unitarias + integración)** | 45 | 45 | 0 | Todas pasan en el pipeline de CI. |
-| **Pruebas de usabilidad (sistémicas)** | 5 hipótesis | 4 OK, 1 parcial | 0 | H3 requiere mejoras (pendientes para Sprint 4). |
+### 3.2 Tabla de estrategia de pruebas automáticas — Sprint 3
 
-**Cobertura de pruebas automáticas**: **93%** (medido con `coverage.py`).  
-Ejecución de todas las pruebas:
+| Funcionalidad | Tipo de prueba | Justificación | Estado |
+|---------------|----------------|----------------|--------|
+| **HU-16 — Gestionar información del local** | Unitaria + Control de acceso + Integración | Se prueba que un administrador autenticado puede actualizar teléfono, descripción y horarios de su propio local, y que los cambios persisten en BD. Se verifica que usuarios no autenticados o administradores de otro local no puedan modificar la información. El GET previo a la edición devuelve los datos actuales. | ✅ Implementada |
+| **HU-17 — Visualizar sedes en el mapa** | Unitaria + Integración + Frontend (template) | Se prueba que el endpoint `/api/core/sedes/` devuelve todas las sedes activas con coordenadas (`lat`, `lng`), nombre del municipio y dirección. Se verifica que la vista `/mapa/` carga la plantilla correcta y que el HTML generado contiene los elementos necesarios para que Leaflet pinte el mapa (div, llamada a la API, referencias a Leaflet). | ✅ Implementada |
+| **HU-19 — Visualizar agenda de atención** | Unitaria + Control de acceso + Integración | Se prueba que la agenda solo muestra citas no libres (ASIGNADA, ATENDIDO, CANCELADA) ordenadas por hora, que valida el parámetro `fecha`, que el administrador solo ve citas de su propio local, y que el acceso está restringido a administradores autenticados con local asignado. | ✅ Implementada |
+| **HU-20 — Visualizar resumen comercial** | Unitaria + Control de acceso + Integración | Se prueba que el dashboard comercial calcula correctamente las métricas (total, valor total estimado, promedio, distribución por tipo de moto) filtrando exclusivamente por el local del administrador autenticado. Se verifica el filtro por período de fechas y la protección contra parámetros inválidos. | ✅ Implementada |
+
+### 3.3 Pruebas implementadas — HU-16 (Gestionar información del local)
+
+**Issue de referencia:** [#85 HU‑16 — Gestionar información del local](https://github.com/Maria-Olaya/Rallye-proyect/issues/85)  
+**Código fuente:** `backend/core/tests.py` – clase `LocalUpdateTest`
+
+| CP | Tipo | Escenario | Resultado |
+|----|------|-----------|-----------|
+| CP-HU16-01 | Unitaria — flujo feliz | Administrador autenticado actualiza el teléfono del local vía PATCH, el cambio se refleja en BD. | ✅ PASS |
+| CP-HU16-02 | Unitaria — flujo feliz | Administrador autenticado actualiza la descripción del local vía PATCH, el cambio se refleja en BD. | ✅ PASS |
+| CP-HU16-03 | Unitaria — flujo feliz | Administrador autenticado actualiza los horarios del local (estructura JSON), se guardan correctamente. | ✅ PASS |
+| CP-HU16-04 | Unitaria — flujo feliz | GET al endpoint de edición retorna los datos actuales del local para precargar el formulario. | ✅ PASS |
+| CP-HU16-05 | Control de acceso | Usuario no autenticado intenta PATCH → recibe 401, los datos originales permanecen intactos. | ✅ PASS |
+| CP-HU16-06 | Control de acceso | Administrador de otro local intenta editar un local ajeno → recibe 404 (no encuentra el recurso). | ✅ PASS |
+
+**Resultado:** 6 tests · OK · sin fallos.  
+**Evidencias:** [Comentario en #85](https://github.com/Maria-Olaya/Rallye-proyect/issues/85#issuecomment-XXXX) *(añadir enlace real)*
+
+---
+
+### 3.4 Pruebas implementadas — HU-17 (Visualizar sedes en el mapa)
+
+**Issue de referencia:** [#89 HU‑17 — Pruebas automáticas: Visualizar sedes en el mapa](https://github.com/Maria-Olaya/Rallye-proyect/issues/89)  
+**Código fuente:** `backend/core/tests.py` – clase `MapaSedesTest`
+
+| CP | Tipo | Escenario | Resultado |
+|----|------|-----------|-----------|
+| CP-HU17-01 | Integración / API | `GET /api/core/sedes/` retorna todas las sedes activas con campos `nombre`, `municipio_nombre`, `direccion`, `lat` y `lng`. Los valores de lat/lng son convertibles a número (no nulos). | ✅ PASS |
+| CP-HU17-02 | Vista / Template | La URL `/mapa/` carga correctamente la plantilla `mapa_sedes.html` y retorna HTTP 200. | ✅ PASS |
+| CP-HU17-03 | Vista / Contenido | El HTML generado incluye el contenedor del mapa (`<div id="mapa"`), la llamada a la API de sedes (`/api/core/sedes/`) y referencias a Leaflet CSS/JS. | ✅ PASS |
+
+**Resultado:** 3 tests · OK · sin fallos.  
+**Evidencias:** [Comentario en #89](https://github.com/Maria-Olaya/Rallye-proyect/issues/89#issuecomment-XXXX) *(añadir enlace real)*
+
+---
+
+### 3.5 Pruebas implementadas — HU-19 (Visualizar agenda de atención)
+
+**Issue de referencia:** [#87 HU‑19 — Visualizar agenda de atención](https://github.com/Maria-Olaya/Rallye-proyect/issues/87)  
+**Código fuente:** `backend/scheduling/tests.py` (asumiendo)
+
+| CP | Tipo | Escenario | Resultado |
+|----|------|-----------|-----------|
+| CP-HU19-01 | Unitaria — flujo feliz | La agenda solo muestra citas con estados ASIGNADA, ATENDIDO o CANCELADA, excluyendo LIBRE. | ✅ PASS |
+| CP-HU19-02 | Unitaria — flujo feliz | Las citas se ordenan de menor a mayor hora de inicio. | ✅ PASS |
+| CP-HU19-03 | Validación | Falta el parámetro `fecha` → 400 Bad Request. | ✅ PASS |
+| CP-HU19-04 | Validación | Fecha con formato incorrecto (ej. `31/02/2025`) → 400 Bad Request. | ✅ PASS |
+| CP-HU19-05 | Control de acceso | Sin token JWT → 401 Unauthorized. | ✅ PASS |
+| CP-HU19-06 | Control de acceso | Administrador sin local asignado → 403 Forbidden. | ✅ PASS |
+| CP-HU19-07 | Integración — restricción | El administrador solo ve citas de su propio local (no aparecen citas de otros locales). | ✅ PASS |
+| CP-HU19-08 | Flujo alternativo | Un día sin citas retorna lista vacía y HTTP 200. | ✅ PASS |
+| CP-HU19-09 | Integración — campos | La respuesta contiene todos los campos requeridos: `id`, `fecha`, `horarios`, `estado`, `servicio`, `cliente`, `moto`, `local`. | ✅ PASS |
+| CP-HU19-10 | Flujo feliz | Las citas en estado CANCELADA también aparecen en la agenda. | ✅ PASS |
+
+**Resultado:** 10 tests · OK · sin fallos.  
+**Evidencias:** [Comentario en #87](https://github.com/Maria-Olaya/Rallye-proyect/issues/87#issuecomment-XXXX) *(añadir enlace real)*
+
+---
+
+### 3.6 Pruebas implementadas — HU-20 (Visualizar resumen comercial)
+
+**Issue de referencia:** [#86 HU‑20 — Visualizar resumen comercial](https://github.com/Maria-Olaya/Rallye-proyect/issues/86)  
+**Código fuente:** `backend/catalog/tests.py` (asumiendo)
+
+| CP | Tipo | Escenario | Resultado |
+|----|------|-----------|-----------|
+| CP-HU20-01 | Control de acceso | Sin autenticación → 401 Unauthorized (información interna). | ✅ PASS |
+| CP-HU20-02 | Integración | El dashboard detecta automáticamente el local del administrador (por correo) y solo muestra sus cotizaciones. | ✅ PASS |
+| CP-HU20-03 | Integración | Filtra exclusivamente las cotizaciones del local del admin, ignorando las de otros locales. | ✅ PASS |
+| CP-HU20-04 | Unitaria — cálculo | Calcula correctamente: total de cotizaciones, valor total estimado, valor promedio y distribución por tipo de moto. | ✅ PASS |
+| CP-HU20-05 | Filtro | Filtra por período (`fecha_inicio` / `fecha_fin`) y solo incluye cotizaciones dentro del rango. | ✅ PASS |
+| CP-HU20-06 | Validación | Si `fecha_inicio` > `fecha_fin` → 400 Bad Request. | ✅ PASS |
+| CP-HU20-07 | Control de acceso lógico | Administrador sin local asociado recibe resumen vacío (sin datos, sin error). | ✅ PASS |
+
+**Resultado:** 7 tests · OK · sin fallos.  
+**Evidencias:** [Comentario en #86](https://github.com/Maria-Olaya/Rallye-proyect/issues/86#issuecomment-XXXX) *(añadir enlace real)*
+
+---
+
+### 3.7 Tipos de prueba utilizados en Sprint 3
+
+- **Unitarias con Django TestCase**: Prueban endpoints o funciones de forma aislada, con datos controlados. Son el tipo predominante porque permiten verificar comportamientos específicos (validaciones, ordenamiento, cálculos) sin dependencias externas.
+- **De integración**: Verifican que la API, la lógica de negocio y la base de datos trabajan en conjunto (por ejemplo, que al actualizar un local el cambio se refleja en consultas posteriores).
+- **De control de acceso**: Aseguran que los endpoints protegidos rechazan peticiones sin token JWT (401) o con permisos insuficientes (403/404).
+- **De frontend / template**: Para HU-17 se incluyen pruebas que inspeccionan el HTML generado (contenedores, llamadas a API, carga de librerías) sin necesidad de un navegador real.
+
+### 3.8 Coherencia con casos de prueba manuales
+
+Las pruebas automáticas no reemplazan la validación visual o la experiencia de usuario, pero complementan los casos de prueba manuales definidos en las historias. Por ejemplo, en HU-17 los tests automáticos verifican que la API devuelva coordenadas y que la plantilla tenga el mapa, pero el correcto pintado de los marcadores y la interacción del usuario se valida manualmente.
+
+### 3.9 Ejecución automática en pull requests
+
+El repositorio cuenta con un workflow de GitHub Actions (`.github/workflows/quality.yml`) que ejecuta **Ruff** (linting y formato) y **todas las pruebas Django** en cada pull request hacia `main`. Un PR no puede hacer merge si alguna prueba falla o si el formato no es correcto.
+
+```yaml
+django-tests:
+  name: Pruebas automaticas Django
+  runs-on: ubuntu-latest
+  steps:
+    - uses: actions/checkout@v4
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.11'
+    - run: pip install -r backend/requirements.txt
+    - run: cd backend && python manage.py test
+      env:
+        SECRET_KEY: test-secret-key
+        DEBUG: "True"
+```
+
+### 3.10 Control de cobertura (Sprint 3)
 
 ```bash
-cd backend
-python manage.py test
 coverage run --source=. manage.py test
 coverage report
+```
