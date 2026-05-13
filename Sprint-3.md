@@ -1,6 +1,4 @@
-# Sprint 3 
 
----
 ## Caso de Negocio – Sección 6: Viabilidad del Proyecto
 
 ---
