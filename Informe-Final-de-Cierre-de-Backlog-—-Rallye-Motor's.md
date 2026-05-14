@@ -277,7 +277,7 @@ jobs:
 |---|---|---|
 | HU-16 Gestionar información del local | 6 tests | ✅ OK |
 | HU-17 Visualizar sedes en el mapa | 3 tests | ✅ OK |
-| HU-18 *(completada — supuesto de cierre)* | — | ✅ Completada |
+| HU-18 *(completada — supuesto de cierre)* | 4 test | ✅ OK|
 | HU-19 Visualizar agenda de atención | 10 tests | ✅ OK |
 | HU-20 Visualizar resumen comercial | 7 tests | ✅ OK |
 
@@ -285,8 +285,8 @@ jobs:
 
 ## 5. Cobertura de Pruebas — Cierre Final
 
-**Total de tests ejecutados:** 171
-**Tiempo de ejecución:** 240.665 s
+**Total de tests ejecutados:** 175  
+**Tiempo de ejecución:** 94.761 s  
 **Resultado global:** ✅ OK — 0 fallos
 
 | Módulo | Cobertura |
@@ -301,7 +301,7 @@ jobs:
 | `diagnostics/services.py` | 89% |
 | `users/tests.py` | 100% |
 | `users/views.py` | 89% |
-| `core/tests.py` | 98% |
+| `core/tests.py` | 99% |
 | `core/views.py` | 90% |
 | **TOTAL** | **94%** |
 
@@ -328,11 +328,10 @@ El backlog del proyecto Rallye Motor's se cierra en su totalidad con los siguien
 - ✅ **Todas las historias de usuario entregadas** en los tres sprints
 - ✅ **Todos los criterios de aceptación cubiertos** al cierre de cada HU
 - ✅ **3 defectos encontrados, 3 cerrados** — ninguno pendiente
-- ✅ **171 pruebas automáticas ejecutadas** sin fallos
+- ✅ **175 pruebas automáticas ejecutadas** sin fallos (tiempo total: 94.8 s)
 - ✅ **Cobertura total: 94%**, superando el objetivo mínimo del 80% por módulo
 - ✅ **Pipeline CI funcional**: Ruff + Django tests en cada PR hacia `main`
 - ✅ **Estándar PEP 8 aplicado y verificado automáticamente** en todo el repositorio
-- ✅ **HU-18 completada** (bajo supuesto de cierre confirmado)
 
 El sistema queda en condiciones de estabilidad técnica, con una base de pruebas sólida, convenciones compartidas y procesos de integración continua que garantizan la mantenibilidad del proyecto en iteraciones futuras.
 
