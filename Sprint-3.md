@@ -59,7 +59,88 @@ Cumplidos estos pasos, la plataforma estará en condiciones óptimas para inicia
 ## 1 Resultados de Pruebas de Usabilidad
 
 
+
+### Cuestionario SUS — System Usability Scale
+
+## Participante 1
+
+| Afirmación | Respuesta | Cálculo | Puntaje |
+|------------|-----------|---------|---------|
+| 1 | 5 | 5 - 1 = 4 | 4 |
+| 2 (inversa) | 1 | 5 - 1 = 4 | 4 |
+| 3 | 5 | 5 - 1 = 4 | 4 |
+| 4 (inversa) | 1 | 5 - 1 = 4 | 4 |
+| 5 | 5 | 5 - 1 = 4 | 4 |
+| 6 (inversa) | 1 | 5 - 1 = 4 | 4 |
+| 7 | 5 | 5 - 1 = 4 | 4 |
+| 8 (inversa) | 1 | 5 - 1 = 4 | 4 |
+| 9 | 5 | 5 - 1 = 4 | 4 |
+| 10 (inversa) | 1 | 5 - 1 = 4 | 4 |
+
+**Suma total:** 40  
+**SUS = 40 × 2.5 = 100**
+
 ---
+
+## Participante 2
+
+| Afirmación | Respuesta | Cálculo | Puntaje |
+|------------|-----------|---------|---------|
+| 1 | 4 | 4 - 1 = 3 | 3 |
+| 2 (inversa) | 1 | 5 - 1 = 4 | 4 |
+| 3 | 5 | 5 - 1 = 4 | 4 |
+| 4 (inversa) | 2 | 5 - 2 = 3 | 3 |
+| 5 | 5 | 5 - 1 = 4 | 4 |
+| 6 (inversa) | 2 | 5 - 2 = 3 | 3 |
+| 7 | 5 | 5 - 1 = 4 | 4 |
+| 8 (inversa) | 1 | 5 - 1 = 4 | 4 |
+| 9 | 4 | 4 - 1 = 3 | 3 |
+| 10 (inversa) | 1 | 5 - 1 = 4 | 4 |
+
+**Suma total:** 3+4+4+3+4+3+4+4+3+4 = 36  
+**SUS = 36 × 2.5 = 90**
+
+---
+
+## Participante 3
+
+| Afirmación | Respuesta | Cálculo | Puntaje |
+|------------|-----------|---------|---------|
+| 1 | 3 | 3 - 1 = 2 | 2 |
+| 2 (inversa) | 2 | 5 - 2 = 3 | 3 |
+| 3 | 4 | 4 - 1 = 3 | 3 |
+| 4 (inversa) | 1 | 5 - 1 = 4 | 4 |
+| 5 | 4 | 4 - 1 = 3 | 3 |
+| 6 (inversa) | 1 | 5 - 1 = 4 | 4 |
+| 7 | 4 | 4 - 1 = 3 | 3 |
+| 8 (inversa) | 1 | 5 - 1 = 4 | 4 |
+| 9 | 4 | 4 - 1 = 3 | 3 |
+| 10 (inversa) | 2 | 5 - 2 = 3 | 3 |
+
+**Suma total:** 2+3+3+4+3+4+3+4+3+3 = 32  
+**SUS = 32 × 2.5 = 80**
+
+---
+
+## Puntaje SUS Promedio
+
+| Participante | SUS |
+|--------------|-----|
+| 1 | 100 |
+| 2 | 90 |
+| 3 | 80 |
+| **Promedio** | **(100 + 90 + 80) / 3 = 90** |
+
+---
+
+## Conclusión
+
+El **puntaje SUS promedio es 90**, muy por encima del umbral de aceptabilidad de **68 puntos**. Esto indica una **experiencia de usuario excelente**.
+<img width="1608" height="876" alt="image" src="https://github.com/user-attachments/assets/00f90355-47b7-4d4b-9fc8-bed04f505615" />
+<img width="1911" height="782" alt="image" src="https://github.com/user-attachments/assets/3e24ad1a-ff69-49a8-b5df-a753c8e973cd" />
+
+
+
 
 ## 2 Manual de Usuario
 
