@@ -1,6 +1,6 @@
 
 ## Caso de Negocio – Sección 6: Viabilidad del Proyecto
-encontrar todas las secciones juntas en: https://github.com/Maria-Olaya/Rallye-proyect/wiki/Informe-Final-de-Cierre-de-Backlog-%E2%80%94-Rallye-Motor's
+encontrar todas las secciones juntas en: https://github.com/Maria-Olaya/Rallye-proyect/wiki/Plan-de-negocios
 ---
 
 ## 6. Viabilidad del Proyecto
