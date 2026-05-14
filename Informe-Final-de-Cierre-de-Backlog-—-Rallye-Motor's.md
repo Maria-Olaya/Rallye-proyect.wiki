@@ -335,3 +335,6 @@ El backlog del proyecto Rallye Motor's se cierra en su totalidad con los siguien
 
 El sistema queda en condiciones de estabilidad técnica, con una base de pruebas sólida, convenciones compartidas y procesos de integración continua que garantizan la mantenibilidad del proyecto en iteraciones futuras.
 
+<img src="https://github.com/user-attachments/assets/9791f084-f1c7-49a6-a5a5-0728bc8ce554" />
+<img src="https://github.com/user-attachments/assets/61e4790d-4f4e-4e25-8444-9678ba1f5586" />
+
