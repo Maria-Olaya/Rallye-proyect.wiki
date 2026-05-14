@@ -120,7 +120,23 @@ Todas las historias del Sprint 3 cuentan con **casos de prueba automatizados** q
 **Evidencias:** [Comentario en #89](https://github.com/Maria-Olaya/Rallye-proyect/issues/89#issuecomment-4441036432)
 
 ---
-### 3.5 Pruebas implementadas — HU-18 
+
+### 3.5 Pruebas implementadas — HU-18 (Consultar información de un local desde el mapa)
+
+**Issue de referencia:** [#92 HU‑18 — Consultar información de un local desde el mapa](https://github.com/Maria-Olaya/Rallye-proyect/issues/92)  
+**Código fuente:** `backend/core/tests.py` (clase `LocalInfoEnMapaTest`)
+
+| CP | Tipo | Escenario | Resultado |
+|----|------|-----------|:---------:|
+| CP-HU18-01 | Integración | El endpoint `/api/core/sedes/` incluye todos los locales anidados con los campos requeridos para el mapa (nombre, dirección, teléfono, descripción, horarios, servicios, tiene_comercio, tiene_taller). | ✅ PASS |
+| CP-HU18-02 | Unitaria | Un local que solo ofrece taller muestra únicamente el servicio «Taller mecánico» y NO incluye «Comercio». | ✅ PASS |
+| CP-HU18-03 | Unitaria | Un local que ofrece comercio y taller muestra ambos servicios: «Comercio (venta de motos y repuestos)» y «Taller mecánico». | ✅ PASS |
+| CP-HU18-04 | Legibilidad | Los campos de texto (nombre, dirección, teléfono, servicios) no están vacíos ni contienen solo espacios, garantizando que la información es clara y legible. | ✅ PASS |
+
+**Resultado:** 4 tests · OK · sin fallos.  
+**Evidencias:** [Comentario en #92](https://github.com/Maria-Olaya/Rallye-proyect/issues/92#issuecomment-4450059548)
+
+
 ---
 
 ### 3.6 Pruebas implementadas — HU-19 (Visualizar agenda de atención)
@@ -204,11 +220,12 @@ coverage run --source=. manage.py test
 coverage report
 ```
 
-<img width="1802" height="827" alt="image" src="https://github.com/user-attachments/assets/b44407a5-2666-4f02-8eb3-256ea725b637" />
+<img src="https://github.com/user-attachments/assets/d9a3a57f-d281-417e-9091-a4a0522000b5" />
 
-Name                                                                                     Stmts   Miss  Cover
-------------------------------------------------------------------------------------------------------------
-TOTAL                                                                                     2800    178    94%
+
+|Name |Stmts  | Miss | Cover|
+|-----|-------|------|------|
+TOTAL |2872   | 173  |  94% |
 
 
 
