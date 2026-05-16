@@ -171,7 +171,7 @@ Se realizaron pruebas de usabilidad con **tres participantes** (dos clientes rea
 - **Prioridad 1 (inmediata):** Implementar envío de correo de confirmación de cancelación (bajo esfuerzo, reutilizando plantilla de agendamiento).
 - **Prioridad 2 (alta):** Añadir verificación por token/código en cancelación (esfuerzo medio).
 - **Prioridad 3 (media):** Especificar en catálogo si el precio incluye IVA (ej: "+ IVA" o "IVA incluido").
-- **Prioridad 4-5 (baja):** Evaluar eliminar campo de comentario opcional; reforzar visualmente botón "Agendamientos".
+- **Prioridad 4 (baja):** Evaluar eliminar campo de comentario opcional
 
 ---
 
