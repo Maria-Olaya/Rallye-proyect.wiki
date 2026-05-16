@@ -139,7 +139,7 @@ Se realizaron pruebas de usabilidad con **tres participantes** (dos clientes rea
 | SUS individual | 100 | 90 | 80 | **90 (promedio)** |
 
 **Interpretación de los tiempos:**  
-- El cliente 2 superó ligeramente el umbral de 2 minutos en H1 (159s vs 120s esperados). Esto se debió a que **exploró la página general antes de localizar "Agendamientos"** y porque validó activamente los campos (placa, teléfono). No es un problema grave, pero sugiere que la visibilidad del botón de agendamiento podría mejorarse.
+- El cliente 2 superó ligeramente el umbral de 2 minutos en H1 (159s vs 120s esperados). Esto se debió a que **exploró la página general antes de localizar "Agendamientos"** y porque validó activamente los campos (placa, teléfono). No es un problema grave.
 - Los demás tiempos están muy por debajo de los umbrales, indicando **alta eficiencia**.
 
 ---
