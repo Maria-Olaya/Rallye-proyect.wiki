@@ -152,7 +152,7 @@ Se realizaron pruebas de usabilidad con **tres participantes** (dos clientes rea
 | **Confirmación por correo es valorada** | Todos recibieron y mencionaron el correo de agendamiento | El envío automático de correos es una característica bien recibida |
 | **Expectativa de correo también en cancelación** | Cliente 2 y Admin solicitaron correo de cancelación | Inconsistencia en las notificaciones: agendamiento sí, cancelación no |
 | **Filtros de catálogo usados correctamente** | Los tres usaron filtros de cilindraje y tipo | La funcionalidad es descubrible y eficaz |
-| **Preocupación por seguridad en cancelación** | Cliente 2 propuso token; Admin también mencionó riesgo | La cancelación solo con placa es percibida como insegura |
+| **Preocupación por seguridad en cancelación** | Cliente 2 propuso token | La cancelación solo con placa es percibida como insegura |
 
 ---
 
