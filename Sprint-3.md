@@ -493,3 +493,68 @@ https://github.com/Maria-Olaya/Rallye-proyect/wiki/Informe-Final-de-Cierre-de-Ba
 **Documentación técnica del despliegue**: [Enlace a la wiki - Proceso de despliegue](link)
 
 ---
+
+## 5 Planeación del Sprint 4 basada en la información recopilada durante las pruebas de usabilidad
+
+**Objetivo del Sprint:**  
+Cerrar las brechas de seguridad y de consistencia entre los flujos de agendamiento y cancelación, y pulir los detalles de interfaz que generan incertidumbre (precios con IVA, campos innecesarios). Al finalizar, la plataforma debe comportarse de manera simétrica y predecible para los clientes.
+
+---
+
+### 5.1 Historias de usuario (backlog del Sprint 4)
+
+| ID | Historia | Criterios de aceptación |
+|----|----------|--------------------------|
+| **HU-22** | *Notificación por correo al cancelar una cita* | • Al cancelar, se envía un correo al mismo destinatario que recibió la confirmación del agendamiento.<br>• El correo incluye: fecha, hora, servicio, y un mensaje claro de cancelación.<br>• Si el envío falla, se registra el error en logs pero la cancelación se completa (no bloqueante). |
+| **HU-23** | *Verificación de identidad para cancelar* | • Se solicita el número de placa **y** un código de un solo uso (6 dígitos) enviado al correo o teléfono registrado.<br>• El código expira en 10 minutos.<br>• No se permite cancelar sin el código correcto.<br>• Se implementa un endpoint `/api/cancelar/verificar/` que genera y valida el token. |
+| **HU-24** | *Mostrar si el precio incluye o no IVA* | • En el catálogo de motos y repuestos, cada precio muestra una etiqueta: “+ IVA” o “IVA incluido” según la configuración del producto.<br>• En la cotización generada, también aparece esa especificación.<br>• Un tooltip explica qué significa (“El IVA corresponde al 19%” o el valor real del país). |
+| **HU-25** | *Eliminar campo “comentario opcional” del formulario de cotización* | • El campo desaparece del HTML.<br>• El backend deja de esperar ese campo (no es obligatorio ni opcional).<br>• No afecta ninguna otra funcionalidad. |
+
+---
+
+### 5.2 Tareas técnicas complementarias (no funcionales)
+
+| Tarea | Descripción |
+|-------|-------------|
+| **Refactor de mensajes de confirmación** | Unificar los textos de éxito/error en todos los flujos (mismo estilo, misma ubicación en pantalla). |
+| **Pruebas de carga para el nuevo token** | Verificar que la generación y validación de códigos no degrade el tiempo de respuesta (objetivo <200ms por operación). |
+| **Actualización del pipeline CI** | Agregar pruebas específicas para HU-22 y HU-23 (mock de SendGrid, simulación de código inválido). |
+| **Revisión de seguridad** | Asegurar que el token no se almacena en texto plano; usar cache (Redis o Django cache) con expiración. |
+
+---
+
+### 5.3 Estimación y capacidad sugerida
+
+| Historia | Puntos (Story Points) |
+|----------|------------------------|
+| HU-22 | 2 |
+| HU-23 | 5 (por la lógica de token, almacenamiento temporal, validación) |
+| HU-24 | 2 |
+| HU-25 | 1 |
+| Tareas complementarias | 2 |
+| **Total** | **12 puntos** |
+
+**Capacidad del equipo:** 2 desarrolladores full-stack + 1 tester.  
+**Duración:** 1 semana (asumiendo 6 horas de desarrollo efectivo por día/persona).
+
+---
+
+### 5.4 Definición de “Hecho” (DoD) para el Sprint 4
+
+- [ ] Cada historia tiene sus pruebas automáticas (unitarias + integración) y pasan localmente.
+- [ ] La cobertura de código no baja del 93% actual.
+- [ ] El pipeline de GitHub Actions ejecuta todas las pruebas y análisis estático (Ruff) y se pasa.
+- [ ] Se actualiza el manual de usuario (video o PDF) para explicar la cancelación segura y la indicación del IVA.
+- [ ] Se ejecuta una prueba de usabilidad rápida con 2 usuarios (un cliente, un administrador) para validar la nueva cancelación con token. El SUS debe ser ≥ 85.
+- [ ] Se hace merge a `main` y se despliega automáticamente a producción (Render).
+
+---
+
+### 5.5 Notas para la implementación (para el equipo)
+
+- **HU-23 (token):** Usar `django.core.cache` con timeout de 600 segundos. La clave puede ser `cancel_token:{placa}:{timestamp}`. El código se genera con `random.randint(100000, 999999)`. No se necesita almacenar en la base de datos.
+- **HU-22:** Reutilizar la función `send_appointment_email` renombrándola a `send_notification_email` con un parámetro `tipo` ('creacion' o 'cancelacion').
+- **HU-24:** Agregar un campo booleano `iva_incluido` al modelo `Producto` (migración). Por defecto `False`. En el template: si `True` mostrar “IVA incluido”, si `False` mostrar “+ IVA”.
+- **Pruebas:** Para HU-23, usar `override_settings(CACHES={'default': {'BACKEND': 'django.core.cache.backends.locmem.LocMemCache'}})` en los tests.
+
+---
