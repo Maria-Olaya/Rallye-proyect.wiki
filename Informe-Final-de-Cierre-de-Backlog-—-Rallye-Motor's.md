@@ -341,7 +341,11 @@ El sistema queda en condiciones de estabilidad técnica, con una base de pruebas
 <img src="https://github.com/user-attachments/assets/511003fc-fa7e-4227-aeff-69a760e28261" />
 
 Sprint 1: https://github.com/users/Maria-Olaya/projects/7/views/8
+
 Sprint 2: https://github.com/users/Maria-Olaya/projects/7/views/9
+
 Sprint 3: https://github.com/users/Maria-Olaya/projects/7/views/10
+
 Casos de prueba: https://github.com/users/Maria-Olaya/projects/7/views/14
+
 Defectos: https://github.com/users/Maria-Olaya/projects/7/views/15
