@@ -202,34 +202,10 @@ El flujo de cancelación es **más débil y menos seguro** que el de agendamient
 
 ---
 
-### 2.7. Limitaciones del estudio
-
-- **Tamaño de muestra reducido (n=3):** Válido para identificar problemas graves, pero no para generalizar estadísticamente.
-- **El administrador también actuó como cliente:** Su conocimiento previo del sistema puede haber sesgado su experiencia en las tareas H1-H3.
-- **Entorno controlado (universidad):** Puede no reflejar totalmente las distracciones del mundo real.
-- **No se evaluó la consulta de repuestos (H4 original del protocolo)** por reordenamiento de tareas.
-
----
-
 ### 2.8. Conclusiones y recomendaciones estratégicas
 
 #### Conclusión principal
 La plataforma Rallye Motor's **supera con creces los estándares de usabilidad aceptables** (SUS 90 vs umbral 68). Los usuarios pueden completar las tareas principales (agendar, cancelar, explorar catálogo, cotizar y gestionar el panel) sin errores, sin ayuda y en tiempos razonables.
-
-#### Recomendaciones para el equipo de desarrollo
-
-1. **Antes del lanzamiento (obligatorio):**
-   - Implementar el envío de correo de confirmación de cancelación.
-   - Añadir en el catálogo una indicación clara sobre el IVA.
-
-2. **En la siguiente iteración (deseable):**
-   - Evaluar la viabilidad técnica de un segundo factor de verificación (token) en la cancelación.
-   - Realizar un test A/B para decidir si se elimina el campo de comentario opcional.
-
-3. **Mantener y documentar:**
-   - La nomenclatura clara de botones ("Agendar", "Cancelar", "Motos").
-   - La visualización directa de horarios disponibles.
-   - Los colores diferenciados por estado en el panel administrativo.
 
 #### Calificación final de usabilidad
 
