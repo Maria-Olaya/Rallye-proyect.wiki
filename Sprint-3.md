@@ -202,7 +202,7 @@ El flujo de cancelación es **más débil y menos seguro** que el de agendamient
 
 ---
 
-### 2.8. Conclusiones y recomendaciones estratégicas
+### 2.8. Conclusión
 
 #### Conclusión principal
 La plataforma Rallye Motor's **supera con creces los estándares de usabilidad aceptables** (SUS 90 vs umbral 68). Los usuarios pueden completar las tareas principales (agendar, cancelar, explorar catálogo, cotizar y gestionar el panel) sin errores, sin ayuda y en tiempos razonables.
