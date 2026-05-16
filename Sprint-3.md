@@ -115,7 +115,7 @@ Usuaria con doble rol. En el rol cliente, todo claro. Sugiere eliminar campo "co
 
 ---
 
-## Análisis general consolidado (estudio profundo)
+## Análisis general
 
 ### 2.1. Resumen ejecutivo
 
@@ -164,7 +164,7 @@ Se realizaron pruebas de usabilidad con **tres participantes** (dos clientes rea
 | **M2** | Cancelación solo con placa (riesgo de seguridad) | Cualquier persona con la placa puede cancelar una cita sin verificación adicional | Alta | 2 (alta) | Cliente 2 (token) |
 | **M3** | Precio sin especificar si incluye IVA | Genera incertidumbre en el usuario sobre el costo real | Media | 3 (media) | Cliente 2 |
 | **M4** | Campo "comentario opcional" en cotización | Considerado innecesario; añade ruido visual | Baja | 4 (baja) | Admin |
-| **M5** | Visibilidad del botón "Agendamientos" mejorable | Cliente 2 no lo vio de inmediato; exploró la página antes | Baja | 5 (baja) | Cliente 2 |
+
 
 **Acciones sugeridas según prioridad:**
 
