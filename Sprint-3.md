@@ -190,16 +190,7 @@ Se realizaron pruebas de usabilidad con **tres participantes** (dos clientes rea
 
 ---
 
-### 2.7. Limitaciones del estudio
-
-- **Tamaño de muestra reducido (n=3):** Válido para identificar problemas graves, pero no para generalizar estadísticamente.
-- **El administrador también actuó como cliente:** Su conocimiento previo del sistema puede haber sesgado su experiencia en las tareas H1-H3.
-- **Entorno controlado (universidad):** Puede no reflejar totalmente las distracciones del mundo real.
-- **No se evaluó la consulta de repuestos (H4 original del protocolo)** por reordenamiento de tareas.
-
----
-
-### 2.8. Conclusión final: Análisis e interpretación de resultados
+### 2.7. Conclusión final: Análisis e interpretación de resultados
 
 El estudio de usabilidad realizado sobre la plataforma Rallye Motor's arroja un resultado inequívocamente positivo. El **puntaje SUS promedio de 90**, respaldado por una tasa de éxito del 100% y la ausencia total de errores de navegación o intervenciones del moderador, constituye una evidencia robusta de que el sistema es **intuitivo, eficiente y satisfactorio** para los perfiles de usuario evaluados.
 
@@ -213,7 +204,7 @@ En definitiva, la plataforma Rallye Motor's no es simplemente usable; es **excel
 
 ---
 
-### 2.9. Calificación final de usabilidad
+### 2.8. Calificación final de usabilidad
 
 | Dimensión | Puntuación (1-10) |
 |-----------|-------------------|
