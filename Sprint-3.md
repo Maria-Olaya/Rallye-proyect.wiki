@@ -116,8 +116,7 @@ Actuando en un **doble rol** (cliente y administrador), este usuario demostró u
 
 ---
 
-## Análisis general consolidado (estudio profundo)
-
+## Análisis general  
 ### 2.1. Resumen ejecutivo
 
 Se realizaron pruebas de usabilidad con **tres participantes** (dos clientes reales y un administrador/product owner) siguiendo el protocolo definido. La plataforma **Rallye Motor's** obtuvo un **puntaje SUS promedio de 90/100**, lo que se clasifica como **excelente (rango A+)** según la escala de Bangor, Kortum & Miller. No se registraron errores de navegación ni intervenciones del moderador en ninguna de las tres sesiones. Todas las tareas fueron completadas con éxito.
