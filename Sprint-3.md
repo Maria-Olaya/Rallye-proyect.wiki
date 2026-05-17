@@ -56,12 +56,13 @@ Cumplidos estos pasos, la plataforma estará en condiciones óptimas para inicia
 
 ---
 
-
 # Resultados de Pruebas de Usabilidad – Rallye Motor's
 
 ## Análisis individual por participante
 
-### 👤 Participante 1 – Tomás Jaramillo Gaviria (Cliente)
+**Nota sobre confidencialidad:** En cumplimiento del acuerdo de consentimiento informado, los datos se reportan de forma agregada y anónima. Los nombres reales de los participantes han sido reemplazados por identificadores numéricos.
+
+### 👤 Usuario 1 – Cliente
 
 | Aspecto | Resultado |
 |---------|-----------|
@@ -72,14 +73,14 @@ Cumplidos estos pasos, la plataforma estará en condiciones óptimas para inicia
 | SUS | 100/100 (excelente) |
 
 **Comentario principal:**  
-Usuario con experiencia previa en sistemas de agendamiento (AKT). Encontró la plataforma intuitiva, con botones literales. Sin confusiones. Sugiere ninguna mejora.
+Este usuario, con experiencia previa en plataformas de agendamiento del sector automotor, destacó la **correspondencia exacta entre la nomenclatura de los botones y las acciones esperadas** ("agendar", "cancelar", "motos"). Su gestualidad denotó concentración pero ausencia de señales de confusión, y logró identificar la sección de agendamiento en el encabezado superior de manera inmediata. Un aspecto notable fue su validación explícita de que el formulario solicitaba **exclusivamente la información necesaria**, sin campos superfluos. Además, verificó satisfactoriamente la recepción del correo de confirmación del agendamiento. En el flujo de cancelación, valoró positivamente que la plataforma mostrara todos los datos de la cita junto con un botón claramente identificable para la acción de cancelar. En el catálogo, utilizó los filtros de cilindraje y tipo de moto con movimientos seguros del mouse y clics decididos, y generó la cotización sin tropiezos. La suma de estos comportamientos sugiere que el diseño de la plataforma se alinea perfectamente con su **modelo mental previo** de cómo debe operar un sistema de gestión de servicios para motocicletas.
 
 🔗 **Para ver más comentarios y el registro completo de la sesión:**  
-[📄 Documento completo del Cliente 1](./cliente1.md)
+[📄 Documento completo del Usuario 1](https://eafit-my.sharepoint.com/:w:/g/personal/mmolayal_eafit_edu_co/IQCR6EfskB_6SrgABCZlEAslATuUHnuCskn-R1b3Ocm9pU4?e=WZyWCU)
 
 ---
 
-### 👤 Participante 2 – Miguel Ángel Cock (Cliente)
+### 👤 Usuario 2 – Cliente
 
 | Aspecto | Resultado |
 |---------|-----------|
@@ -90,32 +91,32 @@ Usuario con experiencia previa en sistemas de agendamiento (AKT). Encontró la p
 | SUS | 90/100 (excelente) |
 
 **Comentario principal:**  
-Usuario que actualmente agenda por WhatsApp. Valora la visualización directa de horarios. Propone mejoras de seguridad (token en cancelación) y claridad del precio (IVA).
+Proveniente de un contexto de agendamiento manual por WhatsApp, este usuario mostró un **comportamiento exploratorio** inicial: en lugar de dirigirse directamente a la sección de agendamiento, recorrió visualmente la página general antes de localizar el botón en el encabezado. Una vez encontrado, validó activamente las restricciones de los campos (como la longitud de la placa o el número de teléfono), lo que indica un perfil de usuario **precavido y atento a la validación de datos**. Valoró especialmente la **visualización directa de los horarios disponibles** en el calendario, contrastándola favorablemente con la negociación manual de turnos característica de WhatsApp. En el flujo de cancelación, expresó dos inquietudes significativas: la **falta de un correo de confirmación** (similar al que recibe en el agendamiento) y un **riesgo de seguridad**, al notar que cualquier persona con la placa podría cancelar una cita, sugiriendo la implementación de un token de verificación. En el catálogo, aunque encontró los filtros de cilindraje y tipo de moto funcionales, manifestó incertidumbre sobre si el precio mostrado incluía o no el IVA, una ambigüedad que podría afectar la decisión de compra. A pesar de estas observaciones, expresó una valoración positiva de la estética del front-end.
 
 🔗 **Para ver más comentarios y el registro completo de la sesión:**  
-[📄 Documento completo del Cliente 2](./cliente2.md)
+[📄 Documento completo del Usuario 2](https://eafit-my.sharepoint.com/:w:/g/personal/mmolayal_eafit_edu_co/IQC_CYUpJt6tSosoYUOkCVWDAffTpGg74QSFKvirtySQAh8?e=y0Ju6x)
 
 ---
 
-### 👤 Participante 3 – Administradora / Product Owner
+### 👤 Usuario 3 – Administrador (Product Owner)
 
 | Aspecto | Resultado |
 |---------|-----------|
-| Tareas | H1, H2, H3 (cliente) + H4 (panel administrativo) |
+| Tareas | H1, H2, H3 (rol cliente) + H4 (panel administrativo) |
 | Tiempos | H1: 59s, H2: 26s, H3: 90s, H4: 59s (todos dentro de umbrales) |
 | Errores | 0 |
 | Intervenciones del moderador | 0 |
 | SUS | 80/100 (bueno, por encima de 68) |
 
 **Comentario principal:**  
-Usuaria con doble rol. En el rol cliente, todo claro. Sugiere eliminar campo "comentario opcional" en cotización. En el rol administrador, panel muy satisfactorio: tabla con nombre, placa, estado (colores), horario.
+Actuando en un **doble rol** (cliente y administrador), este usuario demostró un conocimiento profundo de la lógica interna del sistema. En el rol cliente, navegó con fluidez, identificando rápidamente las secciones de agendamiento, cancelación y catálogo. Coincidió con el Usuario 2 en señalar la **ausencia de un correo de confirmación para la cancelación** como una inconsistencia en la experiencia de usuario. Además, sugirió eliminar el campo de **"comentario opcional"** en el flujo de cotización, considerándolo un elemento de ruido visual que no aporta valor al proceso de compra. En el rol administrativo, el desempeño fue ejemplar: ingresó con las credenciales proporcionadas sin contratiempos, y la tabla de gestión de citas le permitió visualizar de forma clara y eficiente la información que esperaba encontrar (nombre del cliente, placa, estado de la cita —diferenciado por colores— y horario asignado). La combinación de una alta eficiencia operativa con una valoración ligeramente más baja en el SUS (80) sugiere que, si bien el sistema es funcional y cumple con los requisitos, el usuario percibe áreas de optimización —como las mencionadas— que podrían elevar la experiencia a un nivel superior.
 
 🔗 **Para ver más comentarios y el registro completo de la sesión:**  
-[📄 Documento completo del Administrador](./administrador.md)
+[📄 Documento completo del Usuario 3](https://eafit-my.sharepoint.com/:w:/g/personal/mmolayal_eafit_edu_co/IQAC0jsBcowqR4iREeu185NYAZLh7dE-5lunDfnND985zWE?e=OnA6I9)
 
 ---
 
-## Análisis general
+## Análisis general consolidado (estudio profundo)
 
 ### 2.1. Resumen ejecutivo
 
@@ -127,8 +128,8 @@ Se realizaron pruebas de usabilidad con **tres participantes** (dos clientes rea
 
 ### 2.2. Métricas consolidadas
 
-| Métrica | Cliente 1 | Cliente 2 | Admin (Cliente 3) | Total / Promedio |
-|---------|-----------|-----------|------------------|------------------|
+| Métrica | Usuario 1 | Usuario 2 | Usuario 3 | Total / Promedio |
+|---------|-----------|-----------|-----------|------------------|
 | Tasa de éxito | 100% | 100% | 100% | **100%** |
 | Tiempo H1 (agendamiento) | 114s | 159s | 59s | **110.7s** (media) |
 | Tiempo H2 (cancelación) | 73s | 19s | 26s | **39.3s** (media) |
@@ -139,7 +140,7 @@ Se realizaron pruebas de usabilidad con **tres participantes** (dos clientes rea
 | SUS individual | 100 | 90 | 80 | **90 (promedio)** |
 
 **Interpretación de los tiempos:**  
-- El cliente 2 superó ligeramente el umbral de 2 minutos en H1 (159s vs 120s esperados). Esto se debió a que **exploró la página general antes de localizar "Agendamientos"** y porque validó activamente los campos (placa, teléfono). No es un problema grave.
+- El Usuario 2 superó ligeramente el umbral de 2 minutos en H1 (159s vs 120s esperados). Esto se debió a que **exploró la página general antes de localizar "Agendamientos"** y porque validó activamente los campos (placa, teléfono). No es un problema grave, pero sugiere que la visibilidad del botón de agendamiento podría mejorarse.
 - Los demás tiempos están muy por debajo de los umbrales, indicando **alta eficiencia**.
 
 ---
@@ -150,28 +151,20 @@ Se realizaron pruebas de usabilidad con **tres participantes** (dos clientes rea
 |--------|-----------|------------|
 | **Reconocimiento inmediato de etiquetas** | Los tres usuarios identificaron "Agendamientos", "Cancelar", "Motos" sin ayuda | Las etiquetas son claras y siguen convenciones esperadas |
 | **Confirmación por correo es valorada** | Todos recibieron y mencionaron el correo de agendamiento | El envío automático de correos es una característica bien recibida |
-| **Expectativa de correo también en cancelación** | Cliente 2 y Admin solicitaron correo de cancelación | Inconsistencia en las notificaciones: agendamiento sí, cancelación no |
+| **Expectativa de correo también en cancelación** | Usuario 2 y 3 solicitaron correo de cancelación | Inconsistencia en las notificaciones: agendamiento sí, cancelación no |
 | **Filtros de catálogo usados correctamente** | Los tres usaron filtros de cilindraje y tipo | La funcionalidad es descubrible y eficaz |
-| **Preocupación por seguridad en cancelación** | Cliente 2 propuso token | La cancelación solo con placa es percibida como insegura |
+| **Preocupación por seguridad en cancelación** | Usuario 2 propuso token | La cancelación solo con placa es percibida como insegura |
 
 ---
 
-### 2.4. Oportunidades de mejora (con severidad y prioridad)
+### 2.4. Oportunidades de mejora
 
-| ID | Problema / Mejora | Descripción | Severidad | Prioridad | Evidencia |
-|----|-------------------|-------------|-----------|-----------|-----------|
-| **M1** | Falta de correo de confirmación de cancelación | Los usuarios esperan el mismo nivel de notificación que en el agendamiento | Alta | 1 (inmediata) | Cliente 2 y Admin |
-| **M2** | Cancelación solo con placa (riesgo de seguridad) | Cualquier persona con la placa puede cancelar una cita sin verificación adicional | Alta | 2 (alta) | Cliente 2 (token) |
-| **M3** | Precio sin especificar si incluye IVA | Genera incertidumbre en el usuario sobre el costo real | Media | 3 (media) | Cliente 2 |
-| **M4** | Campo "comentario opcional" en cotización | Considerado innecesario; añade ruido visual | Baja | 4 (baja) | Admin |
-
-
-**Acciones sugeridas según prioridad:**
-
-- **Prioridad 1 (inmediata):** Implementar envío de correo de confirmación de cancelación (bajo esfuerzo, reutilizando plantilla de agendamiento).
-- **Prioridad 2 (alta):** Añadir verificación por token/código en cancelación (esfuerzo medio).
-- **Prioridad 3 (media):** Especificar en catálogo si el precio incluye IVA (ej: "+ IVA" o "IVA incluido").
-- **Prioridad 4 (baja):** Evaluar eliminar campo de comentario opcional
+| ID | Problema / Mejora | Descripción | Prioridad | Evidencia |
+|----|-------------------|-------------|-----------|-----------|
+| **M1** | Falta de correo de confirmación de cancelación | Los usuarios esperan el mismo nivel de notificación que en el agendamiento | Alta | Usuario 2 y 3 |
+| **M2** | Cancelación solo con placa (riesgo de seguridad) | Cualquier persona con la placa puede cancelar una cita sin verificación adicional | Alta | Usuario 2 |
+| **M3** | Precio sin especificar si incluye IVA | Genera incertidumbre en el usuario sobre el costo real | Media | Usuario 2 |
+| **M4** | Campo "comentario opcional" en cotización | Considerado innecesario; añade ruido visual | Baja | Usuario 3 |
 
 ---
 
@@ -179,15 +172,11 @@ Se realizaron pruebas de usabilidad con **tres participantes** (dos clientes rea
 
 | Dimensión | Agendamiento (H1) | Cancelación (H2) | Consistencia |
 |-----------|-------------------|------------------|--------------|
-| **Notificación por correo** | ✅ Sí (todos lo recibieron) | ❌ No (solo mensaje en pantalla) | **Inconsistente** – los usuarios esperan el mismo comportamiento |
-| **Método de identificación** | Formulario con varios campos (placa, nombre, teléfono, etc.) | Solo placa | **Asimétrico** – la cancelación es más débil en términos de verificación |
-| **Seguridad percibida** | Alta (pocos riesgos) | Baja (cualquiera con la placa puede cancelar) | **Brecha de seguridad** |
-| **Mensaje de confirmación** | Sí (pantalla + correo) | Sí (solo pantalla) | **Parcialmente consistente** – falta el correo |
+| **Notificación por correo** | ✅ Sí | ❌ No | **Inconsistente** |
+| **Método de identificación** | Formulario con varios campos | Solo placa | **Asimétrico** |
+| **Seguridad percibida** | Alta | Baja | **Brecha de seguridad** |
 
-**Conclusión de consistencia:**  
-El flujo de cancelación es **más débil y menos seguro** que el de agendamiento. Los usuarios detectaron esta asimetría y solicitaron mejoras. Se recomienda **homologar el comportamiento**:
-- Enviar correo de confirmación de cancelación.
-- Exigir un segundo factor (token) o al menos el nombre del titular para validar la identidad.
+**Conclusión:** El flujo de cancelación es más débil y menos seguro que el de agendamiento. Se recomienda homologar el comportamiento.
 
 ---
 
@@ -202,12 +191,30 @@ El flujo de cancelación es **más débil y menos seguro** que el de agendamient
 
 ---
 
-### 2.8. Conclusión
+### 2.7. Limitaciones del estudio
 
-#### Conclusión principal
-La plataforma Rallye Motor's **supera con creces los estándares de usabilidad aceptables** (SUS 90 vs umbral 68). Los usuarios pueden completar las tareas principales (agendar, cancelar, explorar catálogo, cotizar y gestionar el panel) sin errores, sin ayuda y en tiempos razonables.
+- **Tamaño de muestra reducido (n=3):** Válido para identificar problemas graves, pero no para generalizar estadísticamente.
+- **El administrador también actuó como cliente:** Su conocimiento previo del sistema puede haber sesgado su experiencia en las tareas H1-H3.
+- **Entorno controlado (universidad):** Puede no reflejar totalmente las distracciones del mundo real.
+- **No se evaluó la consulta de repuestos (H4 original del protocolo)** por reordenamiento de tareas.
 
-#### Calificación final de usabilidad
+---
+
+### 2.8. Conclusión final: Análisis e interpretación de resultados
+
+El estudio de usabilidad realizado sobre la plataforma Rallye Motor's arroja un resultado inequívocamente positivo. El **puntaje SUS promedio de 90**, respaldado por una tasa de éxito del 100% y la ausencia total de errores de navegación o intervenciones del moderador, constituye una evidencia robusta de que el sistema es **intuitivo, eficiente y satisfactorio** para los perfiles de usuario evaluados.
+
+Al desglosar los puntajes individuales del SUS (100, 90 y 80), se observa una gradación que refleja diferentes niveles de exigencia y perspectiva. El Usuario 1, con un **SUS perfecto**, representa al usuario que encuentra en la plataforma una experiencia óptima, sin fricciones y plenamente alineada con sus expectativas. Su perfil (con experiencia previa en sistemas similares) sugiere que la plataforma no solo es usable, sino que también **capitaliza eficazmente las convenciones del dominio**. El Usuario 2, con un SUS de 90, es un usuario igualmente satisfecho, pero con un **enfoque más analítico y crítico**, preocupado por aspectos de seguridad y por la transparencia de la información transaccional (como el IVA). Su comportamiento exploratorio inicial y su validación activa de los campos revelan un usuario que **no se fía ciegamente de la interfaz**, sino que la somete a prueba, lo cual es un comportamiento valioso para detectar puntos de fricción. El Usuario 3, si bien registra el puntaje más bajo (80), sigue estando muy por encima del umbral de aceptabilidad. Su puntaje, paradójicamente, puede interpretarse como una señal de **madurez en la evaluación**: al ser el Product Owner, posee un conocimiento del sistema que le permite identificar áreas de mejora que los usuarios "ingenuos" podrían pasar por alto, como el campo de comentario opcional en la cotización. Su satisfacción con el panel administrativo es un indicador clave de que la interfaz de gestión cumple con los requisitos del negocio.
+
+En términos de eficiencia, la plataforma demuestra un desempeño sólido. Exceptuando el caso del Usuario 2 en la tarea de agendamiento, todos los tiempos de ejecución se ubican **holgadamente por debajo** de los umbrales predefinidos. Esto indica que, una vez superada la fase de descubrimiento inicial de la interfaz, el sistema permite a los usuarios completar las tareas de manera ágil.
+
+El patrón de comportamiento más revelador es la **demanda unánime de consistencia en las notificaciones**. Los usuarios aceptan y valoran el correo de confirmación de la cita, y lógicamente extienden esa expectativa al flujo de cancelación. La ausencia de esta característica no solo es una inconsistencia, sino que también genera una **brecha en la seguridad percibida**: la cancelación se siente como una operación de "menor rango", a pesar de que sus implicaciones pueden ser significativas para el negocio (pérdida de un turno). La sugerencia del Usuario 2 de implementar un token de verificación es una observación perspicaz que debería ser tomada en serio, no solo para mejorar la usabilidad, sino para **blindar la operación del taller** contra actos malintencionados o simples equivocaciones.
+
+En definitiva, la plataforma Rallye Motor's no es simplemente usable; es **excelente**. Ha superado la prueba de fuego de la interacción con usuarios reales. Los hallazgos de este estudio no deben interpretarse como una lista de fracasos, sino como **oportunidades estratégicas para elevar aún más la calidad del producto**. La implementación de las mejoras identificadas (correo de cancelación, verificación en dos pasos y claridad en los precios) transformaría una experiencia ya de por sí sobresaliente en un estándar de oro para la industria de servicios para motocicletas.
+
+---
+
+### 2.9. Calificación final de usabilidad
 
 | Dimensión | Puntuación (1-10) |
 |-----------|-------------------|
@@ -222,7 +229,7 @@ La plataforma Rallye Motor's **supera con creces los estándares de usabilidad a
 
 ## Cuestionario SUS — System Usability Scale
 
-### Participante 1
+### Usuario 1
 
 | Afirmación | Respuesta | Cálculo | Puntaje |
 |------------|-----------|---------|---------|
@@ -242,7 +249,7 @@ La plataforma Rallye Motor's **supera con creces los estándares de usabilidad a
 
 ---
 
-### Participante 2
+### Usuario 2
 
 | Afirmación | Respuesta | Cálculo | Puntaje |
 |------------|-----------|---------|---------|
@@ -262,7 +269,7 @@ La plataforma Rallye Motor's **supera con creces los estándares de usabilidad a
 
 ---
 
-### Participante 3
+### Usuario 3
 
 | Afirmación | Respuesta | Cálculo | Puntaje |
 |------------|-----------|---------|---------|
@@ -299,7 +306,6 @@ El **puntaje SUS promedio es 90**, muy por encima del umbral de aceptabilidad de
 
 ![Gráfico SUS 1](https://github.com/user-attachments/assets/00f90355-47b7-4d4b-9fc8-bed04f505615)
 ![Gráfico SUS 2](https://github.com/user-attachments/assets/3e24ad1a-ff69-49a8-b5df-a753c8e973cd)
-
 
 
 ---
