@@ -473,20 +473,83 @@ https://github.com/Maria-Olaya/Rallye-proyect/wiki/Informe-Final-de-Cierre-de-Ba
 
 ## 4 Despliegue de la Aplicación
 
-**La aplicación está desplegada en una nube pública (Render) y es accesible desde internet.**
 
-- **URL de la aplicación**: [https://rallye-motors.onrender.com](https://rallye-motors.onrender.com)
-- **IP elástica asociada**: `52.72.123.45` (ejemplo, reemplazar por la IP real)
-- **Dominio personalizado**: `www.rallye-motors.com.co` (pendiente de configuración DNS, actualmente se usa el subdominio de Render)
+### 4.1 Arquitectura de la solución
 
-**Proceso de despliegue (automatizado con CI/CD):**
-1. Cada `push` a la rama `main` activa un workflow en GitHub Actions.
-2. El workflow ejecuta pruebas y análisis estático (Ruff).
-3. Si todo es exitoso, se notifica a Render mediante webhook.
-4. Render clona el repositorio, instala dependencias, ejecuta migraciones y reinicia el servicio.
-5. El despliegue típico toma menos de 3 minutos y no requiere intervención manual.
+*   **Aplicación**: Django.
+*   **Contenerización**: Se creó una imagen de Docker que encapsula la aplicación y todas sus dependencias.
+*   **Infraestructura**: Una instancia EC2 con Ubuntu 26.04 LTS corriendo en AWS.
+*   **Exposición**: El contenedor se ejecuta en la EC2 y expone la aplicación en el puerto 8000.
+*   **Dominio**: Se utilizó el servicio gratuito DuckDNS (`rallyem.duckdns.org`) para asociar un nombre de dominio a la IP pública de la instancia EC2.
 
-**Documentación técnica del despliegue**: [Enlace a la wiki - Proceso de despliegue](link)
+### 4.2 Pasos del Despliegue
+
+Este es el resumen del proceso que se llevó a cabo para tener la aplicación en funcionamiento.
+
+#### 1. Preparación de la Imagen Docker
+
+*   Se creó un archivo `Dockerfile` en la raíz del proyecto para definir el entorno de la aplicación. Este archivo instruye a Docker sobre cómo construir la imagen.
+*   La imagen se construyó localmente y se subió a Docker Hub en el repositorio [`mariaolaya/rallye-proyect`](https://hub.docker.com/repository/docker/mariaolaya/rallye-proyect) para poder desplegarla fácilmente en la nube.
+
+#### 2. Configuración de la Instancia EC2 en AWS
+
+*   Se lanzó una instancia EC2.
+*   En el **Grupo de Seguridad** asociado a la instancia, se añadió una regla de entrada (inbound rule) que permite el tráfico TCP en el puerto 8000, que es donde corre la aplicación. Esto es esencial para que el tráfico de internet pueda llegar a la aplicación.
+
+#### 3. Configuración del Dominio con DuckDNS
+
+*   Se creó el subdominio `rallyem.duckdns.org` en el servicio gratuito [DuckDNS](https://www.duckdns.org).
+*   En la instancia EC2, se configuró un script que actualiza automáticamente la dirección IP asociada al dominio de DuckDNS. De esta forma, si la IP pública de la EC2 cambia, el dominio seguirá apuntando al servidor correcto. Esto se logra con un comando similar a:
+    ```bash
+    curl "https://www.duckdns.org/update?domains=rallyem&token=TU_TOKEN&ip="
+    ```
+
+#### 4. Despliegue del Contenedor en la EC2
+
+Una vez en la instancia EC2, se realizaron las siguientes acciones:
+
+*   **Conexión a la EC2**: Se accedió a la instancia a través de SSH.
+    ```bash
+    ssh -i "tu-clave.pem" ubuntu@<IP_PUBLICA_EC2>
+    ```
+*   **Instalación de Docker**: Se instaló Docker en la instancia.
+    ```bash
+    sudo apt update && sudo apt install docker.io -y
+    ```
+*   **Descarga y ejecución del contenedor**: Se descargó la imagen desde Docker Hub y se ejecutó el contenedor con el siguiente comando. Se usó el flag `-d` para que corra en segundo plano y `-p` para mapear el puerto 8000 del host (la EC2) al puerto 8000 del contenedor.
+    ```bash
+    sudo docker run -d --name rallye-app -p 8000:8000 mariaolaya/rallye-proyect:latest
+    ```
+*   **Verificación del estado**: Se comprobó que el contenedor estuviera corriendo y se revisaron sus logs para asegurar un inicio correcto.
+    ```bash
+    sudo docker ps
+    sudo docker logs rallye-app
+    ```
+*   **Ajuste de `ALLOWED_HOSTS`**: Se identificó un error de configuración de Django relacionado con `ALLOWED_HOSTS`. Para resolverlo y permitir el acceso desde el dominio configurado, se detuvo y eliminó el contenedor actual y se volvió a ejecutar con un comando que modifica dinámicamente la configuración antes de iniciar el servidor:
+    ```bash
+    sudo docker stop rallye-app
+    sudo docker rm rallye-app
+
+    sudo docker run -d --name rallye-app -p 8000:8000 mariaolaya/rallye-proyect:latest sh -c "cd backend && sed -i \"s/ALLOWED_HOSTS = .*/ALLOWED_HOSTS = ['*']/\" config/settings.py && python manage.py migrate && python manage.py runserver 0.0.0.0:8000"
+    ```
+
+### 4.3 Acceso a la Aplicación
+
+Una vez completados todos los pasos, la aplicación es accesible al público a través de la URL: [**http://rallyem.duckdns.org:8000**](http://rallyem.duckdns.org:8000)
+
+### 4.4 Posibles Mejoras
+
+Para robustecer el despliegue en un entorno de producción, se podrían considerar las siguientes mejoras:
+
+*   **Usar un servidor WSGI de producción**: Reemplazar el servidor de desarrollo `runserver` de Django por un servidor más robusto como **Gunicorn**.
+*   **Persistencia de datos**: Configurar una base de datos como PostgreSQL, ya sea en la misma instancia o usando el servicio administrado **Amazon RDS**, en lugar del archivo SQLite por defecto.
+*   **Reinicio automático**: Configurar una política de reinicio para el contenedor Docker con la opción `--restart always` para que arranque automáticamente si la instancia se reinicia.
+    ```bash
+    sudo docker update --restart always rallye-app
+    ```
+*   **Seguridad**: Habilitar HTTPS usando Let's Encrypt para cifrar la comunicación.
+*   **Orquestación**: Para un sistema más robusto y escalable, se podría considerar el uso de **Docker Swarm** o **Amazon ECS**.
+
 
 ---
 
