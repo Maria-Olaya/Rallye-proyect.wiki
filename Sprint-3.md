@@ -302,9 +302,10 @@ El **puntaje SUS promedio es 90**, muy por encima del umbral de aceptabilidad de
 
 ## 2 Manual de Usuario
 
-**[👉 Ver video tutorial del Manual de Usuario [video](https://1drv.ms/v/c/31691E96A331932F/IQC9CF0Vw9_KQ6E127ifsIc7AfgLYQIHULzHSVevsEKqOK0?e=YrSBsw)**  
+**[👉 Ver video tutorial del Manual de Usuario 
+- [Manual de Usuario](https://1drv.ms/v/c/31691E96A331932F/IQC9CF0Vw9_KQ6E127ifsIc7AUgmODJ9Ddn45IJmPztUC3I?e=q7kuFH)**  
 
-El manual cubre paso a paso las funciones principales para clientes y administradores.
+En este video se presenta una guía detallada y paso a paso sobre el uso de la plataforma Rallye Motor’s. Se realiza un recorrido por las funciones disponibles para los clientes, como la consulta de motocicletas, cotizaciones, repuestos, agendamiento y cancelación de citas. También se explica el uso del panel administrativo, incluyendo la gestión del local, la agenda del taller, el registro de diagnósticos, los gráficos comerciales y la administración del catálogo de motocicletas.Este material busca facilitar la comprensión del funcionamiento de la aplicación y servir como apoyo visual para sus usuarios finales.
 
 ---
 
