@@ -302,9 +302,9 @@ El **puntaje SUS promedio es 90**, muy por encima del umbral de aceptabilidad de
 
 ## 2 Manual de Usuario
 
-**[👉 Ver video tutorial del Manual de Usuario (YouTube)](https://youtu.be/ejemplo_link_aqui)**  
+**[👉 Ver video tutorial del Manual de Usuario [video](https://1drv.ms/v/c/31691E96A331932F/IQC9CF0Vw9_KQ6E127ifsIc7AfgLYQIHULzHSVevsEKqOK0?e=YrSBsw)**  
 
-El manual cubre paso a paso las funciones principales para clientes y administradores, incluyendo capturas de pantalla animadas y narración en español.
+El manual cubre paso a paso las funciones principales para clientes y administradores.
 
 ---
 
