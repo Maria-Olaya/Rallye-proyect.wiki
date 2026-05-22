@@ -123,3 +123,51 @@ https://github.com/user-attachments/assets/fb7837f8-342f-4771-81c8-7bf96085d83c
 ##### Captura:
 ![Reunión5](https://github.com/user-attachments/assets/cc080dce-9711-4fa7-b079-48060a577eaf)
 #####  [Acta](https://github.com/Maria-Olaya/Rallye-proyect/wiki/Actas#reuni%C3%B3n-con-product-owner-2--acta-de-reuni%C3%B3n)
+
+
+
+---
+
+## Ceremonias – Sprint 3
+
+### Tabla resumen
+
+| # | Fecha | Tema tratado | Participantes |
+|---|-------|--------------|----------------|
+| 1 | 21-04-2026 | Planificación del Sprint 3: definición de historias (HU-16 a HU-20), criterios de aceptación y métricas de viabilidad | - Integrantes del equipo del proyecto |
+| 2 | 28-04-2026 | Revisión de avance: caso de negocio (viabilidad técnica, operativa, económica) y primeras pruebas automáticas | - Integrantes del equipo del proyecto |
+| 3 | 05-05-2026 | Retroalimentación del Product Owner sobre el dashboard comercial y la agenda de atención | - Integrantes del equipo del proyecto<br>- Product Owner |
+| 4 | 13-05-2026 | Sesión de pruebas de usabilidad con clientes reales (3 participantes) y análisis de resultados SUS | - Integrantes del equipo del proyecto<br>- Product Owner (como administrador) |
+
+### Evidencias
+
+#### Evidencia 1
+**Captura:**  
+Reunión_S3_1
+
+**Acta:**  
+[Enlace a acta]
+
+#### Evidencia 2
+**Captura:**  
+Reunión_S3_2
+
+**Acta:**  
+[Enlace a acta]
+
+#### Evidencia 3
+**Captura:**  
+Reunión_S3_3
+
+**Acta:**  
+[Enlace a acta]
+
+#### Evidencia 4
+**Captura:**  
+Reunión_S3_4
+
+**Acta:**  
+[Enlace a acta]
+
+
+
