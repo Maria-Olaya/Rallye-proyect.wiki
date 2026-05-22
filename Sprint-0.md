@@ -636,8 +636,6 @@ Quedan fuera del alcance del MVP:
   - Control de acceso mediante autenticación.
   - Protección contra accesos no autorizados.
 
-- **Accesibilidad**  
-  La aplicación es accesible desde navegadores web modernos y cuenta con un diseño responsivo que permite su uso en dispositivos de escritorio y móviles.
 
 - **Usabilidad**  
   Se prioriza una interfaz clara, intuitiva y fácil de usar, minimizando la curva de aprendizaje para el usuario.
