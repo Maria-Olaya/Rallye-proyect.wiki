@@ -756,3 +756,202 @@ Durante la revisión se compartieron observaciones sobre:
 | Preparar la consolidación final del Sprint 2 para entrega y sustentación | Equipo del proyecto |
 
 
+
+---
+
+## Sprint 3
+
+### Reunión de equipo 1 – Acta de Reunión
+**Planificación del Sprint 3: definición de historias, criterios de aceptación y métricas de viabilidad**
+
+**Proyecto:** Digitalización Rallye Motor's  
+**Sprint:** 3  
+**Fecha:** 21/04/2026  
+**Modalidad:** Virtual  
+
+**Participantes**  
+Integrantes del equipo del proyecto
+
+---
+
+#### 1. Objetivo de la reunión
+Planificar el Sprint 3, definiendo las historias de usuario a desarrollar, sus criterios de aceptación, y las métricas que permitirán evaluar la viabilidad del proyecto (técnica, operativa y económica).
+
+#### 2. Historias de usuario del Sprint
+El equipo revisó y acordó el alcance de las siguientes historias para el Sprint 3:
+
+- **HU-16** – Gestionar información del local (editar teléfono, descripción, horarios)
+- **HU-17** – Visualizar sedes en el mapa
+- **HU-18** – Consultar información de un local desde el mapa
+- **HU-19** – Visualizar agenda de atención (solo para administradores)
+- **HU-20** – Visualizar resumen comercial (dashboard con métricas)
+
+#### 3. Temas tratados
+- Discusión de los criterios de aceptación de cada historia, asegurando que sean medibles y verificables.
+- Definición de las métricas de viabilidad:
+  - **Viabilidad técnica:** cobertura de pruebas ≥80%, pipeline CI/CD funcional, despliegue en la nube.
+  - **Viabilidad operativa:** realización de pruebas de usabilidad con clientes reales, puntaje SUS mínimo 68.
+  - **Viabilidad económica:** construcción del presupuesto pre-operacional y de operación, análisis de punto de equilibrio.
+- Estimación de esfuerzo por historia (story points) y distribución de tareas entre frontend, backend, pruebas y documentación.
+- Identificación de dependencias: HU-17 y HU-18 comparten el mapa; HU-19 y HU-20 requieren autenticación de administrador.
+
+#### 4. Acuerdos y conclusiones
+- Se priorizaron las historias en el orden: HU-16, HU-19, HU-20, HU-17, HU-18.
+- Se definió que la viabilidad se documentaría en una nueva sección del caso de negocio (Sección 6).
+- Se acordó que las pruebas automáticas acompañarían cada historia (mínimo 2 casos por historia).
+- Se estableció la fecha límite para la revisión de avance: 28/04/2026.
+
+#### 5. Compromisos
+| Compromiso | Responsable |
+|------------|--------------|
+| Desarrollar HU-16 y HU-19 en primera instancia | Equipo del proyecto |
+| Redactar borrador de la sección de viabilidad | Equipo del proyecto |
+| Preparar el entorno de pruebas de usabilidad (protocolo) | Equipo del proyecto |
+
+---
+
+### Reunión de equipo 2 – Acta de Reunión
+**Revisión de avance: caso de negocio (viabilidad técnica, operativa, económica) y primeras pruebas automáticas**
+
+**Proyecto:** Digitalización Rallye Motor's  
+**Sprint:** 3  
+**Fecha:** 28/04/2026  
+**Modalidad:** Virtual  
+
+**Participantes**  
+Integrantes del equipo del proyecto
+
+---
+
+#### 1. Objetivo de la reunión
+Revisar el avance de la documentación de viabilidad y el estado de las pruebas automáticas de las historias ya desarrolladas parcialmente (HU-16 y HU-19).
+
+#### 2. Temas tratados
+- **Revisión del caso de negocio – Sección 6:**  
+  - Se verificó la inclusión de los tres análisis: técnico, operativo y económico.  
+  - Se ajustaron los rubros del presupuesto pre-operacional (equipos, licencias, transporte, propiedad intelectual, pauta publicitaria).  
+  - Se definió la estructura de costos fijos mensuales y variables por cliente.  
+  - Se acordó incluir una conclusión integradora de viabilidad.
+
+- **Pruebas automáticas implementadas hasta la fecha:**  
+  - HU-16 (Gestionar local): 6 pruebas (unitarias + control de acceso) – todas pasando.  
+  - HU-19 (Agenda de atención): 10 pruebas (filtros, orden, acceso, validaciones) – en proceso de ajuste.  
+  - Se identificó la necesidad de agregar pruebas para HU-17 y HU-18 (mapa y consulta de sedes).
+
+- **Métricas de cobertura:** se definió que el objetivo del sprint es alcanzar al menos 90% de cobertura en el backend.
+
+#### 3. Acuerdos y conclusiones
+- La sección de viabilidad quedará lista para ser revisada por el Product Owner en la siguiente reunión.
+- Se continuará con el desarrollo de HU-20 (dashboard comercial) y las pruebas faltantes.
+- Se acordó que el despliegue en la nube (AWS + DuckDNS) se realizará antes de las pruebas de usabilidad.
+
+#### 4. Compromisos
+| Compromiso | Responsable |
+|------------|--------------|
+| Terminar pruebas automáticas de HU-19 y HU-20 | Equipo del proyecto |
+| Redactar la versión final de la Sección 6 en la Wiki | Equipo del proyecto |
+| Configurar instancia EC2 y dominio para despliegue | Equipo del proyecto |
+
+---
+
+### Reunión con Product Owner 1 – Acta de Reunión
+**Retroalimentación del Product Owner sobre el dashboard comercial y la agenda de atención**
+
+**Proyecto:** Digitalización Rallye Motor's  
+**Sprint:** 3  
+**Fecha:** 05/05/2026  
+**Modalidad:** Virtual  
+
+**Participantes**  
+- Integrantes del equipo del proyecto  
+- Product Owner (Alexandra Caro)
+
+---
+
+#### 1. Objetivo de la reunión
+Presentar al Product Owner los avances del dashboard comercial (HU-20) y la agenda de atención (HU-19), y recoger su retroalimentación para realizar ajustes antes de las pruebas de usabilidad.
+
+#### 2. Avances presentados
+- **Agenda de atención (HU-19):**  
+  - Visualización de citas por día (solo estados: ASIGNADA, ATENDIDO, CANCELADA).  
+  - Ordenamiento por hora.  
+  - Restricción por local del administrador autenticado.
+
+- **Dashboard comercial (HU-20):**  
+  - Métricas: total de cotizaciones, valor total estimado, valor promedio, distribución por tipo de moto.  
+  - Filtro por rango de fechas.  
+  - Acceso restringido a administradores con local asignado.
+
+#### 3. Retroalimentación recibida
+- El Product Owner validó que la agenda muestra la información necesaria para la operación diaria del taller.
+- Solicitó que en la agenda se pueda diferenciar visualmente entre citas atendidas, pendientes y canceladas (colores o iconos).  
+- Sobre el dashboard, pidió que el promedio se muestre con dos decimales y que se incluya una gráfica de barras simple para la distribución por tipo de moto (sugirió usar Chart.js).  
+- Manifestó conformidad general con la funcionalidad y precisión de los cálculos.
+
+#### 4. Acuerdos y conclusiones
+- Se incorporarán los cambios visuales solicitados (colores en agenda, gráfica en dashboard).
+- No se modificará el alcance funcional; los cambios son de presentación.
+- El Product Owner autoriza proceder con las pruebas de usabilidad una vez aplicados los ajustes.
+
+#### 5. Compromisos
+| Compromiso | Responsable |
+|------------|--------------|
+| Implementar diferenciación de colores en la agenda | Equipo del proyecto |
+| Agregar gráfica de distribución en el dashboard | Equipo del proyecto |
+| Confirmar al Product Owner los cambios realizados | Equipo del proyecto |
+
+---
+
+### Reunión con Product Owner 2 – Acta de Reunión
+**Sesión de pruebas de usabilidad con clientes reales (3 participantes) y análisis de resultados SUS**
+
+**Proyecto:** Digitalización Rallye Motor's  
+**Sprint:** 3  
+**Fecha:** 13/05/2026  
+**Modalidad:** Presencial  
+
+**Participantes**  
+- Integrantes del equipo del proyecto  
+- Product Owner (Alexandra Caro, actuando como administrador)
+
+---
+
+#### 1. Objetivo de la reunión
+Ejecutar el protocolo de pruebas de usabilidad con tres participantes (dos clientes reales y el Product Owner como administrador), registrar métricas (tiempos, errores, SUS) y analizar los resultados para identificar oportunidades de mejora.
+
+#### 2. Desarrollo de la sesión
+- Se siguieron las tareas definidas en el protocolo:
+  - **H1:** Agendar una cita de servicio técnico.
+  - **H2:** Cancelar una cita.
+  - **H3:** Navegar el catálogo y generar una cotización.
+  - **H4 (solo administrador):** Consultar la agenda y el dashboard.
+- Se midieron tiempos de cada tarea, se observaron errores y se registraron comentarios.
+- Al finalizar, cada participante diligenció el cuestionario SUS (System Usability Scale).
+
+#### 3. Resultados obtenidos
+- **Tasa de éxito:** 100% en todas las tareas.
+- **Puntaje SUS promedio:** 90/100 (excelente, muy por encima del umbral de 68).
+- **Tiempos:** dentro de los umbrales, excepto un cliente que superó ligeramente los 2 minutos en el agendamiento (por exploración inicial).
+- **Principales hallazgos:**
+  - Los usuarios valoran el correo de confirmación del agendamiento, pero extrañan un correo de cancelación.
+  - La cancelación solo con placa es percibida como insegura (sugieren token de verificación).
+  - En el catálogo, no queda claro si el precio incluye IVA.
+  - El campo "comentario opcional" en la cotización se considera innecesario.
+
+#### 4. Acuerdos y conclusiones
+- El Product Owner valida que la plataforma cumple con los requisitos funcionales y de usabilidad.
+- Se acuerda planificar un Sprint 4 para abordar las mejoras identificadas:
+  - HU-22: Correo de cancelación.
+  - HU-23: Verificación por código para cancelar.
+  - HU-24: Especificar si el precio incluye IVA.
+  - HU-25: Eliminar campo "comentario opcional".
+- Se actualizará el manual de usuario con los nuevos flujos.
+
+#### 5. Compromisos
+| Compromiso | Responsable |
+|------------|--------------|
+| Documentar los resultados completos de usabilidad en la Wiki | Equipo del proyecto |
+| Crear las nuevas historias de usuario (HU-22 a HU-25) en el backlog | Equipo del proyecto |
+| Presentar la planeación del Sprint 4 al Product Owner | Equipo del proyecto |
+
+---
